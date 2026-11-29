@@ -1,51 +1,5 @@
 {
   "_sinir": {},
-  "anisa-fadhl-flyktet-fra-kamphandlinger": {
-    "tarih": "2026-11-22T15:08:21.252Z",
-    "ig_post": "17899356858418268",
-    "zaman": {
-      "ig_post": "2026-11-22T15:08:32.933Z"
-    },
-    "ig_story": "18124757728940854",
-    "fb_post": "1343803192154866_122120019363509504",
-    "fb_story": "1488093651050189"
-  },
-  "cop31-avsluttet-uten-klimapakt-etter-dager-med-fastlaste-forhandlinger": {
-    "tarih": "2026-11-22T17:07:28.177Z",
-    "ig_story": "18143315074628047",
-    "fb_post": "1343803192154866_122120042553509504",
-    "fb_story": "1164046479687942",
-    "ig_reels": "17872236327661941",
-    "fb_reels": "2165500280733848",
-    "reels": {
-      "gun": "2026-11-23",
-      "dilim": "morgen"
-    }
-  },
-  "klimatoppmotet-i-tyrkia-kollapset-uten-slutterklaering": {
-    "tarih": "2026-11-22T17:08:01.793Z",
-    "ig_story": "17868978360677270",
-    "fb_post": "1343803192154866_122120042799509504",
-    "fb_story": "1461417922838659",
-    "ig_reels": "18112156201954980",
-    "fb_reels": "1792012961912354",
-    "reels": {
-      "gun": "2026-11-22",
-      "dilim": "kveld"
-    }
-  },
-  "marianne-torp-foss-saksoker-staten-etter-a-ha-fatt-me-etter-koronavaksine": {
-    "tarih": "2026-11-22T17:08:35.014Z",
-    "ig_story": "18110978117572190",
-    "fb_post": "1343803192154866_122120043039509504",
-    "fb_story": "1682540773490024"
-  },
-  "arbeiderpartiet-skal-legge-fram-helhetlig-tilbud-i-budsjettforhandlingene-pa-sto": {
-    "tarih": "2026-11-22T19:11:53.188Z",
-    "ig_story": "18025187768936828",
-    "fb_post": "1343803192154866_122120062563509504",
-    "fb_story": "1134141876029797"
-  },
   "kort-fortalt-23-november-2026": {
     "tarih": "2026-11-23T07:06:50.293Z",
     "ig_story": "18104683868065701",
@@ -498,13 +452,21 @@
     "tarih": "2026-11-28T23:06:31.819Z",
     "ig_story": "18455067847123764",
     "fb_post": "1343803192154866_122121542847509504",
-    "fb_story": "1586809246809296"
+    "fb_story": "1586809246809296",
+    "ig_post": "18111764923957039",
+    "zaman": {
+      "ig_post": "2026-11-29T19:53:19.552Z"
+    }
   },
   "bilforer-alvorlig-skadet-etter-ulykke-i-stavanger": {
     "tarih": "2026-11-29T07:11:40.332Z",
     "ig_story": "18108960665001873",
     "fb_post": "1343803192154866_122121610917509504",
-    "fb_story": "1996193665122081"
+    "fb_story": "1996193665122081",
+    "ig_post": "18027209813941131",
+    "zaman": {
+      "ig_post": "2026-11-29T19:53:47.337Z"
+    }
   },
   "togtrafikk-mellom-oslo-s-og-lillestrom-i-gang-igjen-etter-signalfeil": {
     "tarih": "2026-11-29T09:14:23.054Z",
