@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-11-29T19:04:10.351Z",
+  "hentet": "2026-11-29T21:03:22.240Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-11-29T19:01:30+00:00",
+  "sistEndretHosMet": "2026-11-29T21:03:01+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261129075903.043",
@@ -36,16 +36,16 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261129081304.013",
+      "id": "2.49.0.1.578.0.20261129190121.046",
       "niva": "gult",
-      "hendelse": "Kuling",
+      "hendelse": "Storm",
       "omrade": "Måløy - Svinøy",
       "domene": "hav",
       "start": "2026-11-29T08:30:00+00:00",
-      "slutt": "2026-11-30T09:00:00+00:00",
-      "beskrivelse": "Sørlig sterk kuling 20 m/s og periodevis liten storm 22. Fra seint søndag ettermiddag minkende til stiv og periodevis sterk kuling 20, mandag morgen økende til liten storm 22.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "slutt": "2026-11-30T21:00:00+00:00",
+      "beskrivelse": "I kveld, søndag, framleis sørleg stiv og periodevis sterk kuling 20 m/s, mandag morgen auking til sørvest liten og periodevis full storm 25.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Meget høye bølger: Rullingen blir tung og støtende. Synsvidden nedsettes.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
@@ -151,19 +151,6 @@
       "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.20261129071225.066",
-      "niva": "gult",
-      "hendelse": "Snø",
-      "omrade": "Områder rundt Oslofjorden",
-      "domene": "land",
-      "start": "2026-11-29T11:00:00+00:00",
-      "slutt": "2026-11-29T20:00:00+00:00",
-      "beskrivelse": "Søndag ventes 5-15 cm snø, mesteparten av det i løpet av ettermiddagen. På vestsiden av Oslofjorden under ca. 100 moh ventes mye av nedbøren som sludd.",
-      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme.",
-      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     },
     {
       "id": "2.49.0.1.578.0.261129100000.0858_1_0",
