@@ -16196,7 +16196,32 @@
     "medier:66939270749cfca3": "2026-11-29T09:01:04.271Z",
     "medier:c4c3855f94052839": "2026-11-29T09:01:04.271Z",
     "met:snow:omrader-rundt-oslofjorden:2026-11-29": "2026-11-29T09:01:04.271Z",
-    "met:ice:store-deler-av-ostfold-akershus-og-oslo-samt-sor-i-innlandet-fylke:2026-11-29": "2026-11-29T09:01:04.271Z"
+    "met:ice:store-deler-av-ostfold-akershus-og-oslo-samt-sor-i-innlandet-fylke:2026-11-29": "2026-11-29T09:01:04.271Z",
+    "medier:65062b4e66fb4c8a": "2026-11-29T11:01:01.656Z",
+    "medier:61bb2c3d81795bbc": "2026-11-29T11:01:01.656Z",
+    "medier:2c47bfffcb92541f": "2026-11-29T11:01:01.656Z",
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-av-vernesonene-i-rogaland": "2026-11-29T11:01:01.656Z",
+    "medier:79b47c5a0ca726bb": "2026-11-29T11:01:01.656Z",
+    "medier:38b2d9adbb10293e": "2026-11-29T11:01:01.656Z",
+    "medier:8897e2bd7dd553b4": "2026-11-29T11:01:01.656Z",
+    "medier:4df91203ea1e9cd6": "2026-11-29T11:01:01.656Z",
+    "medier:0c6efb1ef8ff0aac": "2026-11-29T11:01:01.656Z",
+    "medier:cd7b275f8cd98527": "2026-11-29T11:01:01.656Z",
+    "medier:c0acf10654fc0d20": "2026-11-29T11:01:01.656Z",
+    "medier:19f30eae5cc697b7": "2026-11-29T11:01:01.656Z",
+    "medier:74b56e77fa3bd6a3": "2026-11-29T11:01:01.656Z",
+    "medier:2354b2e48389b622": "2026-11-29T11:01:01.656Z",
+    "medier:fcf5586dde7777ea": "2026-11-29T11:01:01.656Z",
+    "medier:725dfbb0591c1a7e": "2026-11-29T11:01:01.656Z",
+    "medier:50575422b80a9540": "2026-11-29T11:01:01.656Z",
+    "medier:af943ea84d7b6f97": "2026-11-29T11:01:01.656Z",
+    "medier:2727eb4bdf8c0585": "2026-11-29T11:01:01.656Z",
+    "nve:flood:148530": "2026-11-29T11:01:01.656Z",
+    "nve:landslide:148531": "2026-11-29T11:01:01.656Z",
+    "medier:67014eee309e6498": "2026-11-29T11:01:01.656Z",
+    "medier:418dccf10bb18bed": "2026-11-29T11:01:01.656Z",
+    "medier:54dc5394513c02d3": "2026-11-29T11:01:01.656Z",
+    "medier:b430a8e5fb962aa7": "2026-11-29T11:01:01.656Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17443,6 +17468,41 @@
       "p": 85,
       "v": "b34cb0de5bde",
       "t": "2026-11-29T09:02:59.612Z"
+    },
+    "medier:79b47c5a0ca726bb": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T11:02:49.369Z"
+    },
+    "medier:8897e2bd7dd553b4": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T11:02:49.369Z"
+    },
+    "medier:c0acf10654fc0d20": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T11:02:49.369Z"
+    },
+    "medier:54dc5394513c02d3": {
+      "p": 72,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T11:02:49.369Z"
+    },
+    "medier:2354b2e48389b622": {
+      "p": 68,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T11:02:49.369Z"
+    },
+    "medier:af943ea84d7b6f97": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T11:02:49.369Z"
+    },
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-av-vernesonene-i-rogaland": {
+      "p": 40,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T11:02:49.369Z"
     }
   }
 }
