@@ -16233,7 +16233,24 @@
     "medier:71f30980e69ede6e": "2026-11-29T13:01:00.457Z",
     "medier:d8e1b086db0e1b38": "2026-11-29T13:01:00.457Z",
     "medier:c86559d6dce8e917": "2026-11-29T13:01:00.457Z",
-    "medier:2a626ec9243005b0": "2026-11-29T13:01:00.457Z"
+    "medier:2a626ec9243005b0": "2026-11-29T13:01:00.457Z",
+    "medier:93dbf075e072576f": "2026-11-29T15:01:01.426Z",
+    "medier:911136c8b5be4d2e": "2026-11-29T15:01:01.426Z",
+    "unnews:https://news.un.org/en/story/2026/11/1168892": "2026-11-29T15:01:01.426Z",
+    "medier:0d4ea637f2e8abd9": "2026-11-29T15:01:01.426Z",
+    "medier:6e92c3391e5e4d23": "2026-11-29T15:01:01.426Z",
+    "medier:4da2d0d5b3b380a0": "2026-11-29T15:01:01.426Z",
+    "medier:82b8493c6721acea": "2026-11-29T15:01:01.426Z",
+    "medier:627dec2bb3d04664": "2026-11-29T15:01:01.426Z",
+    "medier:98358b01a595f831": "2026-11-29T15:01:01.426Z",
+    "medier:fd4083bd0f577556": "2026-11-29T15:01:01.426Z",
+    "medier:724a6af61b8b5011": "2026-11-29T15:01:01.426Z",
+    "medier:88ff6b68da844237": "2026-11-29T15:01:01.426Z",
+    "medier:91d1a8ae9f79ed0e": "2026-11-29T15:01:01.426Z",
+    "medier:6663863d4ce9a156": "2026-11-29T15:01:01.426Z",
+    "medier:63889b79e24785e5": "2026-11-29T15:01:01.426Z",
+    "medier:86895be9d1a98101": "2026-11-29T15:01:01.426Z",
+    "medier:c4edda48ca8a707d": "2026-11-29T15:01:01.426Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -16321,91 +16338,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:e3dd35d956112ac3": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "medier:b52b5d2eadb87828": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "medier:4106a0e1d0425cf7": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "medier:95aa70d39a07663f": {
-      "p": 68,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "medier:8afbe2e7bbd0eb97": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "medier:fee0c055c3d82b2a": {
-      "p": 82,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "medier:b1844c70aba5c4fa": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "medier:5dd56152c2ef7380": {
-      "p": 40,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "regjeringen:3195013": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "regjeringen:3194946": {
-      "p": 58,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "regjeringen:3194992": {
-      "p": 50,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "mattilsynet:https://www.mattilsynet.no/tilbakekallinger/11-varianter-av-monster-energy-i-500-ml-bokser-tilbakekalles-pa-grunn-av-innhold-av-et-ulovlig-stoff": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "sivilombudet:https://www.sivilombudet.no/?p=64064": {
-      "p": 68,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "handball:https://www.handball.no/nyheter/2026/11/kast-ballen-2026-her-er-arets-vinnere/": {
-      "p": 25,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168878": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168884": {
-      "p": 30,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168883": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T15:03:12.600Z"
-    },
     "medier:405352a7aed47bf8": {
       "p": 85,
       "v": "b34cb0de5bde",
@@ -17475,6 +17407,21 @@
       "p": 35,
       "v": "b34cb0de5bde",
       "t": "2026-11-29T13:02:55.894Z"
+    },
+    "medier:0d4ea637f2e8abd9": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T15:02:50.238Z"
+    },
+    "medier:82b8493c6721acea": {
+      "p": 40,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T15:02:50.238Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/11/1168892": {
+      "p": 15,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T15:02:50.238Z"
     }
   }
 }
