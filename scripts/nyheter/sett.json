@@ -16221,7 +16221,19 @@
     "medier:67014eee309e6498": "2026-11-29T11:01:01.656Z",
     "medier:418dccf10bb18bed": "2026-11-29T11:01:01.656Z",
     "medier:54dc5394513c02d3": "2026-11-29T11:01:01.656Z",
-    "medier:b430a8e5fb962aa7": "2026-11-29T11:01:01.656Z"
+    "medier:b430a8e5fb962aa7": "2026-11-29T11:01:01.656Z",
+    "handball:https://www.handball.no/nyheter/2026/11/norges-handballforbund-skifter-til-adidas-toy/": "2026-11-29T13:01:00.457Z",
+    "medier:f45f1e209e94fd2b": "2026-11-29T13:01:00.457Z",
+    "medier:b5427bc27535701a": "2026-11-29T13:01:00.457Z",
+    "medier:5fc3a2a66486e63b": "2026-11-29T13:01:00.457Z",
+    "medier:94eac536153f2229": "2026-11-29T13:01:00.457Z",
+    "met:ice:indre-strok-av-trondelag-og-helgeland:2026-11-30": "2026-11-29T13:01:00.457Z",
+    "met:ice:indre-strok-av-trondelag:2026-11-30": "2026-11-29T13:01:00.457Z",
+    "met:ice:fjellet-i-sor-norge:2026-11-30": "2026-11-29T13:01:00.457Z",
+    "medier:71f30980e69ede6e": "2026-11-29T13:01:00.457Z",
+    "medier:d8e1b086db0e1b38": "2026-11-29T13:01:00.457Z",
+    "medier:c86559d6dce8e917": "2026-11-29T13:01:00.457Z",
+    "medier:2a626ec9243005b0": "2026-11-29T13:01:00.457Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -16309,81 +16321,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:b4fd64736d1d3ea7": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "medier:c1e02d8aa07917a6": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "medier:29f0ef9027cb0e29": {
-      "p": 85,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "medier:86a71330bc329839": {
-      "p": 68,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "medier:1c3564cd40e10ec8": {
-      "p": 82,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "medier:24d81398254a64ea": {
-      "p": 74,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "medier:019ad416447fce5c": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "regjeringen:3194884": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "regjeringen:3194970": {
-      "p": 32,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2594": {
-      "p": 62,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/statnetts-klimamal-godkjent-internasjonalt/": {
-      "p": 38,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T11:05:32.733Z"
-    },
-    "medier:32065a8d4f9479a8": {
-      "p": 82,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T13:03:35.353Z"
-    },
-    "medier:2e13f94a6cc57c95": {
-      "p": 25,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T13:03:35.353Z"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/tematilsyn--gir-borsnoterte-foretak-god-nok-segmentinformasjon-i-sine-regnskaper/": {
-      "p": 42,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T13:03:35.353Z"
-    },
-    "fhi:https://www.fhi.no/nyheter/2026/influensa-og-covid-19-oker--er-du-anbefalt-vaksine-bor-du-ta-den-na/": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T13:03:35.353Z"
-    },
     "medier:e3dd35d956112ac3": {
       "p": 72,
       "v": "b34cb0de5bde",
@@ -17503,6 +17440,41 @@
       "p": 40,
       "v": "b34cb0de5bde",
       "t": "2026-11-29T11:02:49.369Z"
+    },
+    "medier:f45f1e209e94fd2b": {
+      "p": 25,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T13:02:55.894Z"
+    },
+    "medier:911136c8b5be4d2e": {
+      "p": 82,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T13:02:55.894Z"
+    },
+    "medier:91d1a8ae9f79ed0e": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T13:02:55.894Z"
+    },
+    "medier:71f30980e69ede6e": {
+      "p": 73,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T13:02:55.894Z"
+    },
+    "medier:98358b01a595f831": {
+      "p": 78,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T13:02:55.894Z"
+    },
+    "medier:5fc3a2a66486e63b": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T13:02:55.894Z"
+    },
+    "handball:https://www.handball.no/nyheter/2026/11/norges-handballforbund-skifter-til-adidas-toy/": {
+      "p": 35,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T13:02:55.894Z"
     }
   }
 }
