@@ -1,0 +1,23 @@
+{
+  "dato": "2026-11-29",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-11-29T09:50:55.335Z",
+  "saker": [
+    {
+      "slug": "grisefjosbrann-i-holmestrand-forer-til-avlivning-av-over-500-dyr",
+      "tittel": "Grisefjøsbrann i Holmestrand fører til avlivning av over 500 dyr",
+      "ingress": "Lørdag kveld oppsto det brann i et fjøs i Holmestrand kommune. Veterinæren har besluttet at over 500 griser må avlives grunnet mye røyk."
+    },
+    {
+      "slug": "bilforer-alvorlig-skadet-etter-ulykke-i-stavanger",
+      "tittel": "Bilfører alvorlig skadet etter ulykke i Stavanger",
+      "ingress": "En bilfører er alvorlig skadet etter en trafikkulykke ved Hillevågstunnelen i Stavanger natt til søndag."
+    },
+    {
+      "slug": "togtrafikk-mellom-oslo-s-og-lillestrom-i-gang-igjen-etter-signalfeil",
+      "tittel": "Togtrafikk mellom Oslo S og Lillestrøm i gang igjen etter signalfeil",
+      "ingress": "Signalfeil ved Romeriksporten stanset togene søndag morgen, mens Gjøvikbanen forblir stengt for trafikk."
+    }
+  ]
+}
