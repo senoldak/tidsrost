@@ -16182,7 +16182,21 @@
     "medier:0bbf94dce8fa7809": "2026-11-29T07:01:01.543Z",
     "medier:f8b108773468c8e0": "2026-11-29T07:01:01.543Z",
     "medier:d44aca25bc489667": "2026-11-29T07:01:01.543Z",
-    "medier:063cb8c3d36dbeda": "2026-11-29T07:01:01.543Z"
+    "medier:063cb8c3d36dbeda": "2026-11-29T07:01:01.543Z",
+    "medier:0155df875e882b9e": "2026-11-29T09:01:04.271Z",
+    "medier:947d8d9d0923d93b": "2026-11-29T09:01:04.271Z",
+    "medier:27c5603fc7922d5b": "2026-11-29T09:01:04.271Z",
+    "medier:89325c1ada70c227": "2026-11-29T09:01:04.271Z",
+    "medier:a7ea2ff9064e3713": "2026-11-29T09:01:04.271Z",
+    "medier:440b2fa7162a96a6": "2026-11-29T09:01:04.271Z",
+    "medier:11f3d4166da46ac5": "2026-11-29T09:01:04.271Z",
+    "medier:80546340bcd9830d": "2026-11-29T09:01:04.271Z",
+    "medier:276415ff65df73fd": "2026-11-29T09:01:04.271Z",
+    "medier:9043af8810f3e564": "2026-11-29T09:01:04.271Z",
+    "medier:66939270749cfca3": "2026-11-29T09:01:04.271Z",
+    "medier:c4c3855f94052839": "2026-11-29T09:01:04.271Z",
+    "met:snow:omrader-rundt-oslofjorden:2026-11-29": "2026-11-29T09:01:04.271Z",
+    "met:ice:store-deler-av-ostfold-akershus-og-oslo-samt-sor-i-innlandet-fylke:2026-11-29": "2026-11-29T09:01:04.271Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -16270,71 +16284,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:ea14f5f87e9cd385": {
-      "p": 85,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:14d141f792f3e337": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:e198fe6428340945": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:6dc89ab4837e7bf4": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:71b547cd88200707": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:cdbafd6b602f4637": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:e617686f7f8f48e0": {
-      "p": 74,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:e163790d6c018955": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "medier:8165107026b09608": {
-      "p": 70,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "regjeringen:3194943": {
-      "p": 42,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "fhi:https://www.fhi.no/nyheter/2026/fortsatt-veldig-liten-risiko-for-norge-selv-om-ebolautbruddet-i-dr-kongo-vokser/": {
-      "p": 40,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "fhi:https://www.fhi.no/nyheter/2026/fhi-inngar-samarbeidsavtale-med-japans-institutt-for-helsesikkerhet---jihs/": {
-      "p": 25,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
-    "havforskning:https://www.hi.no/hi/nyheter/2026/november/oslofjorden-bor-fiske-maksimalt-804-tonn-brisling": {
-      "p": 48,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-26T09:03:11.076Z"
-    },
     "medier:b4fd64736d1d3ea7": {
       "p": 72,
       "v": "b34cb0de5bde",
@@ -17469,6 +17418,31 @@
       "p": 55,
       "v": "b34cb0de5bde",
       "t": "2026-11-29T07:02:56.380Z"
+    },
+    "medier:27c5603fc7922d5b": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T09:02:59.612Z"
+    },
+    "medier:a7ea2ff9064e3713": {
+      "p": 15,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T09:02:59.612Z"
+    },
+    "medier:67014eee309e6498": {
+      "p": 72,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T09:02:59.612Z"
+    },
+    "medier:11f3d4166da46ac5": {
+      "p": 30,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T09:02:59.612Z"
+    },
+    "medier:276415ff65df73fd": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-29T09:02:59.612Z"
     }
   }
 }
