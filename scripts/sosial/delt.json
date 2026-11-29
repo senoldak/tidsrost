@@ -1,25 +1,5 @@
 {
   "_sinir": {},
-  "38-3-prosent-har-hoyere-utdanning-kvinner-43-7-og-menn-32-8-prosent": {
-    "tarih": "2026-11-22T07:05:44.261Z",
-    "ig_story": "17948663661495974",
-    "fb_post": "1343803192154866_122119933491509504",
-    "fb_story": "1870956507684982",
-    "ig_post": "18119924570023967",
-    "zaman": {
-      "ig_post": "2026-11-22T15:07:09.583Z"
-    }
-  },
-  "skatteniva-myte-og-tall": {
-    "tarih": "2026-11-22T07:06:16.974Z",
-    "ig_story": "18083118011398373",
-    "fb_post": "1343803192154866_122119933707509504",
-    "fb_story": "2355371861668492",
-    "ig_post": "18143013085715545",
-    "zaman": {
-      "ig_post": "2026-11-22T15:07:36.735Z"
-    }
-  },
   "seks-likposer-hentet-ut-etter-fabrikkbrann-i-indonesia": {
     "tarih": "2026-11-22T09:07:30.938Z",
     "ig_story": "18363795982170518",
@@ -498,24 +478,42 @@
     "reels": {
       "gun": "2026-11-29",
       "dilim": "morgen"
+    },
+    "ig_post": "18415380919090973",
+    "zaman": {
+      "ig_post": "2026-11-29T07:10:30.364Z"
     }
   },
   "bodo-glimt-knuste-kfum-med-6-0-og-okte-ledelsen-i-eliteserien": {
     "tarih": "2026-11-28T17:08:55.139Z",
     "ig_story": "18604357738069847",
     "fb_post": "1343803192154866_122121489027509504",
-    "fb_story": "2375920469911605"
+    "fb_story": "2375920469911605",
+    "ig_post": "18131885413868069",
+    "zaman": {
+      "ig_post": "2026-11-29T07:10:57.605Z"
+    }
   },
   "manchester-united-risikerer-nedrykk-i-premier-league-etter-svak-sesongstart": {
     "tarih": "2026-11-28T17:09:33.419Z",
     "ig_story": "17974132388961793",
     "fb_post": "1343803192154866_122121489339509504",
-    "fb_story": "3234008803612560"
+    "fb_story": "3234008803612560",
+    "ig_post": "18471066490143700",
+    "zaman": {
+      "ig_post": "2026-11-29T07:11:25.113Z"
+    }
   },
   "grisefjosbrann-i-holmestrand-forer-til-avlivning-av-over-500-dyr": {
     "tarih": "2026-11-28T23:06:31.819Z",
     "ig_story": "18455067847123764",
     "fb_post": "1343803192154866_122121542847509504",
     "fb_story": "1586809246809296"
+  },
+  "bilforer-alvorlig-skadet-etter-ulykke-i-stavanger": {
+    "tarih": "2026-11-29T07:11:40.332Z",
+    "ig_story": "18108960665001873",
+    "fb_post": "1343803192154866_122121610917509504",
+    "fb_story": "1996193665122081"
   }
 }
