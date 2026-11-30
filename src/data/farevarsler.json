@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-11-30T01:02:25.563Z",
+  "hentet": "2026-11-30T07:04:35.455Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-11-30T01:00:09+00:00",
+  "sistEndretHosMet": "2026-11-30T07:03:34+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261129185503.000",
@@ -75,19 +75,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261129183745.016",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Svinøy - Frøya",
-      "domene": "hav",
-      "start": "2026-11-30T00:00:00+00:00",
-      "slutt": "2026-11-30T06:00:00+00:00",
-      "beskrivelse": "Natt til mandag sørvest stiv kuling 15 m/s.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.20261129163805.026",
       "niva": "gult",
       "hendelse": "Is",
@@ -99,6 +86,19 @@
       "konsekvenser": "Lokalt vanskelige kjøreforhold: Det kan være lokalt vanskelige kjøreforhold. Transporttjenester kan også bli påvirket. Vurder bruk av brodder eller piggsko: Fare for hålkeføre.",
       "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Vurder bruk av brodder eller piggsko: Vær oppmerksom på at isen kan være vanskelig å se. Følg utviklingen: Følg med på oppdaterte farevarsler. Sjekk veimeldinger på vegvesen.no/trafikk.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261130034058.074",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Torsvåg - Loppa",
+      "domene": "hav",
+      "start": "2026-11-30T03:00:00+00:00",
+      "slutt": "2026-11-30T11:00:00+00:00",
+      "beskrivelse": "Først på dagen mandag sørøst periodevis stiv kuling 15 m/s.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.20261129184826.078",
