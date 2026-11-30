@@ -37,4 +37,4 @@ Karoline Grøtting fikk med seg dramatikk fra løypa. – Jeg så at Heidi falt,
 
 Fosnæs hektet med Frida Karlsson og falt på slutten av rennet. Den svenske dominansen med tre pallplasser i helgens tre renn gir den verste norske sesongstarten på kvinnesiden siden 1996. Vinneren Linn Svahn var selv overrasket over utfallet.
 
-– Jeg forsto ikke hva som hendte, sa hun etter seieren. Saken oppsummerer de dramaticske hendelsene under verdenscupen i Finland der langrennsmiljøet ble preget av uhell og svensk dominans.
+– Jeg forsto ikke hva som hendte, sa hun etter seieren. Saken oppsummerer de dramatiske hendelsene under verdenscupen i Finland der langrennsmiljøet ble preget av uhell og svensk dominans.

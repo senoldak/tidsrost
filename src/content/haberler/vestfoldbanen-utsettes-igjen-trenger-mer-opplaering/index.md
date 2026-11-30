@@ -23,7 +23,7 @@ coverAlt: "Illustrasjon: «Vestfoldbanen utsettes igjen: Trenger mer opplæring�
 coverKreditt: "Illustrasjon: tidsrøst"
 ---
 
-Full åpning av Vestfoldbanen, som etter planen skulle vært i gang den tjuetoende november, utsettes nok en gang. Det vil kun gå noen kveldstog den første tiden, og det blir satt opp buss for tog på de fleste avganger i ytterligere én uke for de reisende som benytter seg av tilbudet. Siden den tolfte oktober har det vært stengt og satt opp buss for tog på strekningen.
+Full åpning av Vestfoldbanen, som etter planen skulle vært i gang den tjuetoende november, utsettes nok en gang. Det vil kun gå noen kveldstog den første tiden, og det blir satt opp buss for tog på de fleste avganger i ytterligere én uke for de reisende som benytter seg av tilbudet. Siden den tolvte oktober har det vært stengt og satt opp buss for tog på strekningen.
 
 Åpningen ble tidligere utsatt i én uke på grunn av problemer med et nytt styringssystem, TMS, som også brukes på Gjøviksbanen. Bane Nor opplyser at feilene som førte til den forrige utsettelsen nå er rettet, men at det er behov for mer opplæring for å sikre en stabil drift framover. Konsernsjef Agnete Johnsgaard-Lewis uttalte følgende om situasjonen i en pressemelding: – Vi trenger mer opplæring.
 

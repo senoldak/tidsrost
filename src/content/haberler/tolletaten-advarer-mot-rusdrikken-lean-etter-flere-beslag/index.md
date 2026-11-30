@@ -27,7 +27,7 @@ coverKreditt: "Illustrasjon: tidsrøst"
 
 Tolletaten roper varsku etter flere større beslag av rusdrikken lean. Drikken er i tillegg kjent under gatenavn som purple drank, sizzurp og dirty sprite. Den brukes som et rusmiddel og lages som en blanding av brus og hostesirup.
 
-Ifølge avdelingsdirektør Trygve Kalland i Tolletatens etterretningsdivisjon er det mange som anser drikken som en risikofri festdrikk, enda den i virkeligheten er en opioidblanding som gir alvorlige bivirkninger samt risiko for en overdose. Internasjonale studier viser at dette stoffet primært tiltrekker seg tenåringer og unge i aldersspennet tretten til tjueneen år. Etaten har sendt ut bekymringsmeldinger til Kripos, Helsedirektoratet samt andre samarbeidspartnere for å dele opplysninger tidlig.
+Ifølge avdelingsdirektør Trygve Kalland i Tolletatens etterretningsdivisjon er det mange som anser drikken som en risikofri festdrikk, enda den i virkeligheten er en opioidblanding som gir alvorlige bivirkninger samt risiko for en overdose. Internasjonale studier viser at dette stoffet primært tiltrekker seg tenåringer og unge i aldersspennet tretten til tjueen år. Etaten har sendt ut bekymringsmeldinger til Kripos, Helsedirektoratet samt andre samarbeidspartnere for å dele opplysninger tidlig.
 
 Så langt i det inneværende året har etaten gjennomført fem betydelige beslag av hovedkomponentene til rusmiddelet. Tre av disse ble utført på flyplasser i den østlandske regionen ved innreise fra Storbritannia, mens de to resterende ble avdekt i postpakker fra det samme landet. Rusmiddelet har fram til nå vært nokså ukjent her i landet, men etaten har merket en vekst i antall beslag de siste seks månedene.
 

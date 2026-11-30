@@ -27,6 +27,6 @@ Vinden kan potensielt føre til både strømbrudd og stengte fjellveier, og det 
 
 Det er sendt ut et gult farevarsel for mye regn i deler av Troms og det nordlige Nordland som gjelder fram til mandag ettermiddag. Det kan lokalt falle 40 til 50 millimeter nedbør i løpet av et døgn, etter at det allerede har kommet mye regn tidligere. Fra mandag ettermiddag vil nedbøren gradvis gå over til snø- og sluddbyger.
 
-De store vannmengdene gir risiko for overvann, vannplaning og stengte veier, spesielt nær elver og bekker. Avløp og takrenner kan ha hatt stor påkjkning, slik at det er viktig å passe på fri flyt for vannet. Videre er det utstedt farevarsler for flom og jordskred fra Norges vassdrags- og energidirektorat.
+De store vannmengdene gir risiko for overvann, vannplaning og stengte veier, spesielt nær elver og bekker. Avløp og takrenner kan ha hatt stor påkjenning, slik at det er viktig å passe på fri flyt for vannet. Videre er det utstedt farevarsler for flom og jordskred fra Norges vassdrags- og energidirektorat.
 
 Også innbyggere lenger sør i landet må belage seg på en endring i værsituasjonen med kaldere temperaturer den kommende uken. Det er sendt ut gult farevarsel for is på Østlandet i lavlandet og dalstrøk, som skyldes frysende tåke og lett underkjølt yr. Det kan i tillegg komme både sludd og snø i deler av Sør-Norge, Vestlandet og på Østlandet.

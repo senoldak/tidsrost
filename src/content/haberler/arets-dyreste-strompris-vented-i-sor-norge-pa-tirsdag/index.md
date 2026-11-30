@@ -1,5 +1,5 @@
 ---
-title: "Årets dyreste strømpris vented i Sør-Norge på tirsdag"
+title: "Årets dyreste strømpris ventet i Sør-Norge på tirsdag"
 description: "I vest og sør i landet når gjennomsnittsprisen på strøm årets hittil høyeste nivå på tirsdag. Årsaken forklares med lite vann i magasinene og situasjonen i Europa."
 date: 2026-11-09T16:04:12+01:00
 category: okonomi
@@ -17,7 +17,7 @@ kilder:
     url: "https://www.nationen.no/arets-dyreste-strom-i-sor-norge-tirsdag/s/80-148-68642"
 nyhetsverdi: 74
 cover: ./cover.png
-coverAlt: "Illustrasjon: «Årets dyreste strømpris vented i Sør-Norge på tirsdag»"
+coverAlt: "Illustrasjon: «Årets dyreste strømpris ventet i Sør-Norge på tirsdag»"
 coverKreditt: "Illustrasjon: tidsrøst"
 ---
 
