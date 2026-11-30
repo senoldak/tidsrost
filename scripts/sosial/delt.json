@@ -1,15 +1,5 @@
 {
   "_sinir": {},
-  "kort-fortalt-23-november-2026": {
-    "tarih": "2026-11-23T07:06:50.293Z",
-    "ig_story": "18104683868065701",
-    "fb_post": "1343803192154866_122120168523509504",
-    "fb_story": "2577641919377470",
-    "ig_post": "18116545220162958",
-    "zaman": {
-      "ig_post": "2026-11-23T19:53:42.534Z"
-    }
-  },
   "var-energi-kjoper-conocophillips-norske-virksomhet": {
     "tarih": "2026-11-23T07:07:27.629Z",
     "ig_story": "18212270998374925",
@@ -503,5 +493,17 @@
       "gun": "2026-11-30",
       "dilim": "morgen"
     }
+  },
+  "bnp-per-innbygger-tre-maal": {
+    "tarih": "2026-11-30T07:07:07.727Z",
+    "ig_story": "17915875377571562",
+    "fb_post": "1343803192154866_122121858537509504",
+    "fb_story": "1177282441365654"
+  },
+  "grunnskolepoeng-42-4-i-2026-og-nasjonale-prover-i-lesing-pa-5-trinn": {
+    "tarih": "2026-11-30T07:07:48.938Z",
+    "ig_story": "17918677854472544",
+    "fb_post": "1343803192154866_122121858915509504",
+    "fb_story": "1079802438417968"
   }
 }
