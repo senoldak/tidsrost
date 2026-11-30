@@ -506,7 +506,11 @@
     "tarih": "2026-11-30T13:31:09.466Z",
     "ig_story": "17920569099522096",
     "fb_post": "1343803192154866_122121920007509504",
-    "fb_story": "29533389112961581"
+    "fb_story": "29533389112961581",
+    "ig_post": "18120747038467263",
+    "zaman": {
+      "ig_post": "2026-11-30T21:08:10.784Z"
+    }
   },
   "konkursstatistikken-forklart": {
     "tarih": "2026-11-30T13:32:42.707Z",
@@ -531,5 +535,23 @@
     "ig_story": "18359496739269951",
     "fb_post": "1343803192154866_122121939453509504",
     "fb_story": "1795605131542234"
+  },
+  "flyselskapet-norse-begjaerer-oppbud": {
+    "tarih": "2026-11-30T21:08:25.999Z",
+    "ig_story": "18137083111755429",
+    "fb_post": "1343803192154866_122121995559509504",
+    "fb_story": "2057607724911359"
+  },
+  "estland-stenger-alle-grenseoverganger-til-russland": {
+    "tarih": "2026-11-30T21:09:01.905Z",
+    "ig_story": "18110903402346484",
+    "fb_post": "1343803192154866_122121995853509504",
+    "fb_story": "1814224819803015"
+  },
+  "therese-johaug-nektes-eliteplass-i-valencia-marathon-som-folge-av-dopingdom": {
+    "tarih": "2026-11-30T21:09:36.641Z",
+    "ig_story": "17899127646614218",
+    "fb_post": "1343803192154866_122121996159509504",
+    "fb_story": "3029617900751939"
   }
 }
