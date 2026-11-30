@@ -1,0 +1,90 @@
+{
+ "tittel": "Nettleien er høyest i Telemark og lavest i Akershus",
+ "under": "Nettleie for husholdninger, øre per kWh",
+ "enhet": "Nettleie for husholdninger, øre per kWh",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Nettleie 2025",
+   "punkter": [
+    {
+     "x": "Østfold",
+     "y": 34.4
+    },
+    {
+     "x": "Akershus",
+     "y": 33.7
+    },
+    {
+     "x": "Oslo",
+     "y": 36.4
+    },
+    {
+     "x": "Innlandet",
+     "y": 36.3
+    },
+    {
+     "x": "Buskerud",
+     "y": 41.8
+    },
+    {
+     "x": "Vestfold",
+     "y": 50.7
+    },
+    {
+     "x": "Telemark",
+     "y": 51.6
+    },
+    {
+     "x": "Agder",
+     "y": 42.7
+    },
+    {
+     "x": "Rogaland",
+     "y": 50.2
+    },
+    {
+     "x": "Vestland",
+     "y": 47.4
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 46.3
+    },
+    {
+     "x": "Trøndelag",
+     "y": 41.7
+    },
+    {
+     "x": "Nordland",
+     "y": 45.5
+    },
+    {
+     "x": "Troms",
+     "y": 39.5
+    },
+    {
+     "x": "Finnmark",
+     "y": 41.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Telemark"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 41.9,
+   "tekst": "Hele landet: 41,9"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "tittel": "Nettleien og avgiftene er nesten like store deler av strømprisen",
+ "under": "Hele landet, andel av totalprisen for kraft, nettleie og avgifter",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Kraftpris",
+     "y": 44.8
+    },
+    {
+     "x": "Nettleie",
+     "y": 27.9
+    },
+    {
+     "x": "Avgifter",
+     "y": 27.3
+    }
+   ]
+  }
+ ]
+}
