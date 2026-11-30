@@ -16374,7 +16374,32 @@
     "medier:350388647f3b3718": "2026-11-30T07:01:01.813Z",
     "medier:d0c5cc796f9b2a4a": "2026-11-30T07:01:01.813Z",
     "medier:fee9333fd5a40d93": "2026-11-30T07:01:01.813Z",
-    "regjeringen:3195117": "2026-11-30T07:01:01.813Z"
+    "regjeringen:3195117": "2026-11-30T07:01:01.813Z",
+    "medier:f42047ef0d9994f8": "2026-11-30T09:01:06.110Z",
+    "medier:81842ea1cfd457ad": "2026-11-30T09:01:06.110Z",
+    "medier:4c95072fae2be167": "2026-11-30T09:01:06.110Z",
+    "medier:9d16159303269a5e": "2026-11-30T09:01:06.110Z",
+    "medier:ff79e7acd26b45fb": "2026-11-30T09:01:06.110Z",
+    "medier:2b05ed9d4c58e30e": "2026-11-30T09:01:06.110Z",
+    "medier:4c382c1993e7e73a": "2026-11-30T09:01:06.110Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/11/tester-forsvarets-storste-kjoretoy-i-tunnel-pa-e6/": "2026-11-30T09:01:06.110Z",
+    "dsb:https://www.dsb.no/aktuelt/flere-styrker-egenberedskapen/": "2026-11-30T09:01:06.110Z",
+    "svomming:https://svomming.no/?post_type=nyheter&p=45016": "2026-11-30T09:01:06.110Z",
+    "medier:b363e2395889dd46": "2026-11-30T09:01:06.110Z",
+    "medier:1351c1463ff2c09c": "2026-11-30T09:01:06.110Z",
+    "medier:d4b0271314d5f293": "2026-11-30T09:01:06.110Z",
+    "medier:ae9d05796e0a7cfb": "2026-11-30T09:01:06.110Z",
+    "medier:3edd95551589001e": "2026-11-30T09:01:06.110Z",
+    "medier:b005e2c8e7be2e27": "2026-11-30T09:01:06.110Z",
+    "medier:cdc810050a5936c6": "2026-11-30T09:01:06.110Z",
+    "medier:e1201b0a78a19941": "2026-11-30T09:01:06.110Z",
+    "medier:65a51fbc5e121efd": "2026-11-30T09:01:06.110Z",
+    "medier:1c6ea5818ebb7c94": "2026-11-30T09:01:06.110Z",
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57127": "2026-11-30T09:01:06.110Z",
+    "medier:4d30d41ca7579052": "2026-11-30T09:01:06.110Z",
+    "medier:234dff62911e61c0": "2026-11-30T09:01:06.110Z",
+    "medier:00c9e37b967b14cf": "2026-11-30T09:01:06.110Z",
+    "medier:b34c9748b41769f6": "2026-11-30T09:01:06.110Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -16467,66 +16492,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:0c695ff30543abfa": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "medier:af613baf3f65098b": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "medier:2c2410d6163f8ecb": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "medier:c37404e94fcd55f7": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "medier:1fa56f780351ce52": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "medier:6cf743101f81662b": {
-      "p": 52,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "medier:5ea8f07fe7cc01ba": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "medier:460de347568858d4": {
-      "p": 82,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "regjeringen:3195101": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/11/arbeid-i-rv.-13-vallaviktunnelen": {
-      "p": 30,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "forbrukerradet:https://www.forbrukerradet.no/?p=57104": {
-      "p": 68,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168885": {
-      "p": 20,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-27T09:03:38.994Z"
-    },
     "medier:396af98f20e45a22": {
       "p": 75,
       "v": "b34cb0de5bde",
@@ -17531,6 +17496,51 @@
       "p": 30,
       "v": "b34cb0de5bde",
       "t": "2026-11-30T07:03:27.611Z"
+    },
+    "medier:ff79e7acd26b45fb": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "medier:4d30d41ca7579052": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "medier:b363e2395889dd46": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "medier:735292a9cd798418": {
+      "p": 82,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "medier:b005e2c8e7be2e27": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "medier:65a51fbc5e121efd": {
+      "p": 78,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/11/tester-forsvarets-storste-kjoretoy-i-tunnel-pa-e6/": {
+      "p": 40,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "dsb:https://www.dsb.no/aktuelt/flere-styrker-egenberedskapen/": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
+    },
+    "svomming:https://svomming.no/?post_type=nyheter&p=45016": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-11-30T09:03:09.354Z"
     }
   }
 }
