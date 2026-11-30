@@ -1,0 +1,110 @@
+{
+ "tittel": "Personlige konkurser er blitt en liten del av konkursene",
+ "under": "Åpnede konkurser i september, antall",
+ "enhet": "Åpnede konkurser i september, antall",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Foretakskonkurser",
+   "punkter": [
+    {
+     "x": "2008",
+     "y": 246
+    },
+    {
+     "x": "2010",
+     "y": 307
+    },
+    {
+     "x": "2012",
+     "y": 241
+    },
+    {
+     "x": "2014",
+     "y": 324
+    },
+    {
+     "x": "2016",
+     "y": 269
+    },
+    {
+     "x": "2018",
+     "y": 315
+    },
+    {
+     "x": "2020",
+     "y": 314
+    },
+    {
+     "x": "2022",
+     "y": 301
+    },
+    {
+     "x": "2024",
+     "y": 329
+    },
+    {
+     "x": "2025",
+     "y": 312
+    },
+    {
+     "x": "2026",
+     "y": 316
+    }
+   ]
+  },
+  {
+   "navn": "Personlige konkurser",
+   "punkter": [
+    {
+     "x": "2008",
+     "y": 94
+    },
+    {
+     "x": "2010",
+     "y": 92
+    },
+    {
+     "x": "2012",
+     "y": 89
+    },
+    {
+     "x": "2014",
+     "y": 150
+    },
+    {
+     "x": "2016",
+     "y": 137
+    },
+    {
+     "x": "2018",
+     "y": 104
+    },
+    {
+     "x": "2020",
+     "y": 42
+    },
+    {
+     "x": "2022",
+     "y": 59
+    },
+    {
+     "x": "2024",
+     "y": 44
+    },
+    {
+     "x": "2025",
+     "y": 41
+    },
+    {
+     "x": "2026",
+     "y": 12
+    }
+   ]
+  }
+ ]
+}

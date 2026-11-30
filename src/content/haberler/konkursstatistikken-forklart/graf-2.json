@@ -1,0 +1,38 @@
+{
+ "tittel": "De tre månedene gir til sammen kvartalstallet",
+ "under": "Åpnede konkurser, antall",
+ "enhet": "Åpnede konkurser, antall",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Måned",
+   "punkter": [
+    {
+     "x": "Juli 2026",
+     "y": 240
+    },
+    {
+     "x": "Aug. 2026",
+     "y": 215
+    },
+    {
+     "x": "Sep. 2026",
+     "y": 328
+    }
+   ]
+  },
+  {
+   "navn": "Kvartal",
+   "punkter": [
+    {
+     "x": "3. kv. 2026",
+     "y": 783
+    }
+   ]
+  }
+ ]
+}
