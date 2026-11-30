@@ -1,0 +1,46 @@
+{
+ "tittel": "Andelen er høyest blant personer fra tjuefem til førtifire år",
+ "under": "Kan ikke klare en uforutsett utgift, prosent av personer i aldersgruppen",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Kan ikke klare en uforutsett utgift",
+   "punkter": [
+    {
+     "x": "Seksten til tjuefire år",
+     "y": 17.5
+    },
+    {
+     "x": "Tjuefem til førtifire år",
+     "y": 24.3
+    },
+    {
+     "x": "Førtifem til sekstiseks år",
+     "y": 18.2
+    },
+    {
+     "x": "Sekstisju år og eldre",
+     "y": 9.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Tjuefem til førtifire år"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 18.3,
+   "tekst": "Alle: 18,3 %"
+  }
+ ]
+}
