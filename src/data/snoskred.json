@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-11-30T13:05:38.427Z",
+  "hentet": "2026-11-30T15:10:29.032Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -20,8 +20,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 2,
+          "tekst": "Unngå områder med fersk fokksnø. Fokksnøen kan ligge på svakt lag av kantkorn."
         }
       ]
     },
@@ -37,8 +37,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Det er lite snø, og liten skredfare."
         }
       ]
     },
@@ -54,8 +54,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Vær oppmerksom på ferske fokksnøflak i leområder høyt til fjells. I lavlandet er snødekket stort sett stabilt etter mildvær, og snømengdene er begrensede."
         }
       ]
     },
@@ -71,8 +71,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Vær oppmerksom på ferske fokksnøflak i leområder høyt til fjells. I lavlandet er snødekket stort sett stabilt etter mildvær, og snømengdene er begrensede."
         }
       ]
     },
@@ -88,8 +88,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Vær oppmerksom på ferske fokksnøflak i leområder høyt til fjells. I lavlandet er snødekket stort sett stabilt etter mildvær, og snømengdene er begrensede."
         }
       ]
     },
@@ -105,8 +105,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Vær oppmerksom på ferske fokksnøflak i leområder høyt til fjells. I lavlandet er snødekket stort sett stabilt etter tidligere mildvær og snømengdene er begrensede."
         }
       ]
     },
@@ -122,8 +122,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Regn og plussgrader til fjelltopphøyde kan gjøre at enkelte små skred løsner av seg selv. Ellers generelt lav skredfare på grunn av lite snø."
         }
       ]
     },
@@ -139,8 +139,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Vær oppmerksom på ferske fokksnøflak i leområder høyt til fjells. I lavlandet er snødekket stort sett stabilt etter mildvær, og snømengdene er begrensede."
         }
       ]
     },
@@ -156,8 +156,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Regn og plussgrader til fjelltopphøyde kan gjøre at enkelte små skred løsner av seg selv. Ellers generelt lav skredfare på grunn av lite snø."
         }
       ]
     },
@@ -173,8 +173,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Regn og plussgrader til fjelltopphøyde kan gjøre at enkelte små skred løsner av seg selv. Ellers generelt lav skredfare på grunn av lite snø."
         }
       ]
     },
@@ -190,8 +190,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Regn og plussgrader til fjelltopphøyde kan gjøre at enkelte små skred løsner av seg selv. Ellers generelt lav skredfare på grunn av lite snø."
         }
       ]
     },
@@ -207,8 +207,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Regn og plussgrader til fjelltopphøyde kan gjøre at enkelte små skred løsner av seg selv. Ellers generelt lav skredfare på grunn av lite snø."
         }
       ]
     },
@@ -224,8 +224,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Det er generelt lav skredfare på grunn av lite snø. Men på de stedene der det er mest snø kan plussgrader og regn til fjelltopphøyde gi enkelte våte skred."
         }
       ]
     },
@@ -241,8 +241,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Det er lite snø i terrenget, men der ein finn snø kan det vere lett å løyse ut skred."
         }
       ]
     },
@@ -258,8 +258,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 2,
+          "tekst": "Våte snøskred kan løsne når det byrjar å regne."
         }
       ]
     },
@@ -275,8 +275,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 2,
+          "tekst": "Våte snøskred kan løsne når det byrjar å regne."
         }
       ]
     },
@@ -292,8 +292,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 2,
+          "tekst": "Våte snøskred kan løsne når det byrjar å regne."
         }
       ]
     },
@@ -309,8 +309,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Høye temperaturer og regn øker faren for våte skred der det finnes snø."
         }
       ]
     },
@@ -326,8 +326,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Høye temperaturer og regn øker faren for våte skred der det finnes snø."
         }
       ]
     },
@@ -343,8 +343,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 2,
+          "tekst": "Våte snøskred kan løsne når det byrjar å regne."
         }
       ]
     },
@@ -360,8 +360,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Lite snø, liten snøskredfare."
         }
       ]
     },
@@ -377,8 +377,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 2,
+          "tekst": "Regn vil føre til naturleg utløyste skred der det ligg nok snø frå før. Men generelt lite snø i terrenget."
         }
       ]
     },
@@ -394,8 +394,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Lite snø, liten snøskredfare."
         }
       ]
     },
@@ -411,8 +411,8 @@
         },
         {
           "dato": "2026-12-01",
-          "nivaa": 0,
-          "tekst": null
+          "nivaa": 1,
+          "tekst": "Det er lite snø, og liten skredfare."
         }
       ]
     }
