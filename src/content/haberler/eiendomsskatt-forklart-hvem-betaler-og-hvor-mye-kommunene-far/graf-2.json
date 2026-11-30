@@ -1,0 +1,89 @@
+{
+ "tittel": "Eiendomsskatten for en enebolig har gått ned etter toppen",
+ "under": "Gjennomsnittlig eiendomsskatt for en enebolig av fast størrelse, kroner",
+ "enhet": "Gjennomsnittlig eiendomsskatt for en enebolig av fast størrelse, kroner",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Enebolig",
+   "punkter": [
+    {
+     "x": "2007",
+     "y": 1668
+    },
+    {
+     "x": "2008",
+     "y": 2179
+    },
+    {
+     "x": "2009",
+     "y": 2336
+    },
+    {
+     "x": "2010",
+     "y": 2579
+    },
+    {
+     "x": "2011",
+     "y": 2703
+    },
+    {
+     "x": "2012",
+     "y": 2850
+    },
+    {
+     "x": "2013",
+     "y": 3109
+    },
+    {
+     "x": "2014",
+     "y": 3308
+    },
+    {
+     "x": "2015",
+     "y": 3488
+    },
+    {
+     "x": "2016",
+     "y": 3785
+    },
+    {
+     "x": "2017",
+     "y": 4107
+    },
+    {
+     "x": "2018",
+     "y": 4141
+    },
+    {
+     "x": "2019",
+     "y": 4204
+    },
+    {
+     "x": "2020",
+     "y": 3875
+    },
+    {
+     "x": "2021",
+     "y": 3664
+    },
+    {
+     "x": "2022",
+     "y": 3707
+    },
+    {
+     "x": "2023",
+     "y": 3870
+    },
+    {
+     "x": "2024",
+     "y": 3811
+    }
+   ]
+  }
+ ]
+}

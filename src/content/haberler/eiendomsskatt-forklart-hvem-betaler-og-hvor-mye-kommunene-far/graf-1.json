@@ -1,0 +1,50 @@
+{
+ "tittel": "Boligene gir den største delen av eiendomsskatten",
+ "under": "Kommunenes eiendomsskatt etter type eiendom, kroner, milliarder kroner",
+ "enhet": "milliarder kroner",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Type eiendom",
+   "punkter": [
+    {
+     "x": "Boliger",
+     "y": 7.543711
+    },
+    {
+     "x": "Kraftnett og næringseiendom",
+     "y": 5.803565
+    },
+    {
+     "x": "Vannkraftanlegg",
+     "y": 2.446794
+    },
+    {
+     "x": "Fritidsboliger",
+     "y": 1.064763
+    },
+    {
+     "x": "Petroleumsanlegg",
+     "y": 0.807854
+    },
+    {
+     "x": "Vindkraftverk",
+     "y": 0.288841
+    }
+   ]
+  },
+  {
+   "navn": "Totalt",
+   "punkter": [
+    {
+     "x": "Totalt",
+     "y": 17.955528
+    }
+   ]
+  }
+ ]
+}
