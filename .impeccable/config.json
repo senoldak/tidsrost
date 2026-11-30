@@ -47,6 +47,33 @@
         ],
         "createdAt": "2026-10-25T21:59:18.715Z",
         "reason": "Sahibi kararı Claude'a bıraktı (25 Ekim 2026); .sentez-kutu sol çizgisi tidsrost'un bilinçli tasarımı (kontur rengi), kalıyor"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "docs/superpowers/ornekler/forside-canli.html"
+        ],
+        "createdAt": "2026-11-17T14:22:09.298Z",
+        "reason": "Claude: gitignored sample copied from live front page; hierarchy belongs to live site, out of scope"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "docs/superpowers/ornekler/ki-merke-forside.html"
+        ],
+        "createdAt": "2026-11-17T14:22:09.507Z",
+        "reason": "Claude: gitignored sample copied from live front page; hierarchy belongs to live site, out of scope"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "docs/superpowers/ornekler/footer-gravur/canli.html"
+        ],
+        "createdAt": "2026-11-17T20:57:40.980Z",
+        "reason": "Claude: canli.html is an unmodified fetched snapshot of the live homepage used only as a base for the sample, not authored design"
       }
     ]
   }

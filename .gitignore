@@ -12,7 +12,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-
 # environment variables
 .env
 .env.production
@@ -26,10 +25,6 @@ pnpm-debug.log*
 # editor / claude
 .claude/
 
-# impeccable çalışma dosyaları (taslaklar, ekran görüntüleri)
-.impeccable/mocks/
-.impeccable/questions/
-.impeccable/review/
 .wrangler/
 
 # örnek kapak çıktıları
@@ -50,3 +45,6 @@ AGENTS.md
 
 # ortak motor (private mecmua'dan CI'da salt-okur çekilir)
 .mecmua/
+
+# impeccable tasarım aracı dosyaları
+.impeccable/
