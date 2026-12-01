@@ -1,33 +1,5 @@
 {
   "_sinir": {},
-  "kort-fortalt-24-november-2026": {
-    "tarih": "2026-11-24T21:19:44.873Z",
-    "ig_story": "17872206696659738",
-    "fb_post": "1343803192154866_122120567595509504",
-    "fb_story": "2038766750154608",
-    "ig_post": "18132090616861334",
-    "zaman": {
-      "ig_post": "2026-11-25T09:10:17.336Z"
-    }
-  },
-  "najell-produkter-og-leketoy-tilbakekalles-etter-sikkerhetsadvarsler": {
-    "tarih": "2026-11-24T21:20:21.717Z",
-    "ig_story": "18125861725906361",
-    "fb_post": "1343803192154866_122120567805509504",
-    "fb_story": "29217053357937114"
-  },
-  "fn-mote-om-vinterangrep-og-skipsfart": {
-    "tarih": "2026-11-24T21:20:59.627Z",
-    "ig_story": "18379182628244561",
-    "fb_post": "1343803192154866_122120568045509504",
-    "fb_story": "2360240698144565"
-  },
-  "skanska-skal-bygge-nytt-ubatanlegg-pa-haakonsvern-for-3-6-milliarder": {
-    "tarih": "2026-11-24T21:21:34.699Z",
-    "ig_story": "18438329293149252",
-    "fb_post": "1343803192154866_122120568309509504",
-    "fb_story": "1772536958215258"
-  },
   "fn-rapport-om-vaksineutfordringer-nodhjelp-og-tap-av-liv-i-konfliktomrader": {
     "tarih": "2026-11-25T07:13:10.843Z",
     "ig_story": "18101514851438794",
@@ -510,13 +482,21 @@
     "tarih": "2026-12-01T07:09:41.888Z",
     "ig_story": "18403726375161925",
     "fb_post": "1343803192154866_122122084923509504",
-    "fb_story": "29199919539635534"
+    "fb_story": "29199919539635534",
+    "ig_post": "18060961463569792",
+    "zaman": {
+      "ig_post": "2026-12-01T23:06:07.598Z"
+    }
   },
   "zaporizjzja-atomkraftverket-kan-fa-lokal-vapenhvile-for-reparasjoner": {
     "tarih": "2026-12-01T09:10:47.801Z",
     "ig_story": "18134673769691817",
     "fb_post": "1343803192154866_122122100553509504",
-    "fb_story": "2441434830039819"
+    "fb_story": "2441434830039819",
+    "ig_post": "18184700212439272",
+    "zaman": {
+      "ig_post": "2026-12-01T23:06:32.864Z"
+    }
   },
   "sas-og-norwegian-under-lupen-av-konkurransetilsynet-med-bevissikring": {
     "tarih": "2026-12-01T11:11:09.995Z",
@@ -583,5 +563,11 @@
     "ig_story": "18124117078988863",
     "fb_post": "1343803192154866_122122195959509504",
     "fb_story": "1214132781384447"
+  },
+  "1-5-millioner-mennesker-er-internt-fordrevne-pa-haiti": {
+    "tarih": "2026-12-01T23:06:48.456Z",
+    "ig_story": "17912270619324930",
+    "fb_post": "1343803192154866_122122221843509504",
+    "fb_story": "2392462088302074"
   }
 }
