@@ -16822,7 +16822,33 @@
     "medier:dd8cacf2080d22c1": "2026-12-01T15:00:55.235Z",
     "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/bekymret-for-at-unge-bruker-smertestillende-mot-stress-og-press": "2026-12-01T15:00:55.235Z",
     "medier:9e59aa1577c85a1e": "2026-12-01T15:00:55.235Z",
-    "medier:0b1c6450f68a6cac": "2026-12-01T15:00:55.235Z"
+    "medier:0b1c6450f68a6cac": "2026-12-01T15:00:55.235Z",
+    "medier:5e7f33804d2bf67e": "2026-12-01T17:01:01.551Z",
+    "medier:467878042056ba44": "2026-12-01T17:01:01.551Z",
+    "medier:f9cd274c777a4082": "2026-12-01T17:01:01.551Z",
+    "medier:adf256b77143a7dd": "2026-12-01T17:01:01.551Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2645": "2026-12-01T17:01:01.551Z",
+    "medier:0a17a6a424997a7f": "2026-12-01T17:01:01.551Z",
+    "medier:ad59a614028e3464": "2026-12-01T17:01:01.551Z",
+    "medier:2a5e5265a7fbb215": "2026-12-01T17:01:01.551Z",
+    "medier:bae13b4697fdfcb7": "2026-12-01T17:01:01.551Z",
+    "medier:d4b462fac59a565c": "2026-12-01T17:01:01.551Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643": "2026-12-01T17:01:01.551Z",
+    "medier:8e5530d09cb60941": "2026-12-01T17:01:01.551Z",
+    "medier:bdefc85f95c4dbce": "2026-12-01T17:01:01.551Z",
+    "medier:65e460848a9806dd": "2026-12-01T17:01:01.551Z",
+    "medier:9c1941a55b21637f": "2026-12-01T17:01:01.551Z",
+    "medier:079facbffa5c3b7d": "2026-12-01T17:01:01.551Z",
+    "medier:f5613fe18af12adb": "2026-12-01T17:01:01.551Z",
+    "medier:4a609cd272029b9c": "2026-12-01T17:01:01.551Z",
+    "medier:0ff3ff609b9c9bb8": "2026-12-01T17:01:01.551Z",
+    "medier:b55eaef28eaada23": "2026-12-01T17:01:01.551Z",
+    "medier:0056760f22070d46": "2026-12-01T17:01:01.551Z",
+    "medier:1f7ad06861bf361e": "2026-12-01T17:01:01.551Z",
+    "medier:168d3d4d0e7e4f03": "2026-12-01T17:01:01.551Z",
+    "medier:d5b15788cd3b5d84": "2026-12-01T17:01:01.551Z",
+    "medier:b11709aa9f8368dc": "2026-12-01T17:01:01.551Z",
+    "medier:50d3f88b33186f93": "2026-12-01T17:01:01.551Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -16915,56 +16941,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:5d7e6eb558572428": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:497db5462854c216": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:60ef8e2fa4e64793": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:c96aceea158e94cd": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:2c47bfffcb92541f": {
-      "p": 82,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:a0ec9db48c5b2a1f": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:f255b42f703e1616": {
-      "p": 40,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:0a72fb5a06a4cccf": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "medier:13d61a73ca3bcc84": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168895": {
-      "p": 30,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T17:03:12.180Z"
-    },
     "medier:e8da4e5f8a518c3e": {
       "p": 72,
       "v": "b34cb0de5bde",
@@ -18324,6 +18300,71 @@
       "p": 50,
       "v": "b34cb0de5bde",
       "t": "2026-12-01T15:03:04.484Z"
+    },
+    "medier:f9cd274c777a4082": {
+      "p": 35,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:0a17a6a424997a7f": {
+      "p": 40,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:d5b15788cd3b5d84": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:b55eaef28eaada23": {
+      "p": 82,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:8e5530d09cb60941": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:3ad8aed359b5205b": {
+      "p": 72,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:65e460848a9806dd": {
+      "p": 25,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:079facbffa5c3b7d": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:5bc7eb2eadfa26e8": {
+      "p": 78,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:4a609cd272029b9c": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "medier:10a6d82495dc1ce0": {
+      "p": 70,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2645": {
+      "p": 15,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643": {
+      "p": 10,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T17:03:27.351Z"
     }
   }
 }
