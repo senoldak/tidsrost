@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-01",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-01T13:50:52.414Z",
+  "saker": [
+    {
+      "slug": "sas-og-norwegian-under-lupen-av-konkurransetilsynet-med-bevissikring",
+      "tittel": "SAS og Norwegian under lupen av Konkurransetilsynet med bevissikring",
+      "ingress": "Konkurransetilsynet utfører bevissikring hos flyselskapene SAS og Norwegian for å sjekke mulige brudd på konkurranseloven gjennom prissignalisering."
+    },
+    {
+      "slug": "kim-jong-un-pa-statsbesok-i-kina-og-har-mott-xi-jinping",
+      "tittel": "Kim Jong-un på statsbesøk i Kina og har møtt Xi Jinping",
+      "ingress": "Nord-Koreas leder Kim Jong-un har ankommet Beijing med tog, der han er tatt imot av Kinas president Xi Jinping."
+    },
+    {
+      "slug": "nybilsalget-i-november-setter-historisk-rekord-med-over-20-000-registrerte-kjore",
+      "tittel": "Nybilsalget i november setter historisk rekord med over 20.000 registrerte kjøretøyer",
+      "ingress": "November måned opplevde tidenes høyeste registrering av nye personbiler, med en økning på 3,9 prosent sammenlignet med året før."
+    },
+    {
+      "slug": "minst-fem-personer-drept-i-omfattende-russiske-angrep-mot-ukraina",
+      "tittel": "Minst fem personer drept i omfattende russiske angrep mot Ukraina",
+      "ingress": "Ukrainske myndigheter bekrefter at flere byer er rammet av missiler og droner tirsdag. President Volodymyr Zelenskyj opplyser at angrepene har krevd menneskeliv og forårsaket materielle skader."
+    },
+    {
+      "slug": "antibiotikaresistente-bakterier-spres-fra-sykehuskloakk-til-miljoet",
+      "tittel": "Antibiotikaresistente bakterier spres fra sykehuskloakk til miljøet",
+      "ingress": "Havforskningsinstituttet anbefaler lokal rensing av kloakk ved norske sykehus for å hindre spredning av antibiotikaresistens."
+    },
+    {
+      "slug": "fiskeforbat-og-fregatt-i-nestenkollisjon-sor-for-floro",
+      "tittel": "Fiskefôrbåt og fregatt i nestenkollisjon sør for Florø",
+      "ingress": "Mandag kveld oppsto det en farlig situasjon mellom fiskefôrbåten Aqua Junior og fregatten KNM «Thor Heyerdahl» sør for Florø. Kapteinen reagerte kraftig på manøveren over skipsradioen."
+    }
+  ]
+}
