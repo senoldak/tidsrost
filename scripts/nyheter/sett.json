@@ -16848,7 +16848,29 @@
     "medier:168d3d4d0e7e4f03": "2026-12-01T17:01:01.551Z",
     "medier:d5b15788cd3b5d84": "2026-12-01T17:01:01.551Z",
     "medier:b11709aa9f8368dc": "2026-12-01T17:01:01.551Z",
-    "medier:50d3f88b33186f93": "2026-12-01T17:01:01.551Z"
+    "medier:50d3f88b33186f93": "2026-12-01T17:01:01.551Z",
+    "medier:73d955f751a83656": "2026-12-01T19:01:00.045Z",
+    "medier:3ad8aed359b5205b": "2026-12-01T19:01:00.045Z",
+    "medier:10a6d82495dc1ce0": "2026-12-01T19:01:00.045Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2641": "2026-12-01T19:01:00.045Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168911": "2026-12-01T19:01:00.045Z",
+    "medier:6bb1d4fb63727459": "2026-12-01T19:01:00.045Z",
+    "medier:7c7c2dac65656421": "2026-12-01T19:01:00.045Z",
+    "medier:dffa1e2a34460993": "2026-12-01T19:01:00.045Z",
+    "medier:57ddba9d107ac280": "2026-12-01T19:01:00.045Z",
+    "medier:e439db277f13e070": "2026-12-01T19:01:00.045Z",
+    "medier:010b4a344040a785": "2026-12-01T19:01:00.045Z",
+    "medier:acb5fe870c49fddd": "2026-12-01T19:01:00.045Z",
+    "medier:315b35010aac7b14": "2026-12-01T19:01:00.045Z",
+    "medier:bcaf4e6e41bf8afd": "2026-12-01T19:01:00.045Z",
+    "medier:9cf2b54d95498cd2": "2026-12-01T19:01:00.045Z",
+    "medier:a3a6f8a8c1e82c0d": "2026-12-01T19:01:00.045Z",
+    "medier:f261717c6bbbf85b": "2026-12-01T19:01:00.045Z",
+    "medier:b69eaeae2249904a": "2026-12-01T19:01:00.045Z",
+    "medier:674a004f657f6cab": "2026-12-01T19:01:00.045Z",
+    "medier:5bc7eb2eadfa26e8": "2026-12-01T19:01:00.045Z",
+    "medier:08f40c439adec1a8": "2026-12-01T19:01:00.045Z",
+    "medier:edb991498f1de10e": "2026-12-01T19:01:00.045Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -16941,41 +16963,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:e8da4e5f8a518c3e": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T19:02:43.261Z"
-    },
-    "medier:d447f5dc07a54fb6": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T19:02:43.261Z"
-    },
-    "medier:de0156d89dfd7842": {
-      "p": 25,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T19:02:43.261Z"
-    },
-    "medier:6e1e3e626916c3bb": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T19:02:43.261Z"
-    },
-    "medier:c7da25bb5aeb3798": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T19:02:43.261Z"
-    },
-    "handball:https://www.handball.no/nyheter/2026/11/jevn-returkamp/": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T19:02:43.261Z"
-    },
-    "handball:https://www.handball.no/nyheter/2026/11/kantspillerne-i-storslag-mot-nederland/": {
-      "p": 50,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-28T19:02:43.261Z"
-    },
     "medier:e1f9861ad16970a5": {
       "p": 75,
       "v": "b34cb0de5bde",
@@ -18365,6 +18352,36 @@
       "p": 10,
       "v": "b34cb0de5bde",
       "t": "2026-12-01T17:03:27.351Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168911": {
+      "p": 42,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T19:02:30.614Z"
+    },
+    "medier:6bb1d4fb63727459": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T19:02:30.614Z"
+    },
+    "medier:57ddba9d107ac280": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T19:02:30.614Z"
+    },
+    "medier:010b4a344040a785": {
+      "p": 88,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T19:02:30.614Z"
+    },
+    "medier:31ec513a283ab7ac": {
+      "p": 78,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T19:02:30.614Z"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2641": {
+      "p": 52,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-01T19:02:30.614Z"
     }
   }
 }
