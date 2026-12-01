@@ -1,0 +1,43 @@
+{
+  "dato": "2026-12-01",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-01T09:50:53.459Z",
+  "saker": [
+    {
+      "slug": "flyselskapet-norse-begjaerer-oppbud",
+      "tittel": "Flyselskapet Norse begjærer oppbud",
+      "ingress": "En helg med intense redningsforsøk førte ikke fram for det kriserammede flyselskapet Norse. Mandag ble det klart at morselskapet begjærer seg konkurs."
+    },
+    {
+      "slug": "estland-stenger-alle-grenseoverganger-til-russland",
+      "tittel": "Estland stenger alle grenseoverganger til Russland",
+      "ingress": "Estland har stengt alle sine grenseoverganger til Russland som følge av nasjonale sikkerhetshensyn og et påstått sabotasjeforsøk."
+    },
+    {
+      "slug": "therese-johaug-nektes-eliteplass-i-valencia-marathon-som-folge-av-dopingdom",
+      "tittel": "Therese Johaug nektes eliteplass i Valencia Marathon som følge av dopingdom",
+      "ingress": "Valencia Marathon endrer forklaring og opplyser at Therese Johaugs tidligere dopingutstengelse er årsaken til at hun ikke får starte i eliteklassen."
+    },
+    {
+      "slug": "ostoya-sprengning-militaerovelse-fikk-hus-til-a-riste-rundt-oslofjorden",
+      "tittel": "Østøya-sprengning: Militærøvelse fikk hus til å riste rundt Oslofjorden",
+      "ingress": "Mandag ettermiddag skapte en kontrollert sprengning på Østøya utenfor Horten kraftige drønn og rystelser som ble merket på begge sider av Oslofjorden."
+    },
+    {
+      "slug": "innenlands-energibruk-212-twh-i-2025-husholdningene-sto-for-45-twh",
+      "tittel": "Innenlands energibruk var 212 TWh i 2025 – husholdningene sto for 45 TWh",
+      "ingress": "Norges innenlandske energibruk falt med 1,0 prosent til 212,0 TWh i 2025 – det laveste nivået siden 2014. Strøm utgjorde 84,3 prosent av husholdningenes forbruk, viser SSB."
+    },
+    {
+      "slug": "zaporizjzja-atomkraftverket-kan-fa-lokal-vapenhvile-for-reparasjoner",
+      "tittel": "Zaporizjzja-atomkraftverket kan få lokal våpenhvile for reparasjoner",
+      "ingress": "Russland har lagt frem et forslag om stans i kampene for å utbedre en ødelagt strømlinje ved det okkuperte anlegget i Ukraina."
+    },
+    {
+      "slug": "karbapenemase-produserende-organismer-bekymrer-folkehelseinstituttet",
+      "tittel": "Karbapenemase-produserende organismer bekymrer Folkehelseinstituttet",
+      "ingress": "Folkehelseinstituttet (FHI) melder om en kraftig stigning i forekomsten av antibiotikaresistente bakterier, kjent som CPO, og etterlyser nye tiltak for å bremse spredningen."
+    }
+  ]
+}
