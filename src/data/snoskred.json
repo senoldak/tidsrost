@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-01T13:10:53.344Z",
+  "hentet": "2026-12-01T15:14:33.003Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -38,7 +38,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 1,
-          "tekst": "Det er lite snø, og liten skredfare."
+          "tekst": "Det er lite snø, og dermed liten skredfare."
         }
       ]
     },
@@ -55,7 +55,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Temperaturstigning og regn gir fare for våte løssnøskred i nysnøen. Vær varsom i områder med fersk fokksnø over mildværsgrensen."
+          "tekst": "Mildvær kan gi våte skred høyt til fjells der kald snø blir gjennomfuktet. Ved lavere temperatur enn varslet kan ferske fokksnøflak dannes i leområder."
         }
       ]
     },
@@ -72,7 +72,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Temperaturstigning og regn gir fare for våte løssnøskred i nysnøen. Vær varsom i områder med fersk fokksnø over mildværsgrensen."
+          "tekst": "Mildvær kan gi våte skred høyt til fjells der kald snø blir gjennomfuktet. Ved lavere temperatur enn varslet kan ferske fokksnøflak dannes i leområder."
         }
       ]
     },
@@ -89,7 +89,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Temperaturstigning og regn gir fare for våte løssnøskred i nysnøen. Vær varsom i områder med fersk fokksnø over mildværsgrensen."
+          "tekst": "Mildvær kan gi våte skred høyt til fjells der kald snø blir gjennomfuktet. Ved lavere temperatur enn varslet kan ferske fokksnøflak dannes i leområder."
         }
       ]
     },
@@ -106,7 +106,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Temperaturstigning og regn gir fare for våte løssnøskred i nysnøen. Vær varsom i områder med fersk fokksnø over mildværsgrensen."
+          "tekst": "Mildvær kan gi våte skred høyt til fjells der kald snø blir gjennomfuktet. Ved lavere temperatur enn varslet kan ferske fokksnøflak dannes i leområder."
         }
       ]
     },
@@ -123,7 +123,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Kraftig regn og mildvær til fjelltopphøyde kan gjøre at våte skred løsner av seg selv. Det er mest snø og høyest skredfare øst i regionen."
+          "tekst": "Høye temperaturer og regn gir fare for våte skred tidlig på dagen. Utover dagen synker temperaturen, og det kan dannes små fokksnøflak til fjells."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Temperaturstigning og regn gir fare for våte løssnøskred i nysnøen. Vær varsom i områder med fersk fokksnø over mildværsgrensen."
+          "tekst": "Mildvær kan gi våte skred høyt til fjells der kald snø blir gjennomfuktet. Ved lavere temperatur enn varslet kan ferske fokksnøflak dannes i leområder."
         }
       ]
     },
@@ -156,7 +156,7 @@
         },
         {
           "dato": "2026-12-02",
-          "nivaa": 1,
+          "nivaa": 2,
           "tekst": "Kraftig regn og mildvær til fjelltopphøyde kan gjøre at enkelte våte skred løsner av seg selv. Det er mest snø og høyest skredfare øst og nord i regionen."
         }
       ]
@@ -174,7 +174,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Kraftig regn og mildvær til fjelltopphøyde kan gjøre at våte skred løsner av seg selv. Det er mest snø og høyest skredfare øst i regionen."
+          "tekst": "Høye temperaturer og regn gir fare for våte skred tidlig på dagen. Utover dagen synker temperaturen, og det kan dannes små fokksnøflak til fjells."
         }
       ]
     },
@@ -191,7 +191,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Kraftig regn og mildvær til fjelltopphøyde kan gjøre at våte skred løsner av seg selv. På grunn av lite snø i terrenget ventes det hovedsakelig små skred."
+          "tekst": "Høye temperaturer og regn gir fare for våte skred tidlig på dagen. Utover dagen synker temperaturen, og det kan dannes små fokksnøflak til fjells."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 2,
-          "tekst": "Kraftig regn og mildvær til fjelltopphøyde kan gjøre at våte skred løsner av seg selv. På grunn av lite snø i terrenget ventes det hovedsakelig små skred."
+          "tekst": "Høye temperaturer og regn gir fare for våte skred tidlig på dagen. Utover dagen synker temperaturen, og det kan dannes små fokksnøflak til fjells."
         }
       ]
     },
@@ -225,7 +225,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 1,
-          "tekst": "Det er generelt lav skredfare på grunn av lite snø. Men kraftig regn og plussgrader til fjelltopphøyde kan gi enkelte små sked som løsner av seg selv."
+          "tekst": "Det er lite snø og lav skredfare. Vær oppmerksom på fare for utgliding hvis snøoverflaten fryser."
         }
       ]
     },
@@ -258,8 +258,8 @@
         },
         {
           "dato": "2026-12-02",
-          "nivaa": 2,
-          "tekst": "På dei høgaste toppane kan det bli ustabil fokksnø. Det  vert også framleis fare for skred i våt snø."
+          "nivaa": 1,
+          "tekst": "Regn og høg temeperatur gir fare for våte skred."
         }
       ]
     },
@@ -275,8 +275,8 @@
         },
         {
           "dato": "2026-12-02",
-          "nivaa": 2,
-          "tekst": "Det held fram med å regne, men snøen har allereie vore utsatt for regn og det vert mindre skredaktivitet i dag."
+          "nivaa": 1,
+          "tekst": "Regn og høg temeperatur gir fare for våte skred."
         }
       ]
     },
@@ -292,8 +292,8 @@
         },
         {
           "dato": "2026-12-02",
-          "nivaa": 2,
-          "tekst": "Det held fram med å regne, men mindre regn og mindre skredaktivitet onsdag."
+          "nivaa": 1,
+          "tekst": "Regn og høg temeperatur gir fare for våte skred."
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 1,
-          "tekst": "Høye temperaturer og regn øker faren for våte skred der det finnes snø."
+          "tekst": "Høye temperaturer og regn tidlig på dagen øker faren for våte skred i områder der det ligger snø."
         }
       ]
     },
@@ -327,7 +327,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 1,
-          "tekst": "Høye temperaturer og regn øker faren for våte skred der det finnes snø."
+          "tekst": "Høye temperaturer og regn tidlig på dagen øker faren for våte skred i områder der det ligger snø."
         }
       ]
     },
@@ -344,7 +344,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 1,
-          "tekst": "Det held fram med å regne, men mindre regn og mindre skredaktivitet onsdag."
+          "tekst": "Regn og høg temeperatur gir fare for våte skred."
         }
       ]
     },
@@ -378,7 +378,7 @@
         {
           "dato": "2026-12-02",
           "nivaa": 1,
-          "tekst": "Det held fram med å regne, men mindre regn og mindre skredaktivitet onsdag."
+          "tekst": "Regn og høg temperatur gir fare for våte skred."
         }
       ]
     },

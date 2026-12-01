@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-01T13:10:48.986Z",
+  "hentet": "2026-12-01T15:14:28.930Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-01T13:09:43+00:00",
+  "sistEndretHosMet": "2026-12-01T15:14:01+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261201074711.063",

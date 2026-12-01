@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-01T13:10:55.359Z",
+  "hentet": "2026-12-01T15:14:35.115Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -36,7 +36,7 @@
         "Utsira",
         "Vindafjord"
       ],
-      "tekst": "Vannføringen vil øke i bekker og mindre elver i løpet av mandag kveld på grunn av mye nedbør og snøsmelting. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
+      "tekst": "Vannføringen har økt i bekker og mindre elver som følge av regn og snøsmelting. Det er ventet mer regn natt til onsdag, og situasjonen vil fortsette ut gjennom onsdagen. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
     },
     "42": {
       "nivaa": 2,
@@ -49,7 +49,7 @@
         "Lyngdal",
         "Sirdal"
       ],
-      "tekst": "Vannføringen vil øke i bekker og mindre elver i løpet av mandag kveld på grunn av mye nedbør og snøsmelting. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
+      "tekst": "Vannføringen har økt i bekker og mindre elver som følge av regn og snøsmelting. Det er ventet mer regn natt til onsdag, og situasjonen vil fortsette ut gjennom onsdagen. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
     },
     "46": {
       "nivaa": 2,
@@ -91,7 +91,7 @@
         "Voss",
         "Øygarden"
       ],
-      "tekst": "Vannføringen vil øke i bekker og mindre elver i løpet av mandag kveld på grunn av mye nedbør og snøsmelting. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
+      "tekst": "Vannføringen har økt i bekker og mindre elver som følge av regn og snøsmelting. Det er ventet mer regn natt til onsdag, og situasjonen vil fortsette ut gjennom onsdagen. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
     }
   },
   "jordskred": {
