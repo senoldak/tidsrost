@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-11-30T23:04:30.958Z",
+  "hentet": "2026-12-01T01:03:17.805Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-11-30T23:03:15+00:00",
+  "sistEndretHosMet": "2026-12-01T01:03:08+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261130080040.049",
@@ -59,19 +59,6 @@
       "beskrivelse": "I dag, måndag, søraust stiv kuling 15 m/s, frå i ettermiddag periodevis sterk kuling 20, i kveld dreiande sørleg sterk kuling. Frå natt til tysdag sørleg periodevis stiv kuling 15.",
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261130082455.042",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Stad - Svinøy",
-      "domene": "hav",
-      "start": "2026-11-30T08:28:00+00:00",
-      "slutt": "2026-12-01T01:00:00+00:00",
-      "beskrivelse": "I dag, måndag, sørleg periodevis stiv kuling 15 m/s. Natt til tysdag minkande.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
