@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-01T21:07:58.999Z",
+  "hentet": "2026-12-01T23:04:08.752Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -7,7 +7,7 @@
     "lisens": "NLOD",
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
-  "dato": "2026-12-01",
+  "dato": "2026-12-02",
   "flom": {
     "11": {
       "nivaa": 2,
@@ -94,65 +94,5 @@
       "tekst": "Vannføringen har økt i bekker og mindre elver som følge av regn og snøsmelting. Det er ventet mer regn natt til onsdag, og situasjonen vil fortsette ut gjennom onsdagen. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
     }
   },
-  "jordskred": {
-    "11": {
-      "nivaa": 2,
-      "kommuner": [
-        "Gjesdal",
-        "Hjelmeland",
-        "Sandnes",
-        "Sauda",
-        "Strand",
-        "Suldal",
-        "Vindafjord"
-      ],
-      "tekst": "Overgang til mildvær, mye regn og snøsmelting gir økt fare for sørpeskred og flomskred fra mandag kveld. Frossen bakke og is i elver og bekkefar gjør at vannet i liten grad trekker ned i bakken. Fare for utløsning av sørpeskred gjelder særlig i områder med mer enn 50 cm snø. Sørpeskred kan løses ut i relativt slake hellinger der vann samles opp. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. Flomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
-    },
-    "42": {
-      "nivaa": 2,
-      "kommuner": [
-        "Sirdal"
-      ],
-      "tekst": "Overgang til mildvær, mye regn og snøsmelting gir økt fare for sørpeskred og flomskred fra mandag kveld. Frossen bakke og is i elver og bekkefar gjør at vannet i liten grad trekker ned i bakken. Fare for utløsning av sørpeskred gjelder særlig i områder med mer enn 50 cm snø. Sørpeskred kan løses ut i relativt slake hellinger der vann samles opp. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. Flomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
-    },
-    "46": {
-      "nivaa": 2,
-      "kommuner": [
-        "Alver",
-        "Askvoll",
-        "Aurland",
-        "Bergen",
-        "Bjørnafjorden",
-        "Bremanger",
-        "Eidfjord",
-        "Etne",
-        "Fjaler",
-        "Gloppen",
-        "Gulen",
-        "Hyllestad",
-        "Høyanger",
-        "Kinn",
-        "Kvam",
-        "Kvinnherad",
-        "Luster",
-        "Lærdal",
-        "Masfjorden",
-        "Modalen",
-        "Osterøy",
-        "Samnanger",
-        "Sogndal",
-        "Stad",
-        "Stryn",
-        "Sunnfjord",
-        "Tysnes",
-        "Ullensvang",
-        "Ulvik",
-        "Vaksdal",
-        "Vik",
-        "Voss",
-        "Årdal"
-      ],
-      "tekst": "Overgang til mildvær, mye regn og snøsmelting gir økt fare for sørpeskred og flomskred fra mandag kveld. Frossen bakke og is i elver og bekkefar gjør at vannet i liten grad trekker ned i bakken. Fare for utløsning av sørpeskred gjelder særlig i områder med mer enn 50 cm snø. Sørpeskred kan løses ut i relativt slake hellinger der vann samles opp. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. Flomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
-    }
-  }
+  "jordskred": {}
 }
