@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-01",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-01T17:50:58.554Z",
+  "saker": [
+    {
+      "slug": "nato-sjefen-advarer-russland-og-opplyser-at-putin-ofrer-femti-tusen-menn-manedli",
+      "tittel": "Nato-sjefen advarer Russland og opplyser at Putin ofrer femti tusen menn månedlig",
+      "ingress": "Natos generalsekretær Mark Rutte advarer Russland mot fiendtlig aktivitet og forteller at alliansen alltid besvarer angrep."
+    },
+    {
+      "slug": "unge-bruker-smertestillende-mot-stress-og-press-ifolge-helsedirektoratet",
+      "tittel": "Unge bruker smertestillende mot stress og press ifølge Helsedirektoratet",
+      "ingress": "Helsedirektoratet melder om et høyt salg av paracetamol i landet. De uttrykker uro for at ungdommer tyr til tabletter for å mestre psykiske påkjenninger."
+    },
+    {
+      "slug": "kort-fortalt-1-desember-2026",
+      "tittel": "Kort fortalt 1. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 1. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "chuck-schumer-gjenvalgt-som-leder-for-demokratene-i-senatet",
+      "tittel": "Chuck Schumer gjenvalgt som leder for Demokratene i Senatet",
+      "ingress": "Chuck Schumer fortsetter som leder for Demokratene i Senatet etter å ha slått utfordreren Chris Van Hollen i en avstemning."
+    },
+    {
+      "slug": "bergen-far-ikke-sondagsapne-butikker",
+      "tittel": "Bergen får ikke søndagsåpne butikker",
+      "ingress": "Statsforvalteren har avslått søknaden om å få deler av Bergen sentrum definert som typisk turiststed."
+    }
+  ]
+}
