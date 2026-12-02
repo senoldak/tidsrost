@@ -17147,7 +17147,22 @@
     "medier:89a2771ef54d07e6": "2026-12-02T17:01:04.838Z",
     "medier:1e6fb2b5af9a8ba2": "2026-12-02T17:01:04.838Z",
     "medier:d8ac6d8afee72362": "2026-12-02T17:01:04.838Z",
-    "medier:15f85692ecab5aa5": "2026-12-02T17:01:04.838Z"
+    "medier:15f85692ecab5aa5": "2026-12-02T17:01:04.838Z",
+    "medier:6770905775555954": "2026-12-02T19:01:00.237Z",
+    "medier:429f8453fa744eea": "2026-12-02T19:01:00.237Z",
+    "medier:3d60cc663fccca53": "2026-12-02T19:01:00.237Z",
+    "medier:e45278d20662e042": "2026-12-02T19:01:00.237Z",
+    "medier:7da3435531963aa8": "2026-12-02T19:01:00.237Z",
+    "medier:599dac2911b1b58f": "2026-12-02T19:01:00.237Z",
+    "medier:17e0e4b2007d9c59": "2026-12-02T19:01:00.237Z",
+    "medier:0458bdb510743e5c": "2026-12-02T19:01:00.237Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-trofors-arets-tiende-nye-dognhvileplass-apnet/": "2026-12-02T19:01:00.237Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168919": "2026-12-02T19:01:00.237Z",
+    "medier:d81f402867b20706": "2026-12-02T19:01:00.237Z",
+    "medier:3fcc8e74ea6d56b0": "2026-12-02T19:01:00.237Z",
+    "medier:c581945298e18943": "2026-12-02T19:01:00.237Z",
+    "medier:3093a578f4662a6b": "2026-12-02T19:01:00.237Z",
+    "medier:d85060380a066f44": "2026-12-02T19:01:00.237Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17240,31 +17255,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:dc5872aa820f0b49": {
-      "p": 85,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T19:02:50.972Z"
-    },
-    "medier:d19eb6a67133a00e": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T19:02:50.972Z"
-    },
-    "medier:0ddcffcd82e3b121": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T19:02:50.972Z"
-    },
-    "medier:c8419301adbc43b7": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T19:02:50.972Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168896": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T19:02:50.972Z"
-    },
     "medier:134cf3284b952368": {
       "p": 35,
       "v": "b34cb0de5bde",
@@ -18909,6 +18899,21 @@
       "p": 42,
       "v": "b34cb0de5bde",
       "t": "2026-12-02T17:03:31.943Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168919": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T19:03:07.093Z"
+    },
+    "medier:d81f402867b20706": {
+      "p": 82,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T19:03:07.093Z"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-trofors-arets-tiende-nye-dognhvileplass-apnet/": {
+      "p": 35,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T19:03:07.093Z"
     }
   }
 }

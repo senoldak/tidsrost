@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-02T17:09:42.752Z",
+  "hentet": "2026-12-02T19:04:25.828Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-02T17:08:45+00:00",
+  "sistEndretHosMet": "2026-12-02T19:01:49+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261202100000.0833_1_0",
@@ -44,19 +44,6 @@
       "start": "2026-12-02T10:00:00+00:00",
       "slutt": "2026-12-03T13:00:00+00:00",
       "beskrivelse": "Østlig liten storm 22 m/s.",
-      "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261202100000.0840_1_0",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "B3",
-      "domene": "hav",
-      "start": "2026-12-02T10:00:00+00:00",
-      "slutt": "2026-12-02T19:00:00+00:00",
-      "beskrivelse": "Sørøst liten storm 22 m/s.",
       "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
