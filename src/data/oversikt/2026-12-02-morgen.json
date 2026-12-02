@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-02",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-02T09:50:57.431Z",
+  "saker": [
+    {
+      "slug": "michael-caine-er-dod",
+      "tittel": "Michael Caine er død",
+      "ingress": "Skuespillerlegenden Sir Michael Caine er død, 93 år gammel. Han sovnet inn fredelig i sitt hjem tirsdag, omgitt av familien."
+    },
+    {
+      "slug": "1-5-millioner-mennesker-er-internt-fordrevne-pa-haiti",
+      "tittel": "1,5 millioner mennesker er internt fordrevne på Haiti",
+      "ingress": "Antallet internt fordrevne på Haiti har nådd 1,5 millioner, det høyeste tallet noensinne registrert av Den internasjonale organisasjonen for migrasjon (IOM)."
+    },
+    {
+      "slug": "oljepris-til-fondet",
+      "tittel": "Oljeprisen steg 2,4 ganger i 2020–2022, statens kontantstrøm 10,6 ganger",
+      "ingress": "Brent gikk fra 42,3 til 99,8 dollar per fat i 2020–2022, og statens netto kontantstrøm fra petroleum fra 140,8 milliarder kroner til 1 498,1 milliarder kroner. Tall og anslag fra Finansdepartementet 7. oktober 2026 er tatt med."
+    },
+    {
+      "slug": "e6-stengt-pa-saltfjellet-etter-trafikkulykke-i-rana",
+      "tittel": "E6 stengt på Saltfjellet etter trafikkulykke i Rana",
+      "ingress": "Flere kjøretøy kolliderte tirsdag kveld på E6 ved Randalen i Rana. De svært glatte kjøreforholdene førte til at veien ble stengt, og landet ble midlertidig delt i to."
+    },
+    {
+      "slug": "warren-buffett-er-dod-i-en-alder-av-96-ar",
+      "tittel": "Warren Buffett er død i en alder av 96 år",
+      "ingress": "Den verdensomspennende kjente investoren Warren Buffett er død, 96 år gammel. Det bekrefter holdingselskapet Berkshire Hathaway."
+    },
+    {
+      "slug": "driftsbalansen-mot-utlandet-endte-pa-325-milliarder-i-tredje-kvartal",
+      "tittel": "Driftsbalansen mot utlandet endte på 325 milliarder i tredje kvartal",
+      "ingress": "Ifølge Statistisk sentralbyrå (SSB) endte driftsbalansen mot utlandet på 325 milliarder kroner i tredje kvartal 2026. Samtidig falt verdien på norske nettofordringer."
+    }
+  ]
+}
