@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-02T15:09:44.560Z",
+  "hentet": "2026-12-02T17:09:47.525Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -71,8 +71,8 @@
         },
         {
           "dato": "2026-12-03",
-          "nivaa": 1,
-          "tekst": "Generelt stabile forhold. Vær likevel forsiktig i bratte leområder med tørr fokksnø i høyfjellet. Stort sett lite og smelteomvandlet snø i lavere høyder."
+          "nivaa": 2,
+          "tekst": "Lokalt ustabile forhold. Vær forsiktig i bratte leområder med tørr fokksnø i høyfjellet, særlig i den østlige del av regionen. Stort sett lite og smelteomvandlet snø i lavere høyder."
         }
       ]
     },
