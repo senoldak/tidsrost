@@ -1,53 +1,5 @@
 {
   "_sinir": {},
-  "fn-rapport-om-vaksineutfordringer-nodhjelp-og-tap-av-liv-i-konfliktomrader": {
-    "tarih": "2026-11-25T07:13:10.843Z",
-    "ig_story": "18101514851438794",
-    "fb_post": "1343803192154866_122120680257509504",
-    "fb_story": "4243782259264931",
-    "ig_post": "18173503429426114",
-    "zaman": {
-      "ig_post": "2026-11-25T21:57:04.935Z"
-    }
-  },
-  "norsk-sokkel-i-2025-239-2-millioner-sm3-oe-produsert-97-felt-i-drift-og-246-milliarder-i-investeringer": {
-    "tarih": "2026-11-25T07:13:49.254Z",
-    "ig_story": "17897397489438507",
-    "fb_post": "1343803192154866_122120680923509504",
-    "fb_story": "1128479943481982",
-    "ig_reels": "18171912370416353",
-    "fb_reels": "1148432631136770",
-    "reels": {
-      "gun": "2026-11-25",
-      "dilim": "kveld"
-    },
-    "ig_post": "17956762755318152",
-    "zaman": {
-      "ig_post": "2026-11-25T21:57:29.555Z"
-    }
-  },
-  "budsjettforhandlingene-mellom-de-rodgronne-partiene-fortsetter-under-stort-tidsp": {
-    "tarih": "2026-11-25T07:14:22.863Z",
-    "ig_story": "18038697083668396",
-    "fb_post": "1343803192154866_122120681187509504",
-    "fb_story": "1079573488475581",
-    "ig_post": "18096266186279604",
-    "zaman": {
-      "ig_post": "2026-11-25T21:57:54.069Z"
-    },
-    "ig_reels": "18133095313697109",
-    "fb_reels": "1128773696609162",
-    "reels": {
-      "gun": "2026-11-26",
-      "dilim": "morgen"
-    }
-  },
-  "manchester-city-spilte-uavgjort-mot-napoli-etter-sen-utligning": {
-    "tarih": "2026-11-25T07:14:54.423Z",
-    "ig_story": "18106172486374471",
-    "fb_post": "1343803192154866_122120681409509504",
-    "fb_story": "1453577440253623"
-  },
   "boliglan-og-fleksibilitetskvoter-viste-nedgang-i-tredje-kvartal-2026": {
     "tarih": "2026-11-25T13:16:45.585Z",
     "ig_story": "18188195107377616",
@@ -502,19 +454,31 @@
     "tarih": "2026-12-01T11:11:09.995Z",
     "ig_story": "17991724991882576",
     "fb_post": "1343803192154866_122122119087509504",
-    "fb_story": "2158219738120325"
+    "fb_story": "2158219738120325",
+    "ig_post": "18132360016864701",
+    "zaman": {
+      "ig_post": "2026-12-02T09:16:25.495Z"
+    }
   },
   "kim-jong-un-pa-statsbesok-i-kina-og-har-mott-xi-jinping": {
     "tarih": "2026-12-01T11:11:47.116Z",
     "ig_story": "18105958601417652",
     "fb_post": "1343803192154866_122122119291509504",
-    "fb_story": "1326824316237752"
+    "fb_story": "1326824316237752",
+    "ig_post": "18419902363089466",
+    "zaman": {
+      "ig_post": "2026-12-02T09:16:53.712Z"
+    }
   },
   "nybilsalget-i-november-setter-historisk-rekord-med-over-20-000-registrerte-kjore": {
     "tarih": "2026-12-01T11:12:22.347Z",
     "ig_story": "17912811156657407",
     "fb_post": "1343803192154866_122122119507509504",
-    "fb_story": "2215582009392179"
+    "fb_story": "2215582009392179",
+    "ig_post": "17918383257603170",
+    "zaman": {
+      "ig_post": "2026-12-02T09:17:21.292Z"
+    }
   },
   "minst-fem-personer-drept-i-omfattende-russiske-angrep-mot-ukraina": {
     "tarih": "2026-12-01T13:12:50.522Z",
@@ -587,5 +551,17 @@
     "ig_story": "18109906385526896",
     "fb_post": "1343803192154866_122122282917509504",
     "fb_story": "1445938677702708"
+  },
+  "warren-buffett-er-dod-i-en-alder-av-96-ar": {
+    "tarih": "2026-12-02T09:17:36.671Z",
+    "ig_story": "17919786891509117",
+    "fb_post": "1343803192154866_122122300185509504",
+    "fb_story": "2114616345839496"
+  },
+  "driftsbalansen-mot-utlandet-endte-pa-325-milliarder-i-tredje-kvartal": {
+    "tarih": "2026-12-02T09:18:17.695Z",
+    "ig_story": "17973086168964232",
+    "fb_post": "1343803192154866_122122300401509504",
+    "fb_story": "2181412623261821"
   }
 }
