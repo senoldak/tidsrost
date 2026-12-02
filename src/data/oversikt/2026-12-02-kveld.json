@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-02",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-02T17:51:00.650Z",
+  "saker": [
+    {
+      "slug": "nato-landene-strides-om-nedskyting-av-missiler-i-ukraina",
+      "tittel": "Nato-landene strides om nedskyting av missiler i Ukraina",
+      "ingress": "Flere russiske missiler har nådd polsk territorium, og forsvarsalliansen diskuterer mulige mottiltak. Samtidig er USAs tilbakemelding om fremtidige styrkebidrag utsatt."
+    },
+    {
+      "slug": "baerum-sykehus-i-gronn-beredskap-og-innforer-adgangskontroll",
+      "tittel": "Bærum sykehus i grønn beredskap og innfører adgangskontroll",
+      "ingress": "Bærum sykehus er satt i grønn beredskap av Vestre Viken HF. Det er innført adgangskontroll og krav om legitimasjon, men behandlingen går som normalt."
+    }
+  ]
+}
