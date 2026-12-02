@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-02T21:04:24.163Z",
+  "hentet": "2026-12-02T23:02:49.007Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -7,92 +7,7 @@
     "lisens": "NLOD",
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
-  "dato": "2026-12-02",
-  "flom": {
-    "11": {
-      "nivaa": 2,
-      "kommuner": [
-        "Bjerkreim",
-        "Bokn",
-        "Eigersund",
-        "Gjesdal",
-        "Haugesund",
-        "Hjelmeland",
-        "Hå",
-        "Karmøy",
-        "Klepp",
-        "Kvitsøy",
-        "Lund",
-        "Randaberg",
-        "Sandnes",
-        "Sauda",
-        "Sokndal",
-        "Sola",
-        "Stavanger",
-        "Strand",
-        "Suldal",
-        "Time",
-        "Tysvær",
-        "Utsira",
-        "Vindafjord"
-      ],
-      "tekst": "Vannføringen har økt i bekker og mindre elver som følge av regn og snøsmelting. Det er ventet mer regn natt til onsdag, og situasjonen vil fortsette ut gjennom onsdagen. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
-    },
-    "42": {
-      "nivaa": 2,
-      "kommuner": [
-        "Farsund",
-        "Flekkefjord",
-        "Hægebostad",
-        "Kvinesdal",
-        "Lindesnes",
-        "Lyngdal",
-        "Sirdal"
-      ],
-      "tekst": "Vannføringen har økt i bekker og mindre elver som følge av regn og snøsmelting. Det er ventet mer regn natt til onsdag, og situasjonen vil fortsette ut gjennom onsdagen. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
-    },
-    "46": {
-      "nivaa": 2,
-      "kommuner": [
-        "Alver",
-        "Askvoll",
-        "Askøy",
-        "Austevoll",
-        "Austrheim",
-        "Bergen",
-        "Bjørnafjorden",
-        "Bremanger",
-        "Bømlo",
-        "Etne",
-        "Fedje",
-        "Fitjar",
-        "Fjaler",
-        "Gloppen",
-        "Gulen",
-        "Hyllestad",
-        "Høyanger",
-        "Kinn",
-        "Kvam",
-        "Kvinnherad",
-        "Masfjorden",
-        "Modalen",
-        "Osterøy",
-        "Samnanger",
-        "Solund",
-        "Stad",
-        "Stord",
-        "Sunnfjord",
-        "Sveio",
-        "Tysnes",
-        "Ullensvang",
-        "Ulvik",
-        "Vaksdal",
-        "Vik",
-        "Voss",
-        "Øygarden"
-      ],
-      "tekst": "Vannføringen har økt i bekker og mindre elver som følge av regn og snøsmelting. Det er ventet mer regn natt til onsdag, og situasjonen vil fortsette ut gjennom onsdagen. Dette kan føre til lokale oversvømmelser på grunn av tele i bakken og is i vassdragene."
-    }
-  },
+  "dato": "2026-12-03",
+  "flom": {},
   "jordskred": {}
 }
