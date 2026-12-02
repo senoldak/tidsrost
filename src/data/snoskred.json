@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-02T13:04:32.852Z",
+  "hentet": "2026-12-02T15:09:44.560Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -21,7 +21,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 2,
-          "tekst": "Sterk vind. Unngå områder med fersk fokksnø. Skred kan løsne av seg selv."
+          "tekst": "Sterk vind tidlig på dagen. Unngå områder med fersk fokksnø. Skred kan løsne av seg selv."
         }
       ]
     },
@@ -88,8 +88,8 @@
         },
         {
           "dato": "2026-12-03",
-          "nivaa": 1,
-          "tekst": "Generelt stabile forhold. Vær likevel forsiktig i bratte leområder med tørr fokksnø i høyfjellet. Stort sett lite og smelteomvandlet snø i lavere høyder."
+          "nivaa": 2,
+          "tekst": "Lokalt ustabile forhold. Vær forsiktig i bratte leområder med tørr fokksnø i høyfjellet. Stort sett lite og smelteomvandlet snø i lavere høyder."
         }
       ]
     },
@@ -106,7 +106,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 2,
-          "tekst": "Lokalt ustabile forhold. Vær forsiktig i bratte leområder med tørr fokksnø i høyfjellet. Stort sett lite snø og stabile forhold i lavere høyder."
+          "tekst": "Lokalt ustabile forhold. Vær likevel forsiktig i bratte leområder med tørr fokksnø i høyfjellet. Stort sett lite og smelteomvandlet snø i lavere høyder."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 1,
-          "tekst": "Generelt stabile forhold. Vær likevel forsiktig i bratte leområder med tørr fokksnø i høyfjellet. Stort sett lite og smelteomvandlet snø i lavere høyder."
+          "tekst": "Lokalt ustabile forhold. Vær likevel forsiktig i bratte leområder med tørr fokksnø i høyfjellet. Stort sett lite og smelteomvandlet snø i lavere høyder."
         }
       ]
     },
@@ -156,8 +156,8 @@
         },
         {
           "dato": "2026-12-03",
-          "nivaa": 1,
-          "tekst": "Det kan dannes enkelte små fokksnøflak på steder som får nysnø. Ellers er det generelt lite snø og lav skredfare. Vær oppmerksom på fare for utgliding hvis snøoverflaten fryser."
+          "nivaa": 2,
+          "tekst": "Ver forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
         }
       ]
     },
@@ -174,7 +174,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 2,
-          "tekst": "Vær forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
+          "tekst": "Ver forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 2,
-          "tekst": "Ver forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
+          "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fokksnø, særlig i eller nært terrengfeller."
         }
       ]
     },
@@ -224,8 +224,8 @@
         },
         {
           "dato": "2026-12-03",
-          "nivaa": 1,
-          "tekst": "Ver forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
+          "nivaa": 2,
+          "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med mye fokksnø, særlig i eller nært terrengfeller."
         }
       ]
     },
@@ -276,7 +276,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 2,
-          "tekst": "I høgfjellet kan det kome litt nysnø som saman med vind vil gje ustabile fokksnøflak."
+          "tekst": "I høgfjellet der det kjem nysnø og vind  kan det vere ustabile fokksnøflak."
         }
       ]
     },
@@ -292,8 +292,8 @@
         },
         {
           "dato": "2026-12-03",
-          "nivaa": 1,
-          "tekst": "I høgfjellet kan det kome litt nysnø som saman med vind vil gje ustabile fokksnøflak."
+          "nivaa": 2,
+          "tekst": "Nysnø og vind gjev aukande skredfare på dei høgaste toppane."
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 1,
-          "tekst": "Stort sett lite snø i regionen, men vær forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser på grunn av oppstikkende steiner."
+          "tekst": "Vær forsiktig der det ligger fersk fokksnø i høyden, ellers stabile forhold."
         }
       ]
     },
@@ -327,7 +327,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 1,
-          "tekst": "Stort sett lite snø i regionen, men vær forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser på grunn av oppstikkende steiner."
+          "tekst": "Stort sett lite snø i regionen, men vær forsiktig i leområder som samler fokksnø."
         }
       ]
     },
@@ -344,7 +344,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 1,
-          "tekst": "I høgfjellet kan det kome litt nysnø som saman med vind vil gje ustabile fokksnøflak."
+          "tekst": "Nysnø og vind gjev aukande skredfare i høgfjellet."
         }
       ]
     },
@@ -378,7 +378,7 @@
         {
           "dato": "2026-12-03",
           "nivaa": 1,
-          "tekst": "I høgfjellet kan det kome litt nysnø som saman med vind vil gje ustabile fokksnøflak."
+          "tekst": "Nysnø og vind gjev aukande skredfare i høgfjellet."
         }
       ]
     },

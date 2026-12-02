@@ -17084,7 +17084,37 @@
     "met:rain:deler-av-troms-og-nordland:2026-12-04": "2026-12-02T13:00:57.283Z",
     "medier:689017923930d8ac": "2026-12-02T13:00:57.283Z",
     "medier:c4207a4e03a5774e": "2026-12-02T13:00:57.283Z",
-    "medier:f8e360a02707ddc9": "2026-12-02T13:00:57.283Z"
+    "medier:f8e360a02707ddc9": "2026-12-02T13:00:57.283Z",
+    "regjeringen:3195395": "2026-12-02T15:01:02.617Z",
+    "svomming:https://svomming.no/?post_type=nyheter&p=45051": "2026-12-02T15:01:02.617Z",
+    "skiforbundet:https://www.skiforbundet.no/om/nyheter/2026/12/slik-ser-du-ski-pa-tv-i-vinter/": "2026-12-02T15:01:02.617Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665": "2026-12-02T15:01:02.617Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2660": "2026-12-02T15:01:02.617Z",
+    "medier:3dfdee261c1a8bb9": "2026-12-02T15:01:02.617Z",
+    "medier:a2006ee8f7ac80ef": "2026-12-02T15:01:02.617Z",
+    "medier:b39d1b85471509ab": "2026-12-02T15:01:02.617Z",
+    "medier:83a60a07716c7153": "2026-12-02T15:01:02.617Z",
+    "medier:2f3e50036178bf6c": "2026-12-02T15:01:02.617Z",
+    "medier:a29e303bf041c31d": "2026-12-02T15:01:02.617Z",
+    "medier:c858ec8033d8ad9a": "2026-12-02T15:01:02.617Z",
+    "medier:0267222b0d622790": "2026-12-02T15:01:02.617Z",
+    "medier:a761f8a5ea1a76b9": "2026-12-02T15:01:02.617Z",
+    "medier:a908d48ba0a54dca": "2026-12-02T15:01:02.617Z",
+    "medier:70fa89d1ef550fe3": "2026-12-02T15:01:02.617Z",
+    "medier:eb8db88b86dde3ff": "2026-12-02T15:01:02.617Z",
+    "medier:774463c1006ce2bd": "2026-12-02T15:01:02.617Z",
+    "medier:9f2ae4c6c2722215": "2026-12-02T15:01:02.617Z",
+    "medier:5dceb761019aab98": "2026-12-02T15:01:02.617Z",
+    "medier:012c1df0d68de94f": "2026-12-02T15:01:02.617Z",
+    "medier:91c56fc2531fca41": "2026-12-02T15:01:02.617Z",
+    "medier:d7373c59dd33efa5": "2026-12-02T15:01:02.617Z",
+    "medier:365662e9378185df": "2026-12-02T15:01:02.617Z",
+    "medier:e4274123cf53ec06": "2026-12-02T15:01:02.617Z",
+    "medier:cbec3c800c7086dc": "2026-12-02T15:01:02.617Z",
+    "medier:caa8d8a0c840b198": "2026-12-02T15:01:02.617Z",
+    "medier:a9ce78493319921a": "2026-12-02T15:01:02.617Z",
+    "medier:0a3e014da57eb51d": "2026-12-02T15:01:02.617Z",
+    "medier:61ccd08c61b5767e": "2026-12-02T15:01:02.617Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17177,21 +17207,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:0d4ea637f2e8abd9": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T15:02:50.238Z"
-    },
-    "medier:82b8493c6721acea": {
-      "p": 40,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T15:02:50.238Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168892": {
-      "p": 15,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-29T15:02:50.238Z"
-    },
     "medier:103f90858d07d42f": {
       "p": 35,
       "v": "b34cb0de5bde",
@@ -18791,6 +18806,71 @@
       "p": 45,
       "v": "b34cb0de5bde",
       "t": "2026-12-02T13:03:15.630Z"
+    },
+    "medier:1cb97f6cedac78ed": {
+      "p": 78,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "medier:caa8d8a0c840b198": {
+      "p": 82,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "medier:3dfdee261c1a8bb9": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "medier:0a3e014da57eb51d": {
+      "p": 72,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "medier:a908d48ba0a54dca": {
+      "p": 58,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "medier:eb8db88b86dde3ff": {
+      "p": 68,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "medier:e4274123cf53ec06": {
+      "p": 42,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "regjeringen:3195395": {
+      "p": 35,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "svomming:https://svomming.no/?post_type=nyheter&p=45051": {
+      "p": 32,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "skiforbundet:https://www.skiforbundet.no/om/nyheter/2026/12/slik-ser-du-ski-pa-tv-i-vinter/": {
+      "p": 38,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168916": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665": {
+      "p": 30,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2660": {
+      "p": 25,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-02T15:03:17.937Z"
     }
   }
 }
