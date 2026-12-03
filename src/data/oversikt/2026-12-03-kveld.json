@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-03",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-03T17:51:05.842Z",
+  "saker": [
+    {
+      "slug": "troms-og-nordre-nordland-rammes-av-mye-nedbor-og-fare-for-skred",
+      "tittel": "Troms og nordre Nordland rammes av mye nedbør og fare for skred",
+      "ingress": "Statens vegvesen advarer om store mengder regn som kan gi jord- og sørpeskred samt overvann på veiene i Troms og nordre Nordland frem til lørdag."
+    },
+    {
+      "slug": "folkehelseinstituttet-advarer-om-krevende-uker-for-helsetjenesten-pa-grunn-av-ok",
+      "tittel": "Folkehelseinstituttet advarer om krevende uker for helsetjenesten på grunn av økende luftveisinfeksjoner",
+      "ingress": "Influensautbruddet er i gang i landet, og helsemyndighetene varsler at både influensa og koronasmitte vil prege ukene som kommer."
+    }
+  ]
+}
