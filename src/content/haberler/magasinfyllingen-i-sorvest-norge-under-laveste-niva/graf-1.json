@@ -1,0 +1,54 @@
+{
+ "tittel": "Sørvest-Norge ligger lengst under medianen for uken",
+ "under": "Fyllingsgrad siste uke mot median for samme uke de siste tjue årene, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "NVE"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Median for uken",
+   "Siste uke"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Sørvest-Norge ligger lengst under medianen for uken",
+   "punkter": [
+    {
+     "x": "Nord-Norge",
+     "y": 75.192654,
+     "y2": 88.01666
+    },
+    {
+     "x": "Sørøst-Norge",
+     "y": 79.25731,
+     "y2": 68.36238999999999
+    },
+    {
+     "x": "Midt-Norge",
+     "y": 72.798014,
+     "y2": 63.494706
+    },
+    {
+     "x": "Vest-Norge",
+     "y": 77.93587,
+     "y2": 60.254
+    },
+    {
+     "x": "Sørvest-Norge",
+     "y": 78.987914,
+     "y2": 47.874695
+    },
+    {
+     "x": "Hele landet",
+     "y": 77.03997,
+     "y2": 62.78278
+    }
+   ]
+  }
+ ]
+}

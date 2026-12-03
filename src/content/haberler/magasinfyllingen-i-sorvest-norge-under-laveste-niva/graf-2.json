@@ -1,0 +1,37 @@
+{
+ "tittel": "Sørvest-Norge har den største delen av magasinkapasiteten",
+ "under": "Andel av magasinkapasiteten i hele landet, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "NVE"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Andel av kapasiteten",
+   "punkter": [
+    {
+     "x": "Sørvest-Norge",
+     "y": 38.9
+    },
+    {
+     "x": "Nord-Norge",
+     "y": 24.1
+    },
+    {
+     "x": "Vest-Norge",
+     "y": 19.9
+    },
+    {
+     "x": "Midt-Norge",
+     "y": 10.2
+    },
+    {
+     "x": "Sørøst-Norge",
+     "y": 6.9
+    }
+   ]
+  }
+ ]
+}

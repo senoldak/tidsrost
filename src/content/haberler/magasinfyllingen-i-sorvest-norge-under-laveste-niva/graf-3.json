@@ -1,0 +1,71 @@
+{
+ "tittel": "Fyllingen i hele landet er lavere enn i samme uke de ti foregående årene",
+ "under": "Fyllingsgrad i samme kalenderuke hvert år, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "NVE"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Hele landet",
+   "punkter": [
+    {
+     "x": "2016",
+     "y": 69.074786
+    },
+    {
+     "x": "2017",
+     "y": 78.737694
+    },
+    {
+     "x": "2018",
+     "y": 74.33135
+    },
+    {
+     "x": "2019",
+     "y": 69.87843000000001
+    },
+    {
+     "x": "2020",
+     "y": 94.62157
+    },
+    {
+     "x": "2021",
+     "y": 65.549576
+    },
+    {
+     "x": "2022",
+     "y": 75.31082599999999
+    },
+    {
+     "x": "2023",
+     "y": 70.18267999999999
+    },
+    {
+     "x": "2024",
+     "y": 83.274275
+    },
+    {
+     "x": "2025",
+     "y": 75.79819599999999
+    },
+    {
+     "x": "2026",
+     "y": 62.78278
+    }
+   ]
+  },
+  {
+   "navn": "Median for uken",
+   "punkter": [
+    {
+     "x": "2026",
+     "y": 77.03997
+    }
+   ],
+   "stil": "esik"
+  }
+ ]
+}
