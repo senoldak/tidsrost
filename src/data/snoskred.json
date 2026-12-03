@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-03T13:16:40.182Z",
+  "hentet": "2026-12-03T15:12:13.808Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -38,7 +38,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det er lite snø, og dermed liten skredfare."
+          "tekst": "Litt nysnø tidlig på dagen ventes å smelte bort etter hvert som temperaturen stiger. Det er fortsatt liten skredfare."
         }
       ]
     },
@@ -55,7 +55,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Våte og tørre flakskred kan løsne av seg selv på grunn av stigende temperaturer, mye nedbør og vind. Unngå skredterreng."
+          "tekst": "Store nedbørsmengder og stigende temperaturer kan gi naturlig utløste skred. Våte skred ventes når snødekket blir gjennomfuktet, og tidlig på dagen kan også tørre flakskred løsne naturlig i høyfjellet."
         }
       ]
     },
@@ -72,7 +72,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Store naturlig utløste våte skred ventes under mildværsgrensen, og også høyt til fjells kan naturlig utløste flakskred forekomme. Unngå skredterreng. \n\nPå grunn av lite og våte snø i lavlandet forventes ikke store skred å løsne under 400 moh."
+          "tekst": "Regn og stigende temperaturer kan gi naturlig utløste våte skred der snødekket blir gjennomfuktet. Høyt til fjells kan sterk vind og snøfokk gi naturlig utløste flakskred."
         }
       ]
     },
@@ -89,7 +89,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Store naturlig utløste våte skred ventes under mildværsgrensen, og også høyt til fjells kan naturlig utløste flakskred forekomme. Unngå skredterreng. \n\nPå grunn av lite og våte snø i lavlandet forventes ikke store skred å løsne under 400 moh."
+          "tekst": "Store naturlig utløste våte skred ventes under mildværsgrensen. Også høyt til fjells kan tørre flakskred løsne av seg selv. Unngå skredterreng.\n\nPå grunn av lite og våt snø i lavlandet forventes ikke store skred å løsne under 500 moh."
         }
       ]
     },
@@ -106,7 +106,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Regn fører til økende skredfare. Gamle svake lag kan vekkes til live og gir store naturlig utløste skred. Over mildværsgrense vil tørre flakskred også løsne av seg selv.\nPå grunn av lite og våte snø i lavlandet forventes ikke skred å løsne under 400 moh."
+          "tekst": "Store nedbørsmengder og stigende temperaturer kan gi naturlig utløste skred. Våte skred ventes når snødekket blir gjennomfuktet, og tidlig på dagen kan også tørre flakskred løsne naturlig i høyfjellet."
         }
       ]
     },
@@ -123,7 +123,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Våte og tørre flakskred kan løsne av seg selv på grunn av kraftig nedbør og vind. Mildværsgrensen stiger utover dagen til over de høyeste toppene. Unngå skredterreng og utløpssoner for skred.\n\nPå grunn av lite snø i lavlandet forventes det ikke store skred under 400 moh."
+          "tekst": "Store nedbørsmengder og stigende temperaturer kan gi naturlig utløste skred. Våte skred ventes når snødekket blir gjennomfuktet, og tidlig på dagen kan også tørre flakskred løsne naturlig i høyfjellet."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Våte og tørre flakskred kan løsne av seg selv på grunn av mye nedbør og vind. Mildværsgrense øker utover dagen til omtrent 1500 moh. Unngå skredterreng.\n\nPå grunn av lite snø i lavlandet forventes det ikke store skred under 400 moh."
+          "tekst": "Regn og stigende temperaturer kan gi naturlig utløste våte skred der snødekket blir gjennomfuktet. Høyt til fjells kan sterk vind og snøfokk gi naturlig utløste flakskred."
         }
       ]
     },
@@ -156,8 +156,8 @@
         },
         {
           "dato": "2026-12-04",
-          "nivaa": 3,
-          "tekst": "Våte snøskred kan løsne av seg selv på grunn av mildvær og regn. Høyest skredfare er det øst i regionen og på de høyeste toppene der det er mest snø fra før."
+          "nivaa": 2,
+          "tekst": "Våte snøskred kan løsne av seg selv på grunn av mildvær og regn. Høyest skredfare er det på Hinnøya og på de høyeste toppene der det er mest snø fra før."
         }
       ]
     },
@@ -174,7 +174,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Våte og tørre flakskred kan løsne av seg selv på grunn av mye nedbør og vind. Høyest mildværsgrense om ettermiddagen. I lavlandet under ca 400 moh er det lite snø og dermed lav skredfare."
+          "tekst": "Store nedbørsmengder og stigende temperaturer kan gi naturlig utløste skred. Under mildværsgrensen ventes det våte skred når snødekket blir gjennomfuktet. Høyt til fjells ventes det svært mye nysnø, og det kan løsne store tørre skred."
         }
       ]
     },
@@ -191,7 +191,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Våte og tørre flakskred kan løsne av seg selv på grunn av mye nedbør og vind. Høyest mildværsgrense blir det på formiddagen, da vil det trolig være plussgrader i mesteparten av regionen. I lavlandet under ca 400 moh er det lite snø og dermed lav skredfare."
+          "tekst": "Store nedbørsmengder og stigende temperaturer kan gi naturlig utløste skred. Under mildværsgrensen ventes det våte skred når snødekket blir gjennomfuktet. Høyt til fjells ventes det svært mye nysnø, og det kan løsne store tørre skred."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 3,
-          "tekst": "Våte og tørre flakskred kan løsne av seg selv på grunn av mye nedbør og vind. Høyest mildværsgrense på rundt 1200 moh om formiddagen. I lavlandet under ca 400 moh er det lite snø og dermed lav skredfare."
+          "tekst": "Store nedbørsmengder og stigende temperaturer kan gi naturlig utløste skred. Under mildværsgrensen ventes det våte skred når snødekket blir gjennomfuktet. Høyt til fjells ventes det svært mye nysnø, og det kan løsne store tørre skred."
         }
       ]
     },
@@ -225,7 +225,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 2,
-          "tekst": "Våte og tørre flakskred kan løsne av seg selv på grunn av nedbør og vind. Høyest mildværsgrense på rundt 1100 moh om formiddagen. I lavlandet under ca 400 moh er det lite snø og dermed lav skredfare."
+          "tekst": "Mye nedbør og stigende temperaturer kan gi naturlig utløste skred. Under mildværsgrensen ventes det våte skred når snødekket blir gjennomfuktet. Høyt til fjells kan det komme mye nysnø, og tørre skred kan løsne av seg selv."
         }
       ]
     },
@@ -242,7 +242,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det kan framleis vere mogeleg å løyse ut skred i høgfjellet der det kom snø torsdag."
+          "tekst": "Snøen og skredproblemet finnes hovedsakelig i enkelte søkk, renner og små botner høyt til fjells. Ellers er det lite snø i terrenget."
         }
       ]
     },
@@ -259,7 +259,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det kan framleis vere mogeleg å løyse ut skred i høgfjellet der det kom snø torsdag."
+          "tekst": "Snøen og skredproblemet finnes hovedsakelig i enkelte søkk, renner og små botner høyt til fjells. Ellers er det lite snø i terrenget."
         }
       ]
     },
@@ -276,7 +276,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det kan framleis vere mogeleg å løyse ut skred i høgfjellet der det kom snø torsdag."
+          "tekst": "Snøen og skredproblemet finnes hovedsakelig i enkelte søkk, renner og små botner høyt til fjells. Ellers er det lite snø i terrenget."
         }
       ]
     },
@@ -293,7 +293,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det kan framleis vere mogeleg å løyse ut skred i høgfjellet der det kom snø torsdag."
+          "tekst": "Snøen og skredproblemet finnes hovedsakelig i enkelte søkk, renner og små botner høyt til fjells. Ellers er det lite snø i terrenget."
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Vær forsiktig der det ligger fersk fokksnø i høyden, ellers stabile forhold."
+          "tekst": "Vær forsiktig der det ligger fokksnø i høyden, ellers stabile forhold."
         }
       ]
     },
@@ -327,7 +327,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Stort sett lite snø i regionen, men vær forsiktig dersom du finner ferske fokksnøflak i østvendte heng."
+          "tekst": "Snøen og skredproblemet finnes hovedsakelig i enkelte søkk, renner og små botner høyt til fjells. Ellers er det lite snø i terrenget."
         }
       ]
     },
@@ -344,7 +344,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det kan framleis vere mogeleg å løyse ut skred i høgfjellet der det kom snø torsdag."
+          "tekst": "Snøen og skredproblemet finnes hovedsakelig i enkelte søkk, renner og små botner høyt til fjells. Ellers er det lite snø i terrenget."
         }
       ]
     },
@@ -361,7 +361,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Lite snø, liten snøskredfare."
+          "tekst": "Lite snø og liten snøskredfare"
         }
       ]
     },
@@ -378,7 +378,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det kan framleis vere mogeleg å løyse ut skred i høgfjellet der det kom snø torsdag."
+          "tekst": "Snøen og skredproblemet finnes hovedsakelig i enkelte søkk, renner og små botner høyt til fjells. Ellers er det lite snø i terrenget."
         }
       ]
     },
@@ -395,7 +395,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Lite snø, liten snøskredfare."
+          "tekst": "Lite snø og liten snøskredfare"
         }
       ]
     },
@@ -412,7 +412,7 @@
         {
           "dato": "2026-12-04",
           "nivaa": 1,
-          "tekst": "Det er lite snø, og liten skredfare."
+          "tekst": "Lite snø og liten snøskredfare"
         }
       ]
     }

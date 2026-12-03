@@ -17446,7 +17446,48 @@
     "medier:0311077378aaf480": "2026-12-03T13:00:55.815Z",
     "medier:8fb41ce9c7ab5e69": "2026-12-03T13:00:55.815Z",
     "medier:e4e498c3ee10c318": "2026-12-03T13:00:55.815Z",
-    "medier:66459fdbbf0aaf0f": "2026-12-03T13:00:55.815Z"
+    "medier:66459fdbbf0aaf0f": "2026-12-03T13:00:55.815Z",
+    "medier:2ad2d714abf354ff": "2026-12-03T15:00:54.885Z",
+    "regjeringen:3195732": "2026-12-03T15:00:54.885Z",
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57481": "2026-12-03T15:00:54.885Z",
+    "sykling:https://sykling.no/?p=28502": "2026-12-03T15:00:54.885Z",
+    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/barn-og-unge-med-rusmiddelproblemer-skal-fa-bedre-hjelp": "2026-12-03T15:00:54.885Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168924": "2026-12-03T15:00:54.885Z",
+    "regjeringen:3195725": "2026-12-03T15:00:54.885Z",
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57565": "2026-12-03T15:00:54.885Z",
+    "sykling:https://sykling.no/?p=28500": "2026-12-03T15:00:54.885Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168923": "2026-12-03T15:00:54.885Z",
+    "medier:c6e752b6183b78bc": "2026-12-03T15:00:54.885Z",
+    "medier:37ae1d9485922e45": "2026-12-03T15:00:54.885Z",
+    "medier:999de432efda61fd": "2026-12-03T15:00:54.885Z",
+    "regjeringen:3195722": "2026-12-03T15:00:54.885Z",
+    "medier:7b920a464e14540e": "2026-12-03T15:00:54.885Z",
+    "medier:cbb690d48dbba259": "2026-12-03T15:00:54.885Z",
+    "medier:70b9a1da47b34c1f": "2026-12-03T15:00:54.885Z",
+    "medier:7404c1ebdcc758e0": "2026-12-03T15:00:54.885Z",
+    "medier:d3a5b006484cbabc": "2026-12-03T15:00:54.885Z",
+    "medier:d51136ea2bb0b217": "2026-12-03T15:00:54.885Z",
+    "medier:88f0627d4b5c0412": "2026-12-03T15:00:54.885Z",
+    "medier:ac272a4af5e13db5": "2026-12-03T15:00:54.885Z",
+    "medier:1389e53b73868988": "2026-12-03T15:00:54.885Z",
+    "medier:7b8ccc4514aa2838": "2026-12-03T15:00:54.885Z",
+    "medier:a898301b54bf6503": "2026-12-03T15:00:54.885Z",
+    "medier:16cb99b7d7e9c010": "2026-12-03T15:00:54.885Z",
+    "medier:7082bb2431c86cc4": "2026-12-03T15:00:54.885Z",
+    "medier:92585c3af8382179": "2026-12-03T15:00:54.885Z",
+    "medier:dbb1871114ab6277": "2026-12-03T15:00:54.885Z",
+    "medier:c4591158af2ccc75": "2026-12-03T15:00:54.885Z",
+    "medier:a6d4645f2f6e2cd1": "2026-12-03T15:00:54.885Z",
+    "medier:63465019a5dbaeda": "2026-12-03T15:00:54.885Z",
+    "medier:47eedf88301c897e": "2026-12-03T15:00:54.885Z",
+    "medier:cb550f3e77b115d1": "2026-12-03T15:00:54.885Z",
+    "medier:e317bed2038f46e9": "2026-12-03T15:00:54.885Z",
+    "medier:25bdb7b852feb8d6": "2026-12-03T15:00:54.885Z",
+    "medier:78d0b68b7a7a70d9": "2026-12-03T15:00:54.885Z",
+    "medier:c3ac5bfb0d0ec0c1": "2026-12-03T15:00:54.885Z",
+    "medier:b1f53b2a5c29a991": "2026-12-03T15:00:54.885Z",
+    "medier:1b70b4f3467a6efc": "2026-12-03T15:00:54.885Z",
+    "medier:9335411e006bfa96": "2026-12-03T15:00:54.885Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17498,6 +17539,16 @@
       "antall": 1,
       "melding": "fetch failed ()",
       "tid": "2026-11-30T07:01:01.813Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168916": {
+      "antall": 1,
+      "melding": "Gemini: çok fazla deneme",
+      "tid": "2026-12-03T15:00:54.885Z"
+    },
+    "medier:851f0f649a565611": {
+      "antall": 1,
+      "melding": "Gemini: çok fazla deneme",
+      "tid": "2026-12-03T15:00:54.885Z"
     }
   },
   "kilder": {
@@ -17539,56 +17590,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:71978f7f15581b50": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "medier:0eb14b18bd636c0e": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "medier:82502741ed64333f": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "medier:28318f3d4dfafcd5": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "regjeringen:3195326": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "regjeringen:3195322": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "regjeringen:3195304": {
-      "p": 62,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168900": {
-      "p": 60,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168899": {
-      "p": 70,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
-    "unnews:https://news.un.org/en/story/2026/11/1168898": {
-      "p": 58,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T15:03:10.128Z"
-    },
     "medier:164a82b56d4443a1": {
       "p": 45,
       "v": "b34cb0de5bde",
@@ -19268,6 +19269,146 @@
       "p": 15,
       "v": "b34cb0de5bde",
       "t": "2026-12-03T13:03:16.944Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168924": {
+      "p": 35,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168923": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168922": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:c6e752b6183b78bc": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:851f0f649a565611": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:6daf2cb13e70bf99": {
+      "p": 70,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:83ac6dd77f46d853": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:7b920a464e14540e": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:7404c1ebdcc758e0": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:88f0627d4b5c0412": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:e317bed2038f46e9": {
+      "p": 80,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:a898301b54bf6503": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:7082bb2431c86cc4": {
+      "p": 50,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:dbb1871114ab6277": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:a6d4645f2f6e2cd1": {
+      "p": 15,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:87b03ceb54c18174": {
+      "p": 70,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "medier:47eedf88301c897e": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "regjeringen:3195732": {
+      "p": 30,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "regjeringen:3195725": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "regjeringen:3195722": {
+      "p": 20,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "regjeringen:3195694": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/mye-nedbor--fare-for-skred-og-vann-pa-vegene/": {
+      "p": 70,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "fhi:https://www.fhi.no/nyheter/2026/mye-luftveisinfeksjoner-kan-gi-belastning-i-helsetjenesten-fremover/": {
+      "p": 70,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57481": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57565": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "sykling:https://sykling.no/?p=28502": {
+      "p": 25,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "sykling:https://sykling.no/?p=28500": {
+      "p": 30,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
+    },
+    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/barn-og-unge-med-rusmiddelproblemer-skal-fa-bedre-hjelp": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T15:03:18.864Z"
     }
   }
 }
