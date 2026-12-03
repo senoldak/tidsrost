@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-03T21:07:17.993Z",
+  "hentet": "2026-12-03T23:05:11.637Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -7,7 +7,110 @@
     "lisens": "NLOD",
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
-  "dato": "2026-12-03",
-  "flom": {},
-  "jordskred": {}
+  "dato": "2026-12-04",
+  "flom": {
+    "18": {
+      "nivaa": 2,
+      "kommuner": [
+        "Andøy",
+        "Beiarn",
+        "Bodø",
+        "Evenes",
+        "Fauske",
+        "Gildeskål",
+        "Hadsel",
+        "Hamarøy",
+        "Lødingen",
+        "Meløy",
+        "Narvik",
+        "Sortland",
+        "Steigen",
+        "Sørfold",
+        "Øksnes"
+      ],
+      "tekst": "Vannføringen vil øke i bekker og elver i løpet av fredag på grunn av mye regn og snøsmelting. Økt vannføring kan også føre til isgang med påfølgende fare for lokale oversvømmelser. Det er en mulighet for oppjustering til oransje nivå."
+    },
+    "55": {
+      "nivaa": 2,
+      "kommuner": [
+        "Balsfjord",
+        "Bardu",
+        "Dyrøy",
+        "Gratangen",
+        "Harstad",
+        "Ibestad",
+        "Karlsøy",
+        "Kvæfjord",
+        "Kvænangen",
+        "Kåfjord",
+        "Lavangen",
+        "Lyngen",
+        "Målselv",
+        "Nordreisa",
+        "Salangen",
+        "Senja",
+        "Skjervøy",
+        "Storfjord",
+        "Sørreisa",
+        "Tjeldsund",
+        "Tromsø"
+      ],
+      "tekst": "Vannføringen vil øke i bekker og elver i løpet av fredag på grunn av mye regn og snøsmelting. Økt vannføring kan også føre til isgang med påfølgende fare for lokale oversvømmelser. Det er en mulighet for oppjustering til oransje nivå."
+    }
+  },
+  "jordskred": {
+    "18": {
+      "nivaa": 3,
+      "kommuner": [
+        "Bodø",
+        "Evenes",
+        "Fauske",
+        "Hamarøy",
+        "Lødingen",
+        "Narvik",
+        "Sortland",
+        "Steigen",
+        "Sørfold"
+      ],
+      "tekst": "Det ventes mye regn fra fredag morgen. Stigende temperaturer vil føre til stor snøsmelting. Bratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt. \nSørpeskred kan løses ut i relativt slake hellinger der vann samles opp i snøen. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. \nFlomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
+    },
+    "55": {
+      "nivaa": 3,
+      "kommuner": [
+        "Balsfjord",
+        "Bardu",
+        "Dyrøy",
+        "Gratangen",
+        "Harstad",
+        "Ibestad",
+        "Karlsøy",
+        "Kvæfjord",
+        "Kvænangen",
+        "Kåfjord",
+        "Lavangen",
+        "Lyngen",
+        "Målselv",
+        "Nordreisa",
+        "Salangen",
+        "Senja",
+        "Skjervøy",
+        "Storfjord",
+        "Sørreisa",
+        "Tjeldsund",
+        "Tromsø"
+      ],
+      "tekst": "Det ventes mye regn fra fredag morgen. Stigende temperaturer vil føre til stor snøsmelting. Bratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt. \nSørpeskred kan løses ut i relativt slake hellinger der vann samles opp i snøen. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. \nFlomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
+    },
+    "56": {
+      "nivaa": 2,
+      "kommuner": [
+        "Alta",
+        "Hammerfest",
+        "Hasvik",
+        "Loppa",
+        "Måsøy"
+      ],
+      "tekst": "Det ventes regn og stedvis kraftige regnbyger fra fredag morgen. Stigende temperaturer vil føre til stor snøsmelting. \n\nBratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt. \n\nSørpeskred kan løses ut i relativt slake hellinger der vann samles opp i snøen. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. \n\nFlomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
+    }
+  }
 }
