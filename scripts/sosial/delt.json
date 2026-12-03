@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "naturregnskap-viser-omfattende-nedbygging-av-norsk-natur": {
-    "tarih": "2026-11-25T23:08:20.430Z",
-    "ig_story": "17980353504150398",
-    "fb_post": "1343803192154866_122120858739509504",
-    "fb_story": "1200012869355240"
-  },
-  "minst-30-omkom-i-omfattende-brann-i-kairo": {
-    "tarih": "2026-11-26T07:08:31.482Z",
-    "ig_story": "18648049339037758",
-    "fb_post": "1343803192154866_122120930925509504",
-    "fb_story": "1446917348507624",
-    "ig_post": "18034463702683472",
-    "zaman": {
-      "ig_post": "2026-11-26T23:06:07.100Z"
-    }
-  },
   "12-8-millioner-kubikkmeter-tommer-hogd-i-2025-verdien-10-9-milliarder-kroner": {
     "tarih": "2026-11-26T07:09:09.666Z",
     "ig_story": "18004744188032100",
@@ -548,13 +532,21 @@
     "reels": {
       "gun": "2026-12-02",
       "dilim": "kveld"
+    },
+    "ig_post": "17915232729596096",
+    "zaman": {
+      "ig_post": "2026-12-03T07:08:43.687Z"
     }
   },
   "driftsbalansen-mot-utlandet-endte-pa-325-milliarder-i-tredje-kvartal": {
     "tarih": "2026-12-02T09:18:17.695Z",
     "ig_story": "17973086168964232",
     "fb_post": "1343803192154866_122122300401509504",
-    "fb_story": "2181412623261821"
+    "fb_story": "2181412623261821",
+    "ig_post": "17894992440620767",
+    "zaman": {
+      "ig_post": "2026-12-03T07:09:11.920Z"
+    }
   },
   "nato-landene-strides-om-nedskyting-av-missiler-i-ukraina": {
     "tarih": "2026-12-02T15:11:19.557Z",
@@ -579,5 +571,17 @@
     "ig_story": "18162727750509422",
     "fb_post": "1343803192154866_122122416033509504",
     "fb_story": "1673568707768563"
+  },
+  "visund-plattformen-ute-av-drift-etter-brann": {
+    "tarih": "2026-12-03T07:09:27.237Z",
+    "ig_story": "18097431269705645",
+    "fb_post": "1343803192154866_122122501809509504",
+    "fb_story": "3044620265876215"
+  },
+  "energifattigdom-i-norge-males-pa-ulike-mater-ifolge-ny-ssb-rapport": {
+    "tarih": "2026-12-03T07:10:03.112Z",
+    "ig_story": "18040350590910885",
+    "fb_post": "1343803192154866_122122502139509504",
+    "fb_story": "1666410741636606"
   }
 }
