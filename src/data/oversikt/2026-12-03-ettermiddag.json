@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-03",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-03T13:50:55.660Z",
+  "saker": [
+    {
+      "slug": "kort-fortalt-3-desember-2026",
+      "tittel": "Kort fortalt 3. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 3. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "meta-risikerer-gigantbot-etter-anklager-om-svindelannonser",
+      "tittel": "Meta risikerer gigantbot etter anklager om svindelannonser",
+      "ingress": "EU-kommisjonen mener Meta ikke har beskyttet brukerne sine godt nok mot svindelannonser på Facebook og Instagram. Selskapet kan nå bli ilagt en bot på opptil 6 prosent av omsetningen."
+    }
+  ]
+}
