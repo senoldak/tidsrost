@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-03",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-03T09:50:53.230Z",
+  "saker": [
+    {
+      "slug": "stavanger-kommune-utvider-kokevarsel-til-32-000-abonnenter",
+      "tittel": "Stavanger kommune utvider kokevarsel til 32 000 abonnenter",
+      "ingress": "Stavanger kommune har utvidet et kokevarsel for drikkevannet til å gjelde 32 000 abonnenter etter funn av bakterier. Dette er det største utbruddet i drikkevannet i Stavanger noensinne."
+    },
+    {
+      "slug": "e6-stengt-i-grong-etter-at-vogntog-med-laks-kjorte-av-veien",
+      "tittel": "E6 stengt i Grong etter at vogntog med laks kjørte av veien",
+      "ingress": "Et vogntog lastet med laks har kjørt av veien og sperrer begge kjørefeltene på E6 i Grong. Politiet advarer om svært glatte kjøreforhold og en diesellekkasje fra kjøretøyet."
+    },
+    {
+      "slug": "visund-plattformen-ute-av-drift-etter-brann",
+      "tittel": "Visund-plattformen ute av drift etter brann",
+      "ingress": "70 personer ble evakuert da det oppsto brann på Visund-plattformen 4. november. Installasjonen vil være ute av drift frem til nyåret."
+    },
+    {
+      "slug": "energifattigdom-i-norge-males-pa-ulike-mater-ifolge-ny-ssb-rapport",
+      "tittel": "Energifattigdom i Norge måles på ulike måter ifølge ny SSB-rapport",
+      "ingress": "Statistisk sentralbyrå har undersøkt hvordan man best kan beregne energifattigdom. Rapporten viser at resultatet avhenger sterkt av hvilken metode som velges."
+    },
+    {
+      "slug": "jakob-ingebrigtsen-bryter-med-sandnes-il-og-melder-overgang-til-ny-klubb",
+      "tittel": "Jakob Ingebrigtsen bryter med Sandnes IL og melder overgang til ny klubb",
+      "ingress": "Friidrettsstjernen Jakob Ingebrigtsen melder overgang fra Sandnes IL til Spring IL etter langvarig konflikt."
+    }
+  ]
+}
