@@ -17487,7 +17487,19 @@
     "medier:c3ac5bfb0d0ec0c1": "2026-12-03T15:00:54.885Z",
     "medier:b1f53b2a5c29a991": "2026-12-03T15:00:54.885Z",
     "medier:1b70b4f3467a6efc": "2026-12-03T15:00:54.885Z",
-    "medier:9335411e006bfa96": "2026-12-03T15:00:54.885Z"
+    "medier:9335411e006bfa96": "2026-12-03T15:00:54.885Z",
+    "medier:c83d003d4d2e5ac2": "2026-12-03T17:00:57.142Z",
+    "medier:6daf2cb13e70bf99": "2026-12-03T17:00:57.142Z",
+    "medier:87b03ceb54c18174": "2026-12-03T17:00:57.142Z",
+    "medier:83ac6dd77f46d853": "2026-12-03T17:00:57.142Z",
+    "medier:851f0f649a565611": "2026-12-03T17:00:57.142Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/gjennomgang-av-det-finansielle-systemet-i-norge/": "2026-12-03T17:00:57.142Z",
+    "regjeringen:3195693": "2026-12-03T17:00:57.142Z",
+    "regjeringen:3195735": "2026-12-03T17:00:57.142Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168916": "2026-12-03T17:00:57.142Z",
+    "regjeringen:3195694": "2026-12-03T17:00:57.142Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/mye-nedbor--fare-for-skred-og-vann-pa-vegene/": "2026-12-03T17:00:57.142Z",
+    "fhi:https://www.fhi.no/nyheter/2026/mye-luftveisinfeksjoner-kan-gi-belastning-i-helsetjenesten-fremover/": "2026-12-03T17:00:57.142Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17590,41 +17602,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:164a82b56d4443a1": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T17:02:56.588Z"
-    },
-    "medier:15b397ffe083337d": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T17:02:56.588Z"
-    },
-    "medier:7fd7787a9d6a2f1a": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T17:02:56.588Z"
-    },
-    "medier:1baaa0fcf0515714": {
-      "p": 68,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T17:02:56.588Z"
-    },
-    "medier:91ed9809d950faf2": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T17:02:56.588Z"
-    },
-    "regjeringen:3195339": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T17:02:56.588Z"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622": {
-      "p": 30,
-      "v": "b34cb0de5bde",
-      "t": "2026-11-30T17:02:56.588Z"
-    },
     "medier:5a0f2e4d30e11b5c": {
       "p": 85,
       "v": "b34cb0de5bde",
@@ -19409,6 +19386,21 @@
       "p": 65,
       "v": "b34cb0de5bde",
       "t": "2026-12-03T15:03:18.864Z"
+    },
+    "regjeringen:3195735": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T17:04:30.365Z"
+    },
+    "regjeringen:3195693": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T17:04:30.365Z"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/gjennomgang-av-det-finansielle-systemet-i-norge/": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-03T17:04:30.365Z"
     }
   }
 }
