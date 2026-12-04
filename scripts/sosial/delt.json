@@ -1,25 +1,5 @@
 {
   "_sinir": {},
-  "fremskrittspartiet-foreslar-kutt-pa-63-milliarder-kroner-i-sitt-alternative-stat": {
-    "tarih": "2026-11-27T11:07:46.283Z",
-    "ig_story": "18120119123087396",
-    "fb_post": "1343803192154866_122121198849509504",
-    "fb_story": "29424022960569170",
-    "ig_post": "18421939300081155",
-    "zaman": {
-      "ig_post": "2026-11-28T07:06:40.127Z"
-    }
-  },
-  "kort-fortalt-27-november-2026": {
-    "tarih": "2026-11-27T11:08:18.551Z",
-    "ig_story": "18080641748451242",
-    "fb_post": "1343803192154866_122121199149509504",
-    "fb_story": "2287499535125453",
-    "ig_post": "17925352569454144",
-    "zaman": {
-      "ig_post": "2026-11-28T07:07:06.798Z"
-    }
-  },
   "sjafor-straffet-med-bot-og-tap-av-forerkort-etter-dramatisk-tunnelbrann": {
     "tarih": "2026-11-27T13:09:18.391Z",
     "ig_story": "18131226239315409",
@@ -532,7 +512,11 @@
     "tarih": "2026-12-03T17:13:28.453Z",
     "ig_story": "18080729285576416",
     "fb_post": "1343803192154866_122122594137509504",
-    "fb_story": "1823615415590666"
+    "fb_story": "1823615415590666",
+    "ig_post": "18085455908430402",
+    "zaman": {
+      "ig_post": "2026-12-04T11:16:07.451Z"
+    }
   },
   "redningshelikopteret-og-ambulanseflybasen-i-tromso-rammet-av-eksosproblemer": {
     "tarih": "2026-12-03T19:15:25.663Z",
@@ -544,6 +528,10 @@
     "reels": {
       "gun": "2026-12-04",
       "dilim": "morgen"
+    },
+    "ig_post": "17959872174292624",
+    "zaman": {
+      "ig_post": "2026-12-04T11:16:37.269Z"
     }
   },
   "magasinfyllingen-i-sorvest-norge-under-laveste-niva": {
@@ -563,5 +551,17 @@
     "ig_story": "17968437291229654",
     "fb_post": "1343803192154866_122122723605509504",
     "fb_story": "1710297737494859"
+  },
+  "twilio-ilegges-gebyr-etter-misbruk-av-norske-telefonnumre": {
+    "tarih": "2026-12-04T11:16:52.607Z",
+    "ig_story": "18123093208781126",
+    "fb_post": "1343803192154866_122122771095509504",
+    "fb_story": "1447135640740232"
+  },
+  "fn-ber-israel-fjerne-hindringer-for-nodhjelp-til-gaza-etter-flom": {
+    "tarih": "2026-12-04T11:17:24.416Z",
+    "ig_story": "18153680257574267",
+    "fb_post": "1343803192154866_122122771293509504",
+    "fb_story": "29480966004903383"
   }
 }
