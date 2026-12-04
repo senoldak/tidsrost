@@ -1,28 +1,32 @@
-// Fjord görsel dili (sahibin kararı, 2026-10-18): koyu fjord mavisi düz zemin, büyük beyaz kalın başlık, kırmızı vurgu
-// (Norveç bayrağı: mavi, beyaz, kırmızı; sarı yok), açık mavi eş yükselti dokusu. Okur kitlesi yaşlı: punto büyük.
-// Üç biçim: site kapağı 1200×675, Instagram/Facebook postu 1080×1350, story 1080×1920.
-// Kapakta kaynak çizilmez (2026-10-14). 4 Aralık 2026'dan beri (sahibi: diğer sitelerin kartları gibi) sol üstte kategori
-// etiketi var; sosyal kartlarda (post, story, reels) metin üstten başlar, site kapağında sağ altta yayın tarihi durur.
-// Dönüş { svg, katmanlar } → bilde.mjs kapakCiz ile PNG olur.
+// Kâğıt görsel dili (sahibin kararı, 4 Aralık 2026; finfolis ve kifobu çizgisinde): açık kâğıt zemin, büyük mürekkep
+// başlık, kırmızı kategori etiketi, sol altta fiyort mavisi logo. Arka planda kategoriyi işaret eden çok soluk ø deseni
+// (desen.mjs) kartın üstünden ve sağından taşar. Kartta tarih, saat, yönlendirme yazısı ve kırmızı çizgi yoktur.
+// Önceki dil (18 Ekim 2026): koyu fjord zemin, beyaz başlık, eş yükselti dokusu.
+// Dört biçim: site kapağı 1200×675, Instagram/Facebook postu 1080×1350, story ve reels 1080×1920.
+// Dönüş { svg, katmanlar, canli } → bilde.mjs kapakCiz ile PNG olur; canli reels.mjs canlandırması içindir.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { desenSec, desenSvg, tohumla } from './desen.mjs';
 
 const FONT_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fonts');
 const LOGO_SVG = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'brand', 'logo', 'tidsrost-ordmerke-hvit.svg');
 
-const R = { fjord: '#0d3557', doku: '#24557f', rod: '#c8281e', lys: '#d6e4f0', hvit: '#ffffff' };
+// kagit: kart zemini, murekkep: başlık, murekkep2: alt başlık ve ingress, gri: ikincil yazı, cizgi: ince ayraç.
+const R = { fjord: '#0d3557', rod: '#c8281e', hvit: '#ffffff', kagit: '#f4f3ee', murekkep: '#16191c', murekkep2: '#3b4148', gri: '#5d6168', cizgi: '#d9dcde' };
 
 // Archivo'dan türetilmiş sabit kesimler (fonts/README.md, OFL):
-// TidsrostTittel 900/78, TidsrostTung 800/100, TidsrostSemi 600/100, TidsrostBrod 450/100.
+// TidsrostBred 700/110 (kart başlığı, logonun geniş Archivo'suyla akraba), TidsrostTittel 900/78, TidsrostTung 800/100,
+// TidsrostSemi 600/100, TidsrostBrod 450/100.
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-async function tekst(s, { font, boy, renk, gen, aralik = 0 }) {
+// iz: harf aralığı, punto oranı (ör. 0.1 = puntonun %10'u).
+async function tekst(s, { font, boy, renk, gen, aralik = 0, iz = 0 }) {
   const { default: sharp } = await import('sharp');
   // Dar kesimde boşluk çok ince kalıyor; kelime arasına kıl boşluğu eklenir (satır sonu düz boşlukta kırılır).
   const ic = font === 'TidsrostTittel' ? esc(s).replace(/ /g, '  ') : esc(s);
   const { data, info } = await sharp({
     text: {
-      text: `<span foreground="${renk}">${ic}</span>`,
+      text: `<span foreground="${renk}"${iz ? ` letter_spacing="${Math.round(iz * boy * 1024)}"` : ''}>${ic}</span>`,
       font: `${font} ${boy}`,
       fontfile: path.join(FONT_DIR, `${font}.ttf`),
       rgba: true,
@@ -57,6 +61,7 @@ async function logo(renk, boy) {
 // sessizce bozulur. Her kesimle bilinen bir metin çizilir; genişlik, yükseklik ve mürekkep (alfa toplamı) beklenen
 // parmak iziyle karşılaştırılır. Örnek: yedek yazı tipi 950×100 / 12.859, TidsrostTittel 972×115 / 40.217.
 export const FONT_IZI = {
+  TidsrostBred: { w: 1200, h: 112, murekkep: 38518 },
   TidsrostTittel: { w: 972, h: 115, murekkep: 40217 },
   TidsrostTung: { w: 1138, h: 114, murekkep: 40174 },
   TidsrostSemi: { w: 1054, h: 112, murekkep: 31796 },
@@ -82,13 +87,8 @@ export function fontlariDenetle() {
   return fontlarTamam;
 }
 
-// Tohumlu kapalı eş yükselti eğrileri: aynı haber hep aynı deseni alır, haberden habere değişir.
-function tohumla(s) {
-  let h = 2166136261;
-  for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
-  return () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909)) >>> 0) / 4294967296;
-}
-export function konturlar({ cx, cy, rx, ry, adet, tohum, kalin = 1, renk = R.doku }) {
+// Tohumlu kapalı eş yükselti eğrileri: önceki Fjord dilinden; yalnız profil kapakları (scripts/sosyal-kapak.mjs) kullanır.
+export function konturlar({ cx, cy, rx, ry, adet, tohum, kalin = 1, renk = '#24557f' }) {
   const r = tohumla(tohum);
   const faz = Array.from({ length: 4 }, () => r() * 6.283);
   const g = [0.16, 0.1, 0.06, 0.04].map((x) => x * (0.7 + r() * 0.6));
@@ -106,167 +106,103 @@ export function konturlar({ cx, cy, rx, ry, adet, tohum, kalin = 1, renk = R.dok
   return o;
 }
 
-// "Zelenskyj: Vil …" → kırmızı kutuda üst satır; "… – …" → ana başlık + alt başlık.
+// "… – …" → ana başlık + alt başlık (alt başlık ikinci satırda, daha küçük).
 export function bol(tittel) {
-  let kicker = null;
-  let ana = String(tittel ?? '').trim();
-  let alt = null;
-  const k = ana.match(/^([^:]{2,32}):\s+(.+)$/);
-  if (k) { kicker = k[1]; ana = k[2][0].toUpperCase() + k[2].slice(1); }
+  const ana = String(tittel ?? '').trim();
   const d = ana.match(/^(.{12,}?)\s+[–—-]\s+(.{8,})$/);
-  if (d) { ana = d[1]; alt = d[2][0].toUpperCase() + d[2].slice(1); }
-  return { kicker, ana, alt };
+  if (!d) return { ana, alt: null };
+  return { ana: d[1], alt: d[2][0].toUpperCase() + d[2].slice(1) };
 }
 
+// metin: dikey kartta metin bloğunun üst sınırı (desen bunun üstünde yoğunlaşır).
+// cikartma: story'de başlık bloğu ile logo arasında link çıkartmasına ayrılan boşluk.
+// desen.alan: sag/ust fiyort halkalarının merkezi (sağ üst köşeye göre), sol/alt diğer desenlerin kapladığı bölge.
 export const BICIM = {
-  kapak: { W: 1200, H: 675, pad: 64, ust: 48, alt: 627, ana: [92, 80, 68], altB: 38, kick: 32, ing: 0, logo: 34, cta: null, kontur: { cx: 0.8, cy: 0.18, rx: 560, ry: 330, adet: 16, kalin: 0.9 }, metinBosluk: 36 },
-  post: { W: 1080, H: 1350, pad: 80, ust: 80, alt: 1270, ana: [128, 112, 96], altB: 48, kick: 40, ing: 0, logo: 46, cta: null, kontur: { cx: 0.78, cy: 0.2, rx: 640, ry: 400, adet: 18, kalin: 1 }, metinBosluk: 64 },
+  kapak: { W: 1200, H: 675, pad: 64, ust: 64, alt: 611, gen: 620, ana: [80, 48], kat: 28, altB: 32, ing: 0, logo: 44,
+    desen: { g: 12, ara: 19, soluk: [0.3, 0.5], alan: { sag: 60, ust: 30, rx: 740, ry: 500, adet: 22, sol: 470, alt: 640 } } },
+  post: { W: 1080, H: 1350, pad: 80, ust: 80, alt: 1270, metin: 600, gen: 920, ana: [112, 64], kat: 34, altB: 44, ing: 0, logo: 54,
+    desen: { g: 16, ara: 25, soluk: [0.05, 0.25], alan: { sag: 70, ust: 110, rx: 860, ry: 720, adet: 24, sol: 0, alt: 700 } } },
   // Story'de üstte ~270, altta ~340 px Instagram arayüzünün altında kalır; içerik aradaki güvenli alanda.
-  story: { W: 1080, H: 1920, pad: 80, ust: 270, alt: 1580, ana: [136, 120, 104], altB: 52, kick: 44, ing: 46, logo: 48, cta: 'Les mer på tidsrost.com', kontur: { cx: 0.78, cy: 0.3, rx: 660, ry: 560, adet: 18, kalin: 1 }, metinBosluk: 64 },
-  // Reels: altta açıklama (~420 px), sağda beğen/yorum sütunu (~140 px) arayüzün altında kalır.
-  reels: { W: 1080, H: 1920, pad: 80, sag: 150, ust: 250, alt: 1480, ana: [128, 112, 96], altB: 50, kick: 44, ing: 44, logo: 48, cta: null, kontur: { cx: 0.78, cy: 0.3, rx: 660, ry: 560, adet: 18, kalin: 1 }, metinBosluk: 64 },
+  story: { W: 1080, H: 1920, pad: 80, ust: 270, alt: 1580, metin: 660, cikartma: 160, gen: 920, ana: [112, 68], kat: 36, altB: 46, ing: 44, logo: 58,
+    desen: { g: 16, ara: 25, soluk: [0.05, 0.25], alan: { sag: 70, ust: 240, rx: 860, ry: 920, adet: 26, sol: 0, alt: 760 } } },
+  // Reels: altta açıklama (~420 px), sağda beğen/yorum sütunu (~150 px) arayüzün altında kalır; metin bu alanlara girmez.
+  // Ingress yok: videonun açıklaması metni taşır.
+  reels: { W: 1080, H: 1920, pad: 80, ust: 250, alt: 1480, metin: 640, gen: 850, ana: [112, 68], kat: 36, altB: 46, ing: 0, logo: 58,
+    desen: { g: 16, ara: 25, soluk: [0.05, 0.25], alan: { sag: 70, ust: 240, rx: 860, ry: 920, adet: 26, sol: 0, alt: 760 } } },
 };
 
-/** Kapaktaki tarih damgası: Oslo saatiyle gün, ör. "4. DESEMBER 2026"; geçersiz tarihte null. */
-export function kapakTarihi(dato) {
-  const t = new Date(dato);
-  if (Number.isNaN(t.getTime())) return null;
-  return t.toLocaleDateString('nb-NO', { timeZone: 'Europe/Oslo', day: 'numeric', month: 'long', year: 'numeric' }).toLocaleUpperCase('nb-NO');
-}
-
-const puntoSec = (s, [buyuk, orta, kucuk]) => (s.length > 70 ? kucuk : s.length > 45 ? orta : buyuk);
-
-// Palet: haber = koyu fjord zemin; imzalı yazının "ters" varyantı = açık buz mavisi zemin, fjord mavisi başlık.
-const PALET = {
-  fjord: { bg: R.fjord, doku: R.doku, baslik: R.hvit, ikincil: R.lys, logo: R.hvit, imza: R.hvit },
-  ters: { bg: '#e6eef6', doku: '#c4d6e6', baslik: R.fjord, ikincil: '#2c4f71', logo: R.fjord, imza: R.rod },
-};
+const TUR = { forklart: 'Forklart', analyse: 'Analyse', kommentar: 'Kommentar' };
 
 /**
- * @param {{ tittel: string, ingress?: string, tohum?: string, omslag?: Buffer, forfatter?: string, sjanger?: string, kategori?: string, dato?: string|Date }} m
- *   kategori: görünen ad (ör. "økonomi"); yalnız imzasız haberde çizilir (imzalıda yerinde tür etiketi var).
- *   dato: yayın tarihi; yalnız site kapağında, sağ altta logo hizasında çizilir.
- *   omslag: haberin harita/grafik kapağı (1200×675); post ve story'de üstte durur.
- *   forfatter: imzalı yazı (ör. Şenol Dak, Forklart). Sahibin seçimi 2026-10-18: "ters Fjord" — açık buz mavisi
- *   zemin, fjord mavisi başlık, sol üstte kırmızı tür etiketi, başlığın altında kırmızı yazar adı. Aynı aile, ama
- *   akışta haberle karışmaz.
+ * @param {{ tittel: string, ingress?: string, tohum?: string, omslag?: Buffer, forfatter?: string, sjanger?: string, kategori?: string }} m
+ *   kategori: görünen ad (ör. "Økonomi"); kırmızı etiket ve desen seçimi. İmzalı yazıda etiket yerine tür (Forklart…).
+ *   omslag: haberin harita/grafik kapağı (1200×675); post, story ve reels'te desenin yerine üstte durur.
+ *   forfatter: imzalı yazı; yazar adı başlığın altında kırmızı. tohum: desen tohumu (yoksa başlık).
+ *   Eski çağrılardaki dato yok sayılır: kartta tarih yok (sahibin kararı, 4 Aralık 2026).
  * @param {'kapak'|'post'|'story'|'reels'} bicim
- * Dönüşteki canli (reels.mjs için): zemin SVG'si ve rolü belli parçalar (metin katmanları ve kırmızı kutular) ayrı ayrı.
  */
 export async function fjordKart(m, bicim = 'kapak') {
   await fontlariDenetle();
   const b = BICIM[bicim];
   const { W, H, pad, alt } = b;
-  let { ust } = b;
-  const ic = W - pad - (b.sag ?? pad);
-  const { kicker, ana, alt: altBaslik } = bol(m.tittel);
+  const yatay = W > H;
   const imzali = Boolean(m.forfatter);
-  const P = imzali ? PALET.ters : PALET.fjord;
-  const tur = (m.sjanger === 'forklart' ? 'Forklart' : m.sjanger === 'analyse' ? 'Analyse' : 'Kommentar').toLocaleUpperCase('nb-NO');
+  const tur = imzali ? (TUR[m.sjanger] ?? 'Forklart') : null;
+  const etiketAd = tur ?? m.kategori;
   const katmanlar = [];
   const parcalar = [];
-  let svg = `<rect width="${W}" height="${H}" fill="${P.bg}"/>`;
-  let zemin = svg;
   const katman = (rol, k) => { katmanlar.push(k); parcalar.push({ rol, ...k }); };
-  const kutu = (rol, x, y, w, h, fill) => {
-    svg += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
-    parcalar.push({ rol, rect: { x, y, w, h, fill } });
-  };
 
-  let sinirUst = ust + (bicim === 'kapak' ? 0 : 40);
-  if (imzali) {
-    const etiket = await tekst(tur, { font: 'TidsrostTung', boy: b.kick, renk: R.hvit });
-    const px = Math.round(etiket.h * 0.32);
-    const py = Math.round(etiket.h * 0.18);
-    const ey = ust + py;
-    kutu('etiket', pad, ey - py, etiket.w + 2 * px, etiket.h + 2 * py, R.rod);
-    katman('etiket', { input: etiket.input, left: pad + px, top: ey });
-    sinirUst = Math.max(sinirUst, ey + etiket.h + py + 40);
-  } else if (m.kategori) {
-    // Kategori: kırmızı kare imleç + büyük harf ad, ikincil renkte (liste kartlarının madde imleciyle aynı dil).
-    const kt = await tekst(m.kategori.toLocaleUpperCase('nb-NO'), { font: 'TidsrostTung', boy: Math.round(b.kick * 0.9), renk: P.ikincil });
-    const k = Math.round(b.kick * 0.36);
-    kutu('kategori', pad, ust + Math.round(kt.h * 0.5 - k / 2), k, k, R.rod);
-    katman('kategori', { input: kt.input, left: pad + k + Math.round(k * 0.8), top: ust });
-    sinirUst = Math.max(sinirUst, ust + kt.h + (bicim === 'kapak' ? 32 : 48));
-  }
-  if (m.omslag && bicim !== 'kapak') {
+  let zemin = `<rect width="${W}" height="${H}" fill="${R.kagit}"/>`;
+  const omslag = Boolean(m.omslag) && !yatay;
+  if (!omslag) zemin += desenSvg({ W, H, ad: desenSec(tur ?? m.kategori), tohum: m.tohum ?? m.tittel, kagit: R.kagit, ...b.desen });
+
+  let y = yatay ? b.ust : b.metin;
+  if (omslag) {
     const { default: sharp } = await import('sharp');
+    const ic = W - 2 * pad;
     const oh = Math.round((ic * 675) / 1200);
-    const top = Math.max(ust, sinirUst - 40);
-    katman('omslag', { input: await sharp(m.omslag).resize(ic, oh).png().toBuffer(), left: pad, top });
-    sinirUst = top + oh + 56;
+    katman('omslag', { input: await sharp(m.omslag).resize(ic, oh).png().toBuffer(), left: pad, top: b.ust });
+    y = b.ust + oh + 56;
+  }
+  if (etiketAd) {
+    const e = await tekst(etiketAd.toLocaleUpperCase('nb-NO'), { font: 'TidsrostTung', boy: b.kat, renk: R.rod, iz: 0.1 });
+    katman(imzali ? 'etiket' : 'kategori', { input: e.input, left: pad, top: y });
+    y += e.h + Math.round(b.kat * 1.1);
   }
 
-  // Alt bant: kırmızı çizgi + logo; story'de sağda yönlendirme.
-  const logoK = await logo(P.logo, b.logo);
-  const logoY = alt - logoK.h;
-  katman('logo', { input: logoK.input, left: pad, top: logoY });
-  kutu('logo', pad, logoY - 26, 72, 7, R.rod);
-  const tarih = bicim === 'kapak' && m.dato ? kapakTarihi(m.dato) : null;
-  if (tarih) {
-    // Liste kartlarının tarih damgasıyla aynı dil: logo hizasında, sağa yaslı.
-    const d = await tekst(tarih, { font: 'TidsrostTung', boy: Math.round(b.logo * 0.62), renk: P.ikincil });
-    katman('tarih', { input: d.input, left: W - pad - d.w, top: alt - d.h });
-  }
-  if (b.cta) {
-    const c = await tekst(b.cta, { font: 'TidsrostSemi', boy: 40, renk: P.ikincil });
-    katman('cta', { input: c.input, left: W - pad - c.w, top: alt - c.h });
-  }
-  const metinAlt = logoY - 26 - b.metinBosluk;
+  const lg = await logo(R.fjord, b.logo);
+  katman('logo', { input: lg.input, left: pad, top: alt - lg.h });
+  const sinir = alt - lg.h - (yatay ? 64 : 72 + (b.cikartma ?? 0));
 
-  const kick = kicker ? await tekst(kicker.toLocaleUpperCase('nb-NO'), { font: 'TidsrostTung', boy: b.kick, renk: R.hvit }) : null;
-  const kickAra = 40;
-  const altT = altBaslik ? await tekst(altBaslik, { font: 'TidsrostSemi', boy: b.altB, renk: P.ikincil, gen: ic, aralik: 6 }) : null;
-  const ingT = !altBaslik && b.ing && m.ingress ? await tekst(m.ingress, { font: 'TidsrostBrod', boy: b.ing, renk: P.ikincil, gen: ic, aralik: 10 }) : null;
-  // İmzalı yazıda yazar adı başlığın altında, kırmızı.
-  const imzaT = imzali ? await tekst(m.forfatter, { font: 'TidsrostTung', boy: b.altB, renk: P.imza }) : null;
+  const { ana, alt: altBaslik } = bol(m.tittel);
+  const ek = [];
+  if (altBaslik) ek.push(['alt', await tekst(altBaslik, { font: 'TidsrostSemi', boy: b.altB, renk: R.murekkep2, gen: b.gen, aralik: 4 }), Math.round(b.altB * 0.75)]);
+  else if (b.ing && m.ingress) ek.push(['ing', await tekst(m.ingress, { font: 'TidsrostBrod', boy: b.ing, renk: R.murekkep2, gen: b.gen, aralik: 8 }), Math.round(b.ing * 0.75)]);
+  if (imzali) ek.push(['imza', await tekst(m.forfatter, { font: 'TidsrostTung', boy: Math.round(b.altB * 0.9), renk: R.rod }), 20]);
+  const ekH = ek.reduce((t, [, e, ara]) => t + ara + e.h, 0);
 
-  // Metin sığmazsa ana başlık puntosu küçülür (en büyük üçüncü basamağın %80'ine kadar).
-  let punto = puntoSec(ana, b.ana);
+  // Metin sığmazsa başlık puntosu küçülür (alt sınır b.ana[1]); uzun tek kelime de satıra sığmalı.
+  let punto = b.ana[0];
   let anaT;
-  let yuk;
   for (;;) {
-    anaT = await tekst(ana, { font: 'TidsrostTittel', boy: punto, renk: P.baslik, gen: ic, aralik: -Math.round(punto * 0.08) });
-    yuk = (kick ? kick.h + kickAra : 0) + anaT.h + (altT ? 28 + altT.h : 0) + (ingT ? 36 + ingT.h : 0) + (imzaT ? 36 + imzaT.h : 0);
-    if (metinAlt - yuk >= sinirUst || punto <= b.ana[2] * 0.8) break;
-    punto -= 6;
-  }
-
-  // Sosyal kartta (görselsiz) metin üstten başlar, doku alttaki boşluğu sağdan doldurur; eskiden metin alta yaslıydı
-  // ve kartın üst yarısında yalnız doku kalıyordu. Site kapağı (16:9) alta yaslı kalır.
-  const ustten = !m.omslag && bicim !== 'kapak';
-  let y = ustten ? sinirUst : metinAlt - yuk;
-  if (!m.omslag || bicim === 'kapak') {
-    const k = b.kontur;
-    const cy = ustten ? Math.min(alt, Math.max(sinirUst + yuk + k.ry * 0.45, H * 0.7)) : Math.min(H * k.cy, y - 40);
-    const doku = konturlar({ cx: W * k.cx, cy, rx: k.rx, ry: k.ry, adet: k.adet, tohum: m.tohum ?? m.tittel, kalin: k.kalin, renk: P.doku });
-    // Doku zeminin hemen üstüne: sona eklenince kırmızı etiket ve kicker kutularının üstünden geçiyordu.
-    svg = zemin + doku + svg.slice(zemin.length);
-    zemin += doku;
-  }
-  if (kick) {
-    const px = Math.round(kick.h * 0.32);
-    const py = Math.round(kick.h * 0.18);
-    kutu('kick', pad, y - py, kick.w + 2 * px, kick.h + 2 * py, R.rod);
-    katman('kick', { input: kick.input, left: pad + px, top: y });
-    y += kick.h + kickAra;
+    anaT = await tekst(ana, { font: 'TidsrostBred', boy: punto, renk: R.murekkep, gen: b.gen, aralik: -Math.round(punto * 0.07), iz: -0.02 });
+    if ((y + anaT.h + ekH <= sinir && anaT.w <= b.gen + 4) || punto <= b.ana[1]) break;
+    punto -= 4;
   }
   katman('ana', { input: anaT.input, left: pad, top: y });
   y += anaT.h;
-  if (altT) { y += 28; katman('alt', { input: altT.input, left: pad, top: y }); y += altT.h; }
-  if (ingT) { y += 36; katman('ing', { input: ingT.input, left: pad, top: y }); y += ingT.h; }
-  if (imzaT) { y += 36; katman('imza', { input: imzaT.input, left: pad, top: y }); }
+  for (const [rol, e, ara] of ek) { y += ara; katman(rol, { input: e.input, left: pad, top: y }); y += e.h; }
 
   return {
-    svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${svg}</svg>`,
+    svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${zemin}</svg>`,
     katmanlar,
     canli: { W, H, zemin, parcalar },
   };
 }
 
-// Veri kapakları (bilde.mjs kursgraf, tallkort) aynı renkleri, yazı tiplerini ve dokuyu kullanır.
-export const fjordAraclari = { R, tekst, konturlar, logo };
+// Veri kapakları (bilde.mjs kursgraf, tallkort) aynı renkleri, yazı tiplerini ve deseni kullanır.
+export const fjordAraclari = { R, tekst, logo, desenSvg };
 
-// Liste kartları (oversikt-kapak.mjs) aynı metin çizimini ve renkleri kullanır.
-export { tekst, R, logo };
+// Liste kartları (oversikt-kapak.mjs) aynı metin çizimini, renkleri ve deseni kullanır.
+export { tekst, R, logo, desenSvg };

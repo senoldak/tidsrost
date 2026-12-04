@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { hentJson, sleep } from './lib.mjs';
-import { fjordKart, fjordAraclari, fontlariDenetle } from './fjord.mjs';
+import { fjordKart, fjordAraclari, fontlariDenetle, BICIM } from './fjord.mjs';
 
 const HER = path.dirname(fileURLToPath(import.meta.url));
 const FONT_DIR = path.join(HER, 'fonts');
@@ -538,16 +538,16 @@ const kortDato = (iso) => `${Number(iso.slice(8, 10))}. ${MND[Number(iso.slice(5
 // Yan yana küçük grafikler: her para birimi kendi ölçeğinde (ör. euro ve dolar).
 // serier: [{ navn: '1 euro', punkter: [{ dato: '2026-10-09', verdi: 10.72 }] }]
 export async function kursgraf({ serier, tittel }) {
-  // Fjord dili (2026-10-18): koyu fjord zemin, beyaz çizgi, son değerde kırmızı nokta, bizim yazı tiplerimiz.
+  // Kâğıt dili (2026-12-04): kâğıt zemin, fjord mavisi çizgi, son değerde kırmızı nokta, bizim yazı tiplerimiz.
   await fontlariDenetle();
   const { R, tekst } = fjordAraclari;
   const pad = 64;
   const gap = 56;
   const pw = (B - pad * 2 - gap * (serier.length - 1)) / serier.length;
   const katmanlar = [];
-  let ic = `<rect width="${B}" height="${H}" fill="${R.fjord}"/>`;
+  let ic = `<rect width="${B}" height="${H}" fill="${R.kagit}"/>`;
 
-  const baslik = await tekst(tittel, { font: 'TidsrostTittel', boy: 54, renk: R.hvit });
+  const baslik = await tekst(tittel, { font: 'TidsrostTittel', boy: 54, renk: R.murekkep });
   katmanlar.push({ input: baslik.input, left: pad, top: 34 });
   const top = 34 + baslik.h + 26;
   const altBant = H - 76;
@@ -559,8 +559,8 @@ export async function kursgraf({ serier, tittel }) {
     const marg = Math.max((hi - lo) * 0.15, hi * 0.002);
     lo -= marg;
     hi += marg;
-    const ad = await tekst(s.navn, { font: 'TidsrostSemi', boy: 28, renk: R.lys });
-    const deger = await tekst(`${tall(s.punkter.at(-1).verdi)} kr`, { font: 'TidsrostTittel', boy: 76, renk: R.hvit });
+    const ad = await tekst(s.navn, { font: 'TidsrostSemi', boy: 28, renk: R.gri });
+    const deger = await tekst(`${tall(s.punkter.at(-1).verdi)} kr`, { font: 'TidsrostTittel', boy: 76, renk: R.murekkep });
     katmanlar.push({ input: ad.input, left: x0, top });
     katmanlar.push({ input: deger.input, left: x0, top: top + ad.h + 6 });
     const gx0 = x0;
@@ -573,42 +573,41 @@ export async function kursgraf({ serier, tittel }) {
     const steg = [0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5].find((t) => (hi - lo) / t <= 4) ?? 10;
     const desimaler = steg < 0.1 ? 2 : steg < 1 ? 1 : 0;
     for (let v = Math.ceil(lo / steg) * steg; v <= hi; v += steg) {
-      ic += `<line x1="${gx0}" y1="${py(v).toFixed(1)}" x2="${gx1}" y2="${py(v).toFixed(1)}" stroke="${R.doku}" stroke-width="1.5" stroke-dasharray="4 6"/>`;
-      const t = await tekst(tall(v, desimaler), { font: 'TidsrostBrod', boy: 22, renk: R.lys });
+      ic += `<line x1="${gx0}" y1="${py(v).toFixed(1)}" x2="${gx1}" y2="${py(v).toFixed(1)}" stroke="${R.cizgi}" stroke-width="1.5" stroke-dasharray="4 6"/>`;
+      const t = await tekst(tall(v, desimaler), { font: 'TidsrostBrod', boy: 22, renk: R.gri });
       katmanlar.push({ input: t.input, left: Math.round(x0 + pw - t.w), top: Math.round(py(v) - t.h / 2) });
     }
-    ic += `<line x1="${gx0}" y1="${gy1}" x2="${gx1}" y2="${gy1}" stroke="${R.lys}" stroke-width="2"/>`;
-    ic += `<path d="${linje}L${gx1} ${gy1}L${gx0} ${gy1}Z" fill="${R.hvit}" fill-opacity="0.08"/>`;
-    ic += `<path d="${linje}" fill="none" stroke="${R.hvit}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`;
-    ic += `<circle cx="${px(s.punkter.length - 1)}" cy="${py(s.punkter.at(-1).verdi)}" r="8" fill="${R.rod}" stroke="${R.hvit}" stroke-width="2"/>`;
-    const d0 = await tekst(kortDato(s.punkter[0].dato), { font: 'TidsrostBrod', boy: 22, renk: R.lys });
-    const d1 = await tekst(kortDato(s.punkter.at(-1).dato), { font: 'TidsrostBrod', boy: 22, renk: R.lys });
+    ic += `<line x1="${gx0}" y1="${gy1}" x2="${gx1}" y2="${gy1}" stroke="${R.gri}" stroke-width="2"/>`;
+    ic += `<path d="${linje}L${gx1} ${gy1}L${gx0} ${gy1}Z" fill="${R.fjord}" fill-opacity="0.06"/>`;
+    ic += `<path d="${linje}" fill="none" stroke="${R.fjord}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`;
+    ic += `<circle cx="${px(s.punkter.length - 1)}" cy="${py(s.punkter.at(-1).verdi)}" r="8" fill="${R.rod}" stroke="${R.kagit}" stroke-width="2"/>`;
+    const d0 = await tekst(kortDato(s.punkter[0].dato), { font: 'TidsrostBrod', boy: 22, renk: R.gri });
+    const d1 = await tekst(kortDato(s.punkter.at(-1).dato), { font: 'TidsrostBrod', boy: 22, renk: R.gri });
     katmanlar.push({ input: d0.input, left: gx0, top: gy1 + 10 });
     katmanlar.push({ input: d1.input, left: Math.round(gx1 - d1.w), top: gy1 + 10 });
   }
 
-  const logo = await fjordAraclari.logo(R.hvit, 30);
+  const logo = await fjordAraclari.logo(R.fjord, 30);
   katmanlar.push({ input: logo.input, left: pad, top: H - 30 - logo.h });
-  ic += `<rect x="${pad}" y="${H - 30 - logo.h - 18}" width="64" height="6" fill="${R.rod}"/>`;
   return { svg: svg(ic), katmanlar };
 }
 
 // ── Büyük rakam kartı (ör. politika faizi) ─────────────────────────────
 
 export async function tallkort({ overlinje, tall: verdi, underlinje }) {
-  // Fjord dili: koyu fjord zemin, dev beyaz rakam, kırmızı vurgu, sağda eş yükselti dokusu.
+  // Kâğıt dili: kâğıt zemin, dev mürekkep rakam, kırmızı üst satır ve ok, sağ üstten taşan soluk ø deseni.
   // ▲/▼ yazı tipinde yok; metnin başındaysa üçgen olarak çizilir.
   await fontlariDenetle();
-  const { R, tekst, konturlar } = fjordAraclari;
+  const { R, tekst, desenSvg } = fjordAraclari;
   const pad = 72;
   const katmanlar = [];
-  let ic = `<rect width="${B}" height="${H}" fill="${R.fjord}"/>`;
-  ic += konturlar({ cx: B * 0.86, cy: H * 0.3, rx: 520, ry: 360, adet: 14, tohum: `${overlinje}${verdi}`, kalin: 0.9 });
+  let ic = `<rect width="${B}" height="${H}" fill="${R.kagit}"/>`;
+  ic += desenSvg({ W: B, H, ad: 'fiyort', tohum: `${overlinje}${verdi}`, kagit: R.kagit, ...BICIM.kapak.desen });
 
-  const ust = await tekst(overlinje.toLocaleUpperCase('nb-NO'), { font: 'TidsrostTung', boy: 34, renk: R.lys });
-  const rakam = await tekst(verdi, { font: 'TidsrostTittel', boy: 230, renk: R.hvit });
+  const ust = await tekst(overlinje.toLocaleUpperCase('nb-NO'), { font: 'TidsrostTung', boy: 34, renk: R.rod, iz: 0.1 });
+  const rakam = await tekst(verdi, { font: 'TidsrostTittel', boy: 230, renk: R.murekkep });
   const ok = underlinje?.match(/^([▲▼])\s*/);
-  const alt = underlinje ? await tekst(ok ? underlinje.slice(ok[0].length) : underlinje, { font: 'TidsrostSemi', boy: 40, renk: R.hvit }) : null;
+  const alt = underlinje ? await tekst(ok ? underlinje.slice(ok[0].length) : underlinje, { font: 'TidsrostSemi', boy: 40, renk: R.murekkep2 }) : null;
   // Blok, üst kenar ile alttaki logo bandı arasında dikey ortalanır.
   const araUst = 34;
   const araAlt = 26;
@@ -631,9 +630,8 @@ export async function tallkort({ overlinje, tall: verdi, underlinje }) {
     katmanlar.push({ input: alt.input, left: x, top: y });
   }
 
-  const logo = await fjordAraclari.logo(R.hvit, 34);
+  const logo = await fjordAraclari.logo(R.fjord, 34);
   katmanlar.push({ input: logo.input, left: pad, top: H - 48 - logo.h });
-  ic += `<rect x="${pad}" y="${H - 48 - logo.h - 22}" width="72" height="7" fill="${R.rod}"/>`;
   return { svg: svg(ic), katmanlar };
 }
 
@@ -767,13 +765,14 @@ export async function kapakCiz(uretici) {
   if (hazirKatmanlar.length > 0) {
     resim = resim.composite(hazirKatmanlar);
   }
-  return resim.png({ compressionLevel: 9, palette: true, quality: 90 }).toBuffer();
+  // dither: 0 — palet titremesi kâğıda çok yakın desen tonlarında bölge bölge hayalet şekiller çiziyordu.
+  return resim.png({ compressionLevel: 9, palette: true, quality: 90, dither: 0 }).toBuffer();
 }
 
-// ── Standart Haber Kapağı: Fjord dili (bkz. fjord.mjs) ─────────────────────
-// Sahibin kararları: kapakta kaynak ve veri kutusu yok (2026-10-14); görsel dil Fjord (2026-10-18); kategori etiketi ve
-// yayın tarihi var (2026-12-04). kategori görünen addır (ör. "Økonomi"). rakam, kilde geriye dönük uyum için kabul edilir
-// ama çizilmez.
+// ── Standart Haber Kapağı: kâğıt kart (bkz. fjord.mjs) ────────────────────
+// Sahibin kararları: kapakta kaynak ve veri kutusu yok (2026-10-14); kâğıt kart, kategori etiketi var, tarih yok
+// (2026-12-04). kategori görünen addır (ör. "Økonomi"). dato, rakam, kilde geriye dönük uyum için kabul edilir ama
+// çizilmez.
 
 export async function sakKapagi({ tittel, ingress, forfatter, sjanger, kategori, dato }) {
   return fjordKart({ tittel, ingress, forfatter, sjanger, kategori, dato }, 'kapak');

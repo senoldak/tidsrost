@@ -1,6 +1,6 @@
-// Haberin Fjord story kartından 8 saniyelik Reels videosu (1080×1920, 30 kare/sn, H.264 + AAC, Pixabay'dan telifsiz haber jeneriği: lyd/KILDE.md) üretir.
+// Haberin kâğıt reels kartından (fjord.mjs) 8 saniyelik Reels videosu (1080×1920, 30 kare/sn, H.264 + AAC, Pixabay'dan telifsiz haber jeneriği: lyd/KILDE.md) üretir.
 // Ücretsiz: kareler sharp ile çizilir, ffmpeg ile birleşir (GitHub ubuntu-latest'te kurulu; yerelde FFMPEG ile yol verilir).
-// Hareket: zemin dokusu yavaşça yakınlaşır, parçalar sırayla aşağıdan süzülerek belirir; son 3 saniye sabit (döngüde okunur).
+// Hareket: zemindeki ø deseni yavaşça yakınlaşır, parçalar sırayla aşağıdan süzülerek belirir; son 3 saniye sabit (döngüde okunur).
 // Kullanım: node scripts/sosial/reels.mjs [haber-id] [--cikis dosya.mp4]
 import { spawn } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
@@ -12,7 +12,7 @@ import { DIZIN, kategoriAdi, sakerOku } from './saker.mjs';
 const FPS = 30;
 const SURE = 8;
 // Rolün belirme anı (sn). Logo baştan görünür; başlık erken gelir ki akışta kaydıran okur ilk saniyede yakalasın.
-const GIRIS = { logo: 0, omslag: 0.15, etiket: 0.3, kategori: 0.3, kick: 0.45, ana: 0.7, alt: 1.5, ing: 1.5, imza: 1.9, cta: 2.3 };
+const GIRIS = { logo: 0, omslag: 0.15, etiket: 0.3, kategori: 0.3, ana: 0.7, alt: 1.5, ing: 1.5, imza: 1.9 };
 const GECIS = 0.55;
 const KAYMA = 48;
 const MUZIK = path.join(path.dirname(fileURLToPath(import.meta.url)), 'lyd', 'nyhetsintro.mp3');

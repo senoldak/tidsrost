@@ -7,6 +7,7 @@ License 1.1 ile lisanslıdır; lisans metinleri bu klasördedir. Görsellerin ke
 | --- | --- | --- |
 | `Archivo.ttf` | Archivo (değişken), The Archivo Project Authors, https://github.com/Omnibus-Type/Archivo | `OFL-Archivo.txt` |
 | `SourceSerif4.ttf` | Source Serif 4 (değişken), Adobe | `OFL-SourceSerif4.txt` |
+| `TidsrostBred.ttf` | `Archivo.ttf`'den türetildi: wght 700, wdth 110 (kart başlığı) | `OFL-Archivo.txt` |
 | `TidsrostTittel.ttf` | `Archivo.ttf`'den türetildi: wght 900, wdth 78 | `OFL-Archivo.txt` |
 | `TidsrostTung.ttf` | `Archivo.ttf`'den türetildi: wght 800, wdth 100 | `OFL-Archivo.txt` |
 | `TidsrostSemi.ttf` | `Archivo.ttf`'den türetildi: wght 600, wdth 100 | `OFL-Archivo.txt` |

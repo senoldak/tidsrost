@@ -1,5 +1,5 @@
 // Yayın derlemesinden önce (yayinla.yml) paylaşılacak haberlerin post (1080×1350) ve story (1080×1920) görsellerini
-// public/sosial/ altına Fjord diliyle çizer. Dosyalar repoya girmez (.gitignore); yalnız son pencere çizildiği için
+// public/sosial/ altına kâğıt kart diliyle (fjord.mjs) çizer. Dosyalar repoya girmez (.gitignore); yalnız son pencere çizildiği için
 // dosya sayısı küçük kalır. Meta görselleri tidsrost.com/sosial/… adresinden çeker.
 import { mkdir, readFile, writeFile, appendFile } from 'node:fs/promises';
 import path from 'node:path';
