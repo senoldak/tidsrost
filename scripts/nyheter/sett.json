@@ -17887,7 +17887,30 @@
     "medier:cf0e6aec19186320": "2026-12-04T19:00:55.717Z",
     "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699": "2026-12-04T19:00:55.717Z",
     "medier:7c8d91e15cc49e83": "2026-12-04T19:00:55.717Z",
-    "medier:9ecbb466993c404d": "2026-12-04T19:00:55.717Z"
+    "medier:9ecbb466993c404d": "2026-12-04T19:00:55.717Z",
+    "medier:32dd4efb1ceeedb7": "2026-12-04T21:00:58.059Z",
+    "regjeringen:3195931": "2026-12-04T21:00:58.059Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168936": "2026-12-04T21:00:58.059Z",
+    "medier:e0fa6996fc4c1d31": "2026-12-04T21:00:58.059Z",
+    "medier:13806b1f28e78ac4": "2026-12-04T21:00:58.059Z",
+    "medier:3bfc9eb42ab6602b": "2026-12-04T21:00:58.059Z",
+    "medier:943606b3375e15ee": "2026-12-04T21:00:58.059Z",
+    "medier:8bf140947e1db03e": "2026-12-04T21:00:58.059Z",
+    "medier:f1fcfd68f20b6e02": "2026-12-04T21:00:58.059Z",
+    "medier:c30e0f95e7b54c8d": "2026-12-04T21:00:58.059Z",
+    "medier:ec70aaf670846cb8": "2026-12-04T21:00:58.059Z",
+    "medier:cf586edb79aaf79a": "2026-12-04T21:00:58.059Z",
+    "medier:9798c04722c2eceb": "2026-12-04T21:00:58.059Z",
+    "medier:fa9f2c9e24b26da2": "2026-12-04T21:00:58.059Z",
+    "handball:https://www.handball.no/nyheter/2026/12/sliteseier-for-norge-i-em-apningen/": "2026-12-04T21:00:58.059Z",
+    "medier:0a94a5f2513c8b64": "2026-12-04T21:00:58.059Z",
+    "medier:d494891f78bb6cfd": "2026-12-04T21:00:58.059Z",
+    "medier:7b96ec9cfd244b2b": "2026-12-04T21:00:58.059Z",
+    "medier:1e8d77ead9bc4f11": "2026-12-04T21:00:58.059Z",
+    "medier:d37f6f3c4edb438b": "2026-12-04T21:00:58.059Z",
+    "medier:91e98c71331f714c": "2026-12-04T21:00:58.059Z",
+    "medier:e92c738f37473789": "2026-12-04T21:00:58.059Z",
+    "medier:4b48e495d86a4149": "2026-12-04T21:00:58.059Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17990,41 +18013,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:d6ace9fa6bf00cf3": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T21:02:40.212Z"
-    },
-    "medier:ce23049668c1c9ff": {
-      "p": 85,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T21:02:40.212Z"
-    },
-    "medier:d5d4df9ffb4f712b": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T21:02:40.212Z"
-    },
-    "medier:7d204035a3657747": {
-      "p": 82,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T21:02:40.212Z"
-    },
-    "medier:8e8cbe281f53345e": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T21:02:40.212Z"
-    },
-    "medier:a0c7efc81d54ac28": {
-      "p": 50,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T21:02:40.212Z"
-    },
-    "handball:https://www.handball.no/nyheter/2026/11/elverum-slo-fransk-motstand-pa-hjemmebane/": {
-      "p": 48,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T21:02:40.212Z"
-    },
     "unnews:https://news.un.org/en/story/2026/12/1168914": {
       "p": 45,
       "v": "b34cb0de5bde",
@@ -19894,6 +19882,71 @@
       "p": 68,
       "v": "b34cb0de5bde",
       "t": "2026-12-04T19:03:19.002Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168936": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:848caeaabb992016": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:565c75525e564b2c": {
+      "p": 92,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:e92c738f37473789": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:e0fa6996fc4c1d31": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:7c691216a70acb26": {
+      "p": 78,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:8bf140947e1db03e": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:ec70aaf670846cb8": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:b718c351e8dd980d": {
+      "p": 80,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:9798c04722c2eceb": {
+      "p": 40,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "medier:9b2876e06f079d59": {
+      "p": 76,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "regjeringen:3195931": {
+      "p": 20,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/sliteseier-for-norge-i-em-apningen/": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T21:01:52.720Z"
     }
   }
 }
