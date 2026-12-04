@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-04",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-04T09:50:57.642Z",
+  "saker": [
+    {
+      "slug": "redningshelikopteret-og-ambulanseflybasen-i-tromso-rammet-av-eksosproblemer",
+      "tittel": "Redningshelikopteret og ambulanseflybasen i Tromsø rammet av eksosproblemer",
+      "ingress": "Ansatte ved helikopter- og flybasen i Tromsø er flyttet til hoteller etter at dårlig luftkvalitet og avgasser skapte utfordringer i lokalene."
+    },
+    {
+      "slug": "aw101-helikoptre-og-nye-samarbeidsprogrammer-mellom-norge-og-storbritannia",
+      "tittel": "AW101-helikoptre og nye samarbeidsprogrammer mellom Norge og Storbritannia",
+      "ingress": "Regjeringen planlegger innkjøp av britiske helikoptre til landets nye fregatter og utvider forsvarsforbindelsene."
+    },
+    {
+      "slug": "magasinfyllingen-i-sorvest-norge-under-laveste-niva",
+      "tittel": "Magasinfyllingen i Sørvest-Norge er under laveste nivå for uken",
+      "ingress": "I Sørvest-Norge var magasinene 47,9 prosent fulle i uken fram til 29. november 2026, mot en laveste verdi på 54,4 prosent for samme uke fra 2006 til 2025. Nord-Norge lå på 88,0 prosent, over medianen for uken."
+    },
+    {
+      "slug": "ulleval-sykehus-bryter-loven-og-mangler-kapasitet-til-tidlig-ultralyd",
+      "tittel": "Ullevål sykehus bryter loven og mangler kapasitet til tidlig ultralyd",
+      "ingress": "Flere gravide i hovedstaden enn ventet har ført til at om lag 200 kvinner står på venteliste for tidlig ultralyd ved Ullevål sykehus. Avdelingslederen erkjenner at de bryter lova."
+    },
+    {
+      "slug": "ultraprosessert-mat-er-ikke-nodvendigvis-usunt-ifolge-folkehelseinstituttet",
+      "tittel": "Ultraprosessert mat er ikke nødvendigvis usunt ifølge Folkehelseinstituttet",
+      "ingress": "Nesten halvparten av kaloriene i det norske kostholdet kommer fra ultraprosessert mat, men merkelappen alene sier ikke om maten er sunn eller usunn."
+    }
+  ]
+}
