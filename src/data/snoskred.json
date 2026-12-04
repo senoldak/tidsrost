@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-04T13:07:21.932Z",
+  "hentet": "2026-12-04T15:18:34.723Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -20,8 +20,8 @@
         },
         {
           "dato": "2026-12-05",
-          "nivaa": 1,
-          "tekst": "Fokksnøflak fra onsdagen kan fortsatt være mulig å påvirke, ellers stabile forhold."
+          "nivaa": 2,
+          "tekst": "Det finnes områder med svake lag i snødekket. Vær forsiktig i leområder, særlig i eller nært terrengfeller."
         }
       ]
     },
@@ -38,7 +38,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 1,
-          "tekst": "Det er lite snø, og dermed liten skredfare."
+          "tekst": "Lite snø i terreng gjør at snøskredfaren er lav"
         }
       ]
     },
@@ -71,8 +71,8 @@
         },
         {
           "dato": "2026-12-05",
-          "nivaa": 2,
-          "tekst": "Våte flak- eller løssnøskred kan forekomme. Faren opprettholdes så lenge det regner. Høyt til fjells kan sterk vind og snøfokk gi naturlig utløste flakskred."
+          "nivaa": 3,
+          "tekst": "Høyt til fjells kan vind og snøfokk gi naturlig utløste flakskred. Våte flak- eller løssnøskred kan forekomme hvor nedbøren kommer som regn."
         }
       ]
     },
@@ -106,7 +106,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 3,
-          "tekst": "Våte flak- eller løssnøskred kan forekomme. Faren opprettholdes så lenge det regner. Våte flak- eller løssnøskred kan forekomme. Faren opprettholdes så lenge det regner. Høyt til fjells kan sterk vind og snøfokk gi naturlig utløste flakskred."
+          "tekst": "Våte flak- eller løssnøskred kan forekomme. Faren opprettholdes så lenge det regner. På de høyeste toppene kan det løsne tørre flakskred av seg selv."
         }
       ]
     },
@@ -123,7 +123,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 3,
-          "tekst": "Våte flak- eller løssnøskred kan forekomme, men faren avtar utover dagen med synkende mildværsgrense. Høyt til fjells kan sterk vind og snøfokk gi naturlig utløste flakskred."
+          "tekst": "Våte flak- eller løssnøskred kan forekomme, men faren avtar utover dagen. Høyt til fjells kan sterk vind og snøfokk gi naturlig utløste flakskred."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 3,
-          "tekst": "Våte flak- eller løssnøskred kan forekomme. Faren opprettholdes så lenge det regner. Høyt til fjells kan sterk vind og snøfokk gi naturlig utløste flakskred."
+          "tekst": "Skredfaren er størst i høyfjellet der nysnø og vind kan gi store naturlig utløste flakskred. Under mildværsgrensen kan det fortsatt løsne våte skred, men faren avtar utover dagen."
         }
       ]
     },
@@ -156,8 +156,8 @@
         },
         {
           "dato": "2026-12-05",
-          "nivaa": 2,
-          "tekst": "Store deler av regionen har lite eller ingen snø og lav skredfare. På de stedene med mest snø, som Hinnøya og de høyeste toppene, kan det løsne enkelte våte skred som følge av regn."
+          "nivaa": 1,
+          "tekst": "Skredfaren avtar, men enkelte små naturlig utløste våte skred kan fortsatt forekomme i høyfjellet, særlig på Hinnøya."
         }
       ]
     },
@@ -174,7 +174,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 3,
-          "tekst": "Det er stor variasjon i skredfare i regionen. Høyt til fjells, særlig øst i regionen, kan det ha kommet opp mot en meter nysnø de siste to døgnene. Her kan det løsne store skred av seg selv. Det er også fortsatt fare for våte skred under mildværsgrensen som er ventet å være på sitt høyeste om morgen på rundt 1000 moh, deretter synkende utover dagen. Ved kysten og i lavlandet der det er svært lite eller ingen snø er det lav skredfare."
+          "tekst": "Skredfaren er størst i høyfjellet der nysnø og vind kan gi store naturlig utløste flakskred. Under mildværsgrensen kan det fortsatt løsne våte skred, men faren avtar utover dagen."
         }
       ]
     },
@@ -191,7 +191,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 3,
-          "tekst": "Det er stor variasjon i skredfare i regionen. Høyt til fjells, særlig øst i regionen, kan det ha kommet opp mot en meter nysnø de siste to døgnene. Her kan det løsne store skred av seg selv. Det er også fortsatt fare for våte skred under mildværsgrensen som er ventet å være på sitt høyeste om morgen på rundt 1000 moh, deretter synkende utover dagen. Ved kysten og i lavlandet der det er svært lite eller ingen snø er det lav skredfare."
+          "tekst": "Skredfaren er størst i høyfjellet der nysnø og vind kan gi store naturlig utløste flakskred. Under mildværsgrensen kan det fortsatt løsne våte skred, men faren avtar utover dagen."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 3,
-          "tekst": "Det er stor variasjon i skredfare i regionen. Høyt til fjells, særlig øst i regionen, kan det ha kommet opp mot en meter nysnø de siste to døgnene. Her kan det løsne store skred av seg selv. Det er også fortsatt fare for våte skred under mildværsgrensen som er ventet å være på sitt høyeste om morgen på rundt 1000 moh, deretter synkende utover dagen. Ved kysten og i lavlandet der det er svært lite eller ingen snø er det lav skredfare."
+          "tekst": "Skredfaren er størst i høyfjellet der nysnø og vind kan gi store naturlig utløste flakskred. Under mildværsgrensen kan det fortsatt løsne våte skred, men faren avtar utover dagen."
         }
       ]
     },
@@ -225,7 +225,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 2,
-          "tekst": "Store mengder nedbør og stigende temperatur vil i høyden først gi nedbør som snø før det går over til regn. Under mildværsgrensen kan det løsne våte flakskred i snø som blir gjennomfuktet for første gang. Det er eventuell nysnø fra siste døgn som er ventet å gi mest skredaktivitet.\n\nSærlig tidlig på dagen kan det komme mye nysnø kombinert med kraftig vind høyt til fjells. Her kan tørre flakskred løsne av seg selv.\n\nDet er stor variasjon i skredfare i regionen. I store deler av regionen er det svært lite eller ingen snø. På de stedene som ikke får nynsø av betydning vil skredfaren være lav."
+          "tekst": "Skredfaren er størst i høyfjellet der nysnø og vind kan gi naturlig utløste flakskred. Under mildværsgrensen kan det fortsatt løsne våte skred, men faren avtar utover dagen."
         }
       ]
     },
@@ -242,7 +242,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 1,
-          "tekst": "Snøskredfaren øker utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. Ellers lite snø og liten snøskredfare."
+          "tekst": "I mesteparten av området er det lite eller ingen snø og liten snøskredfare. Snøskredfaren øker litt på de aller høyeste toppene hvor nedbøren kommer som snø."
         }
       ]
     },
@@ -259,7 +259,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 1,
-          "tekst": "Snøskredfaren øker utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. Ellers lite snø og liten snøskredfare."
+          "tekst": "I mesteparten av området er det lite eller ingen snø og liten snøskredfare. Snøskredfaren øker litt på de aller høyeste toppene hvor nedbøren kommer som snø."
         }
       ]
     },
@@ -276,7 +276,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 1,
-          "tekst": "Snøskredfaren øker utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. Ellers lite snø og liten snøskredfare."
+          "tekst": "I mesteparten av området er det lite eller ingen snø og liten snøskredfare. Snøskredfaren øker litt på de aller høyeste toppene hvor nedbøren kommer som snø."
         }
       ]
     },
@@ -293,7 +293,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 2,
-          "tekst": "Avalanche danger will increase during the day on the highest peaks, where precipitation falls as snow. Elsewhere, snow cover is limited and avalanche danger remains low."
+          "tekst": "Snøskredfaren øker litt utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. I mesteparten av området er det lite eller ingen snø og liten snøskredfare."
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 1,
-          "tekst": "Lite snø og generelt stabile forhold, kun mulig å løse ut skred i enkelte leheng med fokksnø."
+          "tekst": "Lite snø og generelt stabile forhold, men mulig å løse ut skred i enkelte leheng med fokksnø."
         }
       ]
     },
@@ -327,7 +327,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 1,
-          "tekst": "Snøskredfaren øker utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. Ellers lite snø og liten snøskredfare."
+          "tekst": "Snøskredfaren øker litt utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. I mesteparten av området er det lite eller ingen snø og liten snøskredfare."
         }
       ]
     },
@@ -344,7 +344,7 @@
         {
           "dato": "2026-12-05",
           "nivaa": 2,
-          "tekst": "Avalanche danger will increase during the day on the highest peaks, where precipitation falls as snow. Elsewhere, snow cover is limited and avalanche danger remains low."
+          "tekst": "Snøskredfaren øker litt utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. I mesteparten av området er det lite eller ingen snø og liten snøskredfare."
         }
       ]
     },
@@ -377,8 +377,8 @@
         },
         {
           "dato": "2026-12-05",
-          "nivaa": 1,
-          "tekst": "Snøskredfaren øker utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. Ellers lite snø og liten snøskredfare."
+          "nivaa": 2,
+          "tekst": "Snøskredfaren øker litt utover dagen på de aller høyeste toppene hvor nedbøren kommer som snø. I mesteparten av området er det lite eller ingen snø og liten snøskredfare."
         }
       ]
     },
