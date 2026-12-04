@@ -17833,7 +17833,33 @@
     "medier:191381e2f422f776": "2026-12-04T15:01:01.988Z",
     "medier:ece425f1e60df483": "2026-12-04T15:01:01.988Z",
     "medier:acf2488718f1659a": "2026-12-04T15:01:01.988Z",
-    "medier:53214b2fab5e3dfd": "2026-12-04T15:01:01.988Z"
+    "medier:53214b2fab5e3dfd": "2026-12-04T15:01:01.988Z",
+    "medier:046c8ba42e37ef6d": "2026-12-04T17:01:00.270Z",
+    "medier:615476308a96ec70": "2026-12-04T17:01:00.270Z",
+    "medier:182b60ce9849b37b": "2026-12-04T17:01:00.270Z",
+    "regjeringen:3195928": "2026-12-04T17:01:00.270Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168934": "2026-12-04T17:01:00.270Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668": "2026-12-04T17:01:00.270Z",
+    "medier:9ff458960820a3aa": "2026-12-04T17:01:00.270Z",
+    "medier:948cf73c7b8e211e": "2026-12-04T17:01:00.270Z",
+    "medier:44f0ee4bb5787a1b": "2026-12-04T17:01:00.270Z",
+    "regjeringen:3195947": "2026-12-04T17:01:00.270Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168932": "2026-12-04T17:01:00.270Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168931": "2026-12-04T17:01:00.270Z",
+    "medier:23c97644fa62e5e6": "2026-12-04T17:01:00.270Z",
+    "medier:471bb482101f5362": "2026-12-04T17:01:00.270Z",
+    "medier:c0f1519849220c81": "2026-12-04T17:01:00.270Z",
+    "medier:aacd0f9e63d465c7": "2026-12-04T17:01:00.270Z",
+    "medier:4094d525e39c9fa7": "2026-12-04T17:01:00.270Z",
+    "medier:c784ab5e955d2a9b": "2026-12-04T17:01:00.270Z",
+    "medier:119f79af341d57cf": "2026-12-04T17:01:00.270Z",
+    "medier:c3e37783aed603f0": "2026-12-04T17:01:00.270Z",
+    "medier:ef6f60549184650d": "2026-12-04T17:01:00.270Z",
+    "medier:ab837114c4347425": "2026-12-04T17:01:00.270Z",
+    "medier:1c54821fd7dde081": "2026-12-04T17:01:00.270Z",
+    "medier:6d657db529ec0700": "2026-12-04T17:01:00.270Z",
+    "medier:31c6846f66c88a6b": "2026-12-04T17:01:00.270Z",
+    "medier:79c5cd1a6bfac318": "2026-12-04T17:01:00.270Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17936,71 +17962,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:f9cd274c777a4082": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:0a17a6a424997a7f": {
-      "p": 40,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:d5b15788cd3b5d84": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:b55eaef28eaada23": {
-      "p": 82,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:8e5530d09cb60941": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:3ad8aed359b5205b": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:65e460848a9806dd": {
-      "p": 25,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:079facbffa5c3b7d": {
-      "p": 60,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:5bc7eb2eadfa26e8": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:4a609cd272029b9c": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "medier:10a6d82495dc1ce0": {
-      "p": 70,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2645": {
-      "p": 15,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2643": {
-      "p": 10,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T17:03:27.351Z"
-    },
     "unnews:https://news.un.org/en/story/2026/12/1168911": {
       "p": 42,
       "v": "b34cb0de5bde",
@@ -19815,6 +19776,71 @@
       "p": 55,
       "v": "b34cb0de5bde",
       "t": "2026-12-04T15:03:39.595Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168934": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168932": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168931": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "medier:9ff458960820a3aa": {
+      "p": 20,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "medier:ef6f60549184650d": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "medier:23c97644fa62e5e6": {
+      "p": 40,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "medier:119f79af341d57cf": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "medier:f0988f55c0088007": {
+      "p": 80,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "medier:4094d525e39c9fa7": {
+      "p": 50,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "medier:cc4b88aa1baf62f9": {
+      "p": 72,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "regjeringen:3195928": {
+      "p": 25,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
+    },
+    "regjeringen:3195947": {
+      "p": 10,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T17:03:19.854Z"
     }
   }
 }
