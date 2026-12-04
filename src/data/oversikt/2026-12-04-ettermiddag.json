@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-04",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-04T13:51:05.627Z",
+  "saker": [
+    {
+      "slug": "twilio-ilegges-gebyr-etter-misbruk-av-norske-telefonnumre",
+      "tittel": "Twilio ilegges gebyr etter misbruk av norske telefonnumre",
+      "ingress": "Nasjonal kommunikasjonsmyndighet har ilagt det internasjonale teleselskapet Twilio et gebyr på 350 000 kroner etter avdekket svindelvirksomhet."
+    },
+    {
+      "slug": "fn-ber-israel-fjerne-hindringer-for-nodhjelp-til-gaza-etter-flom",
+      "tittel": "FN ber Israel fjerne hindringer for nødhjelp til Gaza etter flom",
+      "ingress": "Kraftig regnvær har ført til oversvømmelser i teltleirer for internt fordrevne palestinere i Gaza, noe som forverrer den humanitære situasjonen."
+    },
+    {
+      "slug": "kort-fortalt-4-desember-2026",
+      "tittel": "Kort fortalt 4. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 4. desember 2026, med lenke til hele saken hos avsenderen."
+    }
+  ]
+}
