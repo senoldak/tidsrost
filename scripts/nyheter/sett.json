@@ -17697,7 +17697,33 @@
     "medier:a077f42797448624": "2026-12-04T11:00:52.096Z",
     "regjeringen:3195815": "2026-12-04T11:00:52.096Z",
     "nkom:d9b945b0-0a64-4bc5-9e5a-acb636293e31": "2026-12-04T11:00:52.096Z",
-    "unnews:https://news.un.org/en/story/2026/12/1168930": "2026-12-04T11:00:52.096Z"
+    "unnews:https://news.un.org/en/story/2026/12/1168930": "2026-12-04T11:00:52.096Z",
+    "medier:29de0726fd53844b": "2026-12-04T13:00:58.691Z",
+    "medier:acaedb9ba2eef229": "2026-12-04T13:00:58.691Z",
+    "regjeringen:3195882": "2026-12-04T13:00:58.691Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/vegvesenet-vedlikeholder-bru-i-svolvar/": "2026-12-04T13:00:58.691Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2687": "2026-12-04T13:00:58.691Z",
+    "regjeringen:3195818": "2026-12-04T13:00:58.691Z",
+    "medier:4115014d8cc869f8": "2026-12-04T13:00:58.691Z",
+    "medier:a9acd1a290e01d20": "2026-12-04T13:00:58.691Z",
+    "medier:75d76b1a57d04cb8": "2026-12-04T13:00:58.691Z",
+    "medier:64490ac586a8fe0f": "2026-12-04T13:00:58.691Z",
+    "medier:e4c5bcac69554d0f": "2026-12-04T13:00:58.691Z",
+    "medier:cfba8c9249b350d1": "2026-12-04T13:00:58.691Z",
+    "medier:ae712e73710c29c3": "2026-12-04T13:00:58.691Z",
+    "medier:29bcd7d10c5c3adc": "2026-12-04T13:00:58.691Z",
+    "medier:89721baf633d8fb4": "2026-12-04T13:00:58.691Z",
+    "medier:403ebcae1fea8dae": "2026-12-04T13:00:58.691Z",
+    "medier:a8eabfc9bf05e853": "2026-12-04T13:00:58.691Z",
+    "medier:e665988dae435b34": "2026-12-04T13:00:58.691Z",
+    "medier:605bea3d3cbb6e6b": "2026-12-04T13:00:58.691Z",
+    "medier:2e34c5d71626a370": "2026-12-04T13:00:58.691Z",
+    "medier:cf4cf434e3dfbde5": "2026-12-04T13:00:58.691Z",
+    "medier:e38286206fe3068c": "2026-12-04T13:00:58.691Z",
+    "medier:8751a7ea92a11eff": "2026-12-04T13:00:58.691Z",
+    "medier:8a0d18f45cb55e6b": "2026-12-04T13:00:58.691Z",
+    "medier:94b815b31d33d9c5": "2026-12-04T13:00:58.691Z",
+    "met:ice:innlandet-ost-for-mjosa:2026-12-05": "2026-12-04T13:00:58.691Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17800,66 +17826,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/ny-omsorgstrapp-viser-hvordan-kommunene-legger-til-rette-for-at-flere-kan-bo-hjemme": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "medier:11b6ac593dc1b078": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "medier:ef3dbf3945c747f9": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "medier:3a960df7723dd2fb": {
-      "p": 50,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "medier:8d6a3c62ca47d758": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "medier:25988abba2a14991": {
-      "p": 68,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "medier:cc7b99da8719f39e": {
-      "p": 74,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "medier:f64bf4861928caf3": {
-      "p": 76,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/arkivet-etter-altaaksjonen-blir-nasjonal-dokumentarv": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "handball:https://www.handball.no/nyheter/2026/11/slik-ser-du-handball-em-pa-tv/": {
-      "p": 62,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "svomming:https://svomming.no/?post_type=nyheter&p=45039": {
-      "p": 40,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2623": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T13:03:15.889Z"
-    },
     "medier:949c26eaba8312d6": {
       "p": 20,
       "v": "b34cb0de5bde",
@@ -19674,6 +19640,81 @@
       "p": 42,
       "v": "b34cb0de5bde",
       "t": "2026-12-04T11:03:09.129Z"
+    },
+    "medier:b9fa07a895d9749b": {
+      "p": 85,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:85dae242ab8e075e": {
+      "p": 78,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:719eca64e96b891f": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:4115014d8cc869f8": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:75d76b1a57d04cb8": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:cfba8c9249b350d1": {
+      "p": 45,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:29bcd7d10c5c3adc": {
+      "p": 68,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:e665988dae435b34": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:e38286206fe3068c": {
+      "p": 35,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:b5a5795549606154": {
+      "p": 80,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "medier:8a0d18f45cb55e6b": {
+      "p": 20,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2687": {
+      "p": 50,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "regjeringen:3195882": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "regjeringen:3195818": {
+      "p": 40,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/vegvesenet-vedlikeholder-bru-i-svolvar/": {
+      "p": 25,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T13:03:28.085Z"
     }
   }
 }
