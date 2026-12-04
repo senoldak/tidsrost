@@ -1,12 +1,15 @@
 // Fjord görsel dili (sahibin kararı, 2026-10-18): koyu fjord mavisi düz zemin, büyük beyaz kalın başlık, kırmızı vurgu
 // (Norveç bayrağı: mavi, beyaz, kırmızı; sarı yok), açık mavi eş yükselti dokusu. Okur kitlesi yaşlı: punto büyük.
 // Üç biçim: site kapağı 1200×675, Instagram/Facebook postu 1080×1350, story 1080×1920.
-// Kapak kuralı (2026-10-14) sürer: kaynak, kategori ve tarih çizilmez; yalnız başlık ve imza.
+// Kapak kuralı (2026-10-14): kaynak, kategori ve tarih çizilmez; yalnız başlık ve imza. Sosyal kartlarda (post, story,
+// reels) 4 Aralık 2026'dan beri sol üstte kategori etiketi var ve metin üstten başlar (sahibi: diğer sitelerin kartları gibi).
 // Dönüş { svg, katmanlar } → bilde.mjs kapakCiz ile PNG olur.
+import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const FONT_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fonts');
+const LOGO_SVG = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'brand', 'logo', 'tidsrost-ordmerke-hvit.svg');
 
 const R = { fjord: '#0d3557', doku: '#24557f', rod: '#c8281e', lys: '#d6e4f0', hvit: '#ffffff' };
 
@@ -29,6 +32,25 @@ async function tekst(s, { font, boy, renk, gen, aralik = 0 }) {
     },
   }).png().toBuffer({ resolveWithObject: true });
   return { input: data, w: info.width, h: info.height };
+}
+
+// Logo: brand/logo ordmerke (Archivo 800, wdth 112; glif yolu, yazı tipi gerekmez), tek renk. Eskiden "tidsrøst" kapakta
+// TidsrostTung ile metin olarak yazılıyordu; diğer sitelerin kartları gibi gerçek logo kullanılır (4 Aralık 2026).
+// boy: eski metin logosunun puntosu; kırpılmış yazı kutusunun yüksekliği ≈ 0,74 × boy (aynı görünen büyüklük).
+// Dönüş tekst() ile aynı biçim: { input, w, h }.
+const logoOnbellek = new Map();
+async function logo(renk, boy) {
+  const anahtar = `${renk}-${boy}`;
+  if (!logoOnbellek.has(anahtar)) {
+    logoOnbellek.set(anahtar, (async () => {
+      const { default: sharp } = await import('sharp');
+      const svg = readFileSync(LOGO_SVG, 'utf8').replace(/fill="#ffffff"/gi, `fill="${renk}"`);
+      const kirpik = await sharp(Buffer.from(svg), { density: 288 }).trim({ threshold: 1 }).png().toBuffer();
+      const { data, info } = await sharp(kirpik).resize({ height: Math.round(boy * 0.74) }).png().toBuffer({ resolveWithObject: true });
+      return { input: data, w: info.width, h: info.height };
+    })());
+  }
+  return logoOnbellek.get(anahtar);
 }
 
 // Yazı tipi bekçisi: sharp/Pango yazı tipi dosyasını yükleyemezse hata vermeden başka bir yazı tipine düşer ve kapak
@@ -114,7 +136,8 @@ const PALET = {
 };
 
 /**
- * @param {{ tittel: string, ingress?: string, tohum?: string, omslag?: Buffer, forfatter?: string, sjanger?: string }} m
+ * @param {{ tittel: string, ingress?: string, tohum?: string, omslag?: Buffer, forfatter?: string, sjanger?: string, kategori?: string }} m
+ *   kategori: görünen ad (ör. "økonomi"); yalnız post/story/reels'te ve imzasız haberde çizilir (imzalıda tür etiketi var).
  *   omslag: haberin harita/grafik kapağı (1200×675); post ve story'de üstte durur.
  *   forfatter: imzalı yazı (ör. Şenol Dak, Forklart). Sahibin seçimi 2026-10-18: "ters Fjord" — açık buz mavisi
  *   zemin, fjord mavisi başlık, sol üstte kırmızı tür etiketi, başlığın altında kırmızı yazar adı. Aynı aile, ama
@@ -151,6 +174,13 @@ export async function fjordKart(m, bicim = 'kapak') {
     kutu('etiket', pad, ey - py, etiket.w + 2 * px, etiket.h + 2 * py, R.rod);
     katman('etiket', { input: etiket.input, left: pad + px, top: ey });
     sinirUst = Math.max(sinirUst, ey + etiket.h + py + 40);
+  } else if (m.kategori && bicim !== 'kapak') {
+    // Kategori: kırmızı kare imleç + büyük harf ad, ikincil renkte (liste kartlarının madde imleciyle aynı dil).
+    const kt = await tekst(m.kategori.toLocaleUpperCase('nb-NO'), { font: 'TidsrostTung', boy: Math.round(b.kick * 0.9), renk: P.ikincil });
+    const k = Math.round(b.kick * 0.36);
+    kutu('kategori', pad, ust + Math.round(kt.h * 0.5 - k / 2), k, k, R.rod);
+    katman('kategori', { input: kt.input, left: pad + k + Math.round(k * 0.8), top: ust });
+    sinirUst = Math.max(sinirUst, ust + kt.h + 48);
   }
   if (m.omslag && bicim !== 'kapak') {
     const { default: sharp } = await import('sharp');
@@ -161,9 +191,9 @@ export async function fjordKart(m, bicim = 'kapak') {
   }
 
   // Alt bant: kırmızı çizgi + logo; story'de sağda yönlendirme.
-  const logo = await tekst('tidsrøst', { font: 'TidsrostTung', boy: b.logo, renk: P.logo });
-  const logoY = alt - logo.h;
-  katman('logo', { input: logo.input, left: pad, top: logoY });
+  const logoK = await logo(P.logo, b.logo);
+  const logoY = alt - logoK.h;
+  katman('logo', { input: logoK.input, left: pad, top: logoY });
   kutu('logo', pad, logoY - 26, 72, 7, R.rod);
   if (b.cta) {
     const c = await tekst(b.cta, { font: 'TidsrostSemi', boy: 40, renk: P.ikincil });
@@ -189,11 +219,16 @@ export async function fjordKart(m, bicim = 'kapak') {
     punto -= 6;
   }
 
-  let y = metinAlt - yuk;
+  // Sosyal kartta (görselsiz) metin üstten başlar, doku alttaki boşluğu sağdan doldurur; eskiden metin alta yaslıydı
+  // ve kartın üst yarısında yalnız doku kalıyordu. Site kapağı (16:9) alta yaslı kalır.
+  const ustten = !m.omslag && bicim !== 'kapak';
+  let y = ustten ? sinirUst : metinAlt - yuk;
   if (!m.omslag || bicim === 'kapak') {
     const k = b.kontur;
-    const doku = konturlar({ cx: W * k.cx, cy: Math.min(H * k.cy, y - 40), rx: k.rx, ry: k.ry, adet: k.adet, tohum: m.tohum ?? m.tittel, kalin: k.kalin, renk: P.doku });
-    svg += doku;
+    const cy = ustten ? Math.min(alt, Math.max(sinirUst + yuk + k.ry * 0.45, H * 0.7)) : Math.min(H * k.cy, y - 40);
+    const doku = konturlar({ cx: W * k.cx, cy, rx: k.rx, ry: k.ry, adet: k.adet, tohum: m.tohum ?? m.tittel, kalin: k.kalin, renk: P.doku });
+    // Doku zeminin hemen üstüne: sona eklenince kırmızı etiket ve kicker kutularının üstünden geçiyordu.
+    svg = zemin + doku + svg.slice(zemin.length);
     zemin += doku;
   }
   if (kick) {
@@ -217,7 +252,7 @@ export async function fjordKart(m, bicim = 'kapak') {
 }
 
 // Veri kapakları (bilde.mjs kursgraf, tallkort) aynı renkleri, yazı tiplerini ve dokuyu kullanır.
-export const fjordAraclari = { R, tekst, konturlar };
+export const fjordAraclari = { R, tekst, konturlar, logo };
 
 // Liste kartları (oversikt-kapak.mjs) aynı metin çizimini ve renkleri kullanır.
-export { tekst, R };
+export { tekst, R, logo };

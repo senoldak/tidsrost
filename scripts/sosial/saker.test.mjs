@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sakOku, paylasilir, bildetekst, bildeFil, bildeUrl, varselSeviye, varselSuz, reelsDilimi, reelsSec, REELS_DILIMLERI, sakBy, etiketler, sakSorusu } from './saker.mjs';
+import { sakOku, kategoriAdi, paylasilir, bildetekst, bildeFil, bildeUrl, varselSeviye, varselSuz, reelsDilimi, reelsSec, REELS_DILIMLERI, sakBy, etiketler, sakSorusu } from './saker.mjs';
 
 const govde = (n) => Array.from({ length: n }, (_, i) => `ord${i}`).join(' ');
 const md = (fm, n = 200) => `---\n${fm}\n---\n\n${govde(n)}\n`;
@@ -14,6 +14,13 @@ test('sakOku: alanlar ve editoryal kapak ayrımı', () => {
   assert.equal(s.gorselKapak, false);
   assert.equal(s.indeks, true);
   assert.equal(sakOku('kart', md(fm.replace('Illustrasjon: tidsrøst', 'Kart: tidsrøst. Varselområde: MET'))).gorselKapak, true);
+  // Künyesiz kapak (Analyse/Forklart başlık kapağı) veri kapağı sayılmaz: başlık postta iki kez çıkıyordu.
+  assert.equal(sakOku('forklart', md(fm.replace('\ncoverKreditt: "Illustrasjon: tidsrøst"', '\nsjanger: forklart\nauthor: "Ola Nordmann"'))).gorselKapak, false);
+});
+
+test('kategoriAdi: kartta görünen ad, bilinmeyen kategoride yok', () => {
+  assert.equal(kategoriAdi(sakOku('togstreiken', md(fm))), 'økonomi');
+  assert.equal(kategoriAdi({ kategori: 'ukjent' }), undefined);
 });
 
 test('paylasilir: kısa (noindex), taslak, gelecek ve eski haber gitmez', () => {

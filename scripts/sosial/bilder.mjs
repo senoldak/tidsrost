@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fjordKart } from '../nyheter/fjord.mjs';
 import { kapakCiz } from '../nyheter/bilde.mjs';
-import { DIZIN, PENCERE_MS, sakerOku, paylasilir, bildeFil } from './saker.mjs';
+import { DIZIN, PENCERE_MS, sakerOku, paylasilir, bildeFil, kategoriAdi } from './saker.mjs';
 
 const CIKIS = 'public/sosial';
 const DURUM = 'scripts/sosial/delt.json';
@@ -37,7 +37,7 @@ for (const s of saker) {
   try {
     const omslag = s.gorselKapak ? await readFile(path.join(DIZIN, s.id, 'cover.png')) : undefined;
     for (const bicim of ['post', 'story']) {
-      await writeFile(path.join(CIKIS, bildeFil(s.id, bicim)), await kapakCiz(fjordKart({ tittel: s.tittel, ingress: s.ingress, tohum: s.id, omslag, forfatter: s.forfatter, sjanger: s.sjanger }, bicim)));
+      await writeFile(path.join(CIKIS, bildeFil(s.id, bicim)), await kapakCiz(fjordKart({ tittel: s.tittel, ingress: s.ingress, tohum: s.id, omslag, forfatter: s.forfatter, sjanger: s.sjanger, kategori: kategoriAdi(s) }, bicim)));
     }
     n++;
   } catch (e) {

@@ -11,6 +11,8 @@ export const SITE = 'https://tidsrost.com';
 export const PENCERE_MS = 24 * 3600e3;
 
 const KATEGORI_ETIKET = { innenriks: 'innenriks', utenriks: 'utenriks', okonomi: 'økonomi', sport: 'sport', kultur: 'kultur', teknologi: 'teknologi' };
+/** Kartta görünen kategori adı (fjordKart büyük harfe çevirir); bilinmeyen kategoride etiket yok. */
+export const kategoriAdi = (s) => KATEGORI_ETIKET[s.kategori];
 
 /** Markdown dosyasından haber kaydı; frontmatter yoksa null. */
 export function sakOku(id, md) {
@@ -27,8 +29,9 @@ export function sakOku(id, md) {
     sjanger: fm.sjanger,
     dato: new Date(fm.date),
     taslak: fm.draft === true,
-    // Editoryal kapak değilse (harita, grafik) sosyal görselde üstte kullanılır.
-    gorselKapak: fm.cover === './cover.png' && fm.coverKreditt !== 'Illustrasjon: tidsrøst',
+    // Veri kapağı (harita, grafik) sosyal görselde üstte kullanılır. Veri kapağının künyesi hep vardır ("Kart: …",
+    // "Grafikk: …"); künyesiz kapak Analyse/Forklart'ın başlıklı Fjord kapağıdır ve üste konursa başlık iki kez çıkar.
+    gorselKapak: fm.cover === './cover.png' && Boolean(fm.coverKreditt) && fm.coverKreditt !== 'Illustrasjon: tidsrøst',
     indeks: indekserbar(m[2]),
     nyhetsverdi: Number.isInteger(fm.nyhetsverdi) ? fm.nyhetsverdi : null,
   };

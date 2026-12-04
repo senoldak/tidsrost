@@ -7,12 +7,12 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fjordKart } from '../nyheter/fjord.mjs';
-import { DIZIN, sakerOku } from './saker.mjs';
+import { DIZIN, kategoriAdi, sakerOku } from './saker.mjs';
 
 const FPS = 30;
 const SURE = 8;
 // Rolün belirme anı (sn). Logo baştan görünür; başlık erken gelir ki akışta kaydıran okur ilk saniyede yakalasın.
-const GIRIS = { logo: 0, omslag: 0.15, etiket: 0.3, kick: 0.45, ana: 0.7, alt: 1.5, ing: 1.5, imza: 1.9, cta: 2.3 };
+const GIRIS = { logo: 0, omslag: 0.15, etiket: 0.3, kategori: 0.3, kick: 0.45, ana: 0.7, alt: 1.5, ing: 1.5, imza: 1.9, cta: 2.3 };
 const GECIS = 0.55;
 const KAYMA = 48;
 const MUZIK = path.join(path.dirname(fileURLToPath(import.meta.url)), 'lyd', 'nyhetsintro.mp3');
@@ -60,7 +60,7 @@ async function kareUretici(kart) {
 export async function reelsCiz(s, cikis) {
   const { default: sharp } = await import('sharp');
   const omslag = s.gorselKapak ? await readFile(path.join(DIZIN, s.id, 'cover.png')) : undefined;
-  const kart = await fjordKart({ tittel: s.tittel, ingress: s.ingress, tohum: s.id, omslag, forfatter: s.forfatter, sjanger: s.sjanger }, 'reels');
+  const kart = await fjordKart({ tittel: s.tittel, ingress: s.ingress, tohum: s.id, omslag, forfatter: s.forfatter, sjanger: s.sjanger, kategori: kategoriAdi(s) }, 'reels');
   const kare = await kareUretici(kart);
   const { W, H } = kart.canli;
 

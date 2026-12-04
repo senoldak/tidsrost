@@ -11,7 +11,7 @@ import {
   OZET_SEMASI, kapakSirasi, osloGunu, ozetBildir, ozetIstemi, ozetSlug, paragrafDenetle, paragrafKisalt, yedekParagraf,
 } from './gunun-ozeti.mjs';
 import { kesinProblemer, sprakProblemerNb } from './dil-nb.mjs';
-import { sakerLes } from './oversikt.mjs';
+import { kortFortaltMi, sakerLes } from './oversikt.mjs';
 
 const KOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const sayfaUrl = (dato) => `https://tidsrost.com/arkiv/${dato}/`;
@@ -59,9 +59,9 @@ export async function oppsummeringYaz({ simdi = new Date(), kok = KOK, geminiFn,
   // İki kapak: yatay (site, Telegram) ve dikey -dikey.png (LinkedIn, linkedin-gorsel).
   if (kapakFn) {
     await mkdir(path.join(kok, 'public/dagens'), { recursive: true });
-    const basliklar = kapakSirasi(haberler, sonuc.kimlikler).map((h) => h.baslik);
+    const basliklar = kapakSirasi(haberler, sonuc.kimlikler).filter((h) => !kortFortaltMi(h.id)).map((h) => h.baslik);
     for (const [bicim, ek] of [['kapak', ''], ['dikey', '-dikey']]) {
-      const { png } = await kapakFn({ tittel: 'Dagens oppsummering', basliklar, tohum: dato, bicim });
+      const { png } = await kapakFn({ tittel: 'Dagens oppsummering', basliklar, toplam: haberler.length, tohum: dato, bicim, dato });
       await writeFile(path.join(kok, 'public/dagens', `${dato}${ek}.png`), png);
     }
   }

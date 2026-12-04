@@ -587,7 +587,7 @@ export async function kursgraf({ serier, tittel }) {
     katmanlar.push({ input: d1.input, left: Math.round(gx1 - d1.w), top: gy1 + 10 });
   }
 
-  const logo = await tekst('tidsrøst', { font: 'TidsrostTung', boy: 30, renk: R.hvit });
+  const logo = await fjordAraclari.logo(R.hvit, 30);
   katmanlar.push({ input: logo.input, left: pad, top: H - 30 - logo.h });
   ic += `<rect x="${pad}" y="${H - 30 - logo.h - 18}" width="64" height="6" fill="${R.rod}"/>`;
   return { svg: svg(ic), katmanlar };
@@ -631,7 +631,7 @@ export async function tallkort({ overlinje, tall: verdi, underlinje }) {
     katmanlar.push({ input: alt.input, left: x, top: y });
   }
 
-  const logo = await tekst('tidsrøst', { font: 'TidsrostTung', boy: 34, renk: R.hvit });
+  const logo = await fjordAraclari.logo(R.hvit, 34);
   katmanlar.push({ input: logo.input, left: pad, top: H - 48 - logo.h });
   ic += `<rect x="${pad}" y="${H - 48 - logo.h - 22}" width="72" height="7" fill="${R.rod}"/>`;
   return { svg: svg(ic), katmanlar };

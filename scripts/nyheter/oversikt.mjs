@@ -19,6 +19,9 @@ export const DONEMLER = { morgen: 'Morgenoversikt', ettermiddag: 'Ettermiddagsov
 
 const osloSaat = (d) => Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Oslo', hour: '2-digit', hourCycle: 'h23' }).format(d));
 export const donemSec = (simdi) => (osloSaat(simdi) < 12 ? 'morgen' : osloSaat(simdi) < 16 ? 'ettermiddag' : 'kveld');
+// "Kort fortalt" günün kısa resmi duyurularının derlemesidir, tek bir haber değil: liste kartında madde olmaz
+// (diğer sitelerin Günün Özeti kartında da yalnız haberler var), "+N saker til" sayısına girer.
+export const kortFortaltMi = (slug) => /^kort-fortalt-/.test(slug ?? '');
 export const oversiktSlug = (dato, donem) => `oversikt-${dato}-${donem}`;
 export const oversiktUrl = (dato, donem) => `${SITE}/oversikt/${dato}/${donem}/`;
 
@@ -99,7 +102,7 @@ export async function oversiktYaz({ simdi = new Date(), donem = donemSec(simdi),
   if (kapakFn) {
     await mkdir(path.join(kok, 'public/oversikt'), { recursive: true });
     for (const [bicim, ek] of [['kapak', ''], ['dikey', '-dikey']]) {
-      const { png } = await kapakFn({ tittel: kayit.tittel, basliklar: saker.map((s) => s.tittel), bicim });
+      const { png } = await kapakFn({ tittel: kayit.tittel, basliklar: saker.filter((s) => !kortFortaltMi(s.slug)).map((s) => s.tittel), toplam: saker.length, bicim, dato });
       await writeFile(path.join(kok, 'public/oversikt', `${dato}-${donem}${ek}.png`), png);
     }
   }

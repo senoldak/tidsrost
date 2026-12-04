@@ -94,6 +94,24 @@ test('oppsummeringYaz: uydurma ad → yedek; Gemini hatası → yedek; ikinci ç
   assert.equal((await oppsummeringYaz({ simdi: AKSAM, kok: kok2, log: sessiz, geminiFn: async () => { throw new Error('503'); } })).yazan, 'yedek');
 });
 
+test('liste kartı: Kort fortalt madde olmaz, toplamda sayılır (Dagens ve Oversikt)', async () => {
+  const kf = { 'kort-fortalt-13-november-2026': { title: 'Kort fortalt 13. november 2026', date: '2026-11-13T09:00:00+01:00' } };
+  const kok = await kur({ ...SAKER, ...kf });
+  let kapak;
+  await oppsummeringYaz({
+    simdi: AKSAM, kok, log: sessiz,
+    geminiFn: async () => ({ paragraf: GECERLI, kimlikler: ['trafikk', 'oslos', 'kronen'] }),
+    kapakFn: async (a) => ((kapak = a), { png: Buffer.from('PNG') }),
+  });
+  assert.ok(!kapak.basliklar.some((b) => b.startsWith('Kort fortalt')));
+  assert.equal(kapak.toplam, kapak.basliklar.length + 1);
+  const kok2 = await kur({ ...SAKER, ...kf });
+  await oversiktYaz({ simdi: new Date('2026-11-13T09:45:00Z'), kok: kok2, log: sessiz, kapakFn: async (a) => ((kapak = a), { png: Buffer.from('PNG') }) });
+  assert.deepEqual(kapak.basliklar, [SAKER.trafikk.title, SAKER.oslos.title]);
+  assert.equal(kapak.toplam, 3);
+  assert.equal(kapak.dato, '2026-11-13');
+});
+
 test('oppsummeringYaz: o gün sak yoksa null', async () => {
   const kok = await kur({ fremtid: SAKER.fremtid });
   assert.equal(await oppsummeringYaz({ simdi: AKSAM, kok, log: sessiz, geminiFn: async () => assert.fail('çağrılmamalı') }), null);

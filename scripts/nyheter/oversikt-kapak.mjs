@@ -1,9 +1,10 @@
 // Liste kapağı: Morgen-/Ettermiddags-/Kveldsoversikt ve Dagens oppsummering. Fjord dili (fjord.mjs):
 // koyu fjord mavisi zemin, eş yükselti dokusu, büyük beyaz başlık, altında haber başlıkları; maddeler arasında ince
-// çizgi, kırmızı imleç, altta kırmızı çizgi + logo. Kapak kuralı sürer: tarih, kaynak, kategori çizilmez.
+// çizgi, kırmızı imleç, altta kırmızı çizgi + logo; sağ altta tarih damgası (sahibi, 4 Aralık 2026; diğer sitelerin Günün
+// Özeti kartı gibi). Kaynak ve kategori çizilmez.
 // Başlık kesilmez ("…" yok): sığmayan madde kapağa girmez, "+N saker til" satırına eklenir.
 // İki biçim: kapak 1200×675 (site, Telegram) ve dikey 1080×1350 (LinkedIn akışında daha çok yer kaplar).
-import { fontlariDenetle, konturlar, tekst, R } from './fjord.mjs';
+import { fontlariDenetle, konturlar, tekst, logo as logoCiz, R } from './fjord.mjs';
 
 const CIZGI = '#3a6a94';
 export const BICIMLER = {
@@ -11,8 +12,12 @@ export const BICIMLER = {
   dikey: { W: 1080, H: 1350, pad: 80, ust: 110, baslik: 96, madde: 42, maddeH: 160, ara: 26, logo: 46, logoAlt: 1260, daha: 32, kontur: { rx: 560, ry: 400, adet: 16 } },
 };
 
-/** @returns {Promise<{ png: Buffer, ogeler: string[], kalan: number }>} */
-export async function listeKart({ tittel, basliklar, toplam = basliklar.length, tohum = tittel, bicim = 'kapak' }) {
+/** "2026-12-03" → "3. DESEMBER 2026" (Oslo günü; tarih yalnız gün olarak gelir). */
+export const damgaTarihi = (dato) =>
+  new Date(`${dato}T12:00:00Z`).toLocaleDateString('nb-NO', { timeZone: 'Europe/Oslo', day: 'numeric', month: 'long', year: 'numeric' }).toLocaleUpperCase('nb-NO');
+
+/** @returns {Promise<{ png: Buffer, ogeler: string[], kalan: number }>} dato: "YYYY-MM-DD", verilirse sağ altta damga. */
+export async function listeKart({ tittel, basliklar, toplam = basliklar.length, tohum = tittel, bicim = 'kapak', dato }) {
   const b = BICIMLER[bicim];
   const { W, H, pad: PAD } = b;
   await fontlariDenetle();
@@ -24,10 +29,17 @@ export async function listeKart({ tittel, basliklar, toplam = basliklar.length, 
   const baslik = await tekst(tittel, { font: 'TidsrostTittel', boy: b.baslik, renk: R.hvit, aralik: -Math.round(b.baslik * 0.075), gen: W - 2 * PAD });
   katmanlar.push({ input: baslik.input, left: PAD - 2, top: b.ust });
 
-  const logo = await tekst('tidsrøst', { font: 'TidsrostTung', boy: b.logo, renk: R.hvit });
+  const logo = await logoCiz(R.hvit, b.logo);
   const logoY = b.logoAlt - logo.h;
   katmanlar.push({ input: logo.input, left: PAD, top: logoY });
   svg += `<rect x="${PAD}" y="${logoY - 26}" width="72" height="7" fill="${R.rod}"/>`;
+  if (dato) {
+    // Tarih damgası: logoyla aynı alt çizgide, sağa yaslı, altında kırmızı çizgi.
+    const d = await tekst(damgaTarihi(dato), { font: 'TidsrostTung', boy: Math.round(b.logo * 0.62), renk: R.lys });
+    const dx = W - PAD - d.w;
+    katmanlar.push({ input: d.input, left: dx, top: b.logoAlt - d.h - 4 });
+    svg += `<rect x="${dx}" y="${b.logoAlt + 4}" width="${d.w}" height="4" fill="${R.rod}"/>`;
+  }
 
   const listeUst = b.ust + baslik.h + 30;
   const listeAlt = logoY - 26 - 34;
