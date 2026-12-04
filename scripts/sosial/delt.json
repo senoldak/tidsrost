@@ -1,15 +1,5 @@
 {
   "_sinir": {},
-  "mdg-og-sv-i-hard-konflikt-om-klimapolitikk-og-dieselpriser-i-statsbudsjettet": {
-    "tarih": "2026-11-27T09:08:14.337Z",
-    "ig_story": "18034925354681803",
-    "fb_post": "1343803192154866_122121182793509504",
-    "fb_story": "1856307365818126",
-    "ig_post": "18031264007879488",
-    "zaman": {
-      "ig_post": "2026-11-28T07:06:12.174Z"
-    }
-  },
   "fremskrittspartiet-foreslar-kutt-pa-63-milliarder-kroner-i-sitt-alternative-stat": {
     "tarih": "2026-11-27T11:07:46.283Z",
     "ig_story": "18120119123087396",
@@ -512,13 +502,21 @@
     "tarih": "2026-12-03T13:18:09.128Z",
     "ig_story": "18123780997984784",
     "fb_post": "1343803192154866_122122557057509504",
-    "fb_story": "1152683737467399"
+    "fb_story": "1152683737467399",
+    "ig_post": "18438008533149127",
+    "zaman": {
+      "ig_post": "2026-12-04T09:12:58.663Z"
+    }
   },
   "kort-fortalt-3-desember-2026": {
     "tarih": "2026-12-03T17:12:20.750Z",
     "ig_story": "18130527260488997",
     "fb_post": "1343803192154866_122122593609509504",
-    "fb_story": "1148994267533199"
+    "fb_story": "1148994267533199",
+    "ig_post": "18105692501190382",
+    "zaman": {
+      "ig_post": "2026-12-04T09:12:30.565Z"
+    }
   },
   "troms-og-nordre-nordland-rammes-av-mye-nedbor-og-fare-for-skred": {
     "tarih": "2026-12-03T17:12:55.308Z",
@@ -555,5 +553,11 @@
     "ig_story": "18510034270097207",
     "fb_post": "1343803192154866_122122703307509504",
     "fb_story": "931024853337133"
+  },
+  "ultraprosessert-mat-er-ikke-nodvendigvis-usunt-ifolge-folkehelseinstituttet": {
+    "tarih": "2026-12-04T09:13:14.124Z",
+    "ig_story": "17968437291229654",
+    "fb_post": "1343803192154866_122122723605509504",
+    "fb_story": "1710297737494859"
   }
 }
