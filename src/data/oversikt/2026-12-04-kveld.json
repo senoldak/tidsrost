@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-04",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-04T17:50:55.264Z",
+  "saker": [
+    {
+      "slug": "kronen-svekket-seg-denne-uken-4",
+      "tittel": "Kronen svekket seg denne uken",
+      "ingress": "En euro kostet 10,75 kroner, 6 øre mer enn en uke tidligere. En dollar kostet 9,95 kroner, 20 øre mer enn en uke tidligere."
+    },
+    {
+      "slug": "kystruten-star-overfor-usikker-fremtid-med-nye-kontraktsforslag",
+      "tittel": "Kystruten står overfor usikker fremtid med nye kontraktsforslag",
+      "ingress": "Regjeringens forslag om kortere kontraktsperioder for Kystruten skaper bekymring for 2 600 arbeidsplasser og fremtiden til den tradisjonsrike ruten."
+    }
+  ]
+}
