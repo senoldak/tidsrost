@@ -17616,7 +17616,25 @@
     "medier:2dd8641f4f10a052": "2026-12-04T07:01:01.099Z",
     "medier:9a4985adf676d4d7": "2026-12-04T07:01:01.099Z",
     "medier:f4e59c2883a86bf6": "2026-12-04T07:01:01.099Z",
-    "met:ice:deler-av-finnmark:2026-12-04": "2026-12-04T07:01:01.099Z"
+    "met:ice:deler-av-finnmark:2026-12-04": "2026-12-04T07:01:01.099Z",
+    "medier:25d1be62767e7d78": "2026-12-04T09:01:00.599Z",
+    "medier:afac6dceb3cf3e13": "2026-12-04T09:01:00.599Z",
+    "medier:9024bcb48b7c5b19": "2026-12-04T09:01:00.599Z",
+    "regjeringen:3195721": "2026-12-04T09:01:00.599Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/hva-skal-til-for-at-samhandling-faktisk-virker/": "2026-12-04T09:01:00.599Z",
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57175": "2026-12-04T09:01:00.599Z",
+    "handball:https://www.handball.no/nyheter/2026/12/dette-er-handballjentenes-motstandere-i-em-gruppespillet/": "2026-12-04T09:01:00.599Z",
+    "regjeringen:3195664": "2026-12-04T09:01:00.599Z",
+    "medier:0ac90bfcdfc01474": "2026-12-04T09:01:00.599Z",
+    "medier:d45c298493ef4880": "2026-12-04T09:01:00.599Z",
+    "medier:9914682ac97da812": "2026-12-04T09:01:00.599Z",
+    "medier:9a18dcf752961abd": "2026-12-04T09:01:00.599Z",
+    "medier:e6f94a80bd1ae7ff": "2026-12-04T09:01:00.599Z",
+    "medier:e1facec985943f57": "2026-12-04T09:01:00.599Z",
+    "medier:700b05c90ea3374d": "2026-12-04T09:01:00.599Z",
+    "medier:e8002f5f461ad4ae": "2026-12-04T09:01:00.599Z",
+    "medier:b4407a2ad8b29edf": "2026-12-04T09:01:00.599Z",
+    "fhi:https://www.fhi.no/nyheter/2026/ultraprosessert-mat-kva-veit-vi-om-helseeffektane/": "2026-12-04T09:01:00.599Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -17719,66 +17737,6 @@
     "skiforbundet": "2026-11-02T07:01:18.169Z"
   },
   "puan": {
-    "medier:96b871919608c742": {
-      "p": 75,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "medier:f01b5035488241eb": {
-      "p": 78,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "medier:e7c2d909139ad279": {
-      "p": 35,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "medier:a6ddf6a3ceb28df7": {
-      "p": 65,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "medier:52cd02df6472ccb4": {
-      "p": 72,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "medier:cc6f50dde5143eb7": {
-      "p": 68,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "medier:9343982e34d6ac68": {
-      "p": 60,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "regjeringen:3195357": {
-      "p": 45,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "regjeringen:3195333": {
-      "p": 20,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/syv-dode-i-trafikken-i-november--to-var-fotgjengere/": {
-      "p": 70,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634": {
-      "p": 55,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
-    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/bekymret-for-at-unge-bruker-smertestillende-mot-stress-og-press": {
-      "p": 74,
-      "v": "b34cb0de5bde",
-      "t": "2026-12-01T09:03:34.112Z"
-    },
     "medier:bb6b86870140a892": {
       "p": 94,
       "v": "b34cb0de5bde",
@@ -19563,6 +19521,51 @@
       "p": 70,
       "v": "b34cb0de5bde",
       "t": "2026-12-04T07:02:24.290Z"
+    },
+    "medier:0ac90bfcdfc01474": {
+      "p": 65,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "medier:9616dbac5e9edbbd": {
+      "p": 75,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "medier:9914682ac97da812": {
+      "p": 55,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "medier:fb2b07a4b050fdba": {
+      "p": 70,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "regjeringen:3195721": {
+      "p": 25,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "regjeringen:3195664": {
+      "p": 60,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/hva-skal-til-for-at-samhandling-faktisk-virker/": {
+      "p": 20,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57175": {
+      "p": 50,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/dette-er-handballjentenes-motstandere-i-em-gruppespillet/": {
+      "p": 62,
+      "v": "b34cb0de5bde",
+      "t": "2026-12-04T09:03:27.161Z"
     }
   }
 }
