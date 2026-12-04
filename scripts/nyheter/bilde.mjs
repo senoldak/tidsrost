@@ -771,11 +771,12 @@ export async function kapakCiz(uretici) {
 }
 
 // ── Standart Haber Kapağı: Fjord dili (bkz. fjord.mjs) ─────────────────────
-// Sahibin kararları: kapakta kaynak, kategori/tarih etiketi ve veri kutusu yok (2026-10-14); görsel dil Fjord (2026-10-18).
-// kategori, dato, rakam, kilde parametreleri geriye dönük uyum için kabul edilir ama çizilmez.
+// Sahibin kararları: kapakta kaynak ve veri kutusu yok (2026-10-14); görsel dil Fjord (2026-10-18); kategori etiketi ve
+// yayın tarihi var (2026-12-04). kategori görünen addır (ör. "Økonomi"). rakam, kilde geriye dönük uyum için kabul edilir
+// ama çizilmez.
 
-export async function sakKapagi({ tittel, ingress, forfatter, sjanger }) {
-  return fjordKart({ tittel, ingress, forfatter, sjanger }, 'kapak');
+export async function sakKapagi({ tittel, ingress, forfatter, sjanger, kategori, dato }) {
+  return fjordKart({ tittel, ingress, forfatter, sjanger, kategori, dato }, 'kapak');
 }
 
 

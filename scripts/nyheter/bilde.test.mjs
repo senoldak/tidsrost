@@ -127,7 +127,7 @@ test('KATEGORI_SEMBOL: økonomi ve okonomi anahtarlarının her ikisini de deste
   assert.equal(KATEGORI_SEMBOL['økonomi'], KATEGORI_SEMBOL['okonomi']);
 });
 
-test('sakKapagi: yalnız başlık ve özet; rakam, kategori ve kaynak çizilmez', async () => {
+test('sakKapagi: başlık, kategori ve tarih; rakam ve kaynak çizilmez', async () => {
   const veri = await sakKapagi({
     tittel: 'Styringsrenten holdes uendret på 4,5 prosent',
     ingress: 'Norges Bank besluttet torsdag å holde styringsrenten uendret. Komiteen mener det er behov for å holde renten oppe.',
@@ -137,9 +137,9 @@ test('sakKapagi: yalnız başlık ve özet; rakam, kategori ve kaynak çizilmez'
     kilde: 'Norges Bank',
   });
 
-  // Sahibin isteği: veri kutusu, kategori ve kaynak yok; Fjord kapağında katmanlar yalnız imza ve başlık
+  // Sahibin isteği: veri kutusu ve kaynak yok (2026-10-14); kategori ve tarih var (2026-12-04)
   assert.doesNotMatch(veri.svg, /width="330"/);
-  assert.equal(veri.katmanlar.length, 2);
+  assert.deepEqual(veri.canli.parcalar.filter((p) => p.input).map((p) => p.rol).sort(), ['ana', 'kategori', 'logo', 'tarih']);
 
   const png = await kapakCiz(veri);
   assert.ok(Buffer.isBuffer(png));

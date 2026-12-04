@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import sharp from 'sharp';
-import { bol, fjordKart, fontIzi, fontlariDenetle, FONT_IZI } from './fjord.mjs';
+import { bol, fjordKart, fontIzi, fontlariDenetle, FONT_IZI, kapakTarihi } from './fjord.mjs';
 import { kapakCiz } from './bilde.mjs';
 
 test('bol: iki noktalı ön ek üst satır, tireli kuyruk alt başlık olur', () => {
@@ -59,4 +59,17 @@ test('kursgraf ve tallkort Fjord: 1200×675 PNG, yazılar katman (denetimli yaz�
   assert.match(kart.svg, /<polygon points="[^"]+" fill="#c8281e"\/>/);
   assert.doesNotMatch(kart.svg, /<text/);
   assert.equal((await sharp(await kapakCiz(kart)).metadata()).height, 675);
+});
+
+test('fjordKart kapak: kategori sol üstte, tarih sağ altta (Oslo günü); imzalıda kategori yok, sosyal kartta tarih yok', async () => {
+  assert.equal(kapakTarihi('2026-12-03T23:30:00Z'), '4. DESEMBER 2026');
+  assert.equal(kapakTarihi('yok'), null);
+  const roller = (k) => k.canli.parcalar.filter((p) => p.input).map((p) => p.rol);
+  const m = { tittel: 'Togstreiken er over', kategori: 'Økonomi', dato: '2026-12-04T10:00:00+01:00' };
+  const kapak = await fjordKart(m, 'kapak');
+  assert.deepEqual(roller(kapak).sort(), ['ana', 'kategori', 'logo', 'tarih']);
+  const tarih = kapak.canli.parcalar.find((p) => p.rol === 'tarih');
+  assert.ok(tarih.left > 600 && tarih.top > 560);
+  assert.ok(!roller(await fjordKart(m, 'post')).includes('tarih'));
+  assert.ok(!roller(await fjordKart({ ...m, forfatter: 'Şenol Dak', sjanger: 'forklart' }, 'kapak')).includes('kategori'));
 });

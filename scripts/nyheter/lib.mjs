@@ -325,7 +325,7 @@ export async function lagBilde(sak) {
     const png = await kapakCiz(sakKapagi({
       tittel: sak.title,
       ingress: sak.description,
-      kategori: sak.category,
+      kategori: KATEGORI_NAVN[sak.category],
       dato: sak.date,
       rakam: sak.rakam,
       kilde: sak.kilde?.navn,

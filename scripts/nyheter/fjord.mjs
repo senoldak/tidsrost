@@ -1,8 +1,8 @@
 // Fjord görsel dili (sahibin kararı, 2026-10-18): koyu fjord mavisi düz zemin, büyük beyaz kalın başlık, kırmızı vurgu
 // (Norveç bayrağı: mavi, beyaz, kırmızı; sarı yok), açık mavi eş yükselti dokusu. Okur kitlesi yaşlı: punto büyük.
 // Üç biçim: site kapağı 1200×675, Instagram/Facebook postu 1080×1350, story 1080×1920.
-// Kapak kuralı (2026-10-14): kaynak, kategori ve tarih çizilmez; yalnız başlık ve imza. Sosyal kartlarda (post, story,
-// reels) 4 Aralık 2026'dan beri sol üstte kategori etiketi var ve metin üstten başlar (sahibi: diğer sitelerin kartları gibi).
+// Kapakta kaynak çizilmez (2026-10-14). 4 Aralık 2026'dan beri (sahibi: diğer sitelerin kartları gibi) sol üstte kategori
+// etiketi var; sosyal kartlarda (post, story, reels) metin üstten başlar, site kapağında sağ altta yayın tarihi durur.
 // Dönüş { svg, katmanlar } → bilde.mjs kapakCiz ile PNG olur.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
@@ -127,6 +127,13 @@ export const BICIM = {
   reels: { W: 1080, H: 1920, pad: 80, sag: 150, ust: 250, alt: 1480, ana: [128, 112, 96], altB: 50, kick: 44, ing: 44, logo: 48, cta: null, kontur: { cx: 0.78, cy: 0.3, rx: 660, ry: 560, adet: 18, kalin: 1 }, metinBosluk: 64 },
 };
 
+/** Kapaktaki tarih damgası: Oslo saatiyle gün, ör. "4. DESEMBER 2026"; geçersiz tarihte null. */
+export function kapakTarihi(dato) {
+  const t = new Date(dato);
+  if (Number.isNaN(t.getTime())) return null;
+  return t.toLocaleDateString('nb-NO', { timeZone: 'Europe/Oslo', day: 'numeric', month: 'long', year: 'numeric' }).toLocaleUpperCase('nb-NO');
+}
+
 const puntoSec = (s, [buyuk, orta, kucuk]) => (s.length > 70 ? kucuk : s.length > 45 ? orta : buyuk);
 
 // Palet: haber = koyu fjord zemin; imzalı yazının "ters" varyantı = açık buz mavisi zemin, fjord mavisi başlık.
@@ -136,8 +143,9 @@ const PALET = {
 };
 
 /**
- * @param {{ tittel: string, ingress?: string, tohum?: string, omslag?: Buffer, forfatter?: string, sjanger?: string, kategori?: string }} m
- *   kategori: görünen ad (ör. "økonomi"); yalnız post/story/reels'te ve imzasız haberde çizilir (imzalıda tür etiketi var).
+ * @param {{ tittel: string, ingress?: string, tohum?: string, omslag?: Buffer, forfatter?: string, sjanger?: string, kategori?: string, dato?: string|Date }} m
+ *   kategori: görünen ad (ör. "økonomi"); yalnız imzasız haberde çizilir (imzalıda yerinde tür etiketi var).
+ *   dato: yayın tarihi; yalnız site kapağında, sağ altta logo hizasında çizilir.
  *   omslag: haberin harita/grafik kapağı (1200×675); post ve story'de üstte durur.
  *   forfatter: imzalı yazı (ör. Şenol Dak, Forklart). Sahibin seçimi 2026-10-18: "ters Fjord" — açık buz mavisi
  *   zemin, fjord mavisi başlık, sol üstte kırmızı tür etiketi, başlığın altında kırmızı yazar adı. Aynı aile, ama
@@ -174,13 +182,13 @@ export async function fjordKart(m, bicim = 'kapak') {
     kutu('etiket', pad, ey - py, etiket.w + 2 * px, etiket.h + 2 * py, R.rod);
     katman('etiket', { input: etiket.input, left: pad + px, top: ey });
     sinirUst = Math.max(sinirUst, ey + etiket.h + py + 40);
-  } else if (m.kategori && bicim !== 'kapak') {
+  } else if (m.kategori) {
     // Kategori: kırmızı kare imleç + büyük harf ad, ikincil renkte (liste kartlarının madde imleciyle aynı dil).
     const kt = await tekst(m.kategori.toLocaleUpperCase('nb-NO'), { font: 'TidsrostTung', boy: Math.round(b.kick * 0.9), renk: P.ikincil });
     const k = Math.round(b.kick * 0.36);
     kutu('kategori', pad, ust + Math.round(kt.h * 0.5 - k / 2), k, k, R.rod);
     katman('kategori', { input: kt.input, left: pad + k + Math.round(k * 0.8), top: ust });
-    sinirUst = Math.max(sinirUst, ust + kt.h + 48);
+    sinirUst = Math.max(sinirUst, ust + kt.h + (bicim === 'kapak' ? 32 : 48));
   }
   if (m.omslag && bicim !== 'kapak') {
     const { default: sharp } = await import('sharp');
@@ -195,6 +203,12 @@ export async function fjordKart(m, bicim = 'kapak') {
   const logoY = alt - logoK.h;
   katman('logo', { input: logoK.input, left: pad, top: logoY });
   kutu('logo', pad, logoY - 26, 72, 7, R.rod);
+  const tarih = bicim === 'kapak' && m.dato ? kapakTarihi(m.dato) : null;
+  if (tarih) {
+    // Liste kartlarının tarih damgasıyla aynı dil: logo hizasında, sağa yaslı.
+    const d = await tekst(tarih, { font: 'TidsrostTung', boy: Math.round(b.logo * 0.62), renk: P.ikincil });
+    katman('tarih', { input: d.input, left: W - pad - d.w, top: alt - d.h });
+  }
   if (b.cta) {
     const c = await tekst(b.cta, { font: 'TidsrostSemi', boy: 40, renk: P.ikincil });
     katman('cta', { input: c.input, left: W - pad - c.w, top: alt - c.h });
