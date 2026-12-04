@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-04T21:05:59.959Z",
+  "hentet": "2026-12-04T23:03:25.550Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -7,7 +7,7 @@
     "lisens": "NLOD",
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
-  "dato": "2026-12-04",
+  "dato": "2026-12-05",
   "flom": {
     "18": {
       "nivaa": 2,
@@ -60,7 +60,7 @@
   },
   "jordskred": {
     "18": {
-      "nivaa": 3,
+      "nivaa": 2,
       "kommuner": [
         "Bodø",
         "Evenes",
@@ -72,10 +72,10 @@
         "Steigen",
         "Sørfold"
       ],
-      "tekst": "Det ventes mye regn fra fredag morgen. Stigende temperaturer vil føre til stor snøsmelting. Bratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt. \nSørpeskred kan løses ut i relativt slake hellinger der vann samles opp i snøen. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. \nFlomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
+      "tekst": "Det ventes regn fra fredag morgen. Stigende temperaturer vil føre til stor snøsmelting. Bratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt. Sørpeskred kan løses ut i relativt slake hellinger der vann samles opp i snøen. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. Flomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
     },
     "55": {
-      "nivaa": 3,
+      "nivaa": 2,
       "kommuner": [
         "Balsfjord",
         "Bardu",
@@ -99,7 +99,7 @@
         "Tjeldsund",
         "Tromsø"
       ],
-      "tekst": "Det ventes mye regn fra fredag morgen. Stigende temperaturer vil føre til stor snøsmelting. Bratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt. \nSørpeskred kan løses ut i relativt slake hellinger der vann samles opp i snøen. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. \nFlomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
+      "tekst": "Det ventes regn fra fredag morgen. Stigende temperaturer vil føre til stor snøsmelting. Bratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt. Sørpeskred kan løses ut i relativt slake hellinger der vann samles opp i snøen. Skredene kanaliseres ofte ned forsenkninger og bekkeløp og kan da utvikle seg til flomskred. Flomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
     },
     "56": {
       "nivaa": 2,
