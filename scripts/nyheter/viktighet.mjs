@@ -16,7 +16,7 @@ const MAKS_I_KALL = 150;
 // Puanlama istemi ya da eşik değişince PUAN_VERSJON değişir ve eski kayıtlar geçersiz sayılır.
 export const PUAN_ISTEM = `Du er vaktsjef i en norsk nettavis for et bredt publikum. Gi hver sak under en nyhetsverdi fra 1 til 100:
 90–100 = stor nyhet de fleste i Norge bør få med seg (vedtak med bred virkning, store hendelser, viktige tall).
-70–89 = klar nyhet med betydning for mange.
+70–89 = klar nyhet med betydning for mange (inkl. konkrete saker som direkte påvirker hverdagen i Norge: husholdningsøkonomi, strøm/energi, transport, helse, utdanning og forbrukerrettigheter).
 50–69 = nyttig nyhet for en tydelig gruppe lesere.
 30–49 = smal eller rutinepreget (tilsettinger, arrangementer, høringer uten nytt innhold, mindre tilskudd).
 1–29 = ingen nyhetsverdi for allmennheten (interne saker, påminnelser, generell informasjon).
