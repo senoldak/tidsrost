@@ -58,6 +58,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/content/haberler
           if git diff --cached --quiet; then echo "Değişen kapak yok"; exit 0; fi
-          git commit -q -m "Kapaklar: son ${{ inputs.gun }} günün editoryal kapakları Fjord diliyle yeniden çizildi"
+          git commit -q -m "Kapaklar: son ${{ inputs.gun }} günün editoryal kapakları güncel kart diliyle yeniden çizildi"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done
           gh workflow run yayinla.yml --ref "${{ github.ref_name }}"
