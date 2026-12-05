@@ -1,61 +1,102 @@
 {
   "sistKontrollert": "2026-12-05",
-  "endret": "2026-12-05T21:30:00.000Z",
+  "endret": "2026-12-05T20:45:00.000Z",
   "hendelser": [
     {
       "dato": "2024-06-13",
       "tekst": "EU vedtok forordningen om kunstig intelligens, på norsk kalt KI-forordningen.",
-      "kilde": { "navn": "Regjeringen: Høring – utkast til ny lov om kunstig intelligens", "url": "https://www.regjeringen.no/no/dokumenter/3112327/id3112327/" }
+      "kilde": {
+        "navn": "Regjeringen: Høring – utkast til ny lov om kunstig intelligens",
+        "url": "https://www.regjeringen.no/no/dokumenter/3112327/id3112327/"
+      }
     },
     {
       "dato": "2024-08-01",
       "tekst": "KI-forordningen trådte i kraft i EUs medlemsstater.",
-      "kilde": { "navn": "Regjeringen: Høring – utkast til ny lov om kunstig intelligens", "url": "https://www.regjeringen.no/no/dokumenter/3112327/id3112327/" }
+      "kilde": {
+        "navn": "Regjeringen: Høring – utkast til ny lov om kunstig intelligens",
+        "url": "https://www.regjeringen.no/no/dokumenter/3112327/id3112327/"
+      }
     },
     {
       "dato": "2025-02-02",
       "tekst": "KI-systemer med uakseptabel risiko ble forbudt i EU.",
-      "kilde": { "navn": "Regjeringen: Lov om kunstig intelligens i Norge sendes nå på høring", "url": "https://www.regjeringen.no/no/aktuelt/lov-om-kunstig-intelligens-i-norge-sendes-na-pa-horing/id3113732/" }
+      "kilde": {
+        "navn": "Regjeringen: Lov om kunstig intelligens i Norge sendes nå på høring",
+        "url": "https://www.regjeringen.no/no/aktuelt/lov-om-kunstig-intelligens-i-norge-sendes-na-pa-horing/id3113732/"
+      }
     },
     {
       "dato": "2025-03-21",
       "tekst": "Det ble kjent at Nasjonal kommunikasjonsmyndighet (Nkom) får ansvaret for å koordinere arbeidet med KI-forordningen i Norge.",
-      "kilde": { "navn": "Nkom: Nkom blir vaktbikkje for kunstig intelligens i Norge", "url": "https://nkom.no/aktuelt/nkom-blir-vaktbikkje-for-kunstig-intelligens-i-norge" }
+      "kilde": {
+        "navn": "Nkom: Nkom blir vaktbikkje for kunstig intelligens i Norge",
+        "url": "https://nkom.no/aktuelt/nkom-blir-vaktbikkje-for-kunstig-intelligens-i-norge"
+      }
     },
     {
       "dato": "2025-06-30",
       "tekst": "Digitaliserings- og forvaltningsdepartementet sendte utkast til KI-lov på høring. Regjeringen la da opp til at loven skulle tre i kraft fra sensommeren 2026.",
-      "kilde": { "navn": "Regjeringen: Lov om kunstig intelligens i Norge sendes nå på høring", "url": "https://www.regjeringen.no/no/aktuelt/lov-om-kunstig-intelligens-i-norge-sendes-na-pa-horing/id3113732/" }
+      "kilde": {
+        "navn": "Regjeringen: Lov om kunstig intelligens i Norge sendes nå på høring",
+        "url": "https://www.regjeringen.no/no/aktuelt/lov-om-kunstig-intelligens-i-norge-sendes-na-pa-horing/id3113732/"
+      }
     },
     {
       "dato": "2025-09-30",
       "tekst": "Høringsfristen for utkastet til KI-lov gikk ut.",
-      "kilde": { "navn": "Regjeringen: Høring – utkast til ny lov om kunstig intelligens", "url": "https://www.regjeringen.no/no/dokumenter/3112327/id3112327/" }
+      "kilde": {
+        "navn": "Regjeringen: Høring – utkast til ny lov om kunstig intelligens",
+        "url": "https://www.regjeringen.no/no/dokumenter/3112327/id3112327/"
+      }
     },
     {
       "dato": "2026-05-07",
       "tekst": "Europaparlamentet og Rådet kom fram til foreløpig enighet om KI-omnibus, med utsatte frister for høyrisikosystemer i EU: 2. desember 2027 for selvstendige systemer og 2. august 2028 for systemer som er innebygd i produkter.",
-      "kilde": { "navn": "Stortinget: EU/EØS-nytt 29. mai 2026", "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/EU-EOS-informasjon/EU-EOS-nytt/2026/eueos-nytt---29.-mai-2026/ny-side-utkast-til-retningslinjer-for-hoyrisiko-ki-systemer/" }
+      "kilde": {
+        "navn": "Stortinget: EU/EØS-nytt 29. mai 2026",
+        "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/EU-EOS-informasjon/EU-EOS-nytt/2026/eueos-nytt---29.-mai-2026/ny-side-utkast-til-retningslinjer-for-hoyrisiko-ki-systemer/"
+      }
     },
     {
       "dato": "2026-05-19",
-      "tekst": "EU-kommisjonen la fram utkast til retningslinjer for høyrisikosystemer, med høring fram til 23. juni. Departementet opplyste at reglene om høyrisikosystemer først vil gjelde i Norge når loven er vedtatt.",
-      "kilde": { "navn": "Stortinget: EU/EØS-nytt 29. mai 2026", "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/EU-EOS-informasjon/EU-EOS-nytt/2026/eueos-nytt---29.-mai-2026/ny-side-utkast-til-retningslinjer-for-hoyrisiko-ki-systemer/" }
+      "tekst": "EU-kommisjonen la fram utkast til retningslinjer for høyrisikosystemer, med høring fram til 23. juni.",
+      "kilde": {
+        "navn": "Stortinget: EU/EØS-nytt 29. mai 2026",
+        "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/EU-EOS-informasjon/EU-EOS-nytt/2026/eueos-nytt---29.-mai-2026/ny-side-utkast-til-retningslinjer-for-hoyrisiko-ki-systemer/"
+      }
+    },
+    {
+      "dato": "2026-05-26",
+      "tekst": "Digitaliserings- og forvaltningsdepartementet skrev i en pressemelding at reglene for høyrisikosystemer først vil gjelde i Norge når loven om kunstig intelligens er vedtatt av Stortinget.",
+      "kilde": {
+        "navn": "Stortinget: EU/EØS-nytt 29. mai 2026",
+        "url": "https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/EU-EOS-informasjon/EU-EOS-nytt/2026/eueos-nytt---29.-mai-2026/ny-side-utkast-til-retningslinjer-for-hoyrisiko-ki-systemer/"
+      }
     },
     {
       "dato": "2026-08-02",
-      "tekst": "Kravene til åpenhet i KI-forordningen artikkel 50 begynte å gjelde i EU. Forordningen er ikke tatt inn i EØS-avtalen, og artikkel 50 gjelder foreløpig ikke generelt i Norge.",
-      "kilde": { "navn": "Nkom: Nye krav til KI-merking i EU – hva betyr dette for Norge?", "url": "https://nkom.no/ki/regulering/nye-krav-til-ki-merking-i-eu--hva-betyr-dette-for-norge" }
+      "tekst": "Kravene til åpenhet i KI-forordningen artikkel 50 begynte å gjelde i EU. Forordningen er foreløpig ikke tatt inn i EØS-avtalen, og artikkel 50 gjelder foreløpig ikke generelt i Norge.",
+      "kilde": {
+        "navn": "Nkom: Nye krav til KI-merking i EU – hva betyr dette for Norge?",
+        "url": "https://nkom.no/ki/regulering/nye-krav-til-ki-merking-i-eu--hva-betyr-dette-for-norge"
+      }
     },
     {
       "dato": "2026-12-02",
-      "tekst": "I EU skal generative KI-systemer som var i omsetning før 2. august 2026, oppfylle kravet om maskinlesbar merking fra denne datoen.",
-      "kilde": { "navn": "Nkom: Nye krav til KI-merking i EU – hva betyr dette for Norge?", "url": "https://nkom.no/ki/regulering/nye-krav-til-ki-merking-i-eu--hva-betyr-dette-for-norge" }
+      "tekst": "I EU skulle leverandørkravet om maskinlesbar merking og deteksjon være oppfylt fra denne datoen for generative KI-systemer som ble brakt i omsetning før 2. august 2026.",
+      "kilde": {
+        "navn": "Nkom: Nye krav til KI-merking i EU – hva betyr dette for Norge?",
+        "url": "https://nkom.no/ki/regulering/nye-krav-til-ki-merking-i-eu--hva-betyr-dette-for-norge"
+      }
     },
     {
       "dato": "2027",
-      "tekst": "Regjeringen har varslet en ny høring av KI-loven etter endringene i EUs regelverk. Målet er å fremme lovforslag for Stortinget våren 2027.",
-      "kilde": { "navn": "Nkom: Nye krav til KI-merking i EU – hva betyr dette for Norge?", "url": "https://nkom.no/ki/regulering/nye-krav-til-ki-merking-i-eu--hva-betyr-dette-for-norge" },
+      "tekst": "I august 2026 skrev Nkom at regjeringen har varslet en ny høring av KI-loven etter endringene i EUs regelverk, og at målet er å fremme lovforslag for Stortinget våren 2027.",
+      "kilde": {
+        "navn": "Nkom: Nye krav til KI-merking i EU – hva betyr dette for Norge?",
+        "url": "https://nkom.no/ki/regulering/nye-krav-til-ki-merking-i-eu--hva-betyr-dette-for-norge"
+      },
       "plan": true
     }
   ]
