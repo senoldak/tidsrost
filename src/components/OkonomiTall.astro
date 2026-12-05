@@ -25,6 +25,7 @@ const { rader, temaer } = Astro.props;
               <a href={k.url}>{k.navn}</a>
             </h3>
             <p class="tall-tekst">{k.tekst}</p>
+            <p class="tall-kort">{k.kort}</p>
             <span class="tall-kilde">
               <Symbol kind="kilde" />
               Kilde: {kildeDeler(k.kilde).map((d) => (d.url ? <a href={d.url}>{d.tekst}</a> : d.tekst))}

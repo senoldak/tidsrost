@@ -2255,6 +2255,10 @@ main.container {
   font: 500 0.9375rem/1.5 var(--frame);
 }
 
+.okonomi-tall .tall-kort {
+  display: none;
+}
+
 .okonomi-temaer-tittel {
   margin-right: 0.6em;
   font-weight: 650;
@@ -2262,7 +2266,7 @@ main.container {
 }
 
 @media (max-width: 640px) {
-  /* Telefonda yalnız değer ve ad: ilk haber ilk ekranda kalsın (kaynak hedef sayfada yazar). */
+  /* Telefonda değer, ad ve tek satır kaynak · dönem: ilk haber ilk ekranda kalsın, rakam tarihsiz kalmasın. */
   .okonomi-tall .tall-rad {
     grid-template-columns: 5.5rem minmax(0, 1fr);
     gap: calc(var(--u) * 1.5);
@@ -2286,6 +2290,13 @@ main.container {
   .okonomi-tall .tall-kilde,
   .okonomi-temaer {
     display: none;
+  }
+
+  .okonomi-tall .tall-kort {
+    display: block;
+    margin: 1px 0 0;
+    font: 500 0.75rem/1.35 var(--frame);
+    color: var(--muted);
   }
 
   .okonomi-tall {

@@ -9,7 +9,8 @@ import boligData from '../data/boligpriser.json' with { type: 'json' };
 import arbeidData from '../data/arbeidsledighet.json' with { type: 'json' };
 import valutaData from '../data/valutakurser.json' with { type: 'json' };
 
-export type TallRad = { url: string; navn: string; verdi: string; tekst: string; kilde: string; gruppe: 'priser' | 'arbeid' };
+// kort: telefonda metin ve kaynak satırı yerine gösterilen tek satır (kaynak · dönem), rakam tarihsiz kalmasın.
+export type TallRad = { url: string; navn: string; verdi: string; tekst: string; kilde: string; kort: string; gruppe: 'priser' | 'arbeid' };
 
 /** Ekonomi bloğunda bağlantısı gösterilen temalar (sayfası üretilmişse). */
 export const OKONOMI_TEMAER = ['norges-bank', 'oljefondet', 'ssb', 'finanstilsynet', 'skatteetaten', 'forbrukerradet', 'konkurransetilsynet'];
@@ -23,6 +24,7 @@ export const radRente = (r: { rente: number; gjeldendeFra: string | null }): Tal
   verdi: prosent(r.rente),
   tekst: r.gjeldendeFra ? `Gjeldende fra ${datoTekst(r.gjeldendeFra)}.` : 'Norges Banks styringsrente.',
   kilde: 'Norges Bank',
+  kort: r.gjeldendeFra ? `Norges Bank · fra ${datoTekst(r.gjeldendeFra)}` : 'Norges Bank',
   gruppe: 'priser',
 });
 
@@ -32,6 +34,7 @@ export const radPris = (p: { tolvMnd: number; sisteMaaned: string }): TallRad =>
   verdi: `${tallTekst(p.tolvMnd)} %`,
   tekst: `Endring i konsumprisene siste tolv måneder, ${maanedTekst(p.sisteMaaned)}.`,
   kilde: 'SSB',
+  kort: `SSB · tolv måneder, ${maanedTekst(p.sisteMaaned)}`,
   gruppe: 'priser',
 });
 
@@ -43,6 +46,7 @@ export const radBolig = (b: { sisteKvartal: string; regioner: { kode: string; en
     verdi: typeof landet?.endringAar === 'number' ? `${tallTekst(landet.endringAar)} %` : '–',
     tekst: `Endring i prisene på brukte boliger siste år, ${kvartalTekst(b.sisteKvartal)}.`,
     kilde: 'SSB',
+    kort: `SSB · siste år, ${kvartalTekst(b.sisteKvartal)}`,
     gruppe: 'priser',
   };
 };
@@ -53,17 +57,21 @@ export const radArbeid = (a: { prosent: number; sisteMaaned: string }): TallRad 
   verdi: `${tallTekst(a.prosent)} %`,
   tekst: `Arbeidsledige i prosent av arbeidsstyrken, ${maanedTekst(a.sisteMaaned)}.`,
   kilde: 'SSB',
+  kort: `SSB · ${maanedTekst(a.sisteMaaned)}`,
   gruppe: 'arbeid',
 });
 
-export const radValuta = (v: { sisteDato: string; kurser: { kode: string; kurs: number }[] }): TallRad => {
+export const radValuta = (v: { sisteDato: string; kurser: { kode: string; kurs: number; dato?: string }[] }): TallRad => {
   const eur = v.kurser.find((k) => k.kode === 'EUR');
+  // Tarih euronun kendi gözlem günü; sisteDato başka bir para biriminin günü olabilir.
+  const dato = datoTekst(eur?.dato ?? v.sisteDato);
   return {
     url: '/valutakurser/',
     navn: 'Valutakurser nå',
     verdi: eur ? `${tallTekst(eur.kurs, 2)} kr` : '–',
-    tekst: `Én euro i norske kroner, Norges Banks kurs ${datoTekst(v.sisteDato)}.`,
+    tekst: `Én euro i norske kroner, Norges Banks kurs ${dato}.`,
     kilde: 'Norges Bank',
+    kort: eur ? `Norges Bank · 1 euro, ${dato}` : `Norges Bank · ${dato}`,
     gruppe: 'priser',
   };
 };
@@ -75,6 +83,7 @@ export const radBoliglan = (b: { rente: number; sisteMaaned: string }): TallRad 
   verdi: `${tallTekst(b.rente, 2)} %`,
   tekst: `Gjennomsnittsrenten på nye boliglån til husholdninger, ${maanedTekst(b.sisteMaaned)}.`,
   kilde: 'SSB',
+  kort: `SSB · ${maanedTekst(b.sisteMaaned)}`,
   gruppe: 'priser',
 });
 
@@ -85,6 +94,7 @@ export const radStrom = (s: { iAlt: number; sisteKvartal: string }): TallRad => 
   verdi: `${tallTekst(s.iAlt, 1)} øre`,
   tekst: `Strøm og nettleie med avgifter per kWh for husholdninger, snitt for ${kvartalTekst(s.sisteKvartal)}.`,
   kilde: 'SSB',
+  kort: `SSB · ${kvartalTekst(s.sisteKvartal)}`,
   gruppe: 'priser',
 });
 

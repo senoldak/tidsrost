@@ -56,3 +56,18 @@ test('radStrom viser snittprisen i øre med kvartal', () => {
   assert.equal(rad.verdi, '201,6 øre');
   assert.equal(rad.tekst, 'Strøm og nettleie med avgifter per kWh for husholdninger, snitt for 3. kvartal 2026.');
 });
+
+test('hver rad har en kort kilde- og periodelinje for telefon', () => {
+  assert.deepEqual(
+    okonomiRader().map((r) => typeof r.kort === 'string' && r.kort.length > 0),
+    [true, true, true, true, true],
+  );
+  assert.equal(radBolig({ sisteKvartal: '2026K3', regioner: [] }).kort, 'SSB · siste år, 3. kvartal 2026');
+  assert.equal(radRente({ rente: 4.5, gjeldendeFra: '2026-09-25' }).kort, 'Norges Bank · fra 25. september 2026');
+});
+
+test('radValuta bruker eurokursens egen dato og sier at det er euro', () => {
+  const rad = radValuta({ sisteDato: '2026-12-07', kurser: [{ kode: 'EUR', kurs: 10.7485, dato: '2026-12-04' }] });
+  assert.equal(rad.tekst, 'Én euro i norske kroner, Norges Banks kurs 4. desember 2026.');
+  assert.equal(rad.kort, 'Norges Bank · 1 euro, 4. desember 2026');
+});
