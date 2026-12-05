@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-05T21:37:51.363Z",
+  "hentet": "2026-12-05T21:40:51.142Z",
   "kilde": {
     "ssb": {
       "navn": "Statistisk sentralbyrå (SSB)",
@@ -91,22 +91,22 @@
     "naering": [
       {
         "kode": "58-63",
-        "navn": "IT- og medieverksemd mv.",
+        "navn": "IT og media mv.",
         "andel": 90
       },
       {
         "kode": "68-75+77-82+95.1",
-        "navn": "Anna tenesteyting",
+        "navn": "Annen tjenesteyting",
         "andel": 68
       },
       {
         "kode": "10-39",
-        "navn": "Industri, kraftforsyning, vatnforsyning, avløp, renovasjon og opprydding",
+        "navn": "Industri, kraft- og vannforsyning, avløp og renovasjon",
         "andel": 51
       },
       {
         "kode": "41-43",
-        "navn": "Byggje- og anleggsverksemd",
+        "navn": "Bygg og anlegg",
         "andel": 41
       },
       {
@@ -116,7 +116,7 @@
       },
       {
         "kode": "55-56",
-        "navn": "Overnattings- og serveringsverksemd",
+        "navn": "Overnatting og servering",
         "andel": 31
       },
       {
@@ -128,64 +128,64 @@
     "storrelse": [
       {
         "kode": "02",
-        "navn": "10-19 sysselsette",
+        "navn": "10–19 sysselsatte",
         "andel": 37
       },
       {
         "kode": "03",
-        "navn": "20-49 sysselsette",
+        "navn": "20–49 sysselsatte",
         "andel": 54
       },
       {
         "kode": "04",
-        "navn": "50-99 sysselsette",
+        "navn": "50–99 sysselsatte",
         "andel": 66
       },
       {
         "kode": "05",
-        "navn": "100 sysselsette eller fleire",
+        "navn": "100 sysselsatte eller flere",
         "andel": 78
       }
     ],
     "teknologier": [
       {
         "kode": "TekstAnalyse",
-        "navn": "Tekstanalyse (text mining)",
+        "navn": "Tekstanalyse",
         "andel": 39
       },
       {
         "kode": "GenBileteLyd",
-        "navn": "Generering av bilete, videoar, lyd/audio",
+        "navn": "Generering av bilder, video eller lyd",
         "andel": 28
       },
       {
         "kode": "GenSkriftTale",
-        "navn": "Generering av skriftspråk, talespråk eller programmeringskodar",
+        "navn": "Generering av tekst, tale eller programkode",
         "andel": 24
       },
       {
         "kode": "AutoArbProsess",
-        "navn": "Automatiserer arbeidsprosessar eller støttar avgjerdstaking (t.d. KI-basert programvare for robotisert prosessautomatisering)",
+        "navn": "Automatisering av arbeidsprosesser eller beslutningsstøtte",
         "andel": 18
       },
       {
         "kode": "TaleTilMaskin",
-        "navn": "Konvertering av talespråk til maskinlesbart format (talegjenkjenning)",
+        "navn": "Talegjenkjenning",
         "andel": 17
       },
       {
         "kode": "MaskinLaering",
-        "navn": "Maskinlæring (f.eks. djup læring) for dataanalyse",
+        "navn": "Maskinlæring for dataanalyse",
         "andel": 13
       },
       {
         "kode": "BildeGjenKjenn",
-        "navn": "Identifisering av objekt eller personar basert på bilde (bildegjenkjenning, bildebehandling)",
+        "navn": "Bildegjenkjenning og bildebehandling",
         "andel": 8
       },
       {
         "kode": "MaskinBevegelse",
-        "navn": "Mogleggjer fysisk rørsle av maskinar via autonome avgjerder basert på observasjon av omgjevnadene (autonome robotar og dronar, sjølvkøyrande køyrety)",
+        "navn": "Autonome roboter, droner og kjøretøy",
         "andel": 2
       }
     ]
@@ -233,5 +233,5 @@
       }
     ]
   },
-  "endret": "2026-12-05T21:37:51.363Z"
+  "endret": "2026-12-05T21:40:51.142Z"
 }

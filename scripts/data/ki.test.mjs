@@ -130,7 +130,7 @@ test('kiForetak: I alt, næringer sortert, størrelse i tabellrekkefølge', () =
   assert.equal(f.andel, 30);
   assert.deepEqual(f.naering.map((n) => n.kode), ['58-63', '10-39', '41-43']);
   assert.ok(!f.naering.some((n) => n.kode === '_T'));
-  assert.equal(f.naering[0].navn, 'IT- og medieverksemd mv.');
+  assert.equal(f.naering[0].navn, 'IT og media mv.');
   assert.deepEqual(f.storrelse.map((s) => s.kode), ['02', '03', '04', '05']);
   assert.equal(f.storrelse[0].andel, 32);
   assert.deepEqual(f.teknologier.map((t) => t.kode), ['MaskinLaering', 'TekstAnalyse']);
@@ -165,4 +165,18 @@ test('eurostatUrl ber om GE10, PC_ENT og E_AI_TANY for fire land', () => {
   assert.match(url, /^https:\/\/ec\.europa\.eu\/eurostat\/api\/dissemination\/statistics\/1\.0\/data\/isoc_eb_ai\?/);
   for (const del of ['size_emp=GE10', 'unit=PC_ENT', 'indic_is=E_AI_TANY']) assert.ok(url.includes(del), del);
   for (const g of EUROPA_LAND) assert.ok(url.includes(`geo=${g}`), g);
+});
+
+test('kiForetak: bokmålsnavn for næring, størrelse og teknologi, SSB-navn for ukjent kode', () => {
+  const f = kiForetak(foretakJson());
+  assert.equal(f.naering.find((n) => n.kode === '58-63').navn, 'IT og media mv.');
+  assert.equal(f.naering.find((n) => n.kode === '41-43').navn, 'Bygg og anlegg');
+  assert.equal(f.storrelse[0].navn, '10–19 sysselsatte');
+  assert.equal(f.storrelse[3].navn, '100 sysselsatte eller flere');
+  assert.equal(f.teknologier.find((t) => t.kode === 'TekstAnalyse').navn, 'Tekstanalyse');
+  const ukjent = foretakJson();
+  ukjent.dimension.NACE2025.category.label['10-39'] = 'Ny næring';
+  ukjent.dimension.NACE2025.category.index = { _T: 0, X1: 1, '41-43': 2, '58-63': 3 };
+  ukjent.dimension.NACE2025.category.label = { _T: 'I alt', X1: 'Ukjent næring', '41-43': 'B', '58-63': 'C' };
+  assert.ok(kiForetak(ukjent).naering.some((n) => n.kode === 'X1' && n.navn === 'Ukjent næring'));
 });

@@ -14,6 +14,30 @@ export const EUROSTAT_KILDE = {
 export const EUROPA_LAND = ['NO', 'SE', 'DK', 'EU27_2020'];
 const LAND_NAVN = { NO: 'Norge', SE: 'Sverige', DK: 'Danmark', EU27_2020: 'EU' };
 
+// SSB 14942'nin etiketleri Nynorsk; sayfa Bokmål. Anlamı değiştirmeyen Bokmål karşılıkları; bilinmeyen kodda SSB etiketi kalır.
+const BOKMAL = {
+  '10-39': 'Industri, kraft- og vannforsyning, avløp og renovasjon',
+  '41-43': 'Bygg og anlegg',
+  '46-47': 'Varehandel',
+  '49-53': 'Transport og lagring',
+  '55-56': 'Overnatting og servering',
+  '58-63': 'IT og media mv.',
+  '68-75+77-82+95.1': 'Annen tjenesteyting',
+  '02': '10–19 sysselsatte',
+  '03': '20–49 sysselsatte',
+  '04': '50–99 sysselsatte',
+  '05': '100 sysselsatte eller flere',
+  TekstAnalyse: 'Tekstanalyse',
+  TaleTilMaskin: 'Talegjenkjenning',
+  GenSkriftTale: 'Generering av tekst, tale eller programkode',
+  GenBileteLyd: 'Generering av bilder, video eller lyd',
+  BildeGjenKjenn: 'Bildegjenkjenning og bildebehandling',
+  MaskinLaering: 'Maskinlæring for dataanalyse',
+  AutoArbProsess: 'Automatisering av arbeidsprosesser eller beslutningsstøtte',
+  MaskinBevegelse: 'Autonome roboter, droner og kjøretøy',
+};
+const navn = (kode, ssb) => BOKMAL[kode] ?? ssb ?? kode;
+
 const ALDERSGRUPPER = ['16-24', '25-34', '35-44', '45-54', '55-64', '65-74', '75-79'];
 const ALLE = '16-79';
 const GENERATIV = 'BruktGenerativKI';
@@ -62,14 +86,14 @@ export function kiForetak(json) {
   const v = (NACE2025, SyssGrpIKT, ContentsCode = BRUKER_KI) => finn(rader, { Tid: aar, NACE2025, SyssGrpIKT, ContentsCode });
   const naering = Object.keys(etiketter.NACE2025 ?? {})
     .filter((k) => k !== '_T')
-    .map((kode) => ({ kode, navn: etiketter.NACE2025[kode], andel: v(kode, '00') }))
+    .map((kode) => ({ kode, navn: navn(kode, etiketter.NACE2025[kode]), andel: v(kode, '00') }))
     .sort(synkende);
   const storrelse = Object.keys(etiketter.SyssGrpIKT ?? {})
     .filter((k) => k !== '00')
-    .map((kode) => ({ kode, navn: etiketter.SyssGrpIKT[kode], andel: v('_T', kode) }));
+    .map((kode) => ({ kode, navn: navn(kode, etiketter.SyssGrpIKT[kode]), andel: v('_T', kode) }));
   const teknologier = Object.keys(etiketter.ContentsCode ?? {})
     .filter((k) => k !== BRUKER_KI)
-    .map((kode) => ({ kode, navn: etiketter.ContentsCode[kode], andel: v('_T', '00', kode) }))
+    .map((kode) => ({ kode, navn: navn(kode, etiketter.ContentsCode[kode]), andel: v('_T', '00', kode) }))
     .sort(synkende);
   return { oppdatert, aar, andel: v('_T', '00'), naering, storrelse, teknologier };
 }

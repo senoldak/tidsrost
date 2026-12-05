@@ -1,0 +1,256 @@
+---
+// "Kunstig intelligens i Norge": SSB 14365 (kişiler), SSB 14942 (şirketler) ve Eurostat isoc_eb_ai (Avrupa)
+// (src/data/kunstig-intelligens.json). Bütün rakamlar veriden; sabit metinlerde rakam yok.
+// SSB şirket verisi ile Eurostat farklı yıl ve kapsamda: ayrı bölümlerde verilir, karşılaştırma cümlesi kurulmaz.
+// /bruk-av-ki/ sitenin kendi yapay zekâ kullanım açıklamasıdır; bu sayfa ondan ayrıdır.
+import Graf from '../components/graf/Graf.astro';
+import { fraLinjer, fraStolper } from '../lib/graf/fra.mjs';
+import { jsonLdMetni } from '../lib/json-ld.mjs';
+import KiNotat from '../components/KiNotat.astro';
+import Base from '../layouts/Base.astro';
+import Symbol from '../components/Symbol.astro';
+import Brodsmuler from '../components/Brodsmuler.astro';
+import StoryRow from '../components/StoryRow.astro';
+import DataKilde from '../components/data/DataKilde.astro';
+import { tallTekst } from '../lib/graf.mjs';
+import { erGammel, tidTekst } from '../lib/data';
+import { datasideLd } from '../lib/datasider';
+import { getNews } from '../lib/news';
+import { aktiveTemaer } from '../lib/temaer';
+import { SITE_URL } from '../lib/seo';
+import data from '../data/kunstig-intelligens.json';
+
+type Andel = number | null;
+type Rad = { kode: string; navn: string; andel: Andel };
+const d = data as typeof data & {
+  endret?: string;
+  befolkning: {
+    oppdatert: string | null;
+    sisteAar: string;
+    andel: Andel;
+    forrige: { aar: string; andel: Andel } | null;
+    serie: { aar: string; andel: Andel }[];
+    alder: { gruppe: string; navn: string; andel: Andel }[];
+    formal: { privat: Andel; jobb: Andel; utdanning: Andel };
+    kvinner: Andel;
+    menn: Andel;
+  };
+  foretak: { oppdatert: string | null; aar: string; andel: Andel; naering: Rad[]; storrelse: Rad[]; teknologier: Rad[] };
+  europa: { sisteAar: string; land: Rad[]; norgeSerie: { aar: string; andel: Andel }[] } | null;
+};
+const b = d.befolkning;
+const f = d.foretak;
+const e = d.europa;
+
+// Haftalık iş: "alınamadı" uyarısı en az bir kaçırılmış haftadan sonra.
+const GAMMEL_UKE_MS = 10 * 86_400_000;
+const erTall = (v: Andel): v is number => typeof v === 'number';
+// SSB tam sayı verir; Eurostat ondalıklı. Tam sayı ",0" ile yazılmaz.
+const tall = (v: number) => tallTekst(v, Number.isInteger(v) ? 0 : 1);
+const pst = (v: Andel) => (erTall(v) ? `${tall(v)} %` : '–');
+const endring = (a: number, c: number) => (a > c ? 'opp fra' : a < c ? 'ned fra' : 'det samme som');
+
+const pageUrl = `${SITE_URL}/kunstig-intelligens-i-norge/`;
+const tittel = 'Kunstig intelligens i Norge';
+const seoTittel = 'Bruk av kunstig intelligens i Norge: hvor mange bruker KI?';
+const description = erTall(b.andel)
+  ? `${tall(b.andel)} prosent av befolkningen mellom 16 og 79 år hadde brukt generative KI-verktøy de siste tre månedene i ${b.sisteAar}, viser tall fra SSB. Se tall for alder, bedrifter og Norden.`
+  : 'Tall fra SSB og Eurostat om bruk av kunstig intelligens i befolkningen og i bedriftene i Norge.';
+
+const { sti, jsonLd } = datasideLd({
+  url: pageUrl,
+  tittel,
+  description,
+  datasettNavn: 'Bruk av kunstig intelligens i Norge',
+  datasettBeskrivelse: `Andel av befolkningen 16–79 år som har brukt generative KI-verktøy de tre siste månedene (SSB tabell 14365) og andel bedrifter som bruker KI-teknologi etter næring og størrelse (SSB tabell 14942)${e ? ', med andel bedrifter som bruker KI i Norge, Sverige, Danmark og EU (Eurostat, isoc_eb_ai)' : ''}.`,
+  kildeData: 'https://www.ssb.no/statbank/table/14365',
+  lisensUrl: d.kilde.ssb.lisensUrl,
+  periode: `${b.serie[0]?.aar ?? b.sisteAar}/${b.sisteAar}`,
+  oppdatert: d.endret ?? d.hentet,
+});
+
+const tema = aktiveTemaer(await getNews()).find((t) => t.tema.slug === 'kunstig-intelligens');
+const saker = tema?.saker.slice(0, 4) ?? [];
+---
+
+<Base title={seoTittel} description={description}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
+  <Brodsmuler items={sti} />
+  <header class="page-head">
+    <h1 class="page-title"><Symbol kind="data" />{tittel}</h1>
+    <p class="page-intro">
+      Hvor mange i Norge bruker kunstig intelligens, og hvor mange bedrifter tar det i bruk? Her er tallene fra
+      Statistisk sentralbyrå, sammen med tall fra Eurostat for Norden og EU.
+    </p>
+  </header>
+
+  <section class="data-tall" aria-labelledby="befolkningen">
+    <h2 class="band" id="befolkningen">Befolkningen</h2>
+    <p class="data-verdi">{pst(b.andel)}</p>
+    <p class="varsel-setning">
+      {erTall(b.andel) && (
+        <>
+          {tall(b.andel)} prosent av befolkningen mellom 16 og 79 år hadde brukt generative KI-verktøy de siste tre
+          månedene i {b.sisteAar}{b.forrige && erTall(b.forrige.andel) && <>, {endring(b.andel, b.forrige.andel)} {tall(b.forrige.andel)} prosent i {b.forrige.aar}</>}.
+        </>
+      )}
+      {erTall(b.kvinner) && erTall(b.menn) && <> Blant kvinnene var andelen {tall(b.kvinner)} prosent, blant mennene {tall(b.menn)} prosent.</>}
+    </p>
+    <dl class="data-fakta">
+      <div>
+        <dt>Gjelder</dt>
+        <dd>{b.sisteAar}, 16–79 år</dd>
+      </div>
+      <div>
+        <dt>Til private formål</dt>
+        <dd>{pst(b.formal.privat)}</dd>
+      </div>
+      <div>
+        <dt>Til jobb</dt>
+        <dd>{pst(b.formal.jobb)}</dd>
+      </div>
+      <div>
+        <dt>Til utdanning</dt>
+        <dd>{pst(b.formal.utdanning)}</dd>
+      </div>
+    </dl>
+    <p class="data-merknad">Andelene for formål er regnet blant dem som hadde brukt generative KI-verktøy de siste tre månedene.</p>
+  </section>
+
+  <section class="day" aria-labelledby="alder">
+    <h2 class="band" id="alder">Bruk etter alder og år</h2>
+    <Graf
+      form="soyle"
+      visTittel={false}
+      tittel={`Andel som har brukt generative KI-verktøy, etter alder, ${b.sisteAar}`}
+      under={`Prosent av befolkningen i aldersgruppen, siste tre måneder, ${b.sisteAar}`}
+      enhet="prosent"
+      desimaler={0}
+      kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '14365' }}
+      {...fraStolper('Andel', b.alder.map((a) => ({ navn: a.navn, verdi: a.andel })), { sorter: false })}
+    />
+    <Graf
+      form="soyle"
+      visTittel={false}
+      tittel="Andel 16–79 år som har brukt generative KI-verktøy, per år"
+      under="Prosent av befolkningen 16–79 år, siste tre måneder"
+      enhet="prosent"
+      desimaler={0}
+      kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '14365' }}
+      {...fraStolper('Andel', b.serie.map((p) => ({ navn: p.aar, verdi: p.andel, fremhev: p.aar === b.sisteAar })), { sorter: false })}
+    />
+  </section>
+
+  <section class="day" aria-labelledby="bedriftene">
+    <h2 class="band" id="bedriftene">Bedriftene</h2>
+    <p class="varsel-setning">
+      {erTall(f.andel) && <>{tall(f.andel)} prosent av bedriftene brukte én eller flere KI-teknologier i {f.aar}, viser SSBs tall.</>}
+    </p>
+    <Graf
+      form="rangering"
+      visTittel={false}
+      tittel={`Bedrifter som bruker KI-teknologi, etter næring, ${f.aar}`}
+      under={`Prosent av bedriftene i næringen, ${f.aar}`}
+      enhet="prosent"
+      desimaler={0}
+      kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '14942' }}
+      {...fraStolper('Andel', [{ navn: 'Alle næringer', verdi: f.andel, fremhev: true }, ...f.naering.map((n) => ({ navn: n.navn, verdi: n.andel }))])}
+    />
+    <Graf
+      form="rangering"
+      visTittel={false}
+      tittel={`Bedrifter som bruker KI-teknologi, etter antall sysselsatte, ${f.aar}`}
+      under={`Prosent av bedriftene i gruppen, ${f.aar}`}
+      enhet="prosent"
+      desimaler={0}
+      kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '14942' }}
+      {...fraStolper('Andel', f.storrelse.map((s) => ({ navn: s.navn, verdi: s.andel })), { sorter: false })}
+    />
+    <Graf
+      form="rangering"
+      visTittel={false}
+      tittel={`Hva bedriftene bruker KI til, ${f.aar}`}
+      under={`Prosent av alle bedrifter, etter type KI-teknologi, ${f.aar}`}
+      enhet="prosent"
+      desimaler={0}
+      kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '14942' }}
+      {...fraStolper('Andel', f.teknologier.map((t) => ({ navn: t.navn, verdi: t.andel })))}
+    />
+  </section>
+
+  {
+    e && (
+      <section class="day" aria-labelledby="europa">
+        <h2 class="band" id="europa">Norge, Norden og EU</h2>
+        <p class="varsel-setning">
+          Tallene fra Eurostat gjelder bedrifter med minst ti sysselsatte, og siste år er {e.sisteAar}.
+        </p>
+        <Graf
+          form="rangering"
+          visTittel={false}
+          tittel={`Bedrifter som bruker KI, Norge, Sverige, Danmark og EU, ${e.sisteAar}`}
+          under={`Prosent av bedrifter med minst ti sysselsatte, ${e.sisteAar}`}
+          enhet="prosent"
+          desimaler={1}
+          kilde={{ navn: 'Eurostat', url: d.kilde.eurostat.data }}
+          {...fraStolper('Andel', e.land.map((l) => ({ navn: l.navn, verdi: l.andel, fremhev: l.kode === 'NO' })))}
+        />
+        <Graf
+          form="linje"
+          visTittel={false}
+          tittel="Norske bedrifter som bruker KI, per år"
+          under="Prosent av bedrifter med minst ti sysselsatte, Eurostat"
+          enhet="prosent"
+          desimaler={1}
+          kilde={{ navn: 'Eurostat', url: d.kilde.eurostat.data }}
+          serier={fraLinjer([{ navn: 'Norge', punkter: e.norgeSerie.map((p) => ({ etikett: p.aar, verdi: p.andel })) }])}
+        />
+      </section>
+    )
+  }
+
+  <section class="day" aria-labelledby="om-tallene">
+    <h2 class="band" id="om-tallene">Om tallene</h2>
+    <div class="prose">
+      <p>
+        Tallene for befolkningen er fra SSB tabell 14365. SSB spør om bruk av generative KI-verktøy, som ChatGPT, Bing
+        Chat, Bard, LLaMA, Midjourney og DALL-E, de tre siste månedene. Ifølge SSB er generativ kunstig intelligens en type
+        KI-teknologi som kan lage nytt innhold på egen hånd, som tekst, datakode, bilder eller videoer.
+      </p>
+      <p>
+        Tallene for bedriftene er fra SSB tabell 14942. Størrelsesgruppene i tabellen går fra 10–19 sysselsatte og oppover.
+        {e && <> Tallene for Norden og EU er fra Eurostat og gjelder bedrifter med minst ti sysselsatte, utenom jordbruk, skogbruk, fiske, bergverk og finans. Eurostat og SSB publiserer tallene for ulike år.</>}
+      </p>
+    </div>
+  </section>
+
+  <DataKilde
+    kilde={{ navn: d.kilde.ssb.navn, url: 'https://www.ssb.no/statbank/table/14365', data: d.kilde.ssb.data, lisens: d.kilde.ssb.lisens, lisensUrl: d.kilde.ssb.lisensUrl }}
+    hentet={d.hentet}
+    oppdatert={b.oppdatert}
+    gammel={erGammel(d.hentet, GAMMEL_UKE_MS)}
+    merknad="Tallene er fra SSB tabell 14365 og 14942."
+  />
+  {
+    e && (
+      <p class="data-kilde">
+        <Symbol kind="kilde" />
+        <span>
+          Kilde for Norden og EU: <a href={d.kilde.eurostat.url}>{d.kilde.eurostat.navn}</a>, datasettet{' '}
+          <a href={d.kilde.eurostat.data}>isoc_eb_ai</a> (<a href={d.kilde.eurostat.lisensUrl}>{d.kilde.eurostat.lisens}</a>).
+        </span>
+      </p>
+    )
+  }
+
+  {
+    saker.length > 0 && (
+      <section class="related" aria-labelledby="saker">
+        <h2 class="band" id="saker">Saker om kunstig intelligens</h2>
+        {saker.map((h) => <StoryRow haber={h} dato />)}
+      </section>
+    )
+  }
+  <p class="tema-alle"><a href="/tall/">Flere tall og data</a></p>
+  <KiNotat tittel={tittel} url={pageUrl} bot />
+</Base>
