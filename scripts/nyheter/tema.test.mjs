@@ -45,3 +45,11 @@ test('lenkeadresser i brødteksten teller ikke', () => {
   const body = 'Les mer [her](https://www.norges-bank.no/sentralbanken/) og [her](https://www.norges-bank.no/sentralbanken/).';
   assert.ok(!temaerFor({ title: 'Annen sak', description: '', body }).includes('norges-bank'));
 });
+
+test('kunstig intelligens i tittel gir KI-tema', () => {
+  assert.ok(temaerFor({ title: 'FN-sjefen ber om globale samtaler om rammeverk for kunstig intelligens', description: '', body: '' }).includes('kunstig-intelligens'));
+});
+
+test('KI alene og produksjonsmerknad gir ikke KI-tema', () => {
+  assert.ok(!temaerFor({ title: 'Statsbudsjettet', description: '', body: 'Saken er KI-kontrollert. KI brukes i redaksjonen. KI.' }).includes('kunstig-intelligens'));
+});

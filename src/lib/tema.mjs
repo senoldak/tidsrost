@@ -108,6 +108,14 @@ export const TEMAER = [
       'Mattilsynet fører tilsyn med mattrygghet, drikkevann, dyrehelse og dyrevelferd, og varsler når produkter trekkes tilbake fra markedet.',
   },
   {
+    // Konu teması (kurum değil). Tek başına "KI" eşleşmez: üretim notlarında ("KI-kontrollert") ve başka anlamlarda geçer.
+    slug: 'kunstig-intelligens',
+    navn: 'Kunstig intelligens',
+    ord: ['kunstig intelligens', 'KI-forordningen', 'KI-loven', 'generativ KI', 'språkmodell', 'språkmodeller', 'maskinlæring', 'ChatGPT'],
+    intro:
+      'Kunstig intelligens er teknologi som lar datamaskiner løse oppgaver som å forstå språk, kjenne igjen bilder og lage tekst. Her samler vi sakene våre om kunstig intelligens, regulering og bruk i Norge.',
+  },
+  {
     slug: 'datatilsynet',
     navn: 'Datatilsynet',
     ord: ['Datatilsynet', 'Datatilsynets'],
