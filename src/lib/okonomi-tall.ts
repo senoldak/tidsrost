@@ -68,6 +68,16 @@ export const radValuta = (v: { sisteDato: string; kurser: { kode: string; kurs: 
   };
 };
 
+/** Yalnız /tall/ için (blok 5 satırla sınırlı). */
+export const radBoliglan = (b: { rente: number; sisteMaaned: string }): TallRad => ({
+  url: '/boliglansrente/',
+  navn: 'Boliglånsrenten nå',
+  verdi: `${tallTekst(b.rente, 2)} %`,
+  tekst: `Gjennomsnittsrenten på nye boliglån til husholdninger, ${maanedTekst(b.sisteMaaned)}.`,
+  kilde: 'SSB',
+  gruppe: 'priser',
+});
+
 /** Ekonomi bloğunun satırları, sabit sırayla. */
 export function okonomiRader(): TallRad[] {
   return [

@@ -163,3 +163,25 @@ export function barnIdrett(aktivJson, inntektJson, hindreJson) {
     .sort((x, y) => y.enig - x.enig);
   return { oppdatert: a.oppdatert, aar, svar, ialt, idretter, inntekt, hindre };
 }
+
+/**
+ * Tablo 10748: yeni konut kredilerinin faizi (banka ve kredi kuruluşlarından örneklem), haneler, bütün konut kredileri.
+ * Toplam, değişken (≤3 ay) ve sabit (>3 ay) faiz; son 36 ay. İstek: Utlanstype 04, Sektor 04b, Rentebinding 99/08/12.
+ */
+export function boliglansrente(json) {
+  const t = tabell(json);
+  const v = (binding, tid) => t.finn({ Rentebinding: binding, Tid: tid });
+  const siste = sistePeriode(t.perioder, (p) => v('99', p));
+  if (!siste) throw new Error('SSB 10748: mangler boliglånsrente i alt');
+  const sjekk = (r) => {
+    if (r !== null && !innen(r, 0, 25)) throw new Error(`SSB 10748: urimelig rente ${r}`);
+    return r;
+  };
+  const rad = (p) => ({ maaned: maaned(p), rente: sjekk(v('99', p)), flytende: sjekk(v('08', p)), fast: sjekk(v('12', p)) });
+  const naa = rad(siste);
+  const serie = t.perioder
+    .filter((p) => p <= siste && tall(v('99', p)))
+    .slice(-36)
+    .map(rad);
+  return { oppdatert: t.oppdatert, sisteMaaned: naa.maaned, rente: naa.rente, flytende: naa.flytende, fast: naa.fast, serie };
+}

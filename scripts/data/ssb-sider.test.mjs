@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { arbeidsledighet, barnIdrett, boligpriser, kpiHistorisk, prisstigning } from './ssb-sider.mjs';
+import { arbeidsledighet, barnIdrett, boligpriser, boliglansrente, kpiHistorisk, prisstigning } from './ssb-sider.mjs';
 
 // Küçük JSON-stat2 kurucusu: dims = [[ad, [[kod, etiket], ...]], ...]; deger(satır) → sayı ya da null.
 function lag(dims, deger) {
@@ -189,4 +189,36 @@ test('barnIdrett: i alt, idretter sortert, inntekt og hindre (helt + delvis)', (
 
 test('barnIdrett: urimelig andel → feil', () => {
   assert.throws(() => barnIdrett(...barnTabeller(140)), /urimelig andel/);
+});
+
+// Tablo 10748 boyutları (Utlanstype 04, Sektor 04b, Rentebinding 99/08/12).
+const renteDims = (tid) => [
+  ['Utlanstype', [['04', 'Totale utlån med pant i bolig']]],
+  ['Sektor', [['04b', 'Husholdninger']]],
+  ['Rentebinding', [['99', 'Totalt'], ['08', 'Inntil 3 måneder (flytende rente)'], ['12', 'Over 3 måneder (fast rente)']]],
+  ['ContentsCode', [['RenterNyeBolig', 'Renter på nye boliglån']]],
+  ['Tid', tid],
+];
+
+test('boliglansrente: siste måned, flytende og fast, serie på 36 måneder', () => {
+  const tid = maaneder(40); // 2024M10 … 2028M01
+  const js = lag(renteDims(tid), (r) => (r.Tid === '2028M01' ? null : r.Rentebinding === '99' ? 5.3 : r.Rentebinding === '08' ? 5.4 : 4.9));
+  const d = boliglansrente(js);
+  assert.equal(d.sisteMaaned, '2027-12');
+  assert.equal(d.rente, 5.3);
+  assert.equal(d.flytende, 5.4);
+  assert.equal(d.fast, 4.9);
+  assert.equal(d.serie.length, 36);
+  assert.deepEqual(d.serie.at(-1), { maaned: '2027-12', rente: 5.3, flytende: 5.4, fast: 4.9 });
+  assert.equal(d.oppdatert, '2026-10-09T06:00:00Z');
+});
+
+test('boliglansrente: fast rente som SSB har prikket (null) forblir null', () => {
+  const js = lag(renteDims(maaneder(3)), (r) => (r.Rentebinding === '12' ? null : 5.2));
+  assert.equal(boliglansrente(js).fast, null);
+});
+
+test('boliglansrente: avviser urimelig rente og manglende totalrente', () => {
+  assert.throws(() => boliglansrente(lag(renteDims(maaneder(3)), () => 45)), /urimelig/);
+  assert.throws(() => boliglansrente(lag(renteDims(maaneder(3)), () => null)), /mangler/);
 });

@@ -1,0 +1,235 @@
+{
+  "hentet": "2026-12-05T20:34:51.520Z",
+  "kilde": {
+    "navn": "Statistisk sentralbyrå (SSB)",
+    "url": "https://www.ssb.no/",
+    "data": "https://data.ssb.no/api/pxwebapi/v2/",
+    "lisens": "NLOD",
+    "lisensUrl": "https://data.norge.no/nlod/no/2.0"
+  },
+  "tabell": "10748",
+  "oppdatert": "2026-11-27T07:00:00Z",
+  "sisteMaaned": "2026-10",
+  "rente": 5.39,
+  "flytende": 5.39,
+  "fast": 5.59,
+  "serie": [
+    {
+      "maaned": "2023-11",
+      "rente": 5.54,
+      "flytende": 5.54,
+      "fast": 5.25
+    },
+    {
+      "maaned": "2023-12",
+      "rente": 5.56,
+      "flytende": 5.57,
+      "fast": 4.91
+    },
+    {
+      "maaned": "2024-01",
+      "rente": 5.62,
+      "flytende": 5.64,
+      "fast": 4.71
+    },
+    {
+      "maaned": "2024-02",
+      "rente": 5.66,
+      "flytende": 5.67,
+      "fast": 4.81
+    },
+    {
+      "maaned": "2024-03",
+      "rente": 5.71,
+      "flytende": 5.72,
+      "fast": 4.89
+    },
+    {
+      "maaned": "2024-04",
+      "rente": 5.74,
+      "flytende": 5.75,
+      "fast": 4.89
+    },
+    {
+      "maaned": "2024-05",
+      "rente": 5.72,
+      "flytende": 5.73,
+      "fast": 5.02
+    },
+    {
+      "maaned": "2024-06",
+      "rente": 5.72,
+      "flytende": 5.73,
+      "fast": 4.99
+    },
+    {
+      "maaned": "2024-07",
+      "rente": 5.73,
+      "flytende": 5.75,
+      "fast": 4.82
+    },
+    {
+      "maaned": "2024-08",
+      "rente": 5.69,
+      "flytende": 5.73,
+      "fast": 4.7
+    },
+    {
+      "maaned": "2024-09",
+      "rente": 5.58,
+      "flytende": 5.7,
+      "fast": 4.41
+    },
+    {
+      "maaned": "2024-10",
+      "rente": 5.53,
+      "flytende": 5.65,
+      "fast": 4.49
+    },
+    {
+      "maaned": "2024-11",
+      "rente": 5.66,
+      "flytende": 5.68,
+      "fast": 4.84
+    },
+    {
+      "maaned": "2024-12",
+      "rente": 5.66,
+      "flytende": 5.7,
+      "fast": 4.68
+    },
+    {
+      "maaned": "2025-01",
+      "rente": 5.68,
+      "flytende": 5.68,
+      "fast": 4.99
+    },
+    {
+      "maaned": "2025-02",
+      "rente": 5.66,
+      "flytende": 5.67,
+      "fast": 5
+    },
+    {
+      "maaned": "2025-03",
+      "rente": 5.64,
+      "flytende": 5.65,
+      "fast": 5.03
+    },
+    {
+      "maaned": "2025-04",
+      "rente": 5.63,
+      "flytende": 5.63,
+      "fast": 5.03
+    },
+    {
+      "maaned": "2025-05",
+      "rente": 5.63,
+      "flytende": 5.63,
+      "fast": 5.02
+    },
+    {
+      "maaned": "2025-06",
+      "rente": 5.57,
+      "flytende": 5.58,
+      "fast": 5.01
+    },
+    {
+      "maaned": "2025-07",
+      "rente": 5.38,
+      "flytende": 5.39,
+      "fast": 4.9
+    },
+    {
+      "maaned": "2025-08",
+      "rente": 5.38,
+      "flytende": 5.38,
+      "fast": 4.9
+    },
+    {
+      "maaned": "2025-09",
+      "rente": 5.27,
+      "flytende": 5.27,
+      "fast": 4.86
+    },
+    {
+      "maaned": "2025-10",
+      "rente": 5.1,
+      "flytende": 5.1,
+      "fast": 4.88
+    },
+    {
+      "maaned": "2025-11",
+      "rente": 5.12,
+      "flytende": 5.12,
+      "fast": 4.87
+    },
+    {
+      "maaned": "2025-12",
+      "rente": 5.09,
+      "flytende": 5.09,
+      "fast": 4.95
+    },
+    {
+      "maaned": "2026-01",
+      "rente": 5.07,
+      "flytende": 5.07,
+      "fast": 4.93
+    },
+    {
+      "maaned": "2026-02",
+      "rente": 5.07,
+      "flytende": 5.07,
+      "fast": 4.98
+    },
+    {
+      "maaned": "2026-03",
+      "rente": 5.06,
+      "flytende": 5.06,
+      "fast": 5.2
+    },
+    {
+      "maaned": "2026-04",
+      "rente": 5.07,
+      "flytende": 5.07,
+      "fast": 5.33
+    },
+    {
+      "maaned": "2026-05",
+      "rente": 5.13,
+      "flytende": 5.13,
+      "fast": 5.33
+    },
+    {
+      "maaned": "2026-06",
+      "rente": 5.23,
+      "flytende": 5.23,
+      "fast": 5.33
+    },
+    {
+      "maaned": "2026-07",
+      "rente": 5.29,
+      "flytende": 5.29,
+      "fast": 5.42
+    },
+    {
+      "maaned": "2026-08",
+      "rente": 5.32,
+      "flytende": 5.32,
+      "fast": 5.35
+    },
+    {
+      "maaned": "2026-09",
+      "rente": 5.3,
+      "flytende": 5.3,
+      "fast": 5.53
+    },
+    {
+      "maaned": "2026-10",
+      "rente": 5.39,
+      "flytende": 5.39,
+      "fast": 5.59
+    }
+  ],
+  "endret": "2026-12-05T20:34:51.520Z"
+}

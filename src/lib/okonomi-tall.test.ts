@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { OKONOMI_TEMAER, okonomiRader, radBolig, radRente, radValuta } from './okonomi-tall.ts';
+import { OKONOMI_TEMAER, okonomiRader, radBolig, radBoliglan, radRente, radValuta } from './okonomi-tall.ts';
 
 test('okonomiRader gir de fem nå-radene i fast rekkefølge', () => {
   assert.deepEqual(
@@ -37,4 +37,15 @@ test('radValuta viser euro i kroner med Norges Banks dato', () => {
 
 test('radValuta viser – når euro mangler', () => {
   assert.equal(radValuta({ sisteDato: '2026-12-04', kurser: [] }).verdi, '–');
+});
+
+test('radBoliglan viser snittrenten på nye boliglån med måned', () => {
+  const rad = radBoliglan({ rente: 5.39, sisteMaaned: '2026-10' });
+  assert.equal(rad.url, '/boliglansrente/');
+  assert.equal(rad.verdi, '5,39 %');
+  assert.equal(rad.tekst, 'Gjennomsnittsrenten på nye boliglån til husholdninger, oktober 2026.');
+});
+
+test('radBoliglan er ikke med i økonomiblokken (maks fem rader)', () => {
+  assert.ok(!okonomiRader().some((r) => r.url === '/boliglansrente/'));
 });

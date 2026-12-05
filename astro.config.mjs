@@ -124,6 +124,7 @@ const veriTarihleri = new Map();
 for (const [yol, fil, alan] of [
   ['/styringsrenten/', 'styringsrente.json'],
   ['/valutakurser/', 'valutakurser.json'],
+  ['/boliglansrente/', 'boliglansrente.json'],
   ['/prisstigning/', 'prisstigning.json'],
   ['/boligpriser/', 'boligpriser.json'],
   ['/arbeidsledighet/', 'arbeidsledighet.json'],

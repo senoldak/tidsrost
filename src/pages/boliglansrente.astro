@@ -1,0 +1,136 @@
+---
+// "Boliglånsrenten nå": SSB tablo 10748, yeni konut kredilerinin ortalama faizi, haneler (src/data/boliglansrente.json).
+// Bütün rakamlar veriden; sabit metinlerde rakam yok.
+import Graf from '../components/graf/Graf.astro';
+import { fraLinjer } from '../lib/graf/fra.mjs';
+import { jsonLdMetni } from '../lib/json-ld.mjs';
+import KiNotat from '../components/KiNotat.astro';
+import Base from '../layouts/Base.astro';
+import Symbol from '../components/Symbol.astro';
+import Brodsmuler from '../components/Brodsmuler.astro';
+import StoryRow from '../components/StoryRow.astro';
+import DataKilde from '../components/data/DataKilde.astro';
+import { tallTekst } from '../lib/graf.mjs';
+import { tidTekst } from '../lib/data';
+import { GAMMEL_MAANED_MS, dataGammel, datasideLd, maanedKort, maanedTekst, relaterteSaker } from '../lib/datasider';
+import { SITE_URL } from '../lib/seo';
+import { finnMaaned, forskyvMaaned } from '../lib/periode.mjs';
+import data from '../data/boliglansrente.json';
+
+type Rad = { maaned: string; rente: number; flytende: number | null; fast: number | null };
+const d = data as typeof data & { endret?: string; flytende: number | null; fast: number | null; serie: Rad[] };
+const pageUrl = `${SITE_URL}/boliglansrente/`;
+const tittel = 'Boliglånsrenten nå';
+const seoTittel = 'Boliglånsrente i Norge nå: gjennomsnittsrenten på nye boliglån';
+const maaned = maanedTekst(d.sisteMaaned);
+const pst = (v: number | null | undefined) => (typeof v === 'number' ? `${tallTekst(v, 2)} %` : '–');
+const forrige = finnMaaned(d.serie, forskyvMaaned(d.sisteMaaned, -1)) as Rad | undefined;
+const ifjor = finnMaaned(d.serie, forskyvMaaned(d.sisteMaaned, -12)) as Rad | undefined;
+const endring = (a: number, b: number) => (a > b ? 'opp fra' : a < b ? 'ned fra' : 'det samme som');
+const description = `Gjennomsnittsrenten på nye boliglån var ${tallTekst(d.rente, 2)} prosent i ${maaned}, viser SSBs rentestatistikk. Se flytende og fast rente og utviklingen de siste tre årene.`;
+const { sti, jsonLd } = datasideLd({
+  url: pageUrl,
+  tittel,
+  description,
+  datasettNavn: 'Renter på nye boliglån til husholdninger',
+  datasettBeskrivelse: 'Gjennomsnittlig rente på nye lån med pant i bolig til husholdninger, i alt, flytende og fast rente, fra et utvalg banker og kredittforetak, SSB tabell 10748.',
+  kildeData: 'https://www.ssb.no/statbank/table/10748',
+  lisensUrl: d.kilde.lisensUrl,
+  periode: `${d.serie[0].maaned}/${d.sisteMaaned}`,
+  oppdatert: d.oppdatert ?? d.endret ?? d.hentet,
+});
+const saker = await relaterteSaker(/rente|boliglån|bolig/i);
+---
+
+<Base title={seoTittel} description={description}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
+  <Brodsmuler items={sti} />
+  <header class="page-head">
+    <h1 class="page-title"><Symbol kind="data" />{tittel}</h1>
+    <p class="page-intro">
+      Statistisk sentralbyrå samler hver måned inn rentene på nye boliglån fra et utvalg banker og kredittforetak. Tallene
+      viser gjennomsnittet for husholdningene.
+    </p>
+  </header>
+
+  <section class="data-tall" aria-labelledby="siste">
+    <h2 class="band" id="siste">Gjennomsnittsrente på nye boliglån</h2>
+    <p class="data-verdi">{pst(d.rente)}</p>
+    <p class="varsel-setning">
+      Gjennomsnittsrenten på nye boliglån til husholdninger var {tallTekst(d.rente, 2)} prosent i {maaned}{forrige && <>, {endring(d.rente, forrige.rente)} {tallTekst(forrige.rente, 2)} prosent måneden før</>}.
+      {ifjor && <> For ett år siden var den {tallTekst(ifjor.rente, 2)} prosent.</>}
+      {typeof d.flytende === 'number' && <> Lån med flytende rente hadde i snitt {tallTekst(d.flytende, 2)} prosent.</>}
+      {typeof d.fast === 'number' && <> Lån med fast rente hadde i snitt {tallTekst(d.fast, 2)} prosent.</>}
+    </p>
+    <dl class="data-fakta">
+      <div>
+        <dt>Gjelder</dt>
+        <dd>{maaned}</dd>
+      </div>
+      <div>
+        <dt>Flytende rente</dt>
+        <dd>{pst(d.flytende)}</dd>
+      </div>
+      <div>
+        <dt>Fast rente</dt>
+        <dd>{pst(d.fast)}</dd>
+      </div>
+      <div>
+        <dt>Publisert av SSB</dt>
+        <dd>{d.oppdatert ? tidTekst(d.oppdatert) : '–'}</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="day" aria-labelledby="utvikling">
+    <h2 class="band" id="utvikling">De siste tre årene</h2>
+    <Graf
+      form="linje"
+      visTittel={false}
+      tittel={`Renten på nye boliglån de siste tre årene, nå ${pst(d.rente)}`}
+      under="Gjennomsnittsrente på nye boliglån til husholdninger, prosent"
+      enhet="prosent"
+      desimaler={2}
+      kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: d.tabell }}
+      serier={fraLinjer([
+        { navn: 'I alt', punkter: d.serie.map((p) => ({ etikett: maanedKort(p.maaned), verdi: p.rente })) },
+        { navn: 'Flytende', punkter: d.serie.map((p) => ({ etikett: maanedKort(p.maaned), verdi: p.flytende })) },
+        { navn: 'Fast', punkter: d.serie.map((p) => ({ etikett: maanedKort(p.maaned), verdi: p.fast })) },
+      ])}
+    />
+  </section>
+
+  <section class="day" aria-labelledby="hva-viser">
+    <h2 class="band" id="hva-viser">Hva viser tallene?</h2>
+    <div class="prose">
+      <p>
+        Tallene gjelder nye lån med pant i bolig som husholdningene har tatt opp i måneden, både nedbetalingslån og
+        rammelån. Flytende rente betyr her at renten er bundet i inntil tre måneder. Fast rente betyr at den er bundet i
+        mer enn tre måneder.
+      </p>
+      <p>
+        Fra 2018 er byggelån tatt med, og ifølge SSB kan det gjøre at renten varierer noe. Renten den enkelte får, kan
+        avvike fra gjennomsnittet. Se også <a href="/styringsrenten/">Styringsrenten nå</a>.
+      </p>
+    </div>
+  </section>
+
+  <DataKilde
+    kilde={{ navn: d.kilde.navn, url: 'https://www.ssb.no/statbank/table/10748', data: d.kilde.data, lisens: d.kilde.lisens, lisensUrl: d.kilde.lisensUrl }}
+    hentet={d.hentet}
+    oppdatert={d.oppdatert}
+    gammel={dataGammel(d.hentet, d.oppdatert, GAMMEL_MAANED_MS)}
+    merknad="Tallene er fra SSB tabell 10748."
+  />
+
+  {
+    saker.length > 0 && (
+      <section class="related" aria-labelledby="saker">
+        <h2 class="band" id="saker">Saker om tall fra SSB</h2>
+        {saker.map((h) => <StoryRow haber={h} dato />)}
+      </section>
+    )
+  }
+  <p class="tema-alle"><a href="/tall/">Flere tall og data</a></p>
+  <KiNotat tittel={tittel} url={pageUrl} bot />
+</Base>
