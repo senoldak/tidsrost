@@ -8,6 +8,9 @@ import Brodsmuler from '../../../components/Brodsmuler.astro';
 import { CATEGORIES, SITE } from '../../../lib/site';
 import { getNews, groupByDay, newsUrl, type Haber } from '../../../lib/news';
 import { ORG_ID, SITE_URL, WEBSITE_ID, breadcrumbs } from '../../../lib/seo';
+import OkonomiTall from '../../../components/OkonomiTall.astro';
+import { OKONOMI_TEMAER, okonomiRader } from '../../../lib/okonomi-tall';
+import { aktiveTemaer } from '../../../lib/temaer';
 
 // Kategori sayfaları sayfalanır: /kategori/<slug>/, /kategori/<slug>/2/ … Her sayfanın kendi canonical'ı vardır
 // (Base.astro, sayfanın kendi adresi) ve 2. sayfadan sonrası da site haritasına girer (astro.config.mjs).
@@ -38,6 +41,13 @@ const items = page.data;
 const nr = page.currentPage;
 const days = groupByDay(items);
 const forste = `${SITE_URL}/kategori/${slug}/`;
+// Ekonomi: ilk sayfada haberlerin üstünde rakam bloğu (diğer kategoriler ve 2. sayfadan sonrası değişmez).
+const okonomiBlokk = slug === 'okonomi' && nr === 1;
+const okonomiTemaer = okonomiBlokk
+  ? aktiveTemaer(await getNews())
+      .filter((t) => OKONOMI_TEMAER.includes(t.tema.slug))
+      .map((t) => ({ slug: t.tema.slug, navn: t.tema.navn }))
+  : [];
 const sideUrl = (n: number) => (n <= 1 ? forste : `${forste}${n}/`);
 const pageUrl = sideUrl(nr);
 const sideTekst = nr > 1 ? ` – side ${nr}` : '';
@@ -93,6 +103,7 @@ const jsonLd = {
       {page.total} {page.total === 1 ? 'sak' : 'saker'}{page.lastPage > 1 && ` · side ${nr} av ${page.lastPage}`}
     </p>
   </header>
+  {okonomiBlokk && <OkonomiTall rader={okonomiRader()} temaer={okonomiTemaer} />}
   {
     days.length > 0 ? (
       days.map((d) => (

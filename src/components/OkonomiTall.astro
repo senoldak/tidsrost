@@ -1,0 +1,51 @@
+---
+// Ekonomi kategori sayfasının ilk sayfasında, haber akışının üstündeki "Tall om økonomi" bloğu.
+// Satırlar src/lib/okonomi-tall.ts'ten gelir (/tall/ ile aynı metin); düzen /tall/ satırının sıkı hâli (DESIGN.md: kart yok).
+import Symbol from './Symbol.astro';
+import { kildeDeler } from '../lib/kilde-lenke.mjs';
+import { temaUrl } from '../lib/temaer';
+import type { TallRad } from '../lib/okonomi-tall';
+
+interface Props {
+  rader: TallRad[];
+  temaer: { slug: string; navn: string }[];
+}
+const { rader, temaer } = Astro.props;
+---
+
+<section class="okonomi-tall" aria-labelledby="okonomi-tall-tittel">
+  <h2 class="band" id="okonomi-tall-tittel">Tall om økonomi</h2>
+  <ul class="tall-liste">
+    {
+      rader.map((k) => (
+        <li class="tall-rad">
+          <p class="tall-verdi">{k.verdi}</p>
+          <div>
+            <h3>
+              <a href={k.url}>{k.navn}</a>
+            </h3>
+            <p class="tall-tekst">{k.tekst}</p>
+            <span class="tall-kilde">
+              <Symbol kind="kilde" />
+              Kilde: {kildeDeler(k.kilde).map((d) => (d.url ? <a href={d.url}>{d.tekst}</a> : d.tekst))}
+            </span>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="okonomi-tall-mer"><a href="/tall/">Alle tall og data →</a></p>
+  {
+    temaer.length > 0 && (
+      <p class="okonomi-temaer">
+        <span class="okonomi-temaer-tittel">Temaer</span>
+        {temaer.map((t, i) => (
+          <>
+            {i > 0 && ' · '}
+            <a href={temaUrl(t.slug)}>{t.navn}</a>
+          </>
+        ))}
+      </p>
+    )
+  }
+</section>

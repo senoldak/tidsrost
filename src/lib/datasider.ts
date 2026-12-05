@@ -9,17 +9,7 @@ export const GAMMEL_HENTET_MS = 3 * 86_400_000;
 export const GAMMEL_MAANED_MS = 45 * 86_400_000;
 export const GAMMEL_KVARTAL_MS = 120 * 86_400_000;
 
-const MND = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];
-const MND_KORT = ['jan.', 'feb.', 'mars', 'apr.', 'mai', 'juni', 'juli', 'aug.', 'sep.', 'okt.', 'nov.', 'des.'];
-
-/** '2026-09' → 'september 2026' */
-export const maanedTekst = (ym: string) => `${MND[Number(ym.slice(5, 7)) - 1]} ${ym.slice(0, 4)}`;
-/** '2026-09' → 'sep. 26' (grafik ekseni) */
-export const maanedKort = (ym: string) => `${MND_KORT[Number(ym.slice(5, 7)) - 1]} ${ym.slice(2, 4)}`;
-/** '2026K3' → '3. kvartal 2026' */
-export const kvartalTekst = (k: string) => `${k.slice(5)}. kvartal ${k.slice(0, 4)}`;
-/** '2026K3' → 'K3 26' */
-export const kvartalKort = (k: string) => `K${k.slice(5)} ${k.slice(2, 4)}`;
+export { maanedTekst, maanedKort, kvartalTekst, kvartalKort } from './format.mjs';
 
 /** Veri eski mi: biz uzun süredir alamadık ya da kaynağın son yayını beklenenden eski. */
 export const dataGammel = (hentet: string, oppdatert: string | null | undefined, grense: number) =>

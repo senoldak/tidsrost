@@ -53,10 +53,7 @@ export function aktiveVarsler(naa = new Date()): Farevarsel[] {
 
 export const NIVA_NAVN: Record<Farevarsel['niva'], string> = { gult: 'Gult', oransje: 'Oransje', rodt: 'Rødt' };
 
-export const prosent = (n: number) => `${n.toLocaleString('nb-NO', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} %`;
-
-export const datoTekst = (iso: string) =>
-  new Date(iso.length === 10 ? `${iso}T12:00:00Z` : iso).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Oslo' });
+export { prosent, datoTekst } from './format.mjs';
 
 // "torsdag 15. oktober kl. 22.10" (Norveççe saat yazımı nokta ile).
 export const tidTekst = (iso: string) =>

@@ -2235,6 +2235,59 @@ main.container {
   color: var(--water);
 }
 
+/* Økonomi-kategorien: tallblokk over sakene (samme rad som /tall/, tettere) */
+.okonomi-tall {
+  margin: 0 0 calc(var(--u) * 5);
+}
+
+.okonomi-tall .tall-rad {
+  padding: calc(var(--u) * 1.5) 0;
+}
+
+.okonomi-tall-mer,
+.okonomi-temaer {
+  margin: calc(var(--u) * 1.5) 0 0;
+  font: 500 0.9375rem/1.5 var(--frame);
+}
+
+.okonomi-temaer-tittel {
+  margin-right: 0.6em;
+  font-weight: 650;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  /* Telefonda yalnız değer ve ad: ilk haber ilk ekranda kalsın (kaynak hedef sayfada yazar). */
+  .okonomi-tall .tall-rad {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: calc(var(--u) * 1.5);
+    align-items: baseline;
+  }
+
+  .okonomi-tall .tall-verdi {
+    font-size: 1.25rem;
+  }
+
+  .okonomi-tall .tall-rad {
+    padding: var(--u) 0;
+  }
+
+  .okonomi-tall .tall-rad h3 {
+    margin: 0;
+    font-size: 1.0625rem;
+  }
+
+  .okonomi-tall .tall-tekst,
+  .okonomi-tall .tall-kilde,
+  .okonomi-temaer {
+    display: none;
+  }
+
+  .okonomi-tall {
+    margin-bottom: calc(var(--u) * 3);
+  }
+}
+
 /* Tall og data: gruppert gazetteer (verdi-kolonne + tekst, som nyhetsraden) */
 .tall-grupper {
   margin: 0 0 calc(var(--u) * 4);
