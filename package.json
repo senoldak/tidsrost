@@ -14,11 +14,11 @@
     "test": "node --test scripts/nyheter/*.test.mjs scripts/*.test.mjs scripts/data/*.test.mjs scripts/sosial/*.test.mjs src/lib/*.test.mjs src/lib/graf/*.test.mjs src/lib/graf/former/*.test.mjs src/lib/*.test.ts worker/*.test.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/archivo": "^5.3.0",
     "@fontsource-variable/source-serif-4": "^5.3.1",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "fontkitten": "^1.0.3",
     "sharp": "^0.35.5",
     "yaml": "^2.9.1"
