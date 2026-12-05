@@ -17972,7 +17972,18 @@
     "medier:9a5ac4ad10bb7398": "2026-12-05T07:01:02.526Z",
     "medier:47d7f45ecf82672d": "2026-12-05T07:01:02.526Z",
     "medier:acbe0c2bfa361927": "2026-12-05T07:01:02.526Z",
-    "medier:2d06b164e436820c": "2026-12-05T07:01:02.526Z"
+    "medier:2d06b164e436820c": "2026-12-05T07:01:02.526Z",
+    "medier:2af7aa10ff80122f": "2026-12-05T09:00:54.917Z",
+    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/line-jahr-om-kampen-for-kvinners-plass-i-skihopp/": "2026-12-05T09:00:54.917Z",
+    "medier:70e9caa552020e2e": "2026-12-05T09:00:54.917Z",
+    "medier:6865b68db010dcf3": "2026-12-05T09:00:54.917Z",
+    "medier:5683eb6d4df6c731": "2026-12-05T09:00:54.917Z",
+    "medier:93933e5307f5c7d8": "2026-12-05T09:00:54.917Z",
+    "medier:53bc7142b434f7da": "2026-12-05T09:00:54.917Z",
+    "medier:598709cb4ff48d53": "2026-12-05T09:00:54.917Z",
+    "medier:7eebf88de2ddaccd": "2026-12-05T09:00:54.917Z",
+    "medier:7523ea08bb39e38f": "2026-12-05T09:00:54.917Z",
+    "medier:75d1b763bc7a856b": "2026-12-05T09:00:54.917Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -18159,6 +18170,21 @@
       "p": 55,
       "v": "e56b82c8799c",
       "t": "2026-12-05T07:02:03.630Z"
+    },
+    "medier:70e9caa552020e2e": {
+      "p": 75,
+      "v": "e56b82c8799c",
+      "t": "2026-12-05T09:03:05.448Z"
+    },
+    "medier:598709cb4ff48d53": {
+      "p": 72,
+      "v": "e56b82c8799c",
+      "t": "2026-12-05T09:03:05.448Z"
+    },
+    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/line-jahr-om-kampen-for-kvinners-plass-i-skihopp/": {
+      "p": 45,
+      "v": "e56b82c8799c",
+      "t": "2026-12-05T09:03:05.448Z"
     }
   }
 }
