@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-05T13:06:39.146Z",
+  "hentet": "2026-12-05T15:04:16.408Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -54,8 +54,8 @@
         },
         {
           "dato": "2026-12-06",
-          "nivaa": 1,
-          "tekst": "Synkende nysnøgrense ned mot 500 moh. gjør at fokksnø legger seg i lesider i høyt til fjells."
+          "nivaa": 2,
+          "tekst": "Vær oppmerksom høyt til fjells hvor nedbøren stort sett har kommet som snø. Der kan ferske fokksnøflak kan gi middels store skred"
         }
       ]
     },
@@ -72,7 +72,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 2,
-          "tekst": "Synkende snøgrense til 300 moh gjør at det danner seg fersk fokksnø på den våte snøoverflaten. Skredfaren er fortsatt størst høyt til fjells hvor nedbøren i hovedsak har kommet som snø."
+          "tekst": "Vær oppmerksom høyt til fjells hvor nedbøren stort sett har kommet som snø. Der kan ferske fokksnøflak gi middels store skred"
         }
       ]
     },
@@ -89,7 +89,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 3,
-          "tekst": "Nedbøren går over til snø ned til ca. 300 moh. I høyfjellet hvor nedbøren har kommet som snø de siste dagene vil det fortsatt være stor fare for å løse ut tørre flakskred i fokksnøen."
+          "tekst": "Vær oppmerksom høyt til fjells hvor nedbøren stort sett har kommet som snø. Der kan ferske fokksnøflak gi store skred som løsner av seg selv"
         }
       ]
     },
@@ -106,7 +106,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 2,
-          "tekst": "Nedbøren går over til snø ned til ca. 500 moh. På de høyeste toppene hvor nedbøren tidlig gikk over til snø, kan vil det være fersk fokksnø som kan være lett å løse."
+          "tekst": "Vær oppmerksom høyt til fjells hvor nedbøren stort sett har kommet som snø. Der kan ferske fokksnøflak gi middels store skred"
         }
       ]
     },
@@ -123,7 +123,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 2,
-          "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fersk fokksnø."
+          "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder over mildværsgrensen der det finnes fersk fokksnø."
         }
       ]
     },
@@ -140,7 +140,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 3,
-          "tekst": "Tørre flakskred kan løsne av seg selv i høyden på grunn av nysnø og vind. Der det har kommet mye snø de siste dagene kan disse skred bli store."
+          "tekst": "Vær oppmerksom høyt til fjells hvor nedbøren stort sett har kommet som snø. Der kan ferske fokksnøflak gi store skred som løsner av seg selv."
         }
       ]
     },
@@ -156,8 +156,8 @@
         },
         {
           "dato": "2026-12-06",
-          "nivaa": 2,
-          "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fersk fokksnø over mildværsgrensen"
+          "nivaa": 1,
+          "tekst": "Generelt lite snø i regionen. Det er kun mulig å løse ut skred i enkelte leheng som samler fokksnø høyt til fjells."
         }
       ]
     },
@@ -174,7 +174,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 3,
-          "tekst": "Tørre flakskred kan løsne av seg selv i høyden på grunn av nysnø og vind. Der det har kommet mye snø de siste dagene kan disse skred bli store"
+          "tekst": "Skredfaren er størst i høyfjellet, der mye nysnø og sterk vind kan føre til at skred løsner av seg selv. Ved kysten og i lavlandet er skredfaren lavere."
         }
       ]
     },
@@ -191,7 +191,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 3,
-          "tekst": "Tørre flakskred kan løsne av seg selv i høyden på grunn av nysnø og vind. Der det har kommet mye snø de siste dagene kan disse skred bli store"
+          "tekst": "Skredfaren er størst i høyfjellet, der mye nysnø og sterk vind kan føre til at skred løsner av seg selv. Ved kysten og i lavlandet er skredfaren lavere."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 3,
-          "tekst": "Tørre flakskred kan løsne av seg selv i høyden på grunn av nysnø og vind. Der det har kommet mye snø de siste dagene kan disse skred bli store"
+          "tekst": "Skredfaren er størst i høyfjellet, der mye nysnø og sterk vind kan føre til at skred løsner av seg selv. Ved kysten og i lavlandet er skredfaren lavere."
         }
       ]
     },
@@ -224,8 +224,8 @@
         },
         {
           "dato": "2026-12-06",
-          "nivaa": 3,
-          "tekst": "Tørre flakskred kan løsne av seg selv i høyden på grunn av nysnø og vind."
+          "nivaa": 2,
+          "tekst": "Tørre flakskred kan løsne av seg selv i høyden på grunn av nysnø og vind. Ved kysten og i lavlandet er skredfaren lavere på grunn av lite snø."
         }
       ]
     },
@@ -242,7 +242,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Økende fare for å løse ut snøskred i leområder i høyfjellet der det kommer litt nysnø. Liten snøskredfare i lavlandet og der det er lite snø."
+          "tekst": "Mulig å løse ut små snøskred i leområder i fjellet der det kommer litt nysnø. Liten eller ingen snøskredfare i lavlandet på grunn av lite snø."
         }
       ]
     },
@@ -259,7 +259,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Økende fare for å løse ut snøskred i leområder i høyfjellet der det kommer litt nysnø. Liten snøskredfare i lavlandet og der det er lite snø."
+          "tekst": "Mulig å løse ut små snøskred i leområder i fjellet der det kommer litt nysnø. Liten eller ingen snøskredfare i lavlandet på grunn av lite snø."
         }
       ]
     },
@@ -276,7 +276,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Økende fare for å løse ut snøskred i leområder i høyfjellet der det kommer litt nysnø. Liten snøskredfare i lavlandet og der det er lite snø."
+          "tekst": "Mulig å løse ut små snøskred i leområder i fjellet der det kommer litt nysnø. Liten eller ingen snøskredfare i lavlandet på grunn av lite snø."
         }
       ]
     },
@@ -292,8 +292,8 @@
         },
         {
           "dato": "2026-12-06",
-          "nivaa": 1,
-          "tekst": "Lite snø og liten snøskredfare, kun mulig å løse ut skred i enkelte leheng med fokksnø høyt til fjells."
+          "nivaa": 2,
+          "tekst": "Snøskredfaren er liten de fleste steder, men vær forsiktig i leområder høyt til fjells der vinden har samlet nysnø. Her kan du løse ut små til middels store snøskred."
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Lite snø og generelt stabile forhold, men mulig å løse ut skred i enkelte leheng med fokksnø."
+          "tekst": "De fleste steder er forholdene stabile, men vær oppmerksom i områder der vinden har samlet snø."
         }
       ]
     },
@@ -327,7 +327,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Lite snø og liten snøskredfare, kun mulig å løse ut skred i enkelte leheng med fokksnø høyt til fjells."
+          "tekst": "Mulig å løse ut små snøskred i leområder i fjellet der det kommer litt nysnø. Liten eller ingen snøskredfare i lavlandet på grunn av lite snø."
         }
       ]
     },
@@ -344,7 +344,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Lite snø og liten snøskredfare, kun mulig å løse ut skred i enkelte leheng med fokksnø høyt til fjells."
+          "tekst": "Mulig å løse ut små snøskred i leområder i fjellet der det kommer litt nysnø. Liten eller ingen snøskredfare i lavlandet på grunn av lite snø."
         }
       ]
     },
@@ -378,7 +378,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Lite snø og liten snøskredfare, kun mulig å løse ut skred i enkelte leheng med fokksnø høyt til fjells."
+          "tekst": "Mulig å løse ut små snøskred i leområder i fjellet der det kommer litt nysnø. Liten eller ingen snøskredfare i lavlandet på grunn av lite snø."
         }
       ]
     },
@@ -412,7 +412,7 @@
         {
           "dato": "2026-12-06",
           "nivaa": 1,
-          "tekst": "Lite snø og liten snøskredfare"
+          "tekst": "Lite snø og liten snøskredfare."
         }
       ]
     }
