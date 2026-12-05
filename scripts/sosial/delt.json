@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "offisielle-anslag-2027": {
-    "tarih": "2026-11-28T07:07:22.084Z",
-    "ig_story": "18399983680205608",
-    "fb_post": "1343803192154866_122121389397509504",
-    "fb_story": "1637134714825716",
-    "ig_post": "17914475580481207",
-    "zaman": {
-      "ig_post": "2026-11-28T17:08:01.173Z"
-    },
-    "ig_reels": "18140008708652949",
-    "fb_reels": "980608714799926",
-    "reels": {
-      "gun": "2026-11-28",
-      "dilim": "kveld"
-    }
-  },
   "manchester-united-tapte-0-4-mot-brentford-etter-ajer-scoring": {
     "tarih": "2026-11-28T17:08:16.432Z",
     "ig_story": "18058729037803103",
@@ -565,5 +549,11 @@
     "ig_story": "18435800572148751",
     "fb_post": "1343803192154866_122122942893509504",
     "fb_story": "1190731149953311"
+  },
+  "statsbudsjettet-nye-samtaler-pa-stortinget-etter-resultatlos-fredag": {
+    "tarih": "2026-12-05T09:06:19.218Z",
+    "ig_story": "17982711177156346",
+    "fb_post": "1343803192154866_122122959423509504",
+    "fb_story": "2534175790409683"
   }
 }
