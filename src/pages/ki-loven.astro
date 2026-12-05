@@ -1,0 +1,224 @@
+---
+// "KI-loven og KI-forordningen: dette vet vi": sabit adresli rehber (spec 2026-12-05-ki-loven-design.md).
+// Her cümle bir resmî kaynağa dayanır ve satır içinde ona bağlanır; hukuki yorum yok.
+// Zaman çizelgesi elle tutulan src/data/ki-loven.json'dan; geçersiz dosya build'i düşürür (validerKiLoven).
+// Metin kaynakları değişirse: kaynağı yeniden oku, metni ve JSON'daki `endret`'i güncelle, `sistKontrollert`'ı ilerlet.
+import { jsonLdMetni } from '../lib/json-ld.mjs';
+import KiNotat from '../components/KiNotat.astro';
+import Base from '../layouts/Base.astro';
+import Symbol from '../components/Symbol.astro';
+import Brodsmuler from '../components/Brodsmuler.astro';
+import StoryRow from '../components/StoryRow.astro';
+import { getNews } from '../lib/news';
+import { aktiveTemaer } from '../lib/temaer';
+import { ORG_ID, SITE_URL, WEBSITE_ID, breadcrumbs } from '../lib/seo';
+import { dagerSiden, datoTekstKi, validerKiLoven } from '../lib/ki-loven.mjs';
+import data from '../data/ki-loven.json';
+
+type Hendelse = { dato: string; tekst: string; kilde: { navn: string; url: string }; plan?: boolean };
+const d = data as { sistKontrollert: string; endret: string; hendelser: Hendelse[] };
+validerKiLoven(d);
+// Okura uyarı gösterilmez (spec 5.4); yalnız build günlüğü.
+if (dagerSiden(d.sistKontrollert) > 45) console.warn('ki-loven.json: sist kontrollert for over 45 dager siden');
+
+// Satır içi bağlantıların adresleri; hepsi JSON'daki kaynaklar arasında (Kilder listesi oradan üretilir).
+const REG_HORING = 'https://www.regjeringen.no/no/dokumenter/3112327/id3112327/';
+const REG_PM = 'https://www.regjeringen.no/no/aktuelt/lov-om-kunstig-intelligens-i-norge-sendes-na-pa-horing/id3113732/';
+const NKOM_VAKT = 'https://nkom.no/aktuelt/nkom-blir-vaktbikkje-for-kunstig-intelligens-i-norge';
+const NKOM_MERK = 'https://nkom.no/ki/regulering/nye-krav-til-ki-merking-i-eu--hva-betyr-dette-for-norge';
+const STORTING =
+  'https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/EU-EOS-informasjon/EU-EOS-nytt/2026/eueos-nytt---29.-mai-2026/ny-side-utkast-til-retningslinjer-for-hoyrisiko-ki-systemer/';
+
+const kilder = [...new Map(d.hendelser.map((h) => [h.kilde.url, h.kilde])).values()];
+const brukt = [REG_HORING, REG_PM, NKOM_VAKT, NKOM_MERK, STORTING];
+const mangler = brukt.filter((u) => !kilder.some((k) => k.url === u));
+if (mangler.length) throw new Error(`ki-loven.astro: kilde mangler i ki-loven.json: ${mangler.join(', ')}`);
+
+const pageUrl = `${SITE_URL}/ki-loven/`;
+const tittel = 'KI-loven og KI-forordningen: dette vet vi';
+const seoTittel = 'KI-loven i Norge: status, tidsplan og hvem som fører tilsyn';
+const description =
+  'Norge skal få en lov om kunstig intelligens som gjennomfører EUs KI-forordning. Her er det offentlige kilder sier om hva regelverket er, hvor saken står og hvem som skal føre tilsyn.';
+
+const sti = [
+  { name: 'Forsiden', url: `${SITE_URL}/` },
+  { name: 'KI-loven', url: pageUrl },
+];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${pageUrl}#page`,
+      url: pageUrl,
+      name: tittel,
+      description,
+      inLanguage: 'nb',
+      dateModified: d.endret,
+      isPartOf: { '@id': WEBSITE_ID },
+      breadcrumb: breadcrumbs(sti),
+    },
+    {
+      '@type': 'Article',
+      '@id': `${pageUrl}#artikkel`,
+      mainEntityOfPage: { '@id': `${pageUrl}#page` },
+      headline: tittel,
+      description,
+      datePublished: '2026-12-05',
+      dateModified: d.endret,
+      author: { '@id': ORG_ID },
+      publisher: { '@id': ORG_ID },
+      about: { '@type': 'Thing', name: 'Kunstig intelligens' },
+      inLanguage: 'nb',
+    },
+  ],
+};
+
+const tema = aktiveTemaer(await getNews()).find((t) => t.tema.slug === 'kunstig-intelligens');
+const saker = tema?.saker.slice(0, 4) ?? [];
+---
+
+<Base title={seoTittel} description={description}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
+  <Brodsmuler items={sti} />
+  <header class="page-head">
+    <h1 class="page-title"><Symbol kind="data" />{tittel}</h1>
+    <p class="page-intro">{description}</p>
+  </header>
+
+  <section class="day" aria-labelledby="kort-fortalt">
+    <h2 class="band" id="kort-fortalt">Kort fortalt</h2>
+    <div class="prose">
+      <ul>
+        <li>
+          KI-forordningen er foreløpig ikke tatt inn i EØS-avtalen eller gjennomført i norsk rett, og gjelder derfor
+          ikke generelt i Norge (<a href={NKOM_MERK}>Nkom</a>).
+        </li>
+        <li>
+          Regjeringen har varslet en ny høring av KI-loven. Målet er å fremme lovforslag for Stortinget våren 2027
+          (<a href={NKOM_MERK}>Nkom</a>).
+        </li>
+        <li>
+          Nasjonal kommunikasjonsmyndighet (Nkom) er utpekt som koordinerende KI-tilsyn (<a href={REG_PM}>regjeringen</a>).
+        </li>
+        <li>
+          Norske virksomheter kan likevel bli omfattet av EUs nye krav til merking dersom de tilbyr KI-systemer i EU,
+          eller dersom resultatet fra et KI-system brukes i EU (<a href={NKOM_MERK}>Nkom</a>).
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="day" aria-labelledby="forordningen">
+    <h2 class="band" id="forordningen">Hva er KI-forordningen?</h2>
+    <div class="prose">
+      <p>
+        KI-forordningen er EUs regelverk for kunstig intelligens. Den ble vedtatt 13. juni 2024 og trådte i kraft i EUs
+        medlemsstater 1. august 2024 (<a href={REG_HORING}>regjeringen</a>). Ifølge Nkom setter forordningen regler for
+        hvordan KI kan brukes trygt og ansvarlig, med strengere krav for systemer som kan påvirke folks liv mye
+        (<a href={NKOM_VAKT}>Nkom</a>).
+      </p>
+      <p>
+        Forordningen deler KI-systemer inn i fire risikokategorier: uakseptabel, høy, begrenset og minimal risiko
+        (<a href={NKOM_VAKT}>Nkom</a>). KI-systemer med uakseptabel risiko ble forbudt i EU 2. februar 2025. Systemer
+        med høy risiko får strenge krav, og systemer med begrenset risiko må oppfylle krav til åpenhet. For systemer med
+        ingen eller minimal risiko har forordningen ingen krav (<a href={REG_PM}>regjeringen</a>).
+      </p>
+    </div>
+  </section>
+
+  <section class="day" aria-labelledby="status">
+    <h2 class="band" id="status">Hvor står saken i Norge?</h2>
+    <div class="prose">
+      <p>
+        Digitaliserings- og forvaltningsdepartementet sendte utkast til lov om kunstig intelligens på høring 30. juni
+        2025. Loven skal gjennomføre KI-forordningen i Norge. Regjeringen la da opp til at loven skulle tre i kraft fra
+        sensommeren 2026 (<a href={REG_PM}>regjeringen</a>). Høringsfristen var 30. september 2025
+        (<a href={REG_HORING}>regjeringen</a>).
+      </p>
+      <p>
+        I EU ble Europaparlamentet og Rådet 7. mai 2026 foreløpig enige om endringer i regelverket, kalt KI-omnibus,
+        blant annet om utsatte frister for høyrisikosystemer. I mai 2026 skrev departementet at reglene for høyrisiko
+        først vil gjelde i Norge når loven er vedtatt av Stortinget, og at det arbeider med å forberede en
+        lovproposisjon (<a href={STORTING}>Stortinget</a>).
+      </p>
+      <p>
+        Regjeringen har siden varslet en ny høring av KI-loven etter endringene i EUs regelverk. Målet er å fremme
+        lovforslag for Stortinget våren 2027 (<a href={NKOM_MERK}>Nkom</a>).
+      </p>
+    </div>
+  </section>
+
+  <section class="day" aria-labelledby="tilsyn">
+    <h2 class="band" id="tilsyn">Hvem fører tilsyn?</h2>
+    <div class="prose">
+      <p>
+        I mars 2025 ble det klart at Nasjonal kommunikasjonsmyndighet (Nkom) får ansvaret for å koordinere arbeidet med
+        KI-forordningen i Norge (<a href={NKOM_VAKT}>Nkom</a>). Utkastet til KI-lov foreslår en ansvarsfordeling mellom
+        Nkom som koordinerende markedstilsynsmyndighet og øvrige sektormyndigheter (<a href={REG_HORING}>regjeringen</a>).
+      </p>
+      <p>
+        Regjeringen har besluttet å opprette en KI-sandkasse hos Digitaliseringsdirektoratet (<a href={REG_PM}>regjeringen</a>).
+        Nkom har sagt at de vil samarbeide tett med Digitaliseringsdirektoratet og Datatilsynet om den regulatoriske
+        KI-sandkassen (<a href={NKOM_VAKT}>Nkom</a>).
+      </p>
+    </div>
+  </section>
+
+  <section class="day" aria-labelledby="gjelder">
+    <h2 class="band" id="gjelder">Hva gjelder allerede?</h2>
+    <div class="prose">
+      <p>
+        I EU kom det 2. august 2026 nye krav om åpenhet ved bruk av kunstig intelligens, i KI-forordningens artikkel 50.
+        Fordi forordningen ikke er tatt inn i EØS-avtalen, gjelder artikkel 50 foreløpig ikke generelt i Norge
+        (<a href={NKOM_MERK}>Nkom</a>).
+      </p>
+      <p>
+        Ifølge Nkom betyr ikke dette at KI-generert innhold er uregulert etter norsk rett. Personvernregelverket,
+        straffeloven, markedsføringsloven og annet teknologinøytralt regelverk gjelder også når KI utvikles og brukes
+        (<a href={NKOM_MERK}>Nkom</a>).
+      </p>
+    </div>
+  </section>
+
+  <section class="day" aria-labelledby="tidslinje">
+    <h2 class="band" id="tidslinje">Tidslinje</h2>
+    <ol class="ki-tidslinje">
+      {
+        d.hendelser.map((h) => (
+          <li>
+            <span class="ki-dato">
+              {datoTekstKi(h.dato)}
+              {h.plan && <> (planlagt)</>}
+            </span>
+            <span class="ki-tekst">
+              {h.tekst} <a href={h.kilde.url}>Kilde</a>
+            </span>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="day" aria-labelledby="kilder">
+    <h2 class="band" id="kilder">Kilder</h2>
+    <div class="prose">
+      <ul>
+        {kilder.map((k) => <li><a href={k.url}>{k.navn}</a></li>)}
+      </ul>
+      <p>Siden er til informasjon og er ikke juridisk rådgivning.</p>
+      <p>Sist kontrollert {datoTekstKi(d.sistKontrollert)}.</p>
+    </div>
+  </section>
+
+  {
+    saker.length > 0 && (
+      <section class="related" aria-labelledby="saker">
+        <h2 class="band" id="saker">Saker om kunstig intelligens</h2>
+        {saker.map((h) => <StoryRow haber={h} dato />)}
+      </section>
+    )
+  }
+  <p class="tema-alle"><a href="/kunstig-intelligens-i-norge/">Kunstig intelligens i Norge: tall fra SSB</a></p>
+  <KiNotat tittel={tittel} url={pageUrl} bot />
+</Base>

@@ -146,6 +146,14 @@ for (const [yol, fil, alan] of [
   } catch {}
 }
 if (veriTarihleri.size) veriTarihleri.set('/tall/', new Date(Math.max(...[...veriTarihleri.values()].map(Number))));
+// Rehber sayfaları (veri sayfası değil): lastmod elle tutulan JSON'un `endret`'inden; /tall/ tarihine ve veri haritasına girmez.
+const rehberTarihleri = new Map();
+for (const [yol, fil] of [['/ki-loven/', 'ki-loven.json']]) {
+  try {
+    const t = veriTarihi(JSON.parse(await readFile(fileURLToPath(new URL(`./src/data/${fil}`, import.meta.url)), 'utf8')));
+    if (t) rehberTarihleri.set(yol, t);
+  } catch {}
+}
 // Datasider (eget kart): sidene over, /tall/ og undersidene til navn, lønn, kommune og røde dager.
 const veriSayfasi = (yol) => veriTarihleri.has(yol) || /^\/(navn|lonn|kommune|rode-dager)\//.test(yol);
 
@@ -174,7 +182,7 @@ const siteHaritasi = sitemap({
     const merkez = yol.match(/^\/(navn|lonn|kommune)\/[^/]+\/$/)?.[1];
     const tarih = arkiv
       ? arkivDager.get(arkiv)?.sist
-      : (haberTarihleri.get(yol) ?? veriTarihleri.get(yol) ?? (merkez ? veriTarihleri.get(`/${merkez}/`) : undefined));
+      : (haberTarihleri.get(yol) ?? veriTarihleri.get(yol) ?? rehberTarihleri.get(yol) ?? (merkez ? veriTarihleri.get(`/${merkez}/`) : undefined));
     return tarih ? { ...oge, lastmod: tarih.toISOString() } : oge;
   },
   // Site haritası türe göre bölünür (sitemap-<tür>-0.xml; geri kalan sitemap-pages-0.xml). Search Console'da her
