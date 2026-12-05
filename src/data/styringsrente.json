@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-05T21:04:03.780Z",
+  "hentet": "2026-12-05T23:04:41.250Z",
   "kilde": {
     "navn": "Norges Bank",
     "url": "https://www.norges-bank.no/tema/pengepolitikk/Styringsrenten/",
@@ -171,5 +171,6 @@
       "fra": "2026-09-25",
       "rente": 4.5
     }
-  ]
+  ],
+  "endret": "2026-12-05T21:04:03.780Z"
 }

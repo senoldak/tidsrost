@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-05T21:04:06.657Z",
+  "hentet": "2026-12-05T23:04:44.660Z",
   "kilde": {
     "navn": "Statistisk sentralbyrå (SSB)",
     "url": "https://www.ssb.no/",
@@ -194,5 +194,6 @@
       "maaned": "2026-10",
       "tolvMnd": 3.6
     }
-  ]
+  ],
+  "endret": "2026-12-05T21:04:06.657Z"
 }
