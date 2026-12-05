@@ -3,6 +3,7 @@
 // Şablonla yazılan veri kaynakları (uyarılar, kur, istatistik) puanlanmaz: kendi eşikleri var.
 import { createHash } from 'node:crypto';
 import { gemini } from './lib.mjs';
+import { puanla, kararAcik, soruMetni } from './karar.mjs';
 
 // 2026-10-17 site sahibinin kararıyla ölçek 1–5'ten 1–100'e geçti, eşik 3/5'ten 3,5/5'e, yani 70/100'e çıktı
 // (tam sayılı 1–5'te 3,5 pratikte 4 olurdu).
@@ -22,7 +23,29 @@ export const PUAN_ISTEM = `Du er vaktsjef i en norsk nettavis for et bredt publi
 1–29 = ingen nyhetsverdi for allmennheten (interne saker, påminnelser, generell informasjon).
 Finjuster innenfor intervallet. 70 eller mer publiseres: gi det bare til saker leserne virkelig bør få med seg, og gi ikke 70 hvis du er usikker.
 Vurder bare nyhetsverdien, ikke kilden. Svar med ett poeng per nummer.`;
-export const PUAN_VERSJON = createHash('sha256').update(`${PUAN_ISTEM}|${MIN_VIKTIGHET}`).digest('hex').slice(0, 12);
+
+// Decisions API ile puanlama (Gemini 'score' sorusu): model sayı üretmez, düzeylere olasılık verir; puan = round(Σ p × temsil).
+// Etiketler PUAN_ISTEM'deki bant tanımlarının kısa hâli; eşik (MIN_VIKTIGHET) değişmez.
+export const BANTLAR = [
+  { etiket: 'Ingen nyhetsverdi for allmennheten', temsil: 15 },
+  { etiket: 'Smal eller rutinepreget', temsil: 40 },
+  { etiket: 'Nyttig for en tydelig gruppe lesere', temsil: 60 },
+  { etiket: 'Klar nyhet med betydning for mange', temsil: 80 },
+  { etiket: 'Stor nyhet de fleste i Norge bør få med seg', temsil: 95 },
+];
+
+// PUAN_ISTEM'den yalnız sayı biçimi cümleleri atıldı (1–100 aralığı, ince ayar, 70 eşiği, "poeng per nummer"); politika ve bant tanımları aynı.
+export const PUAN_YONERGESI = `Du er vaktsjef i en norsk nettavis for et bredt publikum. Du får én sak om gangen og vurderer nyhetsverdien på disse nivåene:
+Stor nyhet de fleste i Norge bør få med seg = vedtak med bred virkning, store hendelser, viktige tall.
+Klar nyhet med betydning for mange = inkl. konkrete saker som direkte påvirker hverdagen i Norge: husholdningsøkonomi, strøm/energi, transport, helse, utdanning og forbrukerrettigheter.
+Nyttig for en tydelig gruppe lesere = nyttig nyhet for en tydelig gruppe lesere.
+Smal eller rutinepreget = tilsettinger, arrangementer, høringer uten nytt innhold, mindre tilskudd.
+Ingen nyhetsverdi for allmennheten = interne saker, påminnelser, generell informasjon.
+Høye nivåer bare for saker leserne virkelig bør få med seg; velg lavere nivå hvis du er usikker.
+Vurder bare nyhetsverdien, ikke kilden.`;
+export const PUAN_SORUSU = (tittel) => `Sak: ${soruMetni(tittel)}\nHvor stor nyhetsverdi har saken for et bredt norsk publikum?`;
+
+export const PUAN_VERSJON = createHash('sha256').update(`${PUAN_ISTEM}|${MIN_VIKTIGHET}|karar1`).digest('hex').slice(0, 12);
 export const PUAN_GECERLI_MS = 3 * 864e5;
 
 const SKJEMA = {
@@ -39,12 +62,29 @@ const SKJEMA = {
 // medier adaylarının başlığında site sayısı parantez içinde durur; modele gösterilmez.
 const rentTittel = (k) => k.tittel.replace(/\s*\([^)]*\)\s*$/, '');
 
+// Bugünkü Flash-Lite yolu (yedek): adaylar numaralı listeyle tek çağrıda puanlanır. Döner: Map(nr → puan) ya da cevap yoksa null.
+async function flashVurder(sor, kall) {
+  const svar = await kall({
+    schema: SKJEMA,
+    tenkning: 'minimal',
+    prompt: `${PUAN_ISTEM}
+
+${sor.map(({ navn, k }, i) => `${i}. [${navn}] ${rentTittel(k)}`).join('\n')}`,
+  });
+  if (!svar?.poeng) return null;
+  const nr2p = new Map();
+  for (const { nr, poeng: p } of svar.poeng) if (Number.isInteger(nr) && sor[nr] && Number.isInteger(p)) nr2p.set(nr, p);
+  return nr2p;
+}
+
 /**
- * hukommelse: kalıcı puan önbelleği { id: { p, v, t } } (çağıran durum dosyasında saklar; bu fonksiyon yeni puanları yazar).
- * kandidater: { kildenavn: [kandidat] }. Döner: Map(kandidat → puan), ya da Gemini cevap vermezse null
+ * hukommelse: kalıcı puan önbelleği { id: { p, v, t, k } } (k: 'karar' | 'flash'; çağıran durum dosyasında saklar; bu fonksiyon yeni puanları yazar).
+ * kandidater: { kildenavn: [kandidat] }. Döner: Map(kandidat → puan), ya da Flash yolu cevap vermezse null
  * (o zaman puanlanan haberler bu tur yazılmaz).
+ * Önce Decisions API (karar; GEMINI_API_KEY varsa ve GEMINI_KARAR=0 değilse); cevap alınamayan parçalar Flash-Lite'a (kall) gider.
+ * karar'ın "cevapsız" (null) dediği aday puansız kalır: Map'e girmez, önbelleğe yazılmaz, Flash'a sorulmaz.
  */
-export async function vurder(kandidater, { kall = gemini, hukommelse = {}, na = Date.now() } = {}) {
+export async function vurder(kandidater, { kall = gemini, hukommelse = {}, na = Date.now(), karar = puanla, env = process.env } = {}) {
   const liste = Object.entries(kandidater)
     .filter(([navn]) => !UTEN_VURDERING.has(navn))
     .flatMap(([navn, l]) => l.map((k) => ({ navn, k })))
@@ -63,20 +103,24 @@ export async function vurder(kandidater, { kall = gemini, hukommelse = {}, na = 
     else sor.push({ navn, k });
   }
   if (!sor.length) return poeng;
-  const svar = await kall({
-    schema: SKJEMA,
-    tenkning: 'minimal',
-    prompt: `${PUAN_ISTEM}
-
-${sor.map(({ navn, k }, i) => `${i}. [${navn}] ${rentTittel(k)}`).join('\n')}`,
-  });
-  if (!svar?.poeng) return null;
-  for (const { nr, poeng: p } of svar.poeng) {
-    if (Number.isInteger(nr) && sor[nr] && Number.isInteger(p)) {
-      const verdi = Math.min(100, Math.max(1, p));
-      poeng.set(sor[nr].k, verdi);
-      hukommelse[sor[nr].k.id] = { p: verdi, v: PUAN_VERSJON, t: new Date(na).toISOString() };
-    }
+  const yaz = (k, p, kaynak) => {
+    const verdi = Math.min(100, Math.max(1, p));
+    poeng.set(k, verdi);
+    hukommelse[k.id] = { p: verdi, v: PUAN_VERSJON, t: new Date(na).toISOString(), k: kaynak };
+  };
+  let flasha = sor;
+  if (kararAcik(env)) {
+    const sonuc = await karar({ yonerge: PUAN_YONERGESI, metinler: sor.map(({ k }) => rentTittel(k)), bantlar: BANTLAR, soru: PUAN_SORUSU, amac: 'viktighet/puan', env });
+    flasha = [];
+    sor.forEach((x, j) => {
+      if (sonuc[j] === undefined) flasha.push(x); // parça başarısız: yedek yol
+      else if (sonuc[j] !== null) yaz(x.k, sonuc[j], 'karar'); // null: cevapsız, puansız kalır
+    });
+  }
+  if (flasha.length) {
+    const nr2p = await flashVurder(flasha, kall);
+    if (!nr2p) return null;
+    for (const [nr, p] of nr2p) yaz(flasha[nr].k, p, 'flash');
   }
   return poeng;
 }

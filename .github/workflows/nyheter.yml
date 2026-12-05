@@ -73,6 +73,8 @@ jobs:
           MAKS_PER_KJORING: ${{ vars.MAKS_PER_KJORING }}
           # Ortak yayın kapısının ikinci okuması (motor/ortak/kapi.mjs): vars.KAPI_MOD = kapali | golge | acik (boşsa kapalı).
           KAPI_MOD: ${{ vars.KAPI_MOD }}
+          # Önem puanlaması için Gemini Decisions API (scripts/nyheter/karar.mjs): vars.GEMINI_KARAR=0 kapatır, Flash-Lite yoluna döner.
+          GEMINI_KARAR: ${{ vars.GEMINI_KARAR }}
           # Kaynağa yakın taslağı kaynaksız yeniden yazma (scripts/nyheter/faktaark.mjs): vars.FAKTAARK=0 kapatır.
           FAKTAARK: ${{ vars.FAKTAARK }}
           # Günlük "Farevarsler <dag>" derlemesi kapalı (scripts/nyheter/farevarsel-bryter.mjs); vars.FAREVARSEL_DAGSSIDE=1 geri açar.
