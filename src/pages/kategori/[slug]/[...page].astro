@@ -9,7 +9,8 @@ import { CATEGORIES, SITE } from '../../../lib/site';
 import { getNews, groupByDay, newsUrl, type Haber } from '../../../lib/news';
 import { ORG_ID, SITE_URL, WEBSITE_ID, breadcrumbs } from '../../../lib/seo';
 import OkonomiTall from '../../../components/OkonomiTall.astro';
-import { OKONOMI_TEMAER, okonomiRader } from '../../../lib/okonomi-tall';
+import { OKONOMI_TEMAER, okonomiRader, radKi } from '../../../lib/okonomi-tall';
+import kiData from '../../../data/kunstig-intelligens.json';
 import { aktiveTemaer } from '../../../lib/temaer';
 
 // Kategori sayfaları sayfalanır: /kategori/<slug>/, /kategori/<slug>/2/ … Her sayfanın kendi canonical'ı vardır
@@ -43,6 +44,13 @@ const days = groupByDay(items);
 const forste = `${SITE_URL}/kategori/${slug}/`;
 // Ekonomi: ilk sayfada haberlerin üstünde rakam bloğu (diğer kategoriler ve 2. sayfadan sonrası değişmez).
 const okonomiBlokk = slug === 'okonomi' && nr === 1;
+// Teknoloji: ilk sayfada yapay zekâ rakamı ve tema bağlantısı (tema sayfası varsa).
+const teknologiBlokk = slug === 'teknologi' && nr === 1;
+const teknologiTemaer = teknologiBlokk
+  ? aktiveTemaer(await getNews())
+      .filter((t) => t.tema.slug === 'kunstig-intelligens')
+      .map((t) => ({ slug: t.tema.slug, navn: t.tema.navn }))
+  : [];
 const okonomiTemaer = okonomiBlokk
   ? aktiveTemaer(await getNews())
       .filter((t) => OKONOMI_TEMAER.includes(t.tema.slug))
@@ -104,6 +112,7 @@ const jsonLd = {
     </p>
   </header>
   {okonomiBlokk && <OkonomiTall rader={okonomiRader()} temaer={okonomiTemaer} />}
+  {teknologiBlokk && <OkonomiTall tittel="Tall om teknologi" id="teknologi-tall-tittel" rader={[radKi(kiData.befolkning)]} temaer={teknologiTemaer} />}
   {
     days.length > 0 ? (
       days.map((d) => (

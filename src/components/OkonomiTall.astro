@@ -1,5 +1,5 @@
 ---
-// Ekonomi kategori sayfasının ilk sayfasında, haber akışının üstündeki "Tall om økonomi" bloğu.
+// Kategori sayfasının ilk sayfasında, haber akışının üstündeki rakam bloğu ("Tall om økonomi", "Tall om teknologi").
 // Satırlar src/lib/okonomi-tall.ts'ten gelir (/tall/ ile aynı metin); düzen /tall/ satırının sıkı hâli (DESIGN.md: kart yok).
 import Symbol from './Symbol.astro';
 import { kildeDeler } from '../lib/kilde-lenke.mjs';
@@ -9,12 +9,15 @@ import type { TallRad } from '../lib/okonomi-tall';
 interface Props {
   rader: TallRad[];
   temaer: { slug: string; navn: string }[];
+  tittel?: string;
+  /** Başlık id'si; aynı sayfada iki blok olmasa da her kategori kendi id'sini taşır. */
+  id?: string;
 }
-const { rader, temaer } = Astro.props;
+const { rader, temaer, tittel = 'Tall om økonomi', id = 'okonomi-tall-tittel' } = Astro.props;
 ---
 
-<section class="okonomi-tall" aria-labelledby="okonomi-tall-tittel">
-  <h2 class="band" id="okonomi-tall-tittel">Tall om økonomi</h2>
+<section class="okonomi-tall" aria-labelledby={id}>
+  <h2 class="band" id={id}>{tittel}</h2>
   <ul class="tall-liste">
     {
       rader.map((k) => (

@@ -7,7 +7,8 @@ import Base from '../layouts/Base.astro';
 import Symbol from '../components/Symbol.astro';
 import Brodsmuler from '../components/Brodsmuler.astro';
 import { kildeDeler } from '../lib/kilde-lenke.mjs';
-import { radArbeid, radBolig, radBoliglan, radPris, radRente, radStrom, radValuta } from '../lib/okonomi-tall';
+import { radArbeid, radBolig, radBoliglan, radKi, radPris, radRente, radStrom, radValuta } from '../lib/okonomi-tall';
+import ki from '../data/kunstig-intelligens.json';
 import valuta from '../data/valutakurser.json';
 import boliglan from '../data/boliglansrente.json';
 import strom from '../data/strompris.json';
@@ -58,6 +59,7 @@ const grupper = [
   { id: 'priser', navn: 'Priser og penger' },
   { id: 'arbeid', navn: 'Arbeid og lønn' },
   { id: 'folk', navn: 'Folk og steder' },
+  { id: 'teknologi', navn: 'Teknologi' },
   { id: 'vaer', navn: 'Vær og varsler' },
   { id: 'kalender', navn: 'Kalender' },
 ];
@@ -150,6 +152,7 @@ const kort = [
   radValuta(valuta),
   radBoliglan(boliglan),
   radStrom(strom),
+  radKi(ki.befolkning),
   {
     url: '/farevarsler/',
     navn: 'Farevarsler i Norge',

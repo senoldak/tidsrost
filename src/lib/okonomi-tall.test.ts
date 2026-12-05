@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { OKONOMI_TEMAER, okonomiRader, radBolig, radBoliglan, radRente, radStrom, radValuta } from './okonomi-tall.ts';
+import { OKONOMI_TEMAER, okonomiRader, radBolig, radBoliglan, radRente, radStrom, radValuta, radKi } from './okonomi-tall.ts';
 
 test('okonomiRader gir de fem nå-radene i fast rekkefølge', () => {
   assert.deepEqual(
@@ -70,4 +70,17 @@ test('radValuta bruker eurokursens egen dato og sier at det er euro', () => {
   const rad = radValuta({ sisteDato: '2026-12-07', kurser: [{ kode: 'EUR', kurs: 10.7485, dato: '2026-12-04' }] });
   assert.equal(rad.tekst, 'Én euro i norske kroner, Norges Banks kurs 4. desember 2026.');
   assert.equal(rad.kort, 'Norges Bank · 1 euro, 4. desember 2026');
+});
+
+test('radKi: andel, år og kort kildelinje', () => {
+  const r = radKi({ andel: 69, sisteAar: '2026' });
+  assert.equal(r.url, '/kunstig-intelligens-i-norge/');
+  assert.equal(r.verdi, '69 %');
+  assert.equal(r.tekst, 'Andel 16–79 år som har brukt generative KI-verktøy siste tre måneder, 2026.');
+  assert.equal(r.kort, 'SSB · 16–79 år, 2026');
+  assert.equal(r.gruppe, 'teknologi');
+});
+
+test('radKi: uten andel vises tankestrek', () => {
+  assert.equal(radKi({ andel: null, sisteAar: '2026' }).verdi, '–');
 });

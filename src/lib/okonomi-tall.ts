@@ -10,7 +10,7 @@ import arbeidData from '../data/arbeidsledighet.json' with { type: 'json' };
 import valutaData from '../data/valutakurser.json' with { type: 'json' };
 
 // kort: telefonda metin ve kaynak satırı yerine gösterilen tek satır (kaynak · dönem), rakam tarihsiz kalmasın.
-export type TallRad = { url: string; navn: string; verdi: string; tekst: string; kilde: string; kort: string; gruppe: 'priser' | 'arbeid' };
+export type TallRad = { url: string; navn: string; verdi: string; tekst: string; kilde: string; kort: string; gruppe: 'priser' | 'arbeid' | 'teknologi' };
 
 /** Ekonomi bloğunda bağlantısı gösterilen temalar (sayfası üretilmişse). */
 export const OKONOMI_TEMAER = ['norges-bank', 'oljefondet', 'ssb', 'finanstilsynet', 'skatteetaten', 'forbrukerradet', 'konkurransetilsynet'];
@@ -96,6 +96,17 @@ export const radStrom = (s: { iAlt: number; sisteKvartal: string }): TallRad => 
   kilde: 'SSB',
   kort: `SSB · ${kvartalTekst(s.sisteKvartal)}`,
   gruppe: 'priser',
+});
+
+/** /tall/ "Teknologi" grubu ve teknoloji kategori bloğu (src/data/kunstig-intelligens.json, SSB 14365). */
+export const radKi = (b: { andel: number | null; sisteAar: string }): TallRad => ({
+  url: '/kunstig-intelligens-i-norge/',
+  navn: 'Kunstig intelligens i Norge',
+  verdi: typeof b.andel === 'number' ? `${tallTekst(b.andel, Number.isInteger(b.andel) ? 0 : 1)} %` : '–',
+  tekst: `Andel 16–79 år som har brukt generative KI-verktøy siste tre måneder, ${b.sisteAar}.`,
+  kilde: 'SSB',
+  kort: `SSB · 16–79 år, ${b.sisteAar}`,
+  gruppe: 'teknologi',
 });
 
 /** Ekonomi bloğunun satırları, sabit sırayla. */
