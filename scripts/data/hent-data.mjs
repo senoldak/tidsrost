@@ -12,7 +12,7 @@ import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { acilDurdurma } from '../nyheter/kapi.mjs';
-import { RENTE_KILDE, VARSEL_KILDE, farevarsler, hasterPublisering, lesSdmxCsv, sammeInnhold, styringsrente } from './data.mjs';
+import { RENTE_KILDE, VARSEL_KILDE, endretTidspunkt, farevarsler, hasterPublisering, lesSdmxCsv, sammeInnhold, styringsrente } from './data.mjs';
 import { NVE_KILDE, fareKommuner, nveFareUrl, nveSnoskredUrl, snoskred } from './nve.mjs';
 import { SSB_KILDE, ssbUrl } from './ssb.mjs';
 import { arbeidsledighet, barnIdrett, boligpriser, kpiHistorisk, prisstigning } from './ssb-sider.mjs';
@@ -230,6 +230,8 @@ for (const jobb of JOBBER) {
       ny = { hentet: new Date().toISOString(), ...lagret };
       ulik = !sammeInnhold(gammel, ny);
     }
+    // lastmod içeriğin değiştiği anı izler; içerik aynıysa eski tarih korunur.
+    ny.endret = endretTidspunkt(gammel, ulik, ny.hentet);
     await writeFile(fil, (jobb.kompakt ? JSON.stringify(ny) : JSON.stringify(ny, null, 2)) + '\n', 'utf8');
     const haster = hasterPublisering(jobb.fil, gammel, ny);
     if (haster) endret = true;

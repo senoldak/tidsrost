@@ -87,10 +87,19 @@ export function farevarsler(json) {
     .sort((a, b) => rang[a.niva] - rang[b.niva] || String(a.start).localeCompare(String(b.start)) || a.omrade.localeCompare(b.omrade, 'nb'));
 }
 
-/** İki veri nesnesi, alma zamanı (hentet) dışında aynı mı? Yayın yalnızca içerik değişince tetiklenir. */
+/** İki veri nesnesi, alma (hentet) ve değişme (endret) zamanı dışında aynı mı? Yayın yalnızca içerik değişince tetiklenir. */
 export function sammeInnhold(a, b) {
-  const ren = (o) => JSON.stringify({ ...(o ?? {}), hentet: undefined });
+  const ren = (o) => JSON.stringify({ ...(o ?? {}), hentet: undefined, endret: undefined });
   return ren(a) === ren(b);
+}
+
+/**
+ * İçeriğin son değiştiği an (site haritasındaki lastmod buradan gelir, alma anından değil).
+ * İçerik değiştiyse ya da eski dosya yoksa `naa`; değişmediyse eski `endret`, o da yoksa eski `hentet`.
+ */
+export function endretTidspunkt(gammel, ulik, naa) {
+  if (ulik || !gammel) return naa;
+  return gammel.endret ?? gammel.hentet ?? naa;
 }
 
 /**

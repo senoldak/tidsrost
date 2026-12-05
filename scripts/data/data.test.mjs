@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { farevarsler, hasterPublisering, lesSdmxCsv, sammeInnhold, styringsrente } from './data.mjs';
+import { endretTidspunkt, farevarsler, hasterPublisering, lesSdmxCsv, sammeInnhold, styringsrente } from './data.mjs';
 
 const CSV = `FREQ;Frequency;INSTRUMENT_TYPE;Instrument Type;TENOR;Tenor;UNIT_MEASURE;Unit of Measure;DECIMALS;COLLECTION;Collection Indicator;TIME_PERIOD;OBS_VALUE;CALC_METHOD;Calculation Method
 B;Business;KPRA;Key policy rate;SD;Policy rate;R;Rate;2;E;End of day;2025-01-02;4.5;;
@@ -124,4 +124,27 @@ test('styringsrente: trinn = seriens første dag + hver endring, eldst først', 
     { fra: '2018-09-21', rente: 0.75 },
     { fra: '2019-03-22', rente: 1 },
   ]);
+});
+
+test('sammeInnhold ser bort fra endret-tidspunktet også', () => {
+  assert.equal(sammeInnhold({ hentet: 'a', endret: 'x', v: 1 }, { hentet: 'b', v: 1 }), true);
+});
+
+test('endretTidspunkt: nytt innhold gir nå', () => {
+  assert.equal(endretTidspunkt({ endret: '2026-11-01T00:00:00.000Z' }, true, '2026-12-05T10:00:00.000Z'), '2026-12-05T10:00:00.000Z');
+});
+
+test('endretTidspunkt: uendret innhold beholder gammelt endret', () => {
+  assert.equal(
+    endretTidspunkt({ hentet: '2026-12-05T08:00:00.000Z', endret: '2026-11-01T00:00:00.000Z' }, false, '2026-12-05T10:00:00.000Z'),
+    '2026-11-01T00:00:00.000Z',
+  );
+});
+
+test('endretTidspunkt: gammel fil uten endret faller tilbake til hentet', () => {
+  assert.equal(endretTidspunkt({ hentet: '2026-12-01T00:00:00.000Z' }, false, '2026-12-05T10:00:00.000Z'), '2026-12-01T00:00:00.000Z');
+});
+
+test('endretTidspunkt: ingen gammel fil gir nå', () => {
+  assert.equal(endretTidspunkt(null, false, '2026-12-05T10:00:00.000Z'), '2026-12-05T10:00:00.000Z');
 });

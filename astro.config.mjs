@@ -9,6 +9,7 @@ import { apenForSok } from './src/lib/sok-synlighet.mjs';
 import { googleTestIder } from './src/lib/google-test.mjs';
 import { osloDag } from './src/lib/apenhet.mjs';
 import { ARKIV_TERSKEL } from './src/lib/arkiv.mjs';
+import { veriTarihi } from './src/lib/veri-tarihi.mjs';
 import ordbok from './src/data/ordbok.json' with { type: 'json' };
 import { satteri } from '@astrojs/markdown-satteri';
 import { satteriOrd } from './src/lib/rehype-ord.mjs';
@@ -136,8 +137,8 @@ for (const [yol, fil, alan] of [
 ]) {
   try {
     const j = JSON.parse(await readFile(fileURLToPath(new URL(`./src/data/${fil}`, import.meta.url)), 'utf8'));
-    const t = new Date((alan ? j[alan]?.hentet : null) ?? j.hentet);
-    if (!Number.isNaN(t.getTime())) veriTarihleri.set(yol, t);
+    const t = veriTarihi(j, alan);
+    if (t) veriTarihleri.set(yol, t);
   } catch {}
 }
 if (veriTarihleri.size) veriTarihleri.set('/tall/', new Date(Math.max(...[...veriTarihleri.values()].map(Number))));
