@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-05T21:40:51.142Z",
+  "hentet": "2026-12-05T21:57:02.511Z",
   "kilde": {
     "ssb": {
       "navn": "Statistisk sentralbyrå (SSB)",
@@ -91,7 +91,7 @@
     "naering": [
       {
         "kode": "58-63",
-        "navn": "IT og media mv.",
+        "navn": "IT- og medievirksomhet mv.",
         "andel": 90
       },
       {
@@ -101,7 +101,7 @@
       },
       {
         "kode": "10-39",
-        "navn": "Industri, kraft- og vannforsyning, avløp og renovasjon",
+        "navn": "Industri, kraft- og vannforsyning, avløp, renovasjon og opprydding",
         "andel": 51
       },
       {
@@ -233,5 +233,5 @@
       }
     ]
   },
-  "endret": "2026-12-05T21:40:51.142Z"
+  "endret": "2026-12-05T21:57:02.511Z"
 }

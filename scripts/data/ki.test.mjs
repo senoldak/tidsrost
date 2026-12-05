@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { EUROPA_LAND, eurostatUrl, kiBefolkning, kiEuropa, kiForetak } from './ki.mjs';
+import { EUROPA_LAND, eurostatUrl, hentEuropa, kiBefolkning, kiEuropa, kiForetak } from './ki.mjs';
 
 // Küçük JSON-stat2 kurucusu (ssb-sider.test.mjs ile aynı): dims = [[ad, [[kod, etiket], ...]], ...]; deger(satır) → sayı ya da null.
 function lag(dims, deger) {
@@ -130,7 +130,7 @@ test('kiForetak: I alt, næringer sortert, størrelse i tabellrekkefølge', () =
   assert.equal(f.andel, 30);
   assert.deepEqual(f.naering.map((n) => n.kode), ['58-63', '10-39', '41-43']);
   assert.ok(!f.naering.some((n) => n.kode === '_T'));
-  assert.equal(f.naering[0].navn, 'IT og media mv.');
+  assert.equal(f.naering[0].navn, 'IT- og medievirksomhet mv.');
   assert.deepEqual(f.storrelse.map((s) => s.kode), ['02', '03', '04', '05']);
   assert.equal(f.storrelse[0].andel, 32);
   assert.deepEqual(f.teknologier.map((t) => t.kode), ['MaskinLaering', 'TekstAnalyse']);
@@ -169,14 +169,40 @@ test('eurostatUrl ber om GE10, PC_ENT og E_AI_TANY for fire land', () => {
 
 test('kiForetak: bokmålsnavn for næring, størrelse og teknologi, SSB-navn for ukjent kode', () => {
   const f = kiForetak(foretakJson());
-  assert.equal(f.naering.find((n) => n.kode === '58-63').navn, 'IT og media mv.');
+  assert.equal(f.naering.find((n) => n.kode === '58-63').navn, 'IT- og medievirksomhet mv.');
   assert.equal(f.naering.find((n) => n.kode === '41-43').navn, 'Bygg og anlegg');
   assert.equal(f.storrelse[0].navn, '10–19 sysselsatte');
   assert.equal(f.storrelse[3].navn, '100 sysselsatte eller flere');
   assert.equal(f.teknologier.find((t) => t.kode === 'TekstAnalyse').navn, 'Tekstanalyse');
   const ukjent = foretakJson();
-  ukjent.dimension.NACE2025.category.label['10-39'] = 'Ny næring';
   ukjent.dimension.NACE2025.category.index = { _T: 0, X1: 1, '41-43': 2, '58-63': 3 };
   ukjent.dimension.NACE2025.category.label = { _T: 'I alt', X1: 'Ukjent næring', '41-43': 'B', '58-63': 'C' };
   assert.ok(kiForetak(ukjent).naering.some((n) => n.kode === 'X1' && n.navn === 'Ukjent næring'));
+});
+
+test('kiForetak: industri-navnet beholder hele SSB-dekningen', () => {
+  const f = kiForetak(foretakJson());
+  assert.equal(f.naering.find((n) => n.kode === '10-39').navn, 'Industri, kraft- og vannforsyning, avløp, renovasjon og opprydding');
+});
+
+test('kiBefolkning: kaster når hovedtallet mangler (f.eks. omdøpt kode)', () => {
+  assert.throws(() => kiBefolkning(befolkningJson({ deger: () => null })), /14365/);
+});
+
+test('kiBefolkning: kaster ved verdi utenfor 0–100', () => {
+  assert.throws(() => kiBefolkning(befolkningJson({ deger: () => 150 })), /14365/);
+});
+
+test('kiForetak: kaster når hovedtallet eller næringene mangler', () => {
+  const uten = foretakJson();
+  uten.value = uten.value.map(() => null);
+  assert.throws(() => kiForetak(uten), /14942/);
+});
+
+test('hentEuropa: feil hos Eurostat beholder forrige europa', async () => {
+  const gammel = { europa: { sisteAar: '2025', land: [{ kode: 'NO', navn: 'Norge', andel: 28.89 }], norgeSerie: [] } };
+  const feil = async () => { throw new Error('timeout'); };
+  assert.deepEqual(await hentEuropa(feil, gammel), gammel.europa);
+  assert.equal(await hentEuropa(feil, undefined), null);
+  assert.equal((await hentEuropa(async () => eurostatJson(), gammel)).sisteAar, '2025');
 });

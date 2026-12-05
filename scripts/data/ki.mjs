@@ -16,12 +16,12 @@ const LAND_NAVN = { NO: 'Norge', SE: 'Sverige', DK: 'Danmark', EU27_2020: 'EU' }
 
 // SSB 14942'nin etiketleri Nynorsk; sayfa Bokmål. Anlamı değiştirmeyen Bokmål karşılıkları; bilinmeyen kodda SSB etiketi kalır.
 const BOKMAL = {
-  '10-39': 'Industri, kraft- og vannforsyning, avløp og renovasjon',
+  '10-39': 'Industri, kraft- og vannforsyning, avløp, renovasjon og opprydding',
   '41-43': 'Bygg og anlegg',
   '46-47': 'Varehandel',
   '49-53': 'Transport og lagring',
   '55-56': 'Overnatting og servering',
-  '58-63': 'IT og media mv.',
+  '58-63': 'IT- og medievirksomhet mv.',
   '68-75+77-82+95.1': 'Annen tjenesteyting',
   '02': '10–19 sysselsatte',
   '03': '20–49 sysselsatte',
@@ -51,6 +51,11 @@ export function eurostatUrl() {
 
 const finn = (rader, krit) => rader.find((r) => Object.entries(krit).every(([k, v]) => r[k] === v))?.verdi ?? null;
 const synkende = (a, b) => (b.andel ?? -Infinity) - (a.andel ?? -Infinity);
+// Kaynak kod değiştirirse dönüşüm boş/null döndürür ve grafikler bütün build'i düşürür: önce hata ver, eski dosya kalsın.
+function sjekkAndeler(tabell, verdier) {
+  for (const v of verdier) if (v !== null && !(v >= 0 && v <= 100)) throw new Error(`SSB ${tabell}: verdi utenfor 0–100 (${v})`);
+}
+
 const perioder = (etiketter) => Object.keys(etiketter.Tid ?? etiketter.time ?? {}).sort();
 
 /** SSB 14365: son üç ayda üretken yapay zekâ kullananlar (yüzde), 16–79 yaş, iki cinsiyet. */
@@ -61,6 +66,8 @@ export function kiBefolkning(json) {
   const andel = (Tid, Kjonn = '0', Alder = ALLE, ContentsCode = GENERATIV) => finn(rader, { Tid, Kjonn, Alder, ContentsCode });
   const sisteAar = aar.at(-1);
   const forrigeAar = aar.at(-2);
+  if (andel(sisteAar) === null) throw new Error('SSB 14365: mangler hovedtall (16–79 år, generativ KI)');
+  sjekkAndeler('14365', rader.map((r) => r.verdi));
   return {
     oppdatert,
     sisteAar,
@@ -95,6 +102,10 @@ export function kiForetak(json) {
     .filter((k) => k !== BRUKER_KI)
     .map((kode) => ({ kode, navn: navn(kode, etiketter.ContentsCode[kode]), andel: v('_T', '00', kode) }))
     .sort(synkende);
+  if (v('_T', '00') === null || naering.length === 0 || storrelse.length === 0 || teknologier.length === 0) {
+    throw new Error('SSB 14942: mangler hovedtall eller næringer');
+  }
+  sjekkAndeler('14942', rader.map((r) => r.verdi));
   return { oppdatert, aar, andel: v('_T', '00'), naering, storrelse, teknologier };
 }
 
@@ -116,4 +127,17 @@ export function kiEuropa(json) {
   const sisteAar = norgeSerie.at(-1).aar;
   const land = EUROPA_LAND.map((kode) => ({ kode, navn: LAND_NAVN[kode], andel: v(kode, sisteAar) })).filter((l) => l.andel !== null);
   return { sisteAar, land, norgeSerie };
+}
+
+/**
+ * Eurostat ikincil kaynak: istek ya da okuma başarısız olursa önceki dosyadaki europa korunur (yoksa null),
+ * SSB verisi bekletilmez. hentJson: () => Promise<object>.
+ */
+export async function hentEuropa(hentJson, gammel) {
+  try {
+    return kiEuropa(await hentJson());
+  } catch (err) {
+    console.warn(`kunstig-intelligens.json: Eurostat ikke oppdatert (${err.message})`);
+    return gammel?.europa ?? null;
+  }
 }

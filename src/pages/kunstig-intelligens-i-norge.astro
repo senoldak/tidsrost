@@ -54,8 +54,10 @@ const pageUrl = `${SITE_URL}/kunstig-intelligens-i-norge/`;
 const tittel = 'Kunstig intelligens i Norge';
 const seoTittel = 'Bruk av kunstig intelligens i Norge: hvor mange bruker KI?';
 const description = erTall(b.andel)
-  ? `${tall(b.andel)} prosent av befolkningen mellom 16 og 79 år hadde brukt generative KI-verktøy de siste tre månedene i ${b.sisteAar}, viser tall fra SSB. Se tall for alder, bedrifter og Norden.`
-  : 'Tall fra SSB og Eurostat om bruk av kunstig intelligens i befolkningen og i bedriftene i Norge.';
+  ? `I ${b.sisteAar} hadde ${tall(b.andel)} prosent av befolkningen mellom 16 og 79 år brukt generative KI-verktøy de siste tre månedene, viser tall fra SSB. Se tall for alder og bedrifter${e ? ', og for Sverige, Danmark og EU' : ''}.`
+  : 'Tall fra SSB om bruk av kunstig intelligens i befolkningen og i bedriftene i Norge.';
+// Eurostat yılı SSB şirket yılından farklıysa bunu söyleyen cümle (aynı yılsa cümle yok).
+const ulikeAar = e !== null && e.sisteAar !== f.aar;
 
 const { sti, jsonLd } = datasideLd({
   url: pageUrl,
@@ -80,7 +82,7 @@ const saker = tema?.saker.slice(0, 4) ?? [];
     <h1 class="page-title"><Symbol kind="data" />{tittel}</h1>
     <p class="page-intro">
       Hvor mange i Norge bruker kunstig intelligens, og hvor mange bedrifter tar det i bruk? Her er tallene fra
-      Statistisk sentralbyrå, sammen med tall fra Eurostat for Norden og EU.
+      Statistisk sentralbyrå{e && <>, sammen med tall fra Eurostat for Sverige, Danmark og EU</>}.
     </p>
   </header>
 
@@ -90,11 +92,11 @@ const saker = tema?.saker.slice(0, 4) ?? [];
     <p class="varsel-setning">
       {erTall(b.andel) && (
         <>
-          {tall(b.andel)} prosent av befolkningen mellom 16 og 79 år hadde brukt generative KI-verktøy de siste tre
-          månedene i {b.sisteAar}{b.forrige && erTall(b.forrige.andel) && <>, {endring(b.andel, b.forrige.andel)} {tall(b.forrige.andel)} prosent i {b.forrige.aar}</>}.
+          I {b.sisteAar} hadde {tall(b.andel)} prosent av befolkningen mellom 16 og 79 år brukt generative KI-verktøy de
+          siste tre månedene{b.forrige && erTall(b.forrige.andel) && <>, {endring(b.andel, b.forrige.andel)} {tall(b.forrige.andel)} prosent i {b.forrige.aar}</>}.
         </>
       )}
-      {erTall(b.kvinner) && erTall(b.menn) && <> Blant kvinnene var andelen {tall(b.kvinner)} prosent, blant mennene {tall(b.menn)} prosent.</>}
+      {erTall(b.andel) && erTall(b.kvinner) && erTall(b.menn) && <> Blant kvinnene var andelen {tall(b.kvinner)} prosent, blant mennene {tall(b.menn)} prosent.</>}
     </p>
     <dl class="data-fakta">
       <div>
@@ -144,7 +146,7 @@ const saker = tema?.saker.slice(0, 4) ?? [];
   <section class="day" aria-labelledby="bedriftene">
     <h2 class="band" id="bedriftene">Bedriftene</h2>
     <p class="varsel-setning">
-      {erTall(f.andel) && <>{tall(f.andel)} prosent av bedriftene brukte én eller flere KI-teknologier i {f.aar}, viser SSBs tall.</>}
+      {erTall(f.andel) && <>I alt brukte {tall(f.andel)} prosent av bedriftene i SSBs statistikk én eller flere KI-teknologier i {f.aar}.</>}
     </p>
     <Graf
       form="rangering"
@@ -154,7 +156,7 @@ const saker = tema?.saker.slice(0, 4) ?? [];
       enhet="prosent"
       desimaler={0}
       kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '14942' }}
-      {...fraStolper('Andel', [{ navn: 'Alle næringer', verdi: f.andel, fremhev: true }, ...f.naering.map((n) => ({ navn: n.navn, verdi: n.andel }))])}
+      {...fraStolper('Andel', [{ navn: 'I alt', verdi: f.andel, fremhev: true }, ...f.naering.map((n) => ({ navn: n.navn, verdi: n.andel }))])}
     />
     <Graf
       form="rangering"
@@ -181,7 +183,7 @@ const saker = tema?.saker.slice(0, 4) ?? [];
   {
     e && (
       <section class="day" aria-labelledby="europa">
-        <h2 class="band" id="europa">Norge, Norden og EU</h2>
+        <h2 class="band" id="europa">Norge, Sverige, Danmark og EU</h2>
         <p class="varsel-setning">
           Tallene fra Eurostat gjelder bedrifter med minst ti sysselsatte, og siste år er {e.sisteAar}.
         </p>
@@ -213,13 +215,16 @@ const saker = tema?.saker.slice(0, 4) ?? [];
     <h2 class="band" id="om-tallene">Om tallene</h2>
     <div class="prose">
       <p>
-        Tallene for befolkningen er fra SSB tabell 14365. SSB spør om bruk av generative KI-verktøy, som ChatGPT, Bing
-        Chat, Bard, LLaMA, Midjourney og DALL-E, de tre siste månedene. Ifølge SSB er generativ kunstig intelligens en type
-        KI-teknologi som kan lage nytt innhold på egen hånd, som tekst, datakode, bilder eller videoer.
+        Tallene for befolkningen er fra SSB tabell 14365. SSB måler bruk av generative KI-verktøy, som ChatGPT, Bing
+        Chat, Bard, LLaMA, Midjourney og DALL-E, de tre siste månedene. SSB samler inn tallene i april og mai. Ifølge SSB
+        er generativ kunstig intelligens en type KI-teknologi som kan lage nytt innhold på egen hånd, som tekst, datakode,
+        bilder eller videoer.
       </p>
       <p>
         Tallene for bedriftene er fra SSB tabell 14942. Størrelsesgruppene i tabellen går fra 10–19 sysselsatte og oppover.
-        {e && <> Tallene for Norden og EU er fra Eurostat og gjelder bedrifter med minst ti sysselsatte, utenom jordbruk, skogbruk, fiske, bergverk og finans. Eurostat og SSB publiserer tallene for ulike år.</>}
+        Næringene i tabellen er: {f.naering.map((n) => n.navn).join('; ')}.
+        {e && <> Tallene for Sverige, Danmark og EU er fra Eurostat og gjelder bedrifter med minst ti sysselsatte, utenom jordbruk, skogbruk, fiske, bergverk og finans.</>}
+        {ulikeAar && <> Eurostats siste tall gjelder {e!.sisteAar}, SSBs bedriftstall gjelder {f.aar}.</>}
       </p>
     </div>
   </section>
@@ -236,7 +241,7 @@ const saker = tema?.saker.slice(0, 4) ?? [];
       <p class="data-kilde">
         <Symbol kind="kilde" />
         <span>
-          Kilde for Norden og EU: <a href={d.kilde.eurostat.url}>{d.kilde.eurostat.navn}</a>, datasettet{' '}
+          Kilde for Sverige, Danmark og EU: <a href={d.kilde.eurostat.url}>{d.kilde.eurostat.navn}</a>, datasettet{' '}
           <a href={d.kilde.eurostat.data}>isoc_eb_ai</a> (<a href={d.kilde.eurostat.lisensUrl}>{d.kilde.eurostat.lisens}</a>).
         </span>
       </p>
