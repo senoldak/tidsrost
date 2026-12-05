@@ -7,7 +7,8 @@ import Base from '../layouts/Base.astro';
 import Symbol from '../components/Symbol.astro';
 import Brodsmuler from '../components/Brodsmuler.astro';
 import { kildeDeler } from '../lib/kilde-lenke.mjs';
-import { radArbeid, radBolig, radPris, radRente } from '../lib/okonomi-tall';
+import { radArbeid, radBolig, radPris, radRente, radValuta } from '../lib/okonomi-tall';
+import valuta from '../data/valutakurser.json';
 import { tallTekst } from '../lib/graf.mjs';
 import { RENTE, VARSELARKIV, datoTekst, osloIdag } from '../lib/data';
 import { dagerFraArkiv, dekning, erKomplett, periodeTall } from '../lib/varselstat.mjs';
@@ -144,6 +145,7 @@ const kort = [
     gruppe: 'vaer',
   },
   radRente(RENTE),
+  radValuta(valuta),
   {
     url: '/farevarsler/',
     navn: 'Farevarsler i Norge',

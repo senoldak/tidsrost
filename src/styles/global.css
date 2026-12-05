@@ -2235,6 +2235,11 @@ main.container {
   color: var(--water);
 }
 
+/* /valutakurser/: tall og prosent på én linje, også på telefon */
+.valuta-tabell td:not(.tekst) {
+  white-space: nowrap;
+}
+
 /* Økonomi-kategorien: tallblokk over sakene (samme rad som /tall/, tettere) */
 .okonomi-tall {
   margin: 0 0 calc(var(--u) * 5);

@@ -7,6 +7,7 @@ import renteData from '../data/styringsrente.json' with { type: 'json' };
 import prisData from '../data/prisstigning.json' with { type: 'json' };
 import boligData from '../data/boligpriser.json' with { type: 'json' };
 import arbeidData from '../data/arbeidsledighet.json' with { type: 'json' };
+import valutaData from '../data/valutakurser.json' with { type: 'json' };
 
 export type TallRad = { url: string; navn: string; verdi: string; tekst: string; kilde: string; gruppe: 'priser' | 'arbeid' };
 
@@ -55,6 +56,18 @@ export const radArbeid = (a: { prosent: number; sisteMaaned: string }): TallRad 
   gruppe: 'arbeid',
 });
 
+export const radValuta = (v: { sisteDato: string; kurser: { kode: string; kurs: number }[] }): TallRad => {
+  const eur = v.kurser.find((k) => k.kode === 'EUR');
+  return {
+    url: '/valutakurser/',
+    navn: 'Valutakurser nå',
+    verdi: eur ? `${tallTekst(eur.kurs, 2)} kr` : '–',
+    tekst: `Én euro i norske kroner, Norges Banks kurs ${datoTekst(v.sisteDato)}.`,
+    kilde: 'Norges Bank',
+    gruppe: 'priser',
+  };
+};
+
 /** Ekonomi bloğunun satırları, sabit sırayla. */
 export function okonomiRader(): TallRad[] {
   return [
@@ -62,5 +75,6 @@ export function okonomiRader(): TallRad[] {
     radPris(prisData),
     radBolig(boligData as { sisteKvartal: string; regioner: { kode: string; endringAar: number | null }[] }),
     radArbeid(arbeidData),
+    radValuta(valutaData),
   ].slice(0, MAKS_RADER);
 }

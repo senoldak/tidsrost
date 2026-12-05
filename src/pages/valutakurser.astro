@@ -1,0 +1,188 @@
+---
+// "Valutakurser nå": Norges Bank'ın açık verisinden (SDMX API, EXR) günlük döviz kurları (src/data/valutakurser.json).
+// Veri scripts/data/hent-data.mjs ile Nyhetsbot çalışmalarında alınır. Bütün rakamlar veriden; sabit metinlerde rakam yok.
+// Tek sayfa, beş para birimi: her döviz çifti için ayrı sayfa açılmaz (ince sayfa olmasın).
+import Graf from '../components/graf/Graf.astro';
+import { fraLinjer } from '../lib/graf/fra.mjs';
+import { jsonLdMetni } from '../lib/json-ld.mjs';
+import KiNotat from '../components/KiNotat.astro';
+import Base from '../layouts/Base.astro';
+import Symbol from '../components/Symbol.astro';
+import Brodsmuler from '../components/Brodsmuler.astro';
+import StoryRow from '../components/StoryRow.astro';
+import DataKilde from '../components/data/DataKilde.astro';
+import { tallTekst } from '../lib/graf.mjs';
+import { GAMMEL_RENTE_MS, datoTekst, erGammel } from '../lib/data';
+import { datasideLd, maanedKort } from '../lib/datasider';
+import { getNews } from '../lib/news';
+import { aktiveTemaer } from '../lib/temaer';
+import { SITE_URL } from '../lib/seo';
+import { ukeSlutt } from '../../scripts/data/valuta.mjs';
+import data from '../data/valutakurser.json';
+
+type Kurs = { kode: string; enhet: number; kurs: number; dato: string; forrigeDato: string | null; forrigeKurs: number | null; endringAarProsent: number | null };
+const d = data as typeof data & { endret?: string; kurser: Kurs[]; serie: Record<string, { dato: string; kurs: number }[]> };
+
+const NAVN: Record<string, string> = {
+  EUR: 'Euro',
+  USD: 'Amerikanske dollar',
+  SEK: 'Svenske kroner',
+  DKK: 'Danske kroner',
+  GBP: 'Britiske pund',
+};
+
+const pageUrl = `${SITE_URL}/valutakurser/`;
+const tittel = 'Valutakurser nå';
+const seoTittel = 'Valutakurser i dag: euro, dollar og svenske kroner mot norske kroner';
+const dato = datoTekst(d.sisteDato);
+const kurs = (k: string) => d.kurser.find((x) => x.kode === k);
+const kr = (v: number) => tallTekst(v, 2);
+const pst = (v: number | null) => (typeof v === 'number' ? `${v > 0 ? '+' : ''}${tallTekst(v, 1)} %` : '–');
+const enhetTekst = (k: Kurs) => (k.enhet === 1 ? `1 ${k.kode}` : `${k.enhet} ${k.kode}`);
+const dagEndring = (k: Kurs) => (typeof k.forrigeKurs === 'number' ? (k.kurs / k.forrigeKurs - 1) * 100 : null);
+
+const eur = kurs('EUR');
+const usd = kurs('USD');
+const sek = kurs('SEK');
+const description = eur
+  ? `Én euro kostet ${kr(eur.kurs)} kroner ${dato}, ifølge Norges Bank. Se kursene for dollar, svenske og danske kroner og pund, og utviklingen det siste året.`
+  : 'Valutakurser fra Norges Bank for euro, dollar, svenske og danske kroner og pund.';
+
+// Eksen etiketi kısa: '7. nov. 25'.
+const kortDato = (iso: string) => `${Number(iso.slice(8, 10))}. ${maanedKort(iso.slice(0, 7))}`;
+const ukeserie = (kode: string) => ukeSlutt(d.serie[kode] ?? []).map((o) => ({ etikett: kortDato(o.dato), verdi: o.kurs }));
+
+const { sti, jsonLd } = datasideLd({
+  url: pageUrl,
+  tittel,
+  description,
+  datasettNavn: 'Norges Banks valutakurser mot norske kroner',
+  datasettBeskrivelse: 'Daglige valutakurser fra Norges Bank for euro, amerikanske dollar, svenske kroner, danske kroner og britiske pund mot norske kroner.',
+  kildeData: 'https://data.norges-bank.no/',
+  lisensUrl: d.kilde.lisensUrl,
+  periode: `${d.serie.EUR?.[0]?.dato ?? d.sisteDato}/${d.sisteDato}`,
+  oppdatert: d.endret ?? d.hentet,
+  utgiver: { navn: 'Norges Bank', wikidata: 'https://www.wikidata.org/wiki/Q970769' },
+});
+
+const tema = aktiveTemaer(await getNews()).find((t) => t.tema.slug === 'norges-bank');
+const saker = tema?.saker.slice(0, 4) ?? [];
+---
+
+<Base title={seoTittel} description={description}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
+  <Brodsmuler items={sti} />
+  <header class="page-head">
+    <h1 class="page-title"><Symbol kind="data" />{tittel}</h1>
+    <p class="page-intro">
+      Hva koster en euro, en dollar eller hundre svenske kroner i norske kroner? Her er Norges Banks kurser, hentet
+      automatisk hver virkedag.
+    </p>
+  </header>
+
+  <section class="data-tall" aria-labelledby="siste">
+    <h2 class="band" id="siste">Kursene {dato}</h2>
+    {eur && <p class="data-verdi">{kr(eur.kurs)} kr</p>}
+    <p class="varsel-setning">
+      {eur && <>Én euro kostet {kr(eur.kurs)} kroner{eur.forrigeKurs !== null && <>, mot {kr(eur.forrigeKurs)} kroner {datoTekst(eur.forrigeDato!)}</>}.</>}
+      {usd && <> Én amerikansk dollar kostet {kr(usd.kurs)} kroner.</>}
+      {sek && <> Hundre svenske kroner kostet {kr(sek.kurs)} norske kroner.</>}
+    </p>
+    <div class="prose data-tabell valuta-tabell">
+      <table>
+        <caption>Valutakurser mot norske kroner, {dato}</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="tekst">Valuta</th>
+            <th scope="col">Kurs i kroner</th>
+            <th scope="col">Fra forrige kurs</th>
+            <th scope="col">Siste år</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            d.kurser.map((k) => (
+              <tr>
+                <td class="tekst">
+                  {NAVN[k.kode] ?? k.kode} <span class="data-merknad">({enhetTekst(k)})</span>
+                </td>
+                <td>{kr(k.kurs)}</td>
+                <td>{pst(dagEndring(k))}</td>
+                <td>{pst(k.endringAarProsent)}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="day" aria-labelledby="euro-dollar">
+    <h2 class="band" id="euro-dollar">Euro, dollar og pund det siste året</h2>
+    <Graf
+      form="linje"
+      visTittel={false}
+      tittel="Euro, dollar og pund i norske kroner det siste året"
+      under="Kroner per valutaenhet, siste kurs hver uke"
+      enhet="kroner"
+      desimaler={2}
+      kilde={{ navn: 'Norges Bank', url: d.kilde.url }}
+      serier={fraLinjer([
+        { navn: 'Euro', punkter: ukeserie('EUR') },
+        { navn: 'Dollar', punkter: ukeserie('USD') },
+        { navn: 'Pund', punkter: ukeserie('GBP') },
+      ])}
+    />
+  </section>
+
+  <section class="day" aria-labelledby="nordiske">
+    <h2 class="band" id="nordiske">Svenske og danske kroner det siste året</h2>
+    <Graf
+      form="linje"
+      visTittel={false}
+      tittel="Hundre svenske og danske kroner i norske kroner det siste året"
+      under="Norske kroner per 100 kroner, siste kurs hver uke"
+      enhet="kroner"
+      desimaler={2}
+      kilde={{ navn: 'Norges Bank', url: d.kilde.url }}
+      serier={fraLinjer([
+        { navn: 'Svenske kroner', punkter: ukeserie('SEK') },
+        { navn: 'Danske kroner', punkter: ukeserie('DKK') },
+      ])}
+    />
+  </section>
+
+  <section class="day" aria-labelledby="om-kursene">
+    <h2 class="band" id="om-kursene">Om kursene</h2>
+    <div class="prose">
+      <p>
+        Norges Bank publiserer valutakurser hver virkedag. Kursene er midtkurser, det vil si midt mellom kjøpskurs og
+        salgskurs, og er ment som informasjon. Banker og kortselskaper bruker egne kurser når du veksler penger eller
+        betaler med kort i utlandet.
+      </p>
+      <p>
+        Når kronen styrker seg, får du mer utenlandsk valuta for kronene dine. En svakere krone gjør utenlandsreiser og
+        importerte varer dyrere. Endringen fra forrige kurs regnes mot forrige virkedag med kurs, ikke mot forrige
+        kalenderdag.
+      </p>
+    </div>
+  </section>
+
+  <DataKilde
+    kilde={{ navn: d.kilde.navn, url: d.kilde.url, data: d.kilde.data, lisens: d.kilde.lisens, lisensUrl: d.kilde.lisensUrl }}
+    hentet={d.hentet}
+    gammel={erGammel(d.hentet, GAMMEL_RENTE_MS)}
+    merknad="Kursene er fra Norges Banks dataserie for valutakurser (EXR)."
+  />
+
+  {
+    saker.length > 0 && (
+      <section class="related" aria-labelledby="saker">
+        <h2 class="band" id="saker">Saker om Norges Bank</h2>
+        {saker.map((h) => <StoryRow haber={h} dato />)}
+      </section>
+    )
+  }
+  <p class="tema-alle"><a href="/tall/">Flere tall og data</a></p>
+  <KiNotat tittel={tittel} url={pageUrl} bot />
+</Base>

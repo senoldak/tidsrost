@@ -1,5 +1,6 @@
 // Sürekli güncel veri sayfalarının verisini resmi, anahtarsız açık API'lerden çeker ve src/data/*.json'a yazar.
 //   - Styringsrenten: Norges Bank SDMX API (data.norges-bank.no), lisans NLOD.
+//   - Valutakurser: Norges Bank SDMX API, EXR (günlük orta kur, EUR/USD/SEK/DKK/GBP), lisans NLOD.
 //   - Prisstigning, boligpriser, arbeidsledighet, barn og idrett: SSB PxWebApi v2 (tablo 14700, 07221, 13760, 14412/14416/14430), lisans NLOD.
 //   - Snøskredvarsel (snoskred.json) og flom-/jordskredvarsel (flom.json): NVE Varsom API (api01.nve.no), lisens NLOD.
 //   - Farevarsler ve arşivi (varselarkiv.json, 2019'dan beri): MET Norway MetAlerts 2.0 (api.met.no), lisans CC BY 4.0. MET'in kullanım şartı gereği istekte
@@ -15,6 +16,7 @@ import { acilDurdurma } from '../nyheter/kapi.mjs';
 import { RENTE_KILDE, VARSEL_KILDE, endretTidspunkt, farevarsler, hasterPublisering, lesSdmxCsv, sammeInnhold, styringsrente } from './data.mjs';
 import { NVE_KILDE, fareKommuner, nveFareUrl, nveSnoskredUrl, snoskred } from './nve.mjs';
 import { SSB_KILDE, ssbUrl } from './ssb.mjs';
+import { VALUTA_KILDE, valutaUrl, valutakurser } from './valuta.mjs';
 import { arbeidsledighet, barnIdrett, boligpriser, kpiHistorisk, prisstigning } from './ssb-sider.mjs';
 import { komprimer, navnData } from './ssb-navn.mjs';
 import { komprimer as komprimerLonn, lonnData } from './ssb-lonn.mjs';
@@ -57,6 +59,14 @@ const JOBBER = [
     async lag() {
       const serie = lesSdmxCsv(await hent(renteUrl(), 'text/csv'));
       return { kilde: RENTE_KILDE, ...styringsrente(serie) };
+    },
+  },
+  {
+    // Norges Bank kurları iş günlerinde bir kez çıkar; dosya içerik değişmedikçe yalnız alma zamanı güncellenir.
+    fil: 'valutakurser.json',
+    kompakt: true,
+    async lag() {
+      return { kilde: VALUTA_KILDE, ...valutakurser(await hent(valutaUrl(), 'text/csv')) };
     },
   },
   {

@@ -1,11 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { OKONOMI_TEMAER, okonomiRader, radBolig, radRente } from './okonomi-tall.ts';
+import { OKONOMI_TEMAER, okonomiRader, radBolig, radRente, radValuta } from './okonomi-tall.ts';
 
-test('okonomiRader gir de fire nå-radene i fast rekkefølge', () => {
+test('okonomiRader gir de fem nå-radene i fast rekkefølge', () => {
   assert.deepEqual(
     okonomiRader().map((r) => r.url),
-    ['/styringsrenten/', '/prisstigning/', '/boligpriser/', '/arbeidsledighet/'],
+    ['/styringsrenten/', '/prisstigning/', '/boligpriser/', '/arbeidsledighet/', '/valutakurser/'],
   );
 });
 
@@ -26,4 +26,15 @@ test('radRente uten startdato faller tilbake til fast tekst', () => {
 
 test('OKONOMI_TEMAER er de sju økonomitemaene', () => {
   assert.deepEqual(OKONOMI_TEMAER, ['norges-bank', 'oljefondet', 'ssb', 'finanstilsynet', 'skatteetaten', 'forbrukerradet', 'konkurransetilsynet']);
+});
+
+test('radValuta viser euro i kroner med Norges Banks dato', () => {
+  const rad = radValuta({ sisteDato: '2026-12-04', kurser: [{ kode: 'EUR', kurs: 10.7485 }] });
+  assert.equal(rad.verdi, '10,75 kr');
+  assert.equal(rad.tekst, 'Én euro i norske kroner, Norges Banks kurs 4. desember 2026.');
+  assert.equal(rad.kilde, 'Norges Bank');
+});
+
+test('radValuta viser – når euro mangler', () => {
+  assert.equal(radValuta({ sisteDato: '2026-12-04', kurser: [] }).verdi, '–');
 });
