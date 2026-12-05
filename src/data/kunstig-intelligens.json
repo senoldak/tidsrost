@@ -1,0 +1,237 @@
+{
+  "hentet": "2026-12-05T21:37:51.363Z",
+  "kilde": {
+    "ssb": {
+      "navn": "Statistisk sentralbyrå (SSB)",
+      "url": "https://www.ssb.no/",
+      "data": "https://data.ssb.no/api/pxwebapi/v2/",
+      "lisens": "NLOD",
+      "lisensUrl": "https://data.norge.no/nlod/no/2.0"
+    },
+    "eurostat": {
+      "navn": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat",
+      "data": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+      "lisens": "CC BY 4.0",
+      "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "tabeller": "14365, 14942",
+  "befolkning": {
+    "oppdatert": "2026-09-25T06:00:00Z",
+    "sisteAar": "2026",
+    "andel": 69,
+    "forrige": {
+      "aar": "2025",
+      "andel": 54
+    },
+    "serie": [
+      {
+        "aar": "2024",
+        "andel": 36
+      },
+      {
+        "aar": "2025",
+        "andel": 54
+      },
+      {
+        "aar": "2026",
+        "andel": 69
+      }
+    ],
+    "alder": [
+      {
+        "gruppe": "16-24",
+        "navn": "16-24 år",
+        "andel": 89
+      },
+      {
+        "gruppe": "25-34",
+        "navn": "25-34 år",
+        "andel": 81
+      },
+      {
+        "gruppe": "35-44",
+        "navn": "35-44 år",
+        "andel": 84
+      },
+      {
+        "gruppe": "45-54",
+        "navn": "45-54 år",
+        "andel": 72
+      },
+      {
+        "gruppe": "55-64",
+        "navn": "55-64 år",
+        "andel": 58
+      },
+      {
+        "gruppe": "65-74",
+        "navn": "65-74 år",
+        "andel": 34
+      },
+      {
+        "gruppe": "75-79",
+        "navn": "75-79 år",
+        "andel": 29
+      }
+    ],
+    "formal": {
+      "privat": 89,
+      "jobb": 65,
+      "utdanning": 25
+    },
+    "kvinner": 66,
+    "menn": 71
+  },
+  "foretak": {
+    "oppdatert": "2026-09-25T06:00:00Z",
+    "aar": "2026",
+    "andel": 48,
+    "naering": [
+      {
+        "kode": "58-63",
+        "navn": "IT- og medieverksemd mv.",
+        "andel": 90
+      },
+      {
+        "kode": "68-75+77-82+95.1",
+        "navn": "Anna tenesteyting",
+        "andel": 68
+      },
+      {
+        "kode": "10-39",
+        "navn": "Industri, kraftforsyning, vatnforsyning, avløp, renovasjon og opprydding",
+        "andel": 51
+      },
+      {
+        "kode": "41-43",
+        "navn": "Byggje- og anleggsverksemd",
+        "andel": 41
+      },
+      {
+        "kode": "46-47",
+        "navn": "Varehandel",
+        "andel": 39
+      },
+      {
+        "kode": "55-56",
+        "navn": "Overnattings- og serveringsverksemd",
+        "andel": 31
+      },
+      {
+        "kode": "49-53",
+        "navn": "Transport og lagring",
+        "andel": 29
+      }
+    ],
+    "storrelse": [
+      {
+        "kode": "02",
+        "navn": "10-19 sysselsette",
+        "andel": 37
+      },
+      {
+        "kode": "03",
+        "navn": "20-49 sysselsette",
+        "andel": 54
+      },
+      {
+        "kode": "04",
+        "navn": "50-99 sysselsette",
+        "andel": 66
+      },
+      {
+        "kode": "05",
+        "navn": "100 sysselsette eller fleire",
+        "andel": 78
+      }
+    ],
+    "teknologier": [
+      {
+        "kode": "TekstAnalyse",
+        "navn": "Tekstanalyse (text mining)",
+        "andel": 39
+      },
+      {
+        "kode": "GenBileteLyd",
+        "navn": "Generering av bilete, videoar, lyd/audio",
+        "andel": 28
+      },
+      {
+        "kode": "GenSkriftTale",
+        "navn": "Generering av skriftspråk, talespråk eller programmeringskodar",
+        "andel": 24
+      },
+      {
+        "kode": "AutoArbProsess",
+        "navn": "Automatiserer arbeidsprosessar eller støttar avgjerdstaking (t.d. KI-basert programvare for robotisert prosessautomatisering)",
+        "andel": 18
+      },
+      {
+        "kode": "TaleTilMaskin",
+        "navn": "Konvertering av talespråk til maskinlesbart format (talegjenkjenning)",
+        "andel": 17
+      },
+      {
+        "kode": "MaskinLaering",
+        "navn": "Maskinlæring (f.eks. djup læring) for dataanalyse",
+        "andel": 13
+      },
+      {
+        "kode": "BildeGjenKjenn",
+        "navn": "Identifisering av objekt eller personar basert på bilde (bildegjenkjenning, bildebehandling)",
+        "andel": 8
+      },
+      {
+        "kode": "MaskinBevegelse",
+        "navn": "Mogleggjer fysisk rørsle av maskinar via autonome avgjerder basert på observasjon av omgjevnadene (autonome robotar og dronar, sjølvkøyrande køyrety)",
+        "andel": 2
+      }
+    ]
+  },
+  "europa": {
+    "sisteAar": "2025",
+    "land": [
+      {
+        "kode": "NO",
+        "navn": "Norge",
+        "andel": 28.89
+      },
+      {
+        "kode": "SE",
+        "navn": "Sverige",
+        "andel": 35.04
+      },
+      {
+        "kode": "DK",
+        "navn": "Danmark",
+        "andel": 42.03
+      },
+      {
+        "kode": "EU27_2020",
+        "navn": "EU",
+        "andel": 19.95
+      }
+    ],
+    "norgeSerie": [
+      {
+        "aar": "2021",
+        "andel": 10.82
+      },
+      {
+        "aar": "2023",
+        "andel": 9.17
+      },
+      {
+        "aar": "2024",
+        "andel": 20.77
+      },
+      {
+        "aar": "2025",
+        "andel": 28.89
+      }
+    ]
+  },
+  "endret": "2026-12-05T21:37:51.363Z"
+}

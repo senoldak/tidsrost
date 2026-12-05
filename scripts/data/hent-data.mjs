@@ -16,6 +16,7 @@ import { acilDurdurma } from '../nyheter/kapi.mjs';
 import { RENTE_KILDE, VARSEL_KILDE, endretTidspunkt, farevarsler, hasterPublisering, lesSdmxCsv, sammeInnhold, styringsrente } from './data.mjs';
 import { NVE_KILDE, fareKommuner, nveFareUrl, nveSnoskredUrl, snoskred } from './nve.mjs';
 import { SSB_KILDE, ssbUrl } from './ssb.mjs';
+import { EUROSTAT_KILDE, eurostatUrl, kiBefolkning, kiEuropa, kiForetak } from './ki.mjs';
 import { VALUTA_KILDE, valutaUrl, valutakurser } from './valuta.mjs';
 import { arbeidsledighet, barnIdrett, boligpriser, boliglansrente, kpiHistorisk, prisstigning, strompris } from './ssb-sider.mjs';
 import { komprimer, navnData } from './ssb-navn.mjs';
@@ -77,6 +78,23 @@ const JOBBER = [
     async lag() {
       const url = ssbUrl('09387', { ContentsCode: ['KraftprisIA', 'NettleieIA', 'KraftOgNettIA', 'StoetteMyndighet', 'KraftOgNettIUStrSt'], Tid: 'top(12)' });
       return { kilde: SSB_KILDE, tabell: '09387', ...strompris(JSON.parse(await hent(url, 'application/json'))) };
+    },
+  },
+  {
+    // Yapay zekâ kullanımı (SSB 14365 kişiler, 14942 şirketler; Eurostat isoc_eb_ai Avrupa): yıllık; haftada en çok bir kez.
+    // Eurostat ikincil kaynak: hata verirse europa null yazılır, SSB verisi bekletilmez. SSB hatası işi düşürür (eski dosya kalır).
+    fil: 'kunstig-intelligens.json',
+    aralikSaat: 168,
+    async lag() {
+      const befolkning = kiBefolkning(JSON.parse(await hent(ssbUrl('14365', { Kjonn: ['0', '1', '2'], Alder: '*', ContentsCode: '*', Tid: '*' }), 'application/json')));
+      const foretak = kiForetak(JSON.parse(await hent(ssbUrl('14942', { NACE2025: '*', SyssGrpIKT: '*', ContentsCode: '*', Tid: 'top(1)' }), 'application/json')));
+      let europa = null;
+      try {
+        europa = kiEuropa(JSON.parse(await hent(eurostatUrl(), 'application/json')));
+      } catch (err) {
+        console.warn(`kunstig-intelligens.json: Eurostat utelatt (${err.message})`);
+      }
+      return { kilde: { ssb: SSB_KILDE, eurostat: EUROSTAT_KILDE }, tabeller: '14365, 14942', befolkning, foretak, europa };
     },
   },
   {

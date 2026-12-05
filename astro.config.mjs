@@ -126,6 +126,7 @@ for (const [yol, fil, alan] of [
   ['/valutakurser/', 'valutakurser.json'],
   ['/boliglansrente/', 'boliglansrente.json'],
   ['/strompris/', 'strompris.json'],
+  ['/kunstig-intelligens-i-norge/', 'kunstig-intelligens.json'],
   ['/prisstigning/', 'prisstigning.json'],
   ['/boligpriser/', 'boligpriser.json'],
   ['/arbeidsledighet/', 'arbeidsledighet.json'],
