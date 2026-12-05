@@ -78,6 +78,16 @@ export const radBoliglan = (b: { rente: number; sisteMaaned: string }): TallRad 
   gruppe: 'priser',
 });
 
+/** Yalnız /tall/ için. */
+export const radStrom = (s: { iAlt: number; sisteKvartal: string }): TallRad => ({
+  url: '/strompris/',
+  navn: 'Strømprisen for husholdninger',
+  verdi: `${tallTekst(s.iAlt, 1)} øre`,
+  tekst: `Strøm og nettleie med avgifter per kWh for husholdninger, snitt for ${kvartalTekst(s.sisteKvartal)}.`,
+  kilde: 'SSB',
+  gruppe: 'priser',
+});
+
 /** Ekonomi bloğunun satırları, sabit sırayla. */
 export function okonomiRader(): TallRad[] {
   return [

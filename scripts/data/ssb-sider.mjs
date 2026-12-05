@@ -185,3 +185,25 @@ export function boliglansrente(json) {
     .map(rad);
   return { oppdatert: t.oppdatert, sisteMaaned: naa.maaned, rente: naa.rente, flytende: naa.flytende, fast: naa.fast, serie };
 }
+
+/**
+ * Tablo 09387 (kaynak NVE): hanelerin elektrik fiyatı, şebeke ücreti ve vergiler, ülke ortalaması, øre/kWh, çeyreklik.
+ * Toplam (KDV ve vergiler dahil), elektrik ve şebeke payı, devlet desteği ve destek düşülmüş toplam; son 12 çeyrek.
+ */
+export function strompris(json) {
+  const t = tabell(json);
+  const v = (kode, tid) => t.finn({ ContentsCode: kode, Tid: tid });
+  const siste = sistePeriode(t.perioder, (p) => v('KraftOgNettIA', p));
+  if (!siste) throw new Error('SSB 09387: mangler kraft og nett i alt');
+  const sjekk = (r) => {
+    if (r !== null && !innen(r, -50, 1000)) throw new Error(`SSB 09387: urimelig verdi ${r}`);
+    return r;
+  };
+  const rad = (p) => ({ kvartal: p, iAlt: sjekk(v('KraftOgNettIA', p)), kraft: sjekk(v('KraftprisIA', p)), nett: sjekk(v('NettleieIA', p)), etterStotte: sjekk(v('KraftOgNettIUStrSt', p)) });
+  const { kvartal: _, ...naa } = rad(siste);
+  const serie = t.perioder
+    .filter((p) => p <= siste && tall(v('KraftOgNettIA', p)))
+    .slice(-12)
+    .map(rad);
+  return { oppdatert: t.oppdatert, sisteKvartal: siste, ...naa, stotte: sjekk(v('StoetteMyndighet', siste)), serie };
+}

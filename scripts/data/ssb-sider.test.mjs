@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { arbeidsledighet, barnIdrett, boligpriser, boliglansrente, kpiHistorisk, prisstigning } from './ssb-sider.mjs';
+import { arbeidsledighet, barnIdrett, boligpriser, boliglansrente, kpiHistorisk, prisstigning, strompris } from './ssb-sider.mjs';
 
 // Küçük JSON-stat2 kurucusu: dims = [[ad, [[kod, etiket], ...]], ...]; deger(satır) → sayı ya da null.
 function lag(dims, deger) {
@@ -221,4 +221,35 @@ test('boliglansrente: fast rente som SSB har prikket (null) forblir null', () =>
 test('boliglansrente: avviser urimelig rente og manglende totalrente', () => {
   assert.throws(() => boliglansrente(lag(renteDims(maaneder(3)), () => 45)), /urimelig/);
   assert.throws(() => boliglansrente(lag(renteDims(maaneder(3)), () => null)), /mangler/);
+});
+
+// Tablo 09387: kvartaler 2024K1 … (n stk).
+const kvartalListe = (n) => Array.from({ length: n }, (_, i) => { const k = `${2024 + Math.floor(i / 4)}K${(i % 4) + 1}`; return [k, k]; });
+const stromDims = (tid) => [
+  ['ContentsCode', [['KraftprisIA', 'Kraftpris inkl. mva'], ['NettleieIA', 'Nettleie inkl. avgifter'], ['KraftOgNettIA', 'Kraft og nett i alt inkl. avgifter'], ['StoetteMyndighet', 'Støtte fra myndighetene'], ['KraftOgNettIUStrSt', 'Kraft og nett i alt inkl. avgifter fratrukket støtte']]],
+  ['Tid', tid],
+];
+const stromVerdi = { KraftprisIA: 80.5, NettleieIA: 55.2, KraftOgNettIA: 135.7, StoetteMyndighet: 4.1, KraftOgNettIUStrSt: 131.6 };
+
+test('strompris: siste kvartal, deler og serie på 12 kvartaler', () => {
+  const tid = kvartalListe(14); // 2024K1 … 2027K2
+  const d = strompris(lag(stromDims(tid), (r) => (r.Tid === '2027K2' ? null : stromVerdi[r.ContentsCode])));
+  assert.equal(d.sisteKvartal, '2027K1');
+  assert.equal(d.iAlt, 135.7);
+  assert.equal(d.kraft, 80.5);
+  assert.equal(d.nett, 55.2);
+  assert.equal(d.stotte, 4.1);
+  assert.equal(d.etterStotte, 131.6);
+  assert.equal(d.serie.length, 12);
+  assert.deepEqual(d.serie.at(-1), { kvartal: '2027K1', iAlt: 135.7, kraft: 80.5, nett: 55.2, etterStotte: 131.6 });
+});
+
+test('strompris: prikket støtte forblir null', () => {
+  const d = strompris(lag(stromDims(kvartalListe(2)), (r) => (r.ContentsCode === 'StoetteMyndighet' ? null : stromVerdi[r.ContentsCode])));
+  assert.equal(d.stotte, null);
+});
+
+test('strompris: avviser urimelig pris og manglende totalpris', () => {
+  assert.throws(() => strompris(lag(stromDims(kvartalListe(2)), () => 5000)), /urimelig/);
+  assert.throws(() => strompris(lag(stromDims(kvartalListe(2)), () => null)), /mangler/);
 });

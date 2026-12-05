@@ -7,9 +7,10 @@ import Base from '../layouts/Base.astro';
 import Symbol from '../components/Symbol.astro';
 import Brodsmuler from '../components/Brodsmuler.astro';
 import { kildeDeler } from '../lib/kilde-lenke.mjs';
-import { radArbeid, radBolig, radBoliglan, radPris, radRente, radValuta } from '../lib/okonomi-tall';
+import { radArbeid, radBolig, radBoliglan, radPris, radRente, radStrom, radValuta } from '../lib/okonomi-tall';
 import valuta from '../data/valutakurser.json';
 import boliglan from '../data/boliglansrente.json';
+import strom from '../data/strompris.json';
 import { tallTekst } from '../lib/graf.mjs';
 import { RENTE, VARSELARKIV, datoTekst, osloIdag } from '../lib/data';
 import { dagerFraArkiv, dekning, erKomplett, periodeTall } from '../lib/varselstat.mjs';
@@ -148,6 +149,7 @@ const kort = [
   radRente(RENTE),
   radValuta(valuta),
   radBoliglan(boliglan),
+  radStrom(strom),
   {
     url: '/farevarsler/',
     navn: 'Farevarsler i Norge',

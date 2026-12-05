@@ -1,0 +1,131 @@
+---
+// "Strømprisen for husholdninger": SSB tablo 09387 (veri NVE'den), ülke ortalaması, øre/kWh, çeyreklik (src/data/strompris.json).
+// Bütün rakamlar veriden; sabit metinlerde rakam yok.
+import Graf from '../components/graf/Graf.astro';
+import { fraLinjer } from '../lib/graf/fra.mjs';
+import { jsonLdMetni } from '../lib/json-ld.mjs';
+import KiNotat from '../components/KiNotat.astro';
+import Base from '../layouts/Base.astro';
+import Symbol from '../components/Symbol.astro';
+import Brodsmuler from '../components/Brodsmuler.astro';
+import StoryRow from '../components/StoryRow.astro';
+import DataKilde from '../components/data/DataKilde.astro';
+import { tallTekst } from '../lib/graf.mjs';
+import { tidTekst } from '../lib/data';
+import { GAMMEL_KVARTAL_MS, dataGammel, datasideLd, kvartalKort, kvartalTekst, relaterteSaker } from '../lib/datasider';
+import { SITE_URL } from '../lib/seo';
+import data from '../data/strompris.json';
+
+type Rad = { kvartal: string; iAlt: number; kraft: number | null; nett: number | null; etterStotte: number | null };
+const d = data as typeof data & { endret?: string; kraft: number | null; nett: number | null; stotte: number | null; etterStotte: number | null; serie: Rad[] };
+const pageUrl = `${SITE_URL}/strompris/`;
+const tittel = 'Strømprisen for husholdninger';
+const seoTittel = 'Strømpris for husholdninger: kraftpris, nettleie og avgifter';
+const kvartal = kvartalTekst(d.sisteKvartal);
+const ore = (v: number | null | undefined) => (typeof v === 'number' ? `${tallTekst(v, 1)} øre` : '–');
+const harStotte = typeof d.stotte === 'number' && d.stotte > 0 && typeof d.etterStotte === 'number';
+const description = `Husholdningene betalte i snitt ${tallTekst(d.iAlt, 1)} øre per kilowattime for strøm og nettleie med avgifter i ${kvartal}, viser tall fra SSB og NVE. Se kraftpris, nettleie og strømstøtte.`;
+const { sti, jsonLd } = datasideLd({
+  url: pageUrl,
+  tittel,
+  description,
+  datasettNavn: 'Kraftpris, nettleie og avgifter for husholdninger',
+  datasettBeskrivelse: 'Gjennomsnittlig pris på strøm og nettleie for husholdninger i Norge, inkludert avgifter, med og uten støtte fra myndighetene, øre per kWh per kvartal, SSB tabell 09387.',
+  kildeData: 'https://www.ssb.no/statbank/table/09387',
+  lisensUrl: d.kilde.lisensUrl,
+  periode: `${d.serie[0].kvartal}/${d.sisteKvartal}`,
+  oppdatert: d.oppdatert ?? d.endret ?? d.hentet,
+});
+const saker = await relaterteSaker(/strøm|kraft|nettleie|energi/i);
+---
+
+<Base title={seoTittel} description={description}>
+  <script slot="head" type="application/ld+json" set:html={jsonLdMetni(jsonLd)} />
+  <Brodsmuler items={sti} />
+  <header class="page-head">
+    <h1 class="page-title"><Symbol kind="data" />{tittel}</h1>
+    <p class="page-intro">
+      Hva betaler husholdningene for strømmen? Statistisk sentralbyrå publiserer hvert kvartal gjennomsnittsprisen for
+      hele landet, med kraftpris, nettleie og avgifter.
+    </p>
+  </header>
+
+  <section class="data-tall" aria-labelledby="siste">
+    <h2 class="band" id="siste">Strøm og nettleie med avgifter, {kvartal}</h2>
+    <p class="data-verdi">{ore(d.iAlt)}</p>
+    <p class="varsel-setning">
+      Husholdningene betalte i snitt {tallTekst(d.iAlt, 1)} øre per kilowattime for strøm og nettleie med avgifter i {kvartal}.
+      {typeof d.kraft === 'number' && typeof d.nett === 'number' && <> Av dette var {tallTekst(d.kraft, 1)} øre kraftpris og {tallTekst(d.nett, 1)} øre nettleie.</>}
+      {harStotte && <> Med støtten fra myndighetene trukket fra var prisen {tallTekst(d.etterStotte!, 1)} øre.</>}
+    </p>
+    <dl class="data-fakta">
+      <div>
+        <dt>Kraftpris med mva.</dt>
+        <dd>{ore(d.kraft)}</dd>
+      </div>
+      <div>
+        <dt>Nettleie med avgifter</dt>
+        <dd>{ore(d.nett)}</dd>
+      </div>
+      <div>
+        <dt>Støtte fra myndighetene</dt>
+        <dd>{ore(d.stotte)}</dd>
+      </div>
+      <div>
+        <dt>Publisert av SSB</dt>
+        <dd>{d.oppdatert ? tidTekst(d.oppdatert) : '–'}</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="day" aria-labelledby="utvikling">
+    <h2 class="band" id="utvikling">De siste tre årene</h2>
+    <Graf
+      form="linje"
+      visTittel={false}
+      tittel={`Strømpris for husholdninger de siste tre årene, nå ${ore(d.iAlt)} per kWh`}
+      under="Øre per kWh, strøm og nettleie med avgifter, gjennomsnitt for kvartalet"
+      enhet="øre/kWh"
+      desimaler={1}
+      kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: d.tabell }}
+      serier={fraLinjer([
+        { navn: 'Før støtte', punkter: d.serie.map((p) => ({ etikett: kvartalKort(p.kvartal), verdi: p.iAlt })) },
+        { navn: 'Etter støtte', punkter: d.serie.map((p) => ({ etikett: kvartalKort(p.kvartal), verdi: p.etterStotte })) },
+      ])}
+    />
+  </section>
+
+  <section class="day" aria-labelledby="om-tallene">
+    <h2 class="band" id="om-tallene">Om tallene</h2>
+    <div class="prose">
+      <p>
+        Tallene er gjennomsnitt for hele landet og for alle typer kraftavtaler. SSB lager statistikken med tall fra Norges
+        vassdrags- og energidirektorat (NVE). Prisen den enkelte husholdning betaler, kan variere mellom landsdeler, avtaler
+        og nettselskap.
+      </p>
+      <p>
+        Kraftprisen er prisen på selve strømmen, med merverdiavgift. Nettleien er det nettselskapet tar for å frakte
+        strømmen, med avgifter. Prisen etter støtte viser hva strømmen kostet når støtten fra myndighetene er trukket fra.
+      </p>
+    </div>
+  </section>
+
+  <DataKilde
+    kilde={{ navn: d.kilde.navn, url: 'https://www.ssb.no/statbank/table/09387', data: d.kilde.data, lisens: d.kilde.lisens, lisensUrl: d.kilde.lisensUrl }}
+    hentet={d.hentet}
+    oppdatert={d.oppdatert}
+    gammel={dataGammel(d.hentet, d.oppdatert, GAMMEL_KVARTAL_MS)}
+    merknad="Tallene er fra SSB tabell 09387, med data fra NVE."
+  />
+
+  {
+    saker.length > 0 && (
+      <section class="related" aria-labelledby="saker">
+        <h2 class="band" id="saker">Saker om tall fra SSB</h2>
+        {saker.map((h) => <StoryRow haber={h} dato />)}
+      </section>
+    )
+  }
+  <p class="tema-alle"><a href="/tall/">Flere tall og data</a></p>
+  <KiNotat tittel={tittel} url={pageUrl} bot />
+</Base>

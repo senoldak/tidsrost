@@ -1,0 +1,105 @@
+{
+  "hentet": "2026-12-05T20:40:10.559Z",
+  "kilde": {
+    "navn": "Statistisk sentralbyrå (SSB)",
+    "url": "https://www.ssb.no/",
+    "data": "https://data.ssb.no/api/pxwebapi/v2/",
+    "lisens": "NLOD",
+    "lisensUrl": "https://data.norge.no/nlod/no/2.0"
+  },
+  "tabell": "09387",
+  "oppdatert": "2026-11-16T07:00:00Z",
+  "sisteKvartal": "2026K3",
+  "iAlt": 201.6,
+  "kraft": 142.9,
+  "nett": 58.7,
+  "etterStotte": 123.4,
+  "stotte": 78.2,
+  "serie": [
+    {
+      "kvartal": "2023K4",
+      "iAlt": 162.9,
+      "kraft": 103.3,
+      "nett": 59.6,
+      "etterStotte": 136.2
+    },
+    {
+      "kvartal": "2024K1",
+      "iAlt": 148.6,
+      "kraft": 96.4,
+      "nett": 52.2,
+      "etterStotte": 137.5
+    },
+    {
+      "kvartal": "2024K2",
+      "iAlt": 130.4,
+      "kraft": 67.9,
+      "nett": 62.5,
+      "etterStotte": 127.6
+    },
+    {
+      "kvartal": "2024K3",
+      "iAlt": 112.4,
+      "kraft": 43,
+      "nett": 69.4,
+      "etterStotte": 112.3
+    },
+    {
+      "kvartal": "2024K4",
+      "iAlt": 134.7,
+      "kraft": 66.5,
+      "nett": 68.2,
+      "etterStotte": 124.4
+    },
+    {
+      "kvartal": "2025K1",
+      "iAlt": 139.2,
+      "kraft": 83.1,
+      "nett": 56.1,
+      "etterStotte": 122.5
+    },
+    {
+      "kvartal": "2025K2",
+      "iAlt": 131,
+      "kraft": 66.1,
+      "nett": 64.9,
+      "etterStotte": 126.2
+    },
+    {
+      "kvartal": "2025K3",
+      "iAlt": 139.3,
+      "kraft": 69.3,
+      "nett": 70,
+      "etterStotte": 132.3
+    },
+    {
+      "kvartal": "2025K4",
+      "iAlt": 152.8,
+      "kraft": 93.7,
+      "nett": 59.1,
+      "etterStotte": 123.6
+    },
+    {
+      "kvartal": "2026K1",
+      "iAlt": 195.1,
+      "kraft": 145.8,
+      "nett": 49.3,
+      "etterStotte": 122
+    },
+    {
+      "kvartal": "2026K2",
+      "iAlt": 173.2,
+      "kraft": 122.3,
+      "nett": 50.9,
+      "etterStotte": 117.9
+    },
+    {
+      "kvartal": "2026K3",
+      "iAlt": 201.6,
+      "kraft": 142.9,
+      "nett": 58.7,
+      "etterStotte": 123.4
+    }
+  ],
+  "endret": "2026-12-05T20:40:10.559Z"
+}

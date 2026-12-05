@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { OKONOMI_TEMAER, okonomiRader, radBolig, radBoliglan, radRente, radValuta } from './okonomi-tall.ts';
+import { OKONOMI_TEMAER, okonomiRader, radBolig, radBoliglan, radRente, radStrom, radValuta } from './okonomi-tall.ts';
 
 test('okonomiRader gir de fem nå-radene i fast rekkefølge', () => {
   assert.deepEqual(
@@ -48,4 +48,11 @@ test('radBoliglan viser snittrenten på nye boliglån med måned', () => {
 
 test('radBoliglan er ikke med i økonomiblokken (maks fem rader)', () => {
   assert.ok(!okonomiRader().some((r) => r.url === '/boliglansrente/'));
+});
+
+test('radStrom viser snittprisen i øre med kvartal', () => {
+  const rad = radStrom({ iAlt: 201.6, sisteKvartal: '2026K3' });
+  assert.equal(rad.url, '/strompris/');
+  assert.equal(rad.verdi, '201,6 øre');
+  assert.equal(rad.tekst, 'Strøm og nettleie med avgifter per kWh for husholdninger, snitt for 3. kvartal 2026.');
 });
