@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-06T21:05:31.561Z",
+ "oppdatert": "2026-12-06T23:02:41.567Z",
  "dager": {
   "2026-11-02": {
    "turer": 9,
@@ -710,6 +710,19 @@
    "publisert": 4,
    "kortfortalt": 0,
    "venter": 11
+  },
+  "2026-12-07": {
+   "turer": 1,
+   "funnet": 1,
+   "vurdert": 2,
+   "avvist": {
+    "borte-fra-kilden": 1
+   },
+   "skrevet": 1,
+   "utkast": 0,
+   "publisert": 1,
+   "kortfortalt": 0,
+   "venter": 0
   }
  }
 }
