@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-06T13:03:55.289Z",
+  "hentet": "2026-12-06T15:03:22.028Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-06T13:03:04+00:00",
+  "sistEndretHosMet": "2026-12-06T15:02:29+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261206081733.012",
@@ -20,32 +20,6 @@
       "beskrivelse": "Fra søndag morgen sørvestlig opp i sterk kuling 20 m/s, dreiende vestlig og etterhvert nordvestlig natt til mandag og mandag morgen.",
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261205124534.018",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Bodø - Torsvåg",
-      "domene": "hav",
-      "start": "2026-12-05T20:00:00+00:00",
-      "slutt": "2026-12-06T14:00:00+00:00",
-      "beskrivelse": "Lørdag kveld økning til vestlig periodevis stiv kuling 15 m/s.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261205123059.005",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Rørvik - Sandnessjøen",
-      "domene": "hav",
-      "start": "2026-12-05T20:00:00+00:00",
-      "slutt": "2026-12-06T14:00:00+00:00",
-      "beskrivelse": "Lørdag kveld økning til vestlig periodevis stiv kuling, søndag formiddag kortvarig sterk kuling.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
@@ -75,14 +49,14 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261205152129.070",
+      "id": "2.49.0.1.578.0.20261206143916.097",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Torsvåg - Nordkapp",
       "domene": "hav",
       "start": "2026-12-06T01:00:00+00:00",
-      "slutt": "2026-12-06T16:00:00+00:00",
-      "beskrivelse": "Fra natt til søndag vestlig periodevis stiv kuling 15 m/s.",
+      "slutt": "2026-12-06T22:00:00+00:00",
+      "beskrivelse": "Vestlig periodevis stiv kuling 15 m/s. Minkende sent søndag kveld.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
@@ -166,14 +140,14 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261206074322.077",
+      "id": "2.49.0.1.578.0.20261206145507.030",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Rørvik - Sandnessjøen",
       "domene": "hav",
       "start": "2026-12-06T17:00:00+00:00",
-      "slutt": "2026-12-07T12:00:00+00:00",
-      "beskrivelse": "Fra søndag kveld vest til sørvestlig stiv kuling 15 m/s, periodevis sterk kuling 20 m/s. Natt til mandag dreiende nordvestlig.",
+      "slutt": "2026-12-07T16:00:00+00:00",
+      "beskrivelse": "Fra søndag kveld vest til sørvest stiv kuling 15 m/s, periodevis sterk kuling 20. Fra mandag ettermiddag nordvest periodevis sterk kuling 20.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
@@ -452,5 +426,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-06T13:03:55.289Z"
+  "endret": "2026-12-06T15:03:22.028Z"
 }
