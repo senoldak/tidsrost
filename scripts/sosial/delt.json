@@ -1,15 +1,5 @@
 {
   "_sinir": {},
-  "bilforer-alvorlig-skadet-etter-ulykke-i-stavanger": {
-    "tarih": "2026-11-29T07:11:40.332Z",
-    "ig_story": "18108960665001873",
-    "fb_post": "1343803192154866_122121610917509504",
-    "fb_story": "1996193665122081",
-    "ig_post": "18027209813941131",
-    "zaman": {
-      "ig_post": "2026-11-29T19:53:47.337Z"
-    }
-  },
   "togtrafikk-mellom-oslo-s-og-lillestrom-i-gang-igjen-etter-signalfeil": {
     "tarih": "2026-11-29T09:14:23.054Z",
     "ig_story": "18474336358136756",
@@ -571,5 +561,11 @@
     "ig_story": "18029434676875766",
     "fb_post": "1343803192154866_122123084001509504",
     "fb_story": "1868614527470319"
+  },
+  "to-personer-skadet-i-skyteepisode-i-oslo": {
+    "tarih": "2026-12-06T09:05:44.034Z",
+    "ig_story": "18095736536236957",
+    "fb_post": "1343803192154866_122123168541509504",
+    "fb_story": "2518290988694854"
   }
 }
