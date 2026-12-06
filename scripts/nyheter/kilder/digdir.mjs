@@ -39,9 +39,11 @@ export function lesDigdirArkiv(html = '') {
   });
 }
 
-/** Başlık ya da özette yapay zekâ teması sözcüğü ya da "KI" geçiyor mu. */
+/** Başlıkta ya da özetin ilk cümlesinde yapay zekâ teması sözcüğü ya da "KI" geçiyor mu. Yapay zekâyı
+ *  yalnız geçerken anan haber (ör. siber saldırı haberinin ikinci cümlesi) alınmaz. */
 export function erKiSak({ title = '', description = '' }) {
-  const metin = `${title}\n${description}`;
+  const ilkSetning = String(description ?? '').trim().split(/(?<=[.!?])\s+/)[0] ?? '';
+  const metin = `${title ?? ''}\n${ilkSetning}`;
   return KI.test(metin) || KI_ORD.some((re) => re.test(metin));
 }
 

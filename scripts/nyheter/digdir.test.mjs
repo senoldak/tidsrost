@@ -53,3 +53,15 @@ test('artikkel uten deleknapper stopper ved </article>', () => {
   assert.match(s.body, /Tekst\./);
   assert.doesNotMatch(s.body, /Bunntekst/);
 });
+
+// Arşivdeki gerçek iki kart (6.12.2026): yapay zekâyı yalnız geçerken anan haber alınmaz.
+test('KI bare i forbifarten stoppes, KI i første setning slipper gjennom', () => {
+  assert.ok(!erKiSak({
+    title: 'IT i praksis: Beredskapen må testes før angrepet kommer',
+    description: 'Den siste tiden har vist at dataangrep mot norske virksomheter rammer bredere, skjer raskere og får større konsekvenser enn før. Samtidig peker også myndighetenes trusselvurderinger på et mer krevende digitalt risikobilde og økende bruk av kunstig intelligens i cyberangrep.',
+  }));
+  assert.ok(erKiSak({
+    title: 'Markedsdialog peker på samarbeid fremfor å utvikle alene',
+    description: 'Våren 2026 gjennomførte Digitaliseringsdirektoratet (Digdir) en åpen markedsdialog om en mulig fellesløsning for generativ kunstig intelligens i offentlig sektor. Over 200 deltakere bidro.',
+  }));
+});
