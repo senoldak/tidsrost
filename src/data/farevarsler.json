@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-06T11:04:36.628Z",
+  "hentet": "2026-12-06T13:03:55.289Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-06T11:02:38+00:00",
+  "sistEndretHosMet": "2026-12-06T13:03:04+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261206081733.012",
@@ -387,6 +387,19 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261206092110.084",
+      "niva": "gult",
+      "hendelse": "Snø",
+      "omrade": "Deler av Møre og Romsdal, Trøndelag og Helgeland",
+      "domene": "land",
+      "start": "2026-12-07T09:00:00+00:00",
+      "slutt": "2026-12-08T12:00:00+00:00",
+      "beskrivelse": "Det er ventet 15-25 cm snø på 24 timer. Enkelte områder vil oppleve mindre eller ingen snø og i lavlandet kan nedbøren komme periodevis som sludd.",
+      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme. Mulighet for stengte veier på fjellet: Snøfokk i fjellet gir redusert sikt og mulighet for kolonnekjøring eller stengte veier.",
+      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
+    },
+    {
       "id": "2.49.0.1.578.0.261206100000.0835_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -439,5 +452,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-06T11:04:36.628Z"
+  "endret": "2026-12-06T13:03:55.289Z"
 }
