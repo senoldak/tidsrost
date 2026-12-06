@@ -37,6 +37,7 @@ import KiNotat from '../../components/KiNotat.astro';
 import { datakortFor } from '../../lib/datalenker.mjs';
 import ForfatterKort, { forfatterBeskrivelse } from '../../components/ForfatterKort.astro';
 import { aktiveTemaer, temaerPerSak, temaUrl, type Tema } from '../../lib/temaer';
+import { kiLenkerFor } from '../../lib/ki-lenker.mjs';
 
 export async function getStaticPaths() {
   const news = await getNews();
@@ -78,6 +79,9 @@ const stedBilder = import.meta.glob<{ default: ImageMetadata }>('/src/content/ha
 const stedBilde = stedBilder[`/src/content/haberler/${haber.id}/sted.webp`]?.default;
 const sted = haber.data.sted;
 const stedkart = !!(sted && stedBilde);
+// Yapay zekâ haberleri: KI-loven rehberine ve veri sayfasına bağlantı ("Emner"den sonra). Özet/derleme
+// sayfalarında yok (veri kartıyla aynı kural).
+const kiLenker = erSammendrag(haber) || /^nyheter-/.test(haber.id) ? [] : kiLenkerFor({ title: haber.data.title, description: haber.data.description, body: haber.body });
 const datakort = stedkart || erSammendrag(haber) || /^nyheter-/.test(haber.id) ? null : datakortFor(`${haber.data.title} ${haber.data.description ?? ''}`);
 const { title, description, date, category, cover: kapak, coverAlt, coverKreditt, author, produksjon, rettelse, oppdatert } = haber.data;
 const { Content } = await render(haber);
@@ -277,6 +281,17 @@ const jsonLd = {
             <span class="na-etikett">Emner</span>
             {temaer.map((t) => (
               <a href={temaUrl(t.slug)}>{t.navn}</a>
+            ))}
+          </p>
+        )
+      }
+
+      {
+        kiLenker.length > 0 && (
+          <p class="na-emner">
+            <span class="na-etikett">Mer om kunstig intelligens</span>
+            {kiLenker.map((l) => (
+              <a href={l.url}>{l.navn}</a>
             ))}
           </p>
         )
