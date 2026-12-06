@@ -1,25 +1,5 @@
 {
   "_sinir": {},
-  "rodrigo-duterte-stilles-for-retten-i-haag-for-forbrytelser-mot-menneskeheten": {
-    "tarih": "2026-11-29T11:06:38.022Z",
-    "ig_story": "18141885196654489",
-    "fb_post": "1343803192154866_122121671445509504",
-    "fb_story": "1854753742395367",
-    "ig_post": "18100388855132981",
-    "zaman": {
-      "ig_post": "2026-11-30T09:06:51.163Z"
-    }
-  },
-  "heidi-weng-falt-og-slet-med-pusten-da-sverige-tok-trippelseier": {
-    "tarih": "2026-11-29T13:09:38.983Z",
-    "ig_story": "18101645714410220",
-    "fb_post": "1343803192154866_122121690429509504",
-    "fb_story": "1459941199659227",
-    "ig_post": "18121184110790415",
-    "zaman": {
-      "ig_post": "2026-11-30T09:07:17.520Z"
-    }
-  },
   "historisk-valgseier-for-horesiden-i-spania-gar-mot-regjeringsskifte": {
     "tarih": "2026-11-29T23:06:21.077Z",
     "ig_story": "18087507125364568",
@@ -528,7 +508,11 @@
     "tarih": "2026-12-05T19:05:25.853Z",
     "ig_story": "18000917714835102",
     "fb_post": "1343803192154866_122123056359509504",
-    "fb_story": "2637314676746103"
+    "fb_story": "2637314676746103",
+    "ig_post": "18363697153219488",
+    "zaman": {
+      "ig_post": "2026-12-06T15:06:01.568Z"
+    }
   },
   "tre-personer-motte-opp-pa-ulleval-sykehus-med-stikkskader": {
     "tarih": "2026-12-05T21:05:36.306Z",
@@ -559,5 +543,11 @@
     "ig_story": "18095736536236957",
     "fb_post": "1343803192154866_122123168541509504",
     "fb_story": "2518290988694854"
+  },
+  "norge-tok-seier-og-andreplass-pa-skiskytterstafettene-i-hochfilzen": {
+    "tarih": "2026-12-06T15:06:16.777Z",
+    "ig_story": "18124665175760798",
+    "fb_post": "1343803192154866_122123233173509504",
+    "fb_story": "2673948339788511"
   }
 }
