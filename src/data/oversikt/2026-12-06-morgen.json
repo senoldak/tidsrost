@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-06",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-06T09:50:53.151Z",
+  "saker": [
+    {
+      "slug": "e6-stengt-i-troms-etter-velt-med-fyrverkeri",
+      "tittel": "E6 stengt i Troms etter velt med fyrverkeri",
+      "ingress": "En tilhenger fylt med fyrverkeri har veltet i Kvænangen, noe som medfører at hovedveien mellom Finnmark og resten av landet er blokkert."
+    },
+    {
+      "slug": "norge-klare-for-fotball-vm-i-brasil-etter-storseier-mot-wales",
+      "tittel": "Norge klare for fotball-VM i Brasil etter storseier mot Wales",
+      "ingress": "Norges kvinnelandslag feide Wales av banen med 7–0 på Ullevaal stadion lørdag kveld og sikret dermed en plass i neste års fotball-VM i Brasil."
+    },
+    {
+      "slug": "tre-personer-motte-opp-pa-ulleval-sykehus-med-stikkskader",
+      "tittel": "Tre personer møtte opp på Ullevål sykehus med stikkskader",
+      "ingress": "Nødetatene rykket ut til Ullevål sykehus lørdag kveld etter at tre personer tok seg dit på egen hånd med stikkskader."
+    },
+    {
+      "slug": "tromso-opplevde-sitt-nest-vateste-desemberdogn-noensinne-etter-store-nedborsmeng",
+      "tittel": "Tromsø opplevde sitt nest våteste desemberdøgn noensinne etter store nedbørsmengder",
+      "ingress": "Meteorologer har målt rekordmye nedbør i Tromsø etter et døgn med kraftig regn og snøsmelting som har skapt problemer med vann i boliger og hull i veiene."
+    },
+    {
+      "slug": "mottaksanlegg-for-fritidsbater-ble-lovet-mer-i-tilskudd",
+      "tittel": "Mottaksanlegg for fritidsbåter ble lovet mer i tilskudd",
+      "ingress": "Mottaksanlegg over hele landet ble lovet mer i tilskudd, men fant det ikke i statsbudsjettet. Nå tar klima- og miljøministeren selvkritikk for en misforståelse."
+    },
+    {
+      "slug": "to-personer-skadet-i-skyteepisode-i-oslo",
+      "tittel": "To personer skadet i skyteepisode i Oslo",
+      "ingress": "To personer ble skadet i en skyteepisode i et garasjeanlegg på Ila i Oslo natt til søndag. Politiet har pågrepet én person."
+    }
+  ]
+}
