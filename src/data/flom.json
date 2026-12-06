@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-06T09:03:26.745Z",
+  "hentet": "2026-12-06T11:04:44.192Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -8,7 +8,56 @@
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
   "dato": "2026-12-06",
-  "flom": {},
+  "flom": {
+    "18": {
+      "nivaa": 2,
+      "kommuner": [
+        "Andøy",
+        "Beiarn",
+        "Bodø",
+        "Evenes",
+        "Fauske",
+        "Gildeskål",
+        "Hadsel",
+        "Hamarøy",
+        "Lødingen",
+        "Meløy",
+        "Narvik",
+        "Sortland",
+        "Steigen",
+        "Sørfold",
+        "Øksnes"
+      ],
+      "tekst": "Vannstanden er fortsatt på flomnivå i flere innsjøer i varslingsområdet, og vil holde seg høy utover søndag. Vannføringen i de fleste elver og bekker er på vei ned. Høy vannføring kan også føre til isgang med påfølgende fare for lokale oversvømmelser."
+    },
+    "55": {
+      "nivaa": 2,
+      "kommuner": [
+        "Balsfjord",
+        "Bardu",
+        "Dyrøy",
+        "Gratangen",
+        "Harstad",
+        "Ibestad",
+        "Karlsøy",
+        "Kvæfjord",
+        "Kvænangen",
+        "Kåfjord",
+        "Lavangen",
+        "Lyngen",
+        "Målselv",
+        "Nordreisa",
+        "Salangen",
+        "Senja",
+        "Skjervøy",
+        "Storfjord",
+        "Sørreisa",
+        "Tjeldsund",
+        "Tromsø"
+      ],
+      "tekst": "Vannstanden er fortsatt på flomnivå i flere innsjøer i varslingsområdet, og vil holde seg høy utover søndag. Vannføringen i de fleste elver og bekker er på vei ned. Høy vannføring kan også føre til isgang med påfølgende fare for lokale oversvømmelser."
+    }
+  },
   "jordskred": {
     "18": {
       "nivaa": 2,
@@ -46,5 +95,5 @@
       "tekst": "Det ventes regn fra lørdag formiddag og gjennom søndagen. Stigende temperaturer vil føre til stor snøsmelting. Bratte skråninger, samt bekker og elveløp med stor vannføring er spesielt utsatt for skred. Flomskred har lang rekkevidde og kan gå ned til dalbunnen selv om det løses ut høyt i terrenget."
     }
   },
-  "endret": "2026-12-05T23:04:51.421Z"
+  "endret": "2026-12-06T11:04:44.192Z"
 }
