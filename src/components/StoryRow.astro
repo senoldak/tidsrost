@@ -13,16 +13,19 @@ interface Props {
   desc?: boolean;
   // Meta satırında kaynak adı (ön sayfada kapalı).
   kilde?: boolean;
+  // Başlık seviyesi: liste doğrudan sayfanın H1'inin altındaysa 2, bir H2 bölümünün içindeyse 3 (varsayılan).
+  baslikSeviyesi?: 2 | 3;
 }
 
-const { haber, showCategory = true, dato = false, desc = true, kilde = true } = Astro.props;
+const { haber, showCategory = true, dato = false, desc = true, kilde = true, baslikSeviyesi = 3 } = Astro.props;
+const Baslik = baslikSeviyesi === 2 ? 'h2' : 'h3';
 const { title, description, date } = haber.data;
 ---
 
 <article class="row">
   <time class="row-time" datetime={date.toISOString()}>{dato ? formatKortDato(date) : formatTime(date)}</time>
   <div class="row-body">
-    <h3><a href={newsUrl(haber)}>{title}</a></h3>
+    <Baslik><a href={newsUrl(haber)}>{title}</a></Baslik>
     {desc && <p class="row-desc">{description}</p>}
     <StoryMeta haber={haber} showCategory={showCategory} kilde={kilde} />
   </div>

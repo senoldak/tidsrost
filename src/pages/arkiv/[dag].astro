@@ -74,7 +74,7 @@ const mnd = d.dag.slice(0, 7);
     )
   }
   <section class="day">
-    {d.artikler.map((h) => <StoryRow haber={h} />)}
+    {d.artikler.map((h) => <StoryRow haber={h} baslikSeviyesi={2} />)}
   </section>
   <nav class="dagnav" aria-label="Mellom dager">
     {forrige ? <a href={`/arkiv/${forrige}/`} rel="prev">← {dagTittel(forrige)}</a> : <span />}

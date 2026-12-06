@@ -772,7 +772,7 @@ main.container {
   color: var(--muted);
 }
 
-.row h3 {
+.row :is(h2, h3) {
   font: 600 clamp(1.1875rem, 1.7vw, 1.4375rem) / 1.25 var(--read);
   margin: 0 0 6px;
 }
