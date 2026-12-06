@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-05T17:05:23.827Z",
+  "hentet": "2026-12-06T19:03:14.143Z",
   "kilde": {
     "navn": "Statistisk sentralbyrå (SSB)",
     "url": "https://www.ssb.no/",
@@ -191,5 +191,6 @@
       "navn": "Kjenner ingen å drive idrett sammen med",
       "enig": 15.5
     }
-  ]
+  ],
+  "endret": "2026-12-05T17:05:23.827Z"
 }
