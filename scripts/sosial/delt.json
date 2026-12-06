@@ -1,17 +1,5 @@
 {
   "_sinir": {},
-  "togtrafikk-mellom-oslo-s-og-lillestrom-i-gang-igjen-etter-signalfeil": {
-    "tarih": "2026-11-29T09:14:23.054Z",
-    "ig_story": "18474336358136756",
-    "fb_post": "1343803192154866_122121650313509504",
-    "fb_story": "1808761307011597",
-    "ig_reels": "18121184171106139",
-    "fb_reels": "2700933130344315",
-    "reels": {
-      "gun": "2026-11-29",
-      "dilim": "kveld"
-    }
-  },
   "rodrigo-duterte-stilles-for-retten-i-haag-for-forbrytelser-mot-menneskeheten": {
     "tarih": "2026-11-29T11:06:38.022Z",
     "ig_story": "18141885196654489",
@@ -530,6 +518,10 @@
     "reels": {
       "gun": "2026-12-05",
       "dilim": "kveld"
+    },
+    "ig_post": "18108787544640822",
+    "zaman": {
+      "ig_post": "2026-12-06T09:53:19.064Z"
     }
   },
   "norge-klare-for-fotball-vm-i-brasil-etter-storseier-mot-wales": {
