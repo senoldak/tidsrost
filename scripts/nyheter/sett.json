@@ -18349,7 +18349,13 @@
     "medier:f2f8ff524bf3781a": "2026-12-06T23:00:58.229Z",
     "medier:dc3ceb475fa1b052": "2026-12-06T23:00:58.229Z",
     "medier:56f77d8304811d0e": "2026-12-06T23:00:58.229Z",
-    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-klare-for-hovedrunde-etter-storseier/": "2026-12-06T23:00:58.229Z"
+    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-klare-for-hovedrunde-etter-storseier/": "2026-12-06T23:00:58.229Z",
+    "medier:a1ae4f2cec358378": "2026-12-07T01:00:59.108Z",
+    "medier:1d06c407ca862208": "2026-12-07T01:00:59.108Z",
+    "medier:94731bd83028c4d8": "2026-12-07T01:00:59.108Z",
+    "medier:d571191ca3a8bd68": "2026-12-07T01:00:59.108Z",
+    "medier:87b67cf7261c8d87": "2026-12-07T01:00:59.108Z",
+    "medier:cfacc8d2d2e06940": "2026-12-07T01:00:59.108Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -18775,6 +18781,18 @@
       "p": 71,
       "v": "d4603fe2f6aa",
       "t": "2026-12-06T21:02:55.491Z",
+      "k": "karar"
+    },
+    "medier:1d06c407ca862208": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T01:02:09.387Z",
+      "k": "karar"
+    },
+    "medier:d571191ca3a8bd68": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T01:02:09.387Z",
       "k": "karar"
     }
   }
