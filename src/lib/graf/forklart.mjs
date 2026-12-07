@@ -15,8 +15,9 @@ const GRAF = /^\.\/(graf-\d+)\.svg$/;
 /**
  * Paragraf bir graf-N.svg resminden (ve isteğe bağlı altındaki italik açıklamadan) ibaretse ve JSON'u varsa kart HTML'i;
  * yoksa null. Açıklama kartın altında aynen yazılır; kartın kendi alt başlığı ve kaynak satırı o zaman çıkmaz.
+ * nivaa: kart başlığının seviyesi; yazının ilk H2'sinden önceki grafikte 2 (H1'den H3'e atlamasın), sonra 3.
  */
-export function grafForAvsnitt(p, mappe) {
+export function grafForAvsnitt(p, mappe, nivaa = 3) {
   const barn = (p.children ?? []).filter((c) => !(c.type === 'text' && !c.value.trim()));
   // Yazının italik açıklaması (alt başlık, dönem, notlar, "Kilde: …, tabell …") kartın altında aynen kalır; yalnız düz metinse.
   let bildetekst;
@@ -37,7 +38,7 @@ export function grafForAvsnitt(p, mappe) {
       console.warn(`[forklart-graf] ${fil}: ${feil.join('; ')} (bildet beholdes)`);
       return null;
     }
-    return grafHtml(data, { id: nyId(), bred: !!data.bred, bildetekst });
+    return grafHtml(data, { id: nyId(), bred: !!data.bred, bildetekst, nivaa });
   } catch (e) {
     console.warn(`[forklart-graf] ${fil}: ${e.message} (bildet beholdes)`);
     return null;
@@ -69,12 +70,18 @@ export function satteriGraf() {
     const sti = fabrikk?.fileURL ? fileURLToPath(fabrikk.fileURL) : '';
     if (!sti.split('\\').join('/').includes('src/content/haberler/')) return null;
     const mappe = dirname(sti);
+    // Gezinti belge sırasıyla: ilk H2 görülene kadar grafik başlıkları H2 olur.
+    let h2Sett = false;
     return {
       name: 'tidsrost-forklart-graf',
       element: {
-        filter: ['p'],
+        filter: ['p', 'h2'],
         visit(node, ctx) {
-          const html = grafForAvsnitt(node, mappe) ?? kildeAvsnitt(node);
+          if (node.tagName === 'h2') {
+            h2Sett = true;
+            return;
+          }
+          const html = grafForAvsnitt(node, mappe, h2Sett ? 3 : 2) ?? kildeAvsnitt(node);
           if (html) ctx.replaceNode(node, { type: 'raw', value: html });
         },
       },

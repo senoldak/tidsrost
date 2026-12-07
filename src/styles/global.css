@@ -981,7 +981,9 @@ main.container {
   font-size: 1.5rem;
 }
 
-.prose h3 {
+.prose h3,
+/* Yazının ilk H2'sinden önceki grafiğin başlığı H2'dir (src/lib/graf/forklart.mjs); öteki grafik başlıklarıyla aynı boyutta kalır. */
+.prose h2.g-tittel {
   font-size: 1.25rem;
 }
 

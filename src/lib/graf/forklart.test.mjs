@@ -80,3 +80,33 @@ test('kildeAvsnitt: başka paragraf, bağlanacak ad yok ya da zaten bağlantıl�
   const lenket = { type: 'element', tagName: 'p', children: [{ type: 'text', value: 'Kilde: ' }, { type: 'element', tagName: 'a', properties: { href: 'https://www.ssb.no/' }, children: [{ type: 'text', value: 'SSB' }] }] };
   assert.equal(kildeAvsnitt(lenket), null);
 });
+
+test('grafForAvsnitt: nivaa kart başlığının seviyesini belirler', () => {
+  assert.match(grafForAvsnitt(p('./graf-1.svg'), mappe), /<h3 class="g-tittel">/);
+  assert.match(grafForAvsnitt(p('./graf-1.svg'), mappe, 2), /<h2 class="g-tittel">/);
+});
+
+test('satteriGraf: ilk H2 öncesindeki grafik başlığı H2, sonrakiler H3', async () => {
+  const { mkdirSync } = await import('node:fs');
+  const { pathToFileURL } = await import('node:url');
+  const yazi = join(mkdtempSync(join(tmpdir(), 'forklart-eklenti-')), 'src', 'content', 'haberler', 'x');
+  mkdirSync(yazi, { recursive: true });
+  writeFileSync(join(yazi, 'graf-1.json'), JSON.stringify({ form: 'soyle', tittel: 'Drepte', kilde: { navn: 'SSB' }, enhet: 'personer', desimaler: 0, serier: [{ navn: 'Drepte', punkter: [{ x: '2024', y: 87 }, { x: '2025', y: 106 }] }] }));
+  const once = process.env.GRAF_KART;
+  delete process.env.GRAF_KART;
+  try {
+    const eklenti = satteriGraf()({ fileURL: pathToFileURL(join(yazi, 'index.md')) });
+    const cikti = [];
+    const ctx = { replaceNode: (_n, yeni) => cikti.push(yeni.value) };
+    const v = eklenti.element;
+    assert.deepEqual(v.filter, ['p', 'h2']);
+    v.visit(p('./graf-1.svg'), ctx);
+    v.visit({ type: 'element', tagName: 'h2', children: [] }, ctx);
+    v.visit(p('./graf-1.svg'), ctx);
+    assert.equal(cikti.length, 2);
+    assert.match(cikti[0], /<h2 class="g-tittel">/);
+    assert.match(cikti[1], /<h3 class="g-tittel">/);
+  } finally {
+    if (once !== undefined) process.env.GRAF_KART = once;
+  }
+});
