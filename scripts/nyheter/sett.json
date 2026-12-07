@@ -18355,7 +18355,33 @@
     "medier:94731bd83028c4d8": "2026-12-07T01:00:59.108Z",
     "medier:d571191ca3a8bd68": "2026-12-07T01:00:59.108Z",
     "medier:87b67cf7261c8d87": "2026-12-07T01:00:59.108Z",
-    "medier:cfacc8d2d2e06940": "2026-12-07T01:00:59.108Z"
+    "medier:cfacc8d2d2e06940": "2026-12-07T01:00:59.108Z",
+    "medier:c3b04b318a624097": "2026-12-07T07:01:09.930Z",
+    "medier:2eefb950458f4583": "2026-12-07T07:01:09.930Z",
+    "medier:3a7bb6a58f131470": "2026-12-07T07:01:09.930Z",
+    "medier:f7864454edbb8f80": "2026-12-07T07:01:09.930Z",
+    "medier:0a2df32a9f6ef405": "2026-12-07T07:01:09.930Z",
+    "medier:4270c631e9d1eee2": "2026-12-07T07:01:09.930Z",
+    "medier:1fac9a3e71f6b0fa": "2026-12-07T07:01:09.930Z",
+    "medier:2d46620f3c3a2da0": "2026-12-07T07:01:09.930Z",
+    "medier:890432a6ac592ee1": "2026-12-07T07:01:09.930Z",
+    "medier:772a3183951c0c65": "2026-12-07T07:01:09.930Z",
+    "medier:288c7aff45227b60": "2026-12-07T07:01:09.930Z",
+    "medier:f3644656f87bfee6": "2026-12-07T07:01:09.930Z",
+    "medier:aeac23640f748ab3": "2026-12-07T07:01:09.930Z",
+    "ssb:7ad8cad6-d0ce-4fa6-a5b6-0042a09b30db": "2026-12-07T07:01:09.930Z",
+    "fhi:https://www.fhi.no/nyheter/2026/adhd-medisinar-under-graviditet-fann-ingen-auka-risiko-for-nevroutviklingsforstyrringar-hos-barnet/": "2026-12-07T07:01:09.930Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168939": "2026-12-07T07:01:09.930Z",
+    "medier:2e605d1d0b258477": "2026-12-07T07:01:09.930Z",
+    "medier:35f11935ce3d985a": "2026-12-07T07:01:09.930Z",
+    "medier:fcc0b149cca411b6": "2026-12-07T07:01:09.930Z",
+    "ssb:f15194e4-c6b4-4eee-8993-9149cdd5e43b": "2026-12-07T07:01:09.930Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168942": "2026-12-07T07:01:09.930Z",
+    "medier:b97ae2e3ba5a4a0d": "2026-12-07T07:01:09.930Z",
+    "medier:2ccae8230a666cdf": "2026-12-07T07:01:09.930Z",
+    "medier:16ca97b3c9eab9c7": "2026-12-07T07:01:09.930Z",
+    "medier:fe20feb498d3dfbd": "2026-12-07T07:01:09.930Z",
+    "ssb:744017ad-143b-4998-9a53-b615ed37dd44": "2026-12-07T07:01:09.930Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -18793,6 +18819,66 @@
       "p": 56,
       "v": "d4603fe2f6aa",
       "t": "2026-12-07T01:02:09.387Z",
+      "k": "karar"
+    },
+    "medier:288c7aff45227b60": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "medier:2e605d1d0b258477": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "medier:b97ae2e3ba5a4a0d": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "medier:16ca97b3c9eab9c7": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "ssb:7ad8cad6-d0ce-4fa6-a5b6-0042a09b30db": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "ssb:f15194e4-c6b4-4eee-8993-9149cdd5e43b": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "ssb:744017ad-143b-4998-9a53-b615ed37dd44": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "fhi:https://www.fhi.no/nyheter/2026/adhd-medisinar-under-graviditet-fann-ingen-auka-risiko-for-nevroutviklingsforstyrringar-hos-barnet/": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168939": {
+      "p": 33,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168942": {
+      "p": 31,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T07:03:33.998Z",
       "k": "karar"
     }
   }
