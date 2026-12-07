@@ -3,7 +3,7 @@ import { jsonLdMetni } from '../lib/json-ld.mjs';
 import { SITE } from '../lib/site';
 import { LISENS_URL } from '../lib/lisens.mjs';
 import { metaDescription, organization, website } from '../lib/seo';
-import { ANALYSE, FORKLART, erAnalyse, erForklart, getActiveCategories, getNews } from '../lib/news';
+import { ANALYSE, FORKLART, erAnalyse, erForklart, erSerieSak, getActiveCategories, getNews } from '../lib/news';
 import Symbol from '../components/Symbol.astro';
 import SosialIkon from '../components/SosialIkon.astro';
 import { aktiveTemaer } from '../lib/temaer';
@@ -41,7 +41,8 @@ const categories = await getActiveCategories();
 // "Forklart" menüde sadece yayımlanmış en az bir açıklayıcı yazı varsa görünür.
 const alleSaker = await getNews();
 const harForklart = alleSaker.some(erForklart);
-const harAnalyse = alleSaker.some(erAnalyse);
+// Rapportserie-deler står ikke i Analyse-listen (Şenol Dak er ikke forfatter), så de gir heller ingen menylenke.
+const harAnalyse = alleSaker.some((h) => erAnalyse(h) && !erSerieSak(h));
 // "Temaer" menüde sadece sayfası olan en az bir tema varsa görünür (src/lib/tema.mjs).
 const harTemaer = aktiveTemaer(alleSaker).length > 0;
 

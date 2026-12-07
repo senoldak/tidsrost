@@ -2,6 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { CATEGORIES } from './lib/site';
+import { serieSkjema } from './lib/serie.mjs';
 
 // Düzeltme notları 1 Aralık 2026'dan önce gösterilmez (yapım aşaması, sitelerin resmî açılışı 1 Aralık; sahibinin kararı, 22 Ekim ve 1 Kasım 2026).
 // Zincir de bu tarihten önce not yazmaz (mecmua yazi-isleri/guncelleme/icerik.mjs DUZELTME_ACILIS).
@@ -25,6 +26,10 @@ const haberler = defineCollection({
       featured: z.boolean().default(false),
       breaking: z.boolean().default(false),
       draft: z.boolean().default(false),
+      // Rapor dizisi (alan adı sözleşme gereği Türkçe): aynı dizi.kimlik'li yazılar sayfada "Serie" kutusuyla bağlanır
+      // (src/lib/serie.mjs, artikkel/SerieBoks.astro). produksjon ki-redigert ile birlikte gelirse seri şeffaflık kartı
+      // çıkar ve Şenol Dak yazar değil redaktör olarak yazılır (src/lib/kinote.mjs erSerieKjede).
+      dizi: serieSkjema.optional(),
       // Haberin nasıl üretildiği; okura haberin altında açıkça gösterilir (VVP 2.3).
       // 'ki-redigert': yazı işleri zincirinin yazısı (yerleştirme yazar); sayfa sonunda zincir notunu alır (src/lib/kinote.mjs).
       produksjon: z.enum(['manuell', 'automatisk', 'ki-assistert', 'ki-kontrollert', 'ki-automatisk', 'ki-medier', 'ki-redigert']).default('manuell'),

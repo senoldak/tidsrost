@@ -10,7 +10,7 @@
 // Rapport-JSON: { ceyrek:"2026-c4", bas, son, defterBaslangici, yazildi, elendi, kirmizi, sari,
 //   kurallar:{kirmizi:{kode:n}, sari:{kode:n}}, geminiCagri, kuralDegisiklikleri:["ÅÅÅÅ-MM-DD"]|null, uretim }
 
-import { erEierSak, erKjedeSak } from './kinote.mjs';
+import { erEierSak, erKjedeSak, erSerieKjede } from './kinote.mjs';
 
 /** Kalenderdag i Oslo (ÅÅÅÅ-MM-DD). */
 export const osloDag = (t) => new Date(t).toLocaleDateString('sv-SE', { timeZone: 'Europe/Oslo' });
@@ -75,14 +75,16 @@ const iPeriode = (dag, bas, son) => dag >= bas && dag <= son;
 
 /**
  * Teller fra nettstedets eget innhold i [bas, son] (Oslo-dager, inklusive).
- * artikler: { date, oppdatert?, author?, sjanger?, produksjon?, rettelse? }[]
+ * artikler: { date, oppdatert?, author?, sjanger?, produksjon?, dizi?, rettelse? }[]
+ * Rapportserie-deler (dizi + ki-redigert) telles som kjedesaker, ikke som eiersaker eller botsaker.
  * avpublisert: { dato }[]   klager: { karar, sonuc }[]
  * Farevarsler er ikke saker (egen datafil) og telles ikke her.
  */
 export function innholdTall({ artikler = [], avpublisert = [], klager = [] } = {}, bas, son) {
   const publisert = artikler.filter((a) => iPeriode(osloDag(a.date), bas, son));
-  const kjede = publisert.filter((a) => erKjedeSak(a)).length;
-  const eier = publisert.filter((a) => !erKjedeSak(a) && erEierSak(a)).length;
+  const kjedeSak = (a) => erSerieKjede(a) || erKjedeSak(a);
+  const kjede = publisert.filter(kjedeSak).length;
+  const eier = publisert.filter((a) => !kjedeSak(a) && erEierSak(a)).length;
   const rettelser = artikler.filter((a) => a.rettelse && iPeriode(osloDag(a.oppdatert ?? a.date), bas, son)).length;
   const fjernet = avpublisert.filter((a) => iPeriode(String(a.dato).slice(0, 10), bas, son)).length;
   const k = klager.filter((x) => iPeriode(x.karar, bas, son));

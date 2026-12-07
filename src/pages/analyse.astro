@@ -5,10 +5,11 @@ import Base from '../layouts/Base.astro';
 import StoryRow from '../components/StoryRow.astro';
 import Symbol from '../components/Symbol.astro';
 import { SITE } from '../lib/site';
-import { ANALYSE, erAnalyse, getNews, newsUrl } from '../lib/news';
+import { ANALYSE, erAnalyse, erSerieSak, getNews, newsUrl } from '../lib/news';
 import { ORG_ID, SITE_URL, WEBSITE_ID, breadcrumbs } from '../lib/seo';
 
-const items = (await getNews()).filter(erAnalyse);
+// Rapportserie-deler (dizi + ki-redigert) er ikke Şenol Daks analyser; de listes ikke her.
+const items = (await getNews()).filter((h) => erAnalyse(h) && !erSerieSak(h));
 const pageUrl = `${SITE_URL}/${ANALYSE.slug}/`;
 const description = `Analyser av økonomi og samfunn, bygget på tall fra offentlige kilder. Analysene er ikke investeringsråd. Fra ${SITE.name}.`;
 

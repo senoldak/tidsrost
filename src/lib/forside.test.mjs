@@ -88,3 +88,11 @@ test('gün listeleri 3 gün geriye gider', () => {
   assert.equal(innenforDager(sak('a', { date: IGAR }), NA), true);
   assert.equal(innenforDager(sak('b', { date: new Date('2026-11-13T20:00:00+01:00') }), NA), false);
 });
+
+test('rapportserie-del er aldri signatursak, selv med Şenol Dak som forfatterfelt', () => {
+  const dizi = { kimlik: 'x-1', ad: 'Serie X', sira: 1 };
+  const serie = sak('serie-1', { author: 'Şenol Dak', sjanger: 'analyse', produksjon: 'ki-redigert', dizi });
+  const hand = sak('hand-1', { author: 'Şenol Dak', sjanger: 'analyse', produksjon: 'manuell', dizi });
+  assert.equal(velgForside([serie], NA).signatur, undefined);
+  assert.equal(velgForside([serie, hand], NA).signatur.id, 'hand-1');
+});

@@ -1,0 +1,39 @@
+---
+// «Serie: <ad>»: er saken en del av en rapportserie (frontmatter `dizi`; src/lib/serie.mjs serieSaker), står seriens
+// publiserte deler i rekkefølge. Saken på siden er markert (aria-current="page") og uten lenke. Utkast og fremtidsdaterte
+// deler er ikke med (serieSaker). `toplam` er planlagt antall deler; er færre enn de kjente publisert, brukes de kjente.
+// Uten serie kommer ingen boks.
+import { newsUrl, type Haber } from '../../lib/news';
+import { serieToplam } from '../../lib/serie.mjs';
+
+interface Props {
+  sak: Haber;
+  saker: Haber[];
+}
+const { sak, saker } = Astro.props;
+const dizi = sak.data.dizi;
+const toplam = dizi ? serieToplam(dizi, saker) : 0;
+---
+
+{
+  dizi && saker.length > 0 && (
+    <section class="na-serie" aria-labelledby="serie-t">
+      <h2 id="serie-t">Serie: {dizi.ad}</h2>
+      <p class="na-serie-status">Dette er del {dizi.sira} av {toplam}.</p>
+      <ol>
+        {saker.map((s) => (
+          <li>
+            <span class="na-serie-del">Del {s.data.dizi!.sira}</span>
+            {s.id === sak.id ? (
+              <span aria-current="page">
+                {s.data.title} <em>(denne saken)</em>
+              </span>
+            ) : (
+              <a href={newsUrl(s)}>{s.data.title}</a>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
