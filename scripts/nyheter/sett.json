@@ -18411,7 +18411,44 @@
     "medier:fd38776d35a34507": "2026-12-07T09:00:58.743Z",
     "medier:2055cf3cb6e0eb98": "2026-12-07T09:00:58.743Z",
     "medier:66f84c68dab2c075": "2026-12-07T09:00:58.743Z",
-    "medier:35b68180f1bc3df4": "2026-12-07T09:00:58.743Z"
+    "medier:35b68180f1bc3df4": "2026-12-07T09:00:58.743Z",
+    "medier:00bff0adb6b1b4e2": "2026-12-07T11:00:58.137Z",
+    "medier:c2175fca0a660856": "2026-12-07T11:00:58.137Z",
+    "regjeringen:3196019": "2026-12-07T11:00:58.137Z",
+    "dsb:https://www.dsb.no/aktuelt/-kommunene-har-fulgt-dsbs-oppfordring/": "2026-12-07T11:00:58.137Z",
+    "handball:https://www.handball.no/nyheter/2026/12/okonomisk-stotte-til-lisens-for-13-aringer/": "2026-12-07T11:00:58.137Z",
+    "skiskyting:https://skiskyting.no/?p=53749": "2026-12-07T11:00:58.137Z",
+    "sykling:https://sykling.no/?p=28512": "2026-12-07T11:00:58.137Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168943": "2026-12-07T11:00:58.137Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673": "2026-12-07T11:00:58.137Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688": "2026-12-07T11:00:58.137Z",
+    "medier:7d3823d54c41556e": "2026-12-07T11:00:58.137Z",
+    "medier:9294b66e917734df": "2026-12-07T11:00:58.137Z",
+    "medier:8e7e5f65bf0fc5a9": "2026-12-07T11:00:58.137Z",
+    "medier:ded83715fdfa5674": "2026-12-07T11:00:58.137Z",
+    "medier:b78859720a20331d": "2026-12-07T11:00:58.137Z",
+    "medier:8111a473bb082f7f": "2026-12-07T11:00:58.137Z",
+    "medier:54a22051f07883e2": "2026-12-07T11:00:58.137Z",
+    "medier:49c474afc4163275": "2026-12-07T11:00:58.137Z",
+    "medier:31eb121a1589c7d5": "2026-12-07T11:00:58.137Z",
+    "medier:06cd92695b8a329c": "2026-12-07T11:00:58.137Z",
+    "medier:b88e140e9c0f37fd": "2026-12-07T11:00:58.137Z",
+    "medier:d364f6027400c108": "2026-12-07T11:00:58.137Z",
+    "medier:b4a37b18cfb478a8": "2026-12-07T11:00:58.137Z",
+    "medier:eb9a51b7d0a63fcd": "2026-12-07T11:00:58.137Z",
+    "medier:0eaea7f523f95bc0": "2026-12-07T11:00:58.137Z",
+    "medier:7ad09a054e088f66": "2026-12-07T11:00:58.137Z",
+    "medier:43f977c256ed6144": "2026-12-07T11:00:58.137Z",
+    "medier:6485bad6019473eb": "2026-12-07T11:00:58.137Z",
+    "medier:92e8042bcb4113aa": "2026-12-07T11:00:58.137Z",
+    "medier:47ef88d0df1d4de2": "2026-12-07T11:00:58.137Z",
+    "medier:cc9744a3976ec388": "2026-12-07T11:00:58.137Z",
+    "medier:9e1c7bf725009160": "2026-12-07T11:00:58.137Z",
+    "medier:873478b89741ab45": "2026-12-07T11:00:58.137Z",
+    "medier:70b0b6d49f51f802": "2026-12-07T11:00:58.137Z",
+    "medier:122503b796b10349": "2026-12-07T11:00:58.137Z",
+    "met:snow:deler-av-troms-vest-finnmark-og-nordlige-deler-av-nordland:2026-12-07": "2026-12-07T11:00:58.137Z",
+    "met:blowingSnow:fjelloverganger-i-nordland:2026-12-07": "2026-12-07T11:00:58.137Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -18939,6 +18976,108 @@
       "p": 47,
       "v": "d4603fe2f6aa",
       "t": "2026-12-07T09:02:38.401Z",
+      "k": "karar"
+    },
+    "medier:873478b89741ab45": {
+      "p": 80,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:6c4e98be950cfb6e": {
+      "p": 81,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:7d3823d54c41556e": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:ded83715fdfa5674": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:54a22051f07883e2": {
+      "p": 35,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:06cd92695b8a329c": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:7ad09a054e088f66": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:6485bad6019473eb": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "medier:cc9744a3976ec388": {
+      "p": 41,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "regjeringen:3196019": {
+      "p": 42,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "dsb:https://www.dsb.no/aktuelt/-kommunene-har-fulgt-dsbs-oppfordring/": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/okonomisk-stotte-til-lisens-for-13-aringer/": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "skiskyting:https://skiskyting.no/?p=53749": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "sykling:https://sykling.no/?p=28512": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168943": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T11:04:05.354Z",
       "k": "karar"
     }
   }
