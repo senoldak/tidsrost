@@ -18448,7 +18448,16 @@
     "medier:70b0b6d49f51f802": "2026-12-07T11:00:58.137Z",
     "medier:122503b796b10349": "2026-12-07T11:00:58.137Z",
     "met:snow:deler-av-troms-vest-finnmark-og-nordlige-deler-av-nordland:2026-12-07": "2026-12-07T11:00:58.137Z",
-    "met:blowingSnow:fjelloverganger-i-nordland:2026-12-07": "2026-12-07T11:00:58.137Z"
+    "met:blowingSnow:fjelloverganger-i-nordland:2026-12-07": "2026-12-07T11:00:58.137Z",
+    "medier:6c4e98be950cfb6e": "2026-12-07T13:00:57.644Z",
+    "regjeringen:3196046": "2026-12-07T13:00:57.644Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/na-blir-det-mindre-stenging-ved-e39-skiparvik-bru/": "2026-12-07T13:00:57.644Z",
+    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/et-statsbudsjett-for-bade-topp--og-breddeidretten/": "2026-12-07T13:00:57.644Z",
+    "sykling:https://sykling.no/?p=28507": "2026-12-07T13:00:57.644Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168944": "2026-12-07T13:00:57.644Z",
+    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/nye-granhaug-stasjon-i-nore-og-uvdal-skal-legge-til-rette-for-mer-vannkraft/": "2026-12-07T13:00:57.644Z",
+    "kystverket:https://www.kystverket.no/nyheter/kontrakt-signert-for-utslippsfri-mudring-i-drammen-havn/": "2026-12-07T13:00:57.644Z",
+    "sykling:https://sykling.no/?p=28527": "2026-12-07T13:00:57.644Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19078,6 +19087,54 @@
       "p": 53,
       "v": "d4603fe2f6aa",
       "t": "2026-12-07T11:04:05.354Z",
+      "k": "karar"
+    },
+    "regjeringen:3196046": {
+      "p": 37,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/na-blir-det-mindre-stenging-ved-e39-skiparvik-bru/": {
+      "p": 63,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
+      "k": "karar"
+    },
+    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/et-statsbudsjett-for-bade-topp--og-breddeidretten/": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
+      "k": "karar"
+    },
+    "sykling:https://sykling.no/?p=28507": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
+      "k": "karar"
+    },
+    "sykling:https://sykling.no/?p=28527": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168944": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
+      "k": "karar"
+    },
+    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/nye-granhaug-stasjon-i-nore-og-uvdal-skal-legge-til-rette-for-mer-vannkraft/": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
+      "k": "karar"
+    },
+    "kystverket:https://www.kystverket.no/nyheter/kontrakt-signert-for-utslippsfri-mudring-i-drammen-havn/": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T13:04:50.093Z",
       "k": "karar"
     }
   }
