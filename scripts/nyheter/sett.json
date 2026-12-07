@@ -18381,7 +18381,37 @@
     "medier:2ccae8230a666cdf": "2026-12-07T07:01:09.930Z",
     "medier:16ca97b3c9eab9c7": "2026-12-07T07:01:09.930Z",
     "medier:fe20feb498d3dfbd": "2026-12-07T07:01:09.930Z",
-    "ssb:744017ad-143b-4998-9a53-b615ed37dd44": "2026-12-07T07:01:09.930Z"
+    "ssb:744017ad-143b-4998-9a53-b615ed37dd44": "2026-12-07T07:01:09.930Z",
+    "regjeringen:3196000": "2026-12-07T09:00:58.743Z",
+    "nkom:6a9c858b-7445-4cc9-92e8-c6810dedf7e8": "2026-12-07T09:00:58.743Z",
+    "handball:https://www.handball.no/nyheter/2026/11/timeout-et-verktoy-for-gode-lagsmiljoer/": "2026-12-07T09:00:58.743Z",
+    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/na-starter-kontinentalcupen/": "2026-12-07T09:00:58.743Z",
+    "medier:d961ee40e097762b": "2026-12-07T09:00:58.743Z",
+    "medier:5391be9667237be7": "2026-12-07T09:00:58.743Z",
+    "medier:f0e65211d3edef26": "2026-12-07T09:00:58.743Z",
+    "medier:e4392d314841ddb1": "2026-12-07T09:00:58.743Z",
+    "medier:3e640cfeab4db5a3": "2026-12-07T09:00:58.743Z",
+    "medier:74cfda335b0ef93b": "2026-12-07T09:00:58.743Z",
+    "medier:56dd78dd5e6dc556": "2026-12-07T09:00:58.743Z",
+    "medier:6a3bbd14df124a75": "2026-12-07T09:00:58.743Z",
+    "medier:0f84a90cb8f6418d": "2026-12-07T09:00:58.743Z",
+    "medier:7ac2b7a61bea8e50": "2026-12-07T09:00:58.743Z",
+    "medier:517ef867f04765b9": "2026-12-07T09:00:58.743Z",
+    "medier:f227438dd5eaafb6": "2026-12-07T09:00:58.743Z",
+    "medier:7444b0a625ae234d": "2026-12-07T09:00:58.743Z",
+    "medier:02a7248aa60bb0ed": "2026-12-07T09:00:58.743Z",
+    "medier:b140e740b9d35c9d": "2026-12-07T09:00:58.743Z",
+    "medier:6559b33654cf4823": "2026-12-07T09:00:58.743Z",
+    "medier:0def7e0e7e148f32": "2026-12-07T09:00:58.743Z",
+    "medier:0604a9bea5bda284": "2026-12-07T09:00:58.743Z",
+    "medier:5d0be073debc172c": "2026-12-07T09:00:58.743Z",
+    "medier:0e9ac0c955fac057": "2026-12-07T09:00:58.743Z",
+    "medier:89c5f837202821b0": "2026-12-07T09:00:58.743Z",
+    "medier:08db14b444f420c8": "2026-12-07T09:00:58.743Z",
+    "medier:fd38776d35a34507": "2026-12-07T09:00:58.743Z",
+    "medier:2055cf3cb6e0eb98": "2026-12-07T09:00:58.743Z",
+    "medier:66f84c68dab2c075": "2026-12-07T09:00:58.743Z",
+    "medier:35b68180f1bc3df4": "2026-12-07T09:00:58.743Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -18879,6 +18909,36 @@
       "p": 31,
       "v": "d4603fe2f6aa",
       "t": "2026-12-07T07:03:33.998Z",
+      "k": "karar"
+    },
+    "medier:d961ee40e097762b": {
+      "p": 93,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T09:02:38.401Z",
+      "k": "karar"
+    },
+    "regjeringen:3196000": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T09:02:38.401Z",
+      "k": "karar"
+    },
+    "nkom:6a9c858b-7445-4cc9-92e8-c6810dedf7e8": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T09:02:38.401Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/11/timeout-et-verktoy-for-gode-lagsmiljoer/": {
+      "p": 37,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T09:02:38.401Z",
+      "k": "karar"
+    },
+    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/na-starter-kontinentalcupen/": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T09:02:38.401Z",
       "k": "karar"
     }
   }
