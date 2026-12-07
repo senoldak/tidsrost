@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-07",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-07T09:50:57.477Z",
+  "saker": [
+    {
+      "slug": "norge-tok-seier-og-andreplass-pa-skiskytterstafettene-i-hochfilzen",
+      "tittel": "Norge tok seier og andreplass på skiskytterstafettene i Hochfilzen",
+      "ingress": "Norges herrelag vant en dramatisk skiskytterstafett i Hochfilzen søndag, mens kvinnelaget endte på en solid andreplass."
+    },
+    {
+      "slug": "handballjentene-sikret-plass-i-hovedrunden-i-em-2026-etter-tremalsseier-mot-svei",
+      "tittel": "Håndballjentene sikret plass i hovedrunden i EM 2026 etter tremålsseier mot Sveits",
+      "ingress": "Den norske landslagstroppen tok en solid seier mot sveitserne og er dermed videre i europamesterskapet."
+    },
+    {
+      "slug": "levekarsundersokelsen-om-helse-2025-kartlegger-befolkningens-helsetilstand",
+      "tittel": "Levekårsundersøkelsen om helse 2025 kartlegger befolkningens helsetilstand",
+      "ingress": "Statistisk sentralbyrå har offentliggjort et dokumentasjonsnotat for levekårsundersøkelsen om helse 2025, som kartlegger helsetilstand og levevaner i Norge."
+    }
+  ]
+}
