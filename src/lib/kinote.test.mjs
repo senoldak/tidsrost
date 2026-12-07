@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { kiNotat, erEierSak, erKjedeSak, erSerieKjede, signaturLinje, SERIE_NOTAT, BOT_NOTAT, EIER_NOTAT, EIER_RADER, METODE_RAD, ANSVAR_RAD, KJEDE_NOTAT, LENKE_TEKST } from './kinote.mjs';
+import { kiNotat, erEierSak, erKjedeSak, erSerieKjede, signaturLinje, imzaForfatter, SERIE_NOTAT, BOT_NOTAT, EIER_NOTAT, EIER_RADER, METODE_RAD, ANSVAR_RAD, KJEDE_NOTAT, LENKE_TEKST } from './kinote.mjs';
 
 const url = 'https://tidsrost.com/artikkel/en-sak/';
 
@@ -113,4 +113,11 @@ test('erSerieKjede, erEierSak, erKjedeSak og signaturLinje for rapportserie', ()
   assert.equal(signaturLinje({ dizi: D, produksjon: 'manuell', author: 'Şenol Dak' }), null);
   assert.equal(signaturLinje({}), null);
   assert.doesNotMatch(SERIE_NOTAT, /ansvarlig/i);
+});
+
+test('imzaForfatter: rapportserie-del får ingen signatur selv med author Şenol Dak; håndskrevet dizi og vanlige saker beholder forfatter', () => {
+  assert.equal(imzaForfatter({ author: 'Şenol Dak', dizi: D, produksjon: 'ki-redigert', sjanger: 'analyse' }), undefined);
+  assert.equal(imzaForfatter({ author: 'Şenol Dak', dizi: D, produksjon: 'manuell' }), 'Şenol Dak');
+  assert.equal(imzaForfatter({ author: 'Şenol Dak', produksjon: 'ki-redigert' }), 'Şenol Dak');
+  assert.equal(imzaForfatter({ author: 'tidsrøst' }), 'tidsrøst');
 });

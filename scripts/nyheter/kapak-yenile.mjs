@@ -9,6 +9,7 @@ import { parse } from 'yaml';
 import { sakKapagi, kapakCiz } from './bilde.mjs';
 import { fontlariDenetle } from './fjord.mjs';
 import { kategoriNavn } from './lib.mjs';
+import { imzaForfatter } from '../../src/lib/kinote.mjs';
 
 const DIZIN = 'src/content/haberler';
 const arg = (ad, vars) => { const i = process.argv.indexOf(`--${ad}`); return i > 0 ? process.argv[i + 1] : vars; };
@@ -25,7 +26,7 @@ for (const f of await readdir(DIZIN, { recursive: true })) {
   const fm = parse(md.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '') ?? {};
   if (fm.coverKreditt !== 'Illustrasjon: tidsrøst' || fm.cover !== './cover.png') continue;
   if (!(new Date(fm.date).getTime() >= sinir)) continue;
-  hedefler.push({ dir: path.join(DIZIN, path.dirname(f)), tittel: fm.title, ingress: fm.description, forfatter: fm.author, sjanger: fm.sjanger, kategori: kategoriNavn(fm.category), dato: fm.date });
+  hedefler.push({ dir: path.join(DIZIN, path.dirname(f)), tittel: fm.title, ingress: fm.description, forfatter: imzaForfatter(fm), sjanger: fm.sjanger, kategori: kategoriNavn(fm.category), dato: fm.date });
 }
 hedefler.sort((a, b) => a.dir.localeCompare(b.dir));
 console.log(`${hedefler.length} kapak (son ${gun} gün)`);

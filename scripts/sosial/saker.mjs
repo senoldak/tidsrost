@@ -5,6 +5,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { parse } from 'yaml';
 import { indekserbar } from '../../src/lib/ordtelling.mjs';
+import { imzaForfatter } from '../../src/lib/kinote.mjs';
 
 export const DIZIN = 'src/content/haberler';
 export const SITE = 'https://tidsrost.com';
@@ -25,7 +26,8 @@ export function sakOku(id, md) {
     ingress: fm.description ?? '',
     punkter: Array.isArray(fm.key_points) ? fm.key_points : [],
     kategori: fm.category,
-    forfatter: fm.author,
+    // Rapportserie-del: imzasız (zincir author yazsa da); reelsPuan da imzalı yazı puanı almaz.
+    forfatter: imzaForfatter(fm),
     sjanger: fm.sjanger,
     dato: new Date(fm.date),
     taslak: fm.draft === true,

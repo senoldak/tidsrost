@@ -48,6 +48,10 @@ export const LENKE_TEKST = 'Meld fra om feil →';
 // Rapor dizisi bölümü, zincirin yazısı: dizi alanı var ve produksjon ki-redigert.
 export const erSerieKjede = ({ dizi, produksjon } = {}) => !!dizi && produksjon === KJEDE_PRODUKSJON;
 
+// Kapak ve sosyal görsellerin imza adı (fm: ön bilgi). Dizi bölümünde kimse imzalanmaz (undefined): zincir author'a
+// Şenol Dak yazsa da kapakta ve paylaşım görselinde kişi adı çıkmaz. Elle yazılmış dizi yazısı yazarını korur.
+export const imzaForfatter = (fm = {}) => (erSerieKjede({ dizi: fm.dizi, produksjon: fm.produksjon }) ? undefined : fm.author);
+
 // Görünen yazar satırı: dizi bölümünde "Redaktør: Şenol Dak", başka yazıda null (olağan yazar satırı).
 export const signaturLinje = (sak = {}) => (erSerieKjede(sak) ? SERIE_SIGNATUR : null);
 

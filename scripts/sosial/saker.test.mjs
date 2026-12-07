@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { sakOku, kategoriAdi, paylasilir, bildetekst, bildeFil, bildeUrl, varselSeviye, varselSuz, reelsDilimi, reelsSec, REELS_DILIMLERI, sakBy, etiketler, sakSorusu } from './saker.mjs';
+import { sakOku, kategoriAdi, paylasilir, bildetekst, bildeFil, bildeUrl, varselSeviye, varselSuz, reelsDilimi, reelsSec, REELS_DILIMLERI, reelsPuan, sakBy, etiketler, sakSorusu } from './saker.mjs';
 
 const govde = (n) => Array.from({ length: n }, (_, i) => `ord${i}`).join(' ');
 const md = (fm, n = 200) => `---\n${fm}\n---\n\n${govde(n)}\n`;
@@ -111,4 +111,14 @@ test('sakBy: yalnız ana noktada geçen şehir haberi o şehre bağlamaz (22 Eki
   const sak = { tittel: 'Abortventetiden varierer kraftig ved norske sykehus', ingress: 'Store forskjeller mellom sykehusene.', punkter: ['Universitetssykehuset i Tromsø venter til uke ni'] };
   assert.equal(sakBy(sak), null);
   assert.equal(sakBy({ ...sak, ingress: 'I Tromsø må kvinner vente lengst.' }), 'Tromsø');
+});
+
+test('sakOku og reelsPuan: rapportserie-del er usignert og får ikke signert-poengsum', () => {
+  const serie = `${fm}\nsjanger: analyse\nauthor: "Şenol Dak"\ndizi:\n  kimlik: x-1\n  ad: Serie X\n  sira: 1\nproduksjon: ki-redigert`;
+  const s = sakOku('serie-1', md(serie));
+  assert.equal(s.forfatter, undefined);
+  assert.equal(reelsPuan(s), 70);
+  const hand = sakOku('hand-1', md(serie.replace('ki-redigert', 'manuell')));
+  assert.equal(hand.forfatter, 'Şenol Dak');
+  assert.equal(reelsPuan(hand), 90);
 });
