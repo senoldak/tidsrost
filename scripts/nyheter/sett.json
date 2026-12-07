@@ -18572,7 +18572,17 @@
     "medier:f3d6901f4afbbb4d": "2026-12-07T19:01:14.401Z",
     "medier:11bb7b0d32d48890": "2026-12-07T19:01:14.401Z",
     "medier:0676e8737015e8d7": "2026-12-07T19:01:14.401Z",
-    "medier:66c6dea14d1acc71": "2026-12-07T19:01:14.401Z"
+    "medier:66c6dea14d1acc71": "2026-12-07T19:01:14.401Z",
+    "medier:1da078a3248f5ec8": "2026-12-07T21:01:19.594Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168949": "2026-12-07T21:01:19.594Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716": "2026-12-07T21:01:19.594Z",
+    "medier:3e54ed6bd6dd026a": "2026-12-07T21:01:19.594Z",
+    "medier:6a60c8dde6087c5b": "2026-12-07T21:01:19.594Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168950": "2026-12-07T21:01:19.594Z",
+    "medier:da30737a4fd29371": "2026-12-07T21:01:19.594Z",
+    "medier:bbe03ff5e0c111b7": "2026-12-07T21:01:19.594Z",
+    "medier:132891030e4730e5": "2026-12-07T21:01:19.594Z",
+    "medier:3d5fd4836ab4d774": "2026-12-07T21:01:19.594Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19501,6 +19511,42 @@
       "p": 42,
       "v": "d4603fe2f6aa",
       "t": "2026-12-07T19:07:57.845Z",
+      "k": "karar"
+    },
+    "medier:50108f7d0d1171ac": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T21:03:13.580Z",
+      "k": "karar"
+    },
+    "medier:3e54ed6bd6dd026a": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T21:03:13.580Z",
+      "k": "karar"
+    },
+    "medier:da30737a4fd29371": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T21:03:13.580Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168949": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T21:03:13.580Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168950": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T21:03:13.580Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716": {
+      "p": 38,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-07T21:03:13.580Z",
       "k": "karar"
     }
   }
