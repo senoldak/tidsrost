@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "historisk-valgseier-for-horesiden-i-spania-gar-mot-regjeringsskifte": {
-    "tarih": "2026-11-29T23:06:21.077Z",
-    "ig_story": "18087507125364568",
-    "fb_post": "1343803192154866_122121792465509504",
-    "fb_story": "1667303684890955",
-    "ig_reels": "18203182882391332",
-    "fb_reels": "1862706304856855",
-    "reels": {
-      "gun": "2026-11-30",
-      "dilim": "morgen"
-    },
-    "ig_post": "18131636518852525",
-    "zaman": {
-      "ig_post": "2026-11-30T09:07:44.287Z"
-    }
-  },
   "bnp-per-innbygger-tre-maal": {
     "tarih": "2026-11-30T07:07:07.727Z",
     "ig_story": "17915875377571562",
@@ -579,5 +563,11 @@
     "ig_story": "18374132224210614",
     "fb_post": "1343803192154866_122123302647509504",
     "fb_story": "1510252630978689"
+  },
+  "levekarsundersokelsen-om-helse-2025-kartlegger-befolkningens-helsetilstand": {
+    "tarih": "2026-12-07T07:06:23.173Z",
+    "ig_story": "18120840938611546",
+    "fb_post": "1343803192154866_122123362161509504",
+    "fb_story": "1946725789633774"
   }
 }
