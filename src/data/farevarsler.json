@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-07T17:03:44.811Z",
+  "hentet": "2026-12-07T19:12:41.637Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-07T17:03:01+00:00",
+  "sistEndretHosMet": "2026-12-07T19:11:43+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261207081510.001",
@@ -218,19 +218,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261207100000.0853_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "D3",
-      "domene": "hav",
-      "start": "2026-12-07T12:00:00+00:00",
-      "slutt": "2026-12-07T18:00:00+00:00",
-      "beskrivelse": "Nordvest periodevis sterk kuling 20 m/s",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
       "id": "2.49.0.1.578.0.261207100000.4045_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -361,5 +348,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-07T17:03:44.811Z"
+  "endret": "2026-12-07T19:12:41.637Z"
 }
