@@ -2,7 +2,7 @@
 // Gemini Decisions API istemcisi (karar.mjs): parçalama, hız sınırı, yeniden deneme, güvenlik reddi, kullanım kaydı.
 import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
-import { kararSor as kararSorAsil, kararAcik, kararSifirla, soruMetni, puanCevir, puanla, esle, ESIK_AYNI } from './karar.mjs';
+import { kararSor as kararSorAsil, kararAcik, kararSifirla, soruMetni, puanCevir, puanla, esle, ESIK_AYNI, tokenTahmini } from './karar.mjs';
 import { ayrintiSifirla, ayrintiKayitlari } from './kullanim.mjs';
 
 // Test çıktısı temiz kalsın: istemcinin günlük satırları susturulur.
@@ -55,13 +55,28 @@ test('kararSor: 1.200 soru iki isteğe bölünür', async () => {
   assert.equal(Object.keys(cevaplar).length, 1200);
 });
 
-test('kararSor: üç soru ~25.000 token → 3 istek, ikinciden önce 60.000 ms beklenir', async () => {
-  const buyuk = { type: 'noul', instructions: 'a'.repeat(90_000) }; // ~25.700 token
+test('tokenTahmini: karakter başına 2,8 (gerçek sayımın altında kalmasın)', () => {
+  assert.equal(tokenTahmini('a'.repeat(28)), 10);
+  assert.equal(tokenTahmini('a'.repeat(29)), 11);
+});
+
+test('kararSor: üç soru ~32.000 token → 3 istek, ikinciden önce 60.000 ms beklenir', async () => {
+  const buyuk = { type: 'noul', instructions: 'a'.repeat(90_000) }; // ~32.100 token
   const { fetchFn, istekler } = ag([(k) => cevapla(k)]);
   const b = beklemeler();
   await kararSor({ girdi: 'G', sorular: sorular(3, buyuk), amac: 'x/y', env, fetchFn, bekle: b.bekle });
   assert.equal(istekler.length, 3);
   assert.deepEqual(b.liste, [60_000, 60_000]);
+});
+
+test('kararSor: yeniden deneme de dakikalık token hesabına girer (~32.000 tokenlık parça 503 sonrası 60.000 ms bekler)', async () => {
+  const buyuk = { type: 'noul', instructions: 'a'.repeat(90_000) };
+  const { fetchFn, istekler } = ag([durum(503), (k) => cevapla(k)]);
+  const b = beklemeler();
+  const { cevaplar } = await kararSor({ girdi: 'G', sorular: sorular(1, buyuk), amac: 'x/y', env, fetchFn, bekle: b.bekle });
+  assert.equal(istekler.length, 2);
+  assert.deepEqual(b.liste, [5000, 60_000]);
+  assert.equal(Object.keys(cevaplar).length, 1);
 });
 
 test('kararSor: 5xx iki kez sonra 200 → başarılı', async () => {

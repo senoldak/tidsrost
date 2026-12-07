@@ -22,8 +22,10 @@ export function kararAcik(env = process.env) {
   return env.GEMINI_KARAR !== '0' && !!env.GEMINI_API_KEY;
 }
 
+// Karakter başına token, gerçek sayımdan düşük kalmasın diye 2,8 (7 Aralık 2026 ölçümü, usage.total_input_tokens:
+// 3,5 ile tahmin gerçeğin İngilizcede %92'si, Türkçede %91'i, Norveççede %78'iydi; 2,8 ile %98–115).
 export function tokenTahmini(metin) {
-  return Math.ceil(String(metin).length / 3.5);
+  return Math.ceil(String(metin).length / 2.8);
 }
 
 // Süreç boyunca son dakikada gönderilen tahmini tokenlar (hız sınırı).
@@ -51,7 +53,8 @@ async function hizBekle(tahmin, bekle) {
 }
 
 // Tek parça için bir istek (yeniden denemeli). Dönüş: { durum: 'tamam', cevaplar } | 'guvenlik' | 'basarisiz'.
-async function parcaIste({ girdi, sorular, amac, anahtar, fetchFn, bekle, log }) {
+// hiz: her denemeden önce çağrılır (dakikalık token hesabı; yeniden gönderilen istek de aynı tokenları harcar).
+async function parcaIste({ girdi, sorular, amac, anahtar, fetchFn, bekle, log, hiz = async () => {} }) {
   const init = {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-goog-api-key': anahtar },
@@ -64,6 +67,7 @@ async function parcaIste({ girdi, sorular, amac, anahtar, fetchFn, bekle, log })
     if (deneme > 1 && !kotaSonrasi) await bekle(ARA[deneme - 2]);
     kotaSonrasi = false;
     kesinti = false;
+    await hiz();
     let res;
     try {
       res = await fetchFn(KARAR_URL, { ...init, signal: AbortSignal.timeout(ZAMAN_ASIMI) });
@@ -153,8 +157,7 @@ export async function kararSor({
     }
     const alt = Object.fromEntries(anahtarlar.map((k) => [k, sorular[k]]));
     const tahmin = girdiToken + anahtarlar.reduce((n, k) => n + tokenTahmini(JSON.stringify(sorular[k])), 0);
-    await hizBekle(tahmin, bekle);
-    const s = await parcaIste({ girdi, sorular: alt, amac, anahtar, fetchFn, bekle, log });
+    const s = await parcaIste({ girdi, sorular: alt, amac, anahtar, fetchFn, bekle, log, hiz: () => hizBekle(tahmin, bekle) });
     if (s.durum === 'tamam') {
       for (const k of anahtarlar) {
         if (k in s.cevaplar) cevaplar[k] = s.cevaplar[k];
