@@ -1,5 +1,6 @@
 // Redaksjonen: agentregister, trinn per sakstype og faktalinje for «Slik ble saken laget».
 // Navn, roller og utseende er de samme som i redaksjonsspillet. Agentnavn er navn på automatiske trinn, ikke på mennesker.
+import { erSerieKjede } from './kinote.mjs';
 
 export const AGENTER = {
   sigrid: { navn: 'Sigrid', rolle: 'Speider', ki: true, u: { sac: 'uzun', sacRenk: '#e2c26a', ten: '#f2cfb0', ust: '#1f5f99', ustGolge: '#174a78' } },
@@ -32,14 +33,34 @@ const kilderAv = (sak) => (Array.isArray(sak?.kilder) ? sak.kilder.filter((k) =>
 const harVerdi = (sak) => Number.isFinite(sak?.nyhetsverdi);
 
 // Sjefens egne lange tekster (Forklart/Analyse): Şenol skriver, KI oversetter og språkvasker.
+// En rapportserie-del fra kjeden er aldri Şenols egen tekst, selv om forfatterfeltet skulle nevne ham.
 export function erEgenTekst(sak) {
-  return /şenol/i.test(String(sak?.author ?? '')) && ['forklart', 'analyse'].includes(sak?.sjanger);
+  return !erSerieKjede(sak ?? {}) && /şenol/i.test(String(sak?.author ?? '')) && ['forklart', 'analyse'].includes(sak?.sjanger);
 }
 
 const trinn = (id, tekst) => ({ id, tekst });
 
+// Rapportserie (dizi + ki-redigert): trinnene til dizi-linjen i redaksjonskjeden, i kjedens rekkefølge (mecmua
+// yazi-isleri/zincir: durum.mjs ASAMALAR med KALITE_SITELERI, som inkluderer tidsrost). Det finnes ikke noe temavalg:
+// spørsmålet for hver del kommer fra serieplanen som Şenol Dak har godkjent, og kjeden kaller ingen temaagent (akis.mjs).
+// Trinnteksten beskriver trinnet i dizi-linjen, ikke rollen i redaksjonsspillet. Tall hentes fra sidene i rapporten.
+export const SERIE_STEG = [
+  trinn('bjorn', 'Hentet tallene fra sidene i rapporten; viste for hvert tall siden og den aktuelle setningen eller tabellraden.'),
+  trinn('elin', 'Besvarte spørsmålet for delen fra serieplanen i utkastet, på grunnlag av underlaget som var samlet inn. Şenol Dak hadde godkjent planen.'),
+  trinn('fredrik', 'Kontrollerte hvert tall og sitat i utkastet mot sidene i rapporten.'),
+  trinn('grete', 'Laget grafdefinisjonene ut fra tallene i underlaget.'),
+  trinn('henrik', 'Gjorde teksten, tittelen og ingressen klare for publisering; rørte ikke faktaene.'),
+  trinn('silje', 'Leste teksten for språk og meldte fra om funn som måtte rettes.'),
+  trinn('leif', 'Gjorde teksten flytende fra start til slutt; rørte ikke tall, navn eller sitater.'),
+  trinn('vidar', 'Ga teksten poeng som en leser som ser den for første gang, uten å kjenne forfatteren eller kilden.'),
+  trinn('fredrik', 'Kontrollerte tallene og sitatene i den endelige teksten mot sidene i rapporten enda en gang.'),
+  trinn('jonas', 'Leste teksten og grafene for juridisk risiko og omdømmerisiko.'),
+  trinn('marte', 'Så hele pakken og avgjorde om saken skulle gå til Şenol Dak. Şenol Dak leste saken og godkjente den for publisering.'),
+];
+
 // Trinn i produksjonen, eller null når saken ikke skal ha «Slik ble saken laget» (manuell/ukjent).
 export function stegFor(sak) {
+  if (erSerieKjede(sak ?? {})) return SERIE_STEG.map((s) => ({ ...s }));
   if (erEgenTekst(sak)) {
     return [
       trinn('senol', 'Skrev teksten og valgte tema, data og vinkling.'),
@@ -99,6 +120,7 @@ export function stegFor(sak) {
 // Kort faktalinje for det lukkede kortet. Deler uten data utelates.
 // «Ikke lest av et menneske» står i det åpne kortet (ikkeLestAvMenneske), ikke her.
 export function faktalinje(sak) {
+  if (erSerieKjede(sak ?? {})) return ['Tallene er kontrollert mot rapporten', 'Godkjent av Şenol Dak'];
   if (erEgenTekst(sak)) return ['Skrevet av Şenol Dak', 'Oversatt og språkvasket med KI'];
   const kilder = kilderAv(sak);
   const p = sak?.produksjon;

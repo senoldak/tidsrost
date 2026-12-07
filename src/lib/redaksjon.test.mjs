@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { AGENTER, stegFor, faktalinje, ikkeLestAvMenneske } from './redaksjon.mjs';
+import { AGENTER, erEgenTekst, stegFor, faktalinje, ikkeLestAvMenneske } from './redaksjon.mjs';
 
 const seks = ['a', 'b', 'c', 'd', 'e', 'f'].map((x) => ({ navn: `Avis ${x}`, url: `https://${x}.example/` }));
 
@@ -90,4 +90,39 @@ test('ikkeLestAvMenneske: bare automatiske saker', () => {
   assert.equal(ikkeLestAvMenneske({ produksjon: 'manuell' }), false);
   assert.equal(ikkeLestAvMenneske({}), false);
   assert.equal(ikkeLestAvMenneske({ author: 'Şenol Dak', sjanger: 'forklart', produksjon: 'ki-redigert' }), false);
+});
+
+const SERIE = { produksjon: 'ki-redigert', sjanger: 'analyse', dizi: { kimlik: 'x-1', ad: 'Serie X', sira: 1 } };
+
+test('stegFor: rapportserie har dizi-linjens elleve trinn i kjedens rekkefølge, uten temavalg', () => {
+  const s = stegFor(SERIE);
+  assert.deepEqual(s.map((x) => x.id), ['bjorn', 'elin', 'fredrik', 'grete', 'henrik', 'silje', 'leif', 'vidar', 'fredrik', 'jonas', 'marte']);
+  assert.ok(!s.some((x) => x.id === 'astrid'));
+  assert.match(s[0].tekst, /sidene i rapporten.*den aktuelle setningen eller tabellraden/);
+  assert.match(s[1].tekst, /serieplanen.*Şenol Dak hadde godkjent planen\.$/);
+  assert.match(s[3].tekst, /ut fra tallene i underlaget/);
+  assert.match(s[10].tekst, /Şenol Dak leste saken og godkjente den for publisering\.$/);
+  for (const t of s) {
+    assert.ok(AGENTER[t.id], t.id);
+    assert.doesNotMatch(t.tekst, /offentlige kilder|offisielle|offisiell|valgte tema|vinkel|vinkling|temaet/i);
+  }
+});
+
+test('stegFor: rapportserie går foran Şenols egen tekst og sjefen skrives ikke som forfatter', () => {
+  const s = stegFor({ ...SERIE, author: 'Şenol Dak' });
+  assert.equal(s.length, 11);
+  assert.equal(erEgenTekst({ ...SERIE, author: 'Şenol Dak' }), false);
+  assert.ok(!s.some((x) => x.id === 'senol' || x.id === 'oskar' || x.id === 'liv'));
+});
+
+test('stegFor: kjede uten dizi og håndskrevet dizi-sak beholder dagens trinn', () => {
+  assert.equal(stegFor({ produksjon: 'ki-redigert', author: 'tidsrøst', sjanger: 'analyse' }).length, 10);
+  assert.equal(stegFor({ ...SERIE, produksjon: 'manuell' }), null);
+  assert.deepEqual(stegFor({ ...SERIE, produksjon: 'ki-redigert', dizi: undefined }).map((x) => x.id)[0], 'astrid');
+});
+
+test('faktalinje og ikkeLestAvMenneske: rapportserie', () => {
+  assert.deepEqual(faktalinje(SERIE), ['Tallene er kontrollert mot rapporten', 'Godkjent av Şenol Dak']);
+  for (const d of faktalinje(SERIE)) assert.doesNotMatch(d, /offentlig|offisiell/i);
+  assert.equal(ikkeLestAvMenneske(SERIE), false);
 });

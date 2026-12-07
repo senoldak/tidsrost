@@ -10,13 +10,14 @@ import { kunyeParcalari } from '../../lib/kunye.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
 import yazarAktivite from '../../data/yazar-aktivite.json';
 import { SITE, formatKortDato } from '../../lib/site';
-import { forfatterSlug, getNews, newsUrl, type Haber } from '../../lib/news';
+import { erSerieSak, forfatterSlug, getNews, newsUrl, type Haber } from '../../lib/news';
 import { ORG_ID, SITE_URL, WEBSITE_ID, breadcrumbs } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const byAuthor = new Map<string, Haber[]>();
   for (const h of await getNews()) {
-    if (h.data.author === SITE.name) continue;
+    // Rapportserie-deler: Şenol Dak yazar değil, yalnız redaktör; yazar sayfasında listelenmez.
+    if (h.data.author === SITE.name || erSerieSak(h)) continue;
     byAuthor.set(h.data.author, [...(byAuthor.get(h.data.author) ?? []), h]);
   }
   return [...byAuthor].map(([name, items]) => ({ params: { slug: forfatterSlug(name) }, props: { name, items } }));

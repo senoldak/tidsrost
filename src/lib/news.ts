@@ -1,5 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { CATEGORIES, dayBand, formatDay } from './site';
+import { erSerieKjede } from './kinote.mjs';
 
 export type Haber = CollectionEntry<'haberler'>;
 
@@ -28,6 +29,10 @@ export const erForklart = (h: Haber) => h.data.sjanger === 'forklart';
 // "Analyse" bölümü: yazı işleri zincirinin analiz yazıları (yatırım tavsiyesi değildir).
 export const ANALYSE = { slug: 'analyse', name: 'Analyse' } as const;
 export const erAnalyse = (h: Haber) => h.data.sjanger === 'analyse';
+
+// Rapor dizisi bölümü, zincirin yazısı (dizi + ki-redigert): Şenol Dak yazar değil, yalnız redaktör; yazar sayfası,
+// yazar etkinliği, analiz listesi ve analiz menü bağlantısı bu yazıları saymaz.
+export const erSerieSak = (h: Haber) => erSerieKjede({ dizi: h.data.dizi, produksjon: h.data.produksjon });
 
 // Yazar sayfası adresi; sitenin kendi adıyla (bot) yayımlanan haberlerin yazar sayfası yoktur.
 export function forfatterSlug(navn: string) {

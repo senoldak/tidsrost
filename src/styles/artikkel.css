@@ -479,6 +479,62 @@ html[data-skala='3'] .na-ramme {
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
+/* Serie: <ad> (rapportserie): samme vannblå linje som «Tidligere i saken», deler i rekkefølge */
+.na-serie {
+  margin: 2rem 0;
+}
+.na-serie h2 {
+  font: 700 0.78rem/1 var(--frame);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 2px solid var(--ink);
+}
+.na-serie .na-serie-status {
+  margin: 0 0 0.8rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.na-serie ol {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.1rem;
+  border-left: 2px solid var(--water);
+}
+.na-serie li {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.45rem 0;
+}
+.na-serie .na-serie-del {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.na-serie a {
+  color: var(--ink);
+  font: 600 1rem/1.35 var(--read);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  justify-self: start;
+}
+.na-serie a:hover {
+  color: var(--water);
+}
+.na-serie [aria-current='page'] {
+  font: 600 1rem/1.35 var(--read);
+}
+.na-serie em {
+  font-style: normal;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--water);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
 @media (max-width: 640px) {
   .na-endringer li {
     grid-template-columns: auto 1fr;

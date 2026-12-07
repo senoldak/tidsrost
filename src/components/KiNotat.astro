@@ -11,10 +11,11 @@ interface Props {
   author?: string;
   sjanger?: string;
   produksjon?: string;
+  dizi?: unknown;
   bot?: boolean;
 }
-const { tittel, url, author, sjanger, produksjon, bot } = Astro.props;
-const n = kiNotat({ author, sjanger, produksjon, tittel, url, bot });
+const { tittel, url, author, sjanger, produksjon, dizi, bot } = Astro.props;
+const n = kiNotat({ author, sjanger, produksjon, dizi, tittel, url, bot });
 ---
 
 {

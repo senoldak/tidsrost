@@ -9,7 +9,8 @@ export const MANSET_PRODUKSJON = ['ki-kontrollert', 'ki-automatisk', 'automatisk
 
 const erDerleme = (h) => String(h?.id ?? '').startsWith('kort-fortalt-');
 
-export const erSignaturSak = (h) => erEierSak({ author: h?.data?.author, sjanger: h?.data?.sjanger });
+export const erSignaturSak = (h) =>
+  erEierSak({ author: h?.data?.author, sjanger: h?.data?.sjanger, dizi: h?.data?.dizi, produksjon: h?.data?.produksjon });
 
 export const kanVaereManset = (h) =>
   !erSignaturSak(h) && !erDerleme(h) && MANSET_PRODUKSJON.includes(h?.data?.produksjon);

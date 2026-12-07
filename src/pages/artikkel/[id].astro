@@ -1,5 +1,5 @@
 ---
-import { haberAlanlari, jsonLdMetni } from '../../lib/json-ld.mjs';
+import { eierKisi, haberAlanlari, jsonLdMetni } from '../../lib/json-ld.mjs';
 import { synligForfatter as synligForfatterAv } from '../../lib/forfatter.mjs';
 import { LISENS_JSONLD_URL } from '../../lib/lisens.mjs';
 import { Image, getImage } from 'astro:assets';
@@ -24,6 +24,9 @@ import Datakort from '../../components/artikkel/Datakort.astro';
 import Stedkart from '../../components/artikkel/Stedkart.astro';
 import Endringer from '../../components/artikkel/Endringer.astro';
 import Tidligere from '../../components/artikkel/Tidligere.astro';
+import SerieBoks from '../../components/artikkel/SerieBoks.astro';
+import { serieSaker } from '../../lib/serie.mjs';
+import { REDAKTOR, erSerieKjede, signaturLinje } from '../../lib/kinote.mjs';
 import { tidligereSaker } from '../../lib/tidligere';
 import { normaliserKilder } from '../../lib/kilder.mjs';
 import { erEgenTekst, stegFor } from '../../lib/redaksjon.mjs';
@@ -46,9 +49,10 @@ export async function getStaticPaths() {
   // Haberin girdiği, sayfası olan temalar (src/lib/tema.mjs): kenar sütununda "Emner" olarak bağlanır.
   const temaer = temaerPerSak(aktiveTemaer(news));
   // «Flere saker»: relaterte først, så de nyeste i samme kategori (tre i alt).
-  const flere = (haber: Haber) => {
-    const valgt = (relatert.get(haber.id) ?? []).slice(0, 3);
-    const brukt = new Set([haber.id, ...valgt.map((h) => h.id)]);
+  // Seriens egne deler står i serieboksen og tas ikke med i «Flere saker» eller «Tidligere i saken».
+  const flere = (haber: Haber, utenfor: Set<string>) => {
+    const valgt = (relatert.get(haber.id) ?? []).filter((h) => !utenfor.has(h.id)).slice(0, 3);
+    const brukt = new Set([haber.id, ...utenfor, ...valgt.map((h) => h.id)]);
     for (const h of news) {
       if (valgt.length >= 3) break;
       if (brukt.has(h.id) || h.data.category !== haber.data.category || !kanRelateres(h)) continue;
@@ -57,20 +61,26 @@ export async function getStaticPaths() {
     }
     return valgt;
   };
-  return news.map((haber) => ({
-    params: { id: haber.id },
-    props: { haber, related: flere(haber), temaer: temaer.get(haber.id) ?? [], tidligere: tidligereSaker(haber, news) },
-  }));
+  return news.map((haber) => {
+    const serie = serieSaker(haber, news);
+    const serieIder = new Set(serie.map((h) => h.id));
+    const utenSerie = news.filter((h) => !serieIder.has(h.id));
+    return {
+      params: { id: haber.id },
+      props: { haber, serie, related: flere(haber, serieIder), temaer: temaer.get(haber.id) ?? [], tidligere: tidligereSaker(haber, utenSerie) },
+    };
+  });
 }
 
 interface Props {
   haber: Haber;
+  serie: Haber[];
   related: Haber[];
   temaer: Tema[];
   tidligere: Haber[];
 }
 
-const { haber, related, temaer, tidligere } = Astro.props;
+const { haber, serie, related, temaer, tidligere } = Astro.props;
 // Canlı rakam kartı: başlık ya da özet KPI, faiz, konut veya işsizlikten söz ediyorsa son değer (src/lib/datalenker.mjs).
 // Gövdede geçen tesadüfi anışlar kart çıkarmaz; toplu haber listelerinde (nyheter-*, Kort fortalt) kart yoktur.
 // Metin içinde en çok bir modül: yer haritası varsa (bot/göç yalnız yer haberin özüyse sted.webp yazar) kart çıkmaz.
@@ -96,19 +106,23 @@ const sourceUrl = kildeUrl(haber);
 const warn = varsel(title);
 const forklart = erForklart(haber);
 const analyse = erAnalyse(haber);
-const synligForfatter = synligForfatterAv({ sjanger: haber.data.sjanger, author }, SITE.name, SITE.redaktor);
+// Rapportserie-del fra kjeden (dizi + ki-redigert): Şenol Dak er redaktør, ikke forfatter. Forfatter er organisasjonen:
+// ingen forfatterlenke, ingen rel="author", ingen forfatterkort; JSON-LD har author = organisasjon og editor = Person.
+const serieKjede = erSerieKjede({ dizi: haber.data.dizi, produksjon });
+const signatur = signaturLinje({ dizi: haber.data.dizi, produksjon });
+const synligForfatter = serieKjede ? SITE.name : synligForfatterAv({ sjanger: haber.data.sjanger, author }, SITE.name, SITE.redaktor);
 // Kişi adıyla yayımlanan yazıların yazar sayfası vardır (/forfatter/<slug>/).
 const forfatterUrl = synligForfatter !== SITE.name ? `/forfatter/${forfatterSlug(synligForfatter)}/` : undefined;
 
 // Kaynaklar adıyla ve bağlantıyla (src/lib/kilder.mjs); eski haberlerde alan yoktur, boş liste döner.
 const kilder = normaliserKilder(haber.data.kilder);
-const egenTekst = erEgenTekst({ author, sjanger: haber.data.sjanger });
+const egenTekst = erEgenTekst({ author, sjanger: haber.data.sjanger, dizi: haber.data.dizi, produksjon });
 // «Slik ble saken laget»: her tür kendi trinnlerini alır. Zincir yazısı (ki-redigert) som ikke er sjefens egen
 // og manuell/ukjent saker beholder den gamle KI-noten (KiNotat).
-const slikSak = { produksjon, kilder, nyhetsverdi: haber.data.nyhetsverdi, author, sjanger: haber.data.sjanger };
-const visSlik = (stegFor(slikSak)?.length ?? 0) > 0 && (produksjon !== 'ki-redigert' || egenTekst);
+const slikSak = { produksjon, kilder, nyhetsverdi: haber.data.nyhetsverdi, author, sjanger: haber.data.sjanger, dizi: haber.data.dizi };
+const visSlik = (stegFor(slikSak)?.length ?? 0) > 0 && (produksjon !== 'ki-redigert' || egenTekst || serieKjede);
 const KI_BOT = ['ki-medier', 'ki-kontrollert', 'ki-automatisk', 'ki-assistert', 'ki-redigert'];
-const kiBot = !forfatterUrl && KI_BOT.includes(produksjon);
+const kiBot = !serieKjede && !forfatterUrl && KI_BOT.includes(produksjon);
 const forfatterNavn = forfatterUrl ? synligForfatter : kiBot ? `${SITE.name} KI-redaksjon` : SITE.name;
 const merke = kiBot ? 'KI' : !forfatterUrl && produksjon === 'automatisk' ? 'Automatisk' : undefined;
 const ord = ordtelling(haber.body);
@@ -173,6 +187,7 @@ const jsonLd = {
       isPartOf: { '@id': WEBSITE_ID },
       ...(entities.length > 0 ? { about: entities } : {}),
       ...alanlar,
+      ...(serieKjede ? { editor: eierKisi(forfatterBeskrivelse(REDAKTOR)) } : {}),
     },
     breadcrumbs(sti),
   ],
@@ -202,7 +217,7 @@ const jsonLd = {
           )
         }
         {forklart && <a href={`/${FORKLART.slug}/`}><Symbol kind="forklart" />{FORKLART.name}</a>}
-        {analyse && <a href={`/${ANALYSE.slug}/`}><Symbol kind="forklart" />{ANALYSE.name}</a>}
+        {analyse && !serieKjede && <a href={`/${ANALYSE.slug}/`}><Symbol kind="forklart" />{ANALYSE.name}</a>}
         <a href={`/kategori/${category}/`}><Symbol kind={category} />{section}</a>
         {rettelse && <a class="na-rettet" href="#endringer">Rettet</a>}
       </p>
@@ -218,7 +233,9 @@ const jsonLd = {
         <div class="rad">
           <span>
             {/* KI-sak: ingen «redaksjon» i bylinen (17.11.2026); navnene står som KI-trinn i «Slik ble saken laget». */}
-            {kiBot ? (
+            {signatur ? (
+              <a href={`/forfatter/${forfatterSlug(REDAKTOR)}/`}><strong>{signatur}</strong></a>
+            ) : kiBot ? (
               <strong>Skrevet automatisk med KI</strong>
             ) : (
               <>
@@ -271,6 +288,8 @@ const jsonLd = {
 
       {forfatterUrl && <ForfatterKort name={synligForfatter} heading="h3" />}
 
+      <SerieBoks sak={haber} saker={serie} />
+
       <Tidligere saker={tidligere} tittel={title} dato={date} />
 
       <Kilder kilder={kilder} produksjon={produksjon} />
@@ -297,7 +316,7 @@ const jsonLd = {
         )
       }
 
-      {!visSlik && <KiNotat tittel={title} url={pageUrl} author={author} sjanger={haber.data.sjanger} produksjon={produksjon} />}
+      {!visSlik && <KiNotat tittel={title} url={pageUrl} author={author} sjanger={haber.data.sjanger} produksjon={produksjon} dizi={haber.data.dizi} />}
     </div>
 
     <div class="na-rail">

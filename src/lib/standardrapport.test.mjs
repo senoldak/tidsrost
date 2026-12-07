@@ -103,3 +103,22 @@ test('sorterRapporter: nyeste først, ugyldige hoppes over', () => {
   const r = sorterRapporter([{ ceyrek: 'a', bas: '2026-10-01', son: 'x' }, { ceyrek: 'b', bas: '2027-01-01', son: 'y' }, {}]);
   assert.deepEqual(r.map((x) => x.ceyrek), ['b', 'a']);
 });
+
+test('innholdTall: rapportserie-deler telles som kjedesaker, ikke som eier- eller botsaker', () => {
+  const dizi = { kimlik: 'x-1', ad: 'Serie X', sira: 1 };
+  const t = innholdTall(
+    {
+      artikler: [
+        { date: new Date('2026-10-05T10:00:00Z') },
+        { date: new Date('2026-10-06T10:00:00Z'), author: 'Şenol Dak', sjanger: 'analyse', produksjon: 'ki-redigert', dizi },
+        { date: new Date('2026-10-07T10:00:00Z'), author: 'tidsrøst', sjanger: 'analyse', produksjon: 'ki-redigert', dizi },
+        { date: new Date('2026-10-08T10:00:00Z'), author: 'Şenol Dak', sjanger: 'forklart', produksjon: 'manuell', dizi },
+      ],
+    },
+    '2026-10-01',
+    '2026-12-31'
+  );
+  assert.equal(t.kjede, 2);
+  assert.equal(t.eier, 1);
+  assert.equal(t.bot, 1);
+});
