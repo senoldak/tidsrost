@@ -246,6 +246,10 @@ export function standartBirlestir(...sonuclar) {
 export const standartOzeti = (s) =>
   s.karar === 'temiz' ? 'standart: temiz' : `standart: ${s.karar} — ${[...s.kirmizi, ...s.sari].map((b) => `${b.kural} «${b.ham}»`).join('; ').slice(0, 300)}`;
 
+/**
+ * @param {{ url?: string, anahtar?: string, site?: string, fetchFn?: typeof fetch,
+ *   ortam?: Record<string, string | undefined>, env?: Record<string, string | undefined> }} [secenek]
+ */
 export async function yayinDurduMu({ url, anahtar, site, fetchFn = fetch, ortam, env } = {}) {
   if (!url || !anahtar) return { durdu: false, neden: 'motor ayarı yok' };
   const pEnv = typeof process !== 'undefined' ? process.env : undefined;
