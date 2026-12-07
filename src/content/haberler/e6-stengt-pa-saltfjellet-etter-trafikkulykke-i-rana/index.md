@@ -21,7 +21,7 @@ coverAlt: "Illustrasjon: «E6 stengt på Saltfjellet etter trafikkulykke i Rana�
 coverKreditt: "Illustrasjon: tidsrøst"
 ---
 
-Tirsdag kveld skjedde det en trafikkulykke med flere involverte kjøretøy ved Randalen langs E6 i Rana. Operasjonsleder Morten Aleksander Sørensen i Nordland politidistrikt opplyste at hendelsen trolig startet med at en varebil kjørte av veien. Deretter samlet det seg opp biler i begge kjøretninger, og ankommende kjøretøy klarte ikke å stoppe på det svært glatte føret.
+Tirsdag kveld skjedde det en trafikkulykke med flere involverte kjøretøy ved Randalen langs E6 i Rana. Operasjonsleder Morten Aleksander Sørensen i Nordland politidistrikt opplyste at hendelsen trolig startet med at en varebil kjørte av veien. Deretter samlet det seg opp biler i begge kjøreretninger, og ankommende kjøretøy klarte ikke å stoppe på det svært glatte føret.
 
 Politiet meldte at det var både personbiler og tunge kjøretøy involvert, og det oppsto større materielle skader på flere biler. En person ble fraktet til legevakt for undersøkelse, mens det ikke var meldt om andre som krevde helsetilsyn. Saltfjellet ble stengt i en periode for å hindre ytterligere trafikk inn mot ulykkesstedet.
 
