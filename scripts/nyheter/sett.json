@@ -18928,7 +18928,32 @@
     "medier:fd9d1ccd5e549be5": "2026-12-08T19:01:07.757Z",
     "medier:b5e5aa348793fd56": "2026-12-08T19:01:07.757Z",
     "medier:12624f845cb58aee": "2026-12-08T19:01:07.757Z",
-    "medier:8174f3e1d4c3fc4e": "2026-12-08T19:01:07.757Z"
+    "medier:8174f3e1d4c3fc4e": "2026-12-08T19:01:07.757Z",
+    "medier:ead3e273e868f0bc": "2026-12-08T21:00:56.712Z",
+    "medier:2e72b0b7d7f0e969": "2026-12-08T21:00:56.712Z",
+    "medier:c9ca6521ce8473be": "2026-12-08T21:00:56.712Z",
+    "medier:b8d3eb26e379d1a6": "2026-12-08T21:00:56.712Z",
+    "medier:b3a0e5c6f532b3c4": "2026-12-08T21:00:56.712Z",
+    "medier:26618b5a919b1728": "2026-12-08T21:00:56.712Z",
+    "handball:https://www.handball.no/nyheter/2026/12/avsluttet-gruppespillet-med-storseier/": "2026-12-08T21:00:56.712Z",
+    "medier:febfbc4d783d5c8d": "2026-12-08T21:00:56.712Z",
+    "medier:fea906d7b3c892ae": "2026-12-08T21:00:56.712Z",
+    "medier:35c92dee97eed9d7": "2026-12-08T21:00:56.712Z",
+    "medier:91293484e1120930": "2026-12-08T21:00:56.712Z",
+    "medier:9dbf449453ba0723": "2026-12-08T21:00:56.712Z",
+    "medier:419d5ed8adcab927": "2026-12-08T21:00:56.712Z",
+    "medier:89587c7b42cf4f15": "2026-12-08T21:00:56.712Z",
+    "medier:0d4afb97d3178b0b": "2026-12-08T21:00:56.712Z",
+    "medier:df4915b9b9be509f": "2026-12-08T21:00:56.712Z",
+    "regjeringen:3196474": "2026-12-08T21:00:56.712Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168961": "2026-12-08T21:00:56.712Z",
+    "medier:6a926e913ee0e4f6": "2026-12-08T21:00:56.712Z",
+    "medier:32430955e19c779b": "2026-12-08T21:00:56.712Z",
+    "medier:10b98560104821e5": "2026-12-08T21:00:56.712Z",
+    "medier:6defa356efc6c4e7": "2026-12-08T21:00:56.712Z",
+    "medier:de925201cf5f69a6": "2026-12-08T21:00:56.712Z",
+    "medier:cb9fa8600314e7b2": "2026-12-08T21:00:56.712Z",
+    "medier:c543dd301e26c22c": "2026-12-08T21:00:56.712Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20715,6 +20740,48 @@
       "p": 58,
       "v": "d4603fe2f6aa",
       "t": "2026-12-08T19:03:34.360Z",
+      "k": "karar"
+    },
+    "medier:ead3e273e868f0bc": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T21:02:32.799Z",
+      "k": "karar"
+    },
+    "medier:6a926e913ee0e4f6": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T21:02:32.799Z",
+      "k": "karar"
+    },
+    "medier:febfbc4d783d5c8d": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T21:02:32.799Z",
+      "k": "karar"
+    },
+    "medier:35c92dee97eed9d7": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T21:02:32.799Z",
+      "k": "karar"
+    },
+    "medier:0d4afb97d3178b0b": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T21:02:32.799Z",
+      "k": "karar"
+    },
+    "regjeringen:3196474": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T21:02:32.799Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/avsluttet-gruppespillet-med-storseier/": {
+      "p": 64,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T21:02:32.799Z",
       "k": "karar"
     }
   }
