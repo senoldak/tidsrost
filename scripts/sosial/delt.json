@@ -1,35 +1,5 @@
 {
   "_sinir": {},
-  "unge-bruker-smertestillende-mot-stress-og-press-ifolge-helsedirektoratet": {
-    "tarih": "2026-12-01T15:16:54.170Z",
-    "ig_story": "18107180501161306",
-    "fb_post": "1343803192154866_122122160637509504",
-    "fb_story": "1662446562035807"
-  },
-  "nato-sjefen-advarer-russland-og-opplyser-at-putin-ofrer-femti-tusen-menn-manedli": {
-    "tarih": "2026-12-01T17:13:13.072Z",
-    "ig_story": "18079103774466632",
-    "fb_post": "1343803192154866_122122176441509504",
-    "fb_story": "41011705335094347",
-    "ig_reels": "18020923661969442",
-    "fb_reels": "1436961221973892",
-    "reels": {
-      "gun": "2026-12-02",
-      "dilim": "morgen"
-    }
-  },
-  "chuck-schumer-gjenvalgt-som-leder-for-demokratene-i-senatet": {
-    "tarih": "2026-12-01T17:13:56.595Z",
-    "ig_story": "18121743263063344",
-    "fb_post": "1343803192154866_122122176969509504",
-    "fb_story": "3101951486818071"
-  },
-  "bergen-far-ikke-sondagsapne-butikker": {
-    "tarih": "2026-12-01T17:14:34.776Z",
-    "ig_story": "17967389379235341",
-    "fb_post": "1343803192154866_122122177191509504",
-    "fb_story": "1672439134347871"
-  },
   "michael-caine-er-dod": {
     "tarih": "2026-12-01T19:09:51.931Z",
     "ig_story": "18124117078988863",
@@ -469,5 +439,14 @@
     "ig_story": "18002063178013070",
     "fb_post": "1343803192154866_122123616195509504",
     "fb_story": "1168371515686867"
+  },
+  "donald-trump-varsler-kutt-i-ukraina-stotte-og-tilbaketrekking": {
+    "tarih": "2026-12-08T17:16:38.094Z",
+    "son_hata": "kap: Graph 400: Only photo or video can be accepted as media type. (#9004/2207052) [Medya indirme işlemi başarısız oldu. Medya URI'si gereksinimlerimizi karşılamıyor.: Medya şu URI'den alınamadı: https://tidsrost.com/sosial/donald-trump-varsler-kutt-i-ukraina-stotte-og-tilbaketrekking-story.png.Daha fazla bilgi için lütfen geliştirme belgelerimizdeki kısıtlamalar kısmını kontrol edin: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating]",
+    "deneme": {
+      "ig_story": 1
+    },
+    "fb_post": "1343803192154866_122123668161509504",
+    "fb_story": "2692138617960180"
   }
 }
