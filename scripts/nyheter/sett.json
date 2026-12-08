@@ -18737,7 +18737,36 @@
     "nve:snoskred:3001:2026-12-08": "2026-12-08T11:01:02.777Z",
     "medier:ef2ab3a476bf0dad": "2026-12-08T11:01:02.777Z",
     "medier:52f82dca535eea04": "2026-12-08T11:01:02.777Z",
-    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/tre-av-fire-kommunar-har-lagterskeltilbod-innan-psykisk-helse-for-barn-og-unge": "2026-12-08T11:01:02.777Z"
+    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/tre-av-fire-kommunar-har-lagterskeltilbod-innan-psykisk-helse-for-barn-og-unge": "2026-12-08T11:01:02.777Z",
+    "medier:d3cb0c7b22c7ef12": "2026-12-08T13:01:07.744Z",
+    "medier:a384f03b6e4e4a45": "2026-12-08T13:01:07.744Z",
+    "medier:4af260941b7e9dcc": "2026-12-08T13:01:07.744Z",
+    "medier:6e7e203ee6fad5f0": "2026-12-08T13:01:07.744Z",
+    "medier:007de7447d38d27e": "2026-12-08T13:01:07.744Z",
+    "medier:7886552674d3b29c": "2026-12-08T13:01:07.744Z",
+    "medier:31ed857ab626517d": "2026-12-08T13:01:07.744Z",
+    "regjeringen:3196244": "2026-12-08T13:01:07.744Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-snasavatnet/": "2026-12-08T13:01:07.744Z",
+    "handball:https://www.handball.no/nyheter/2026/12/spillemidler-til-utstyr-snart-apner-soknadsportalen/": "2026-12-08T13:01:07.744Z",
+    "svomming:https://svomming.no/?post_type=nyheter&p=45065": "2026-12-08T13:01:07.744Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168955": "2026-12-08T13:01:07.744Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2715": "2026-12-08T13:01:07.744Z",
+    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/kjoper-du-transporttjenester-snart-ma-du-passe-pa-dette/": "2026-12-08T13:01:07.744Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168954": "2026-12-08T13:01:07.744Z",
+    "medier:0eb1a57ad1d279ed": "2026-12-08T13:01:07.744Z",
+    "medier:b265e99b08ca1a6a": "2026-12-08T13:01:07.744Z",
+    "medier:d58f8e0a2551ee24": "2026-12-08T13:01:07.744Z",
+    "medier:70ff39da4aabef25": "2026-12-08T13:01:07.744Z",
+    "medier:95b803913cc1cece": "2026-12-08T13:01:07.744Z",
+    "medier:fc97298f7c6de27c": "2026-12-08T13:01:07.744Z",
+    "medier:51a2a7eb0736f3ec": "2026-12-08T13:01:07.744Z",
+    "met:snow:deler-av-nordvestlandet-og-trondelag:2026-12-09": "2026-12-08T13:01:07.744Z",
+    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/advarer-om-kraftig-okning-i-beslag-av-vape": "2026-12-08T13:01:07.744Z",
+    "medier:a2295fa16a1e4199": "2026-12-08T13:01:07.744Z",
+    "medier:130e3e7ceb2d6523": "2026-12-08T13:01:07.744Z",
+    "medier:5df81b9f78dcf075": "2026-12-08T13:01:07.744Z",
+    "medier:e28a5b085da31846": "2026-12-08T13:01:07.744Z",
+    "medier:91cd85b56157f6c9": "2026-12-08T13:01:07.744Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20098,6 +20127,96 @@
       "p": 42,
       "v": "d4603fe2f6aa",
       "t": "2026-12-08T11:03:08.999Z",
+      "k": "karar"
+    },
+    "medier:7886552674d3b29c": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "medier:a2295fa16a1e4199": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "medier:0eb1a57ad1d279ed": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "medier:ebc76b8902cc641d": {
+      "p": 86,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "medier:d58f8e0a2551ee24": {
+      "p": 37,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "medier:95b803913cc1cece": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "medier:d6e11b191df434f9": {
+      "p": 81,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "regjeringen:3196244": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-snasavatnet/": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/spillemidler-til-utstyr-snart-apner-soknadsportalen/": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "svomming:https://svomming.no/?post_type=nyheter&p=45065": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168955": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168954": {
+      "p": 35,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2715": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
+      "k": "karar"
+    },
+    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/kjoper-du-transporttjenester-snart-ma-du-passe-pa-dette/": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-08T13:03:28.826Z",
       "k": "karar"
     }
   }

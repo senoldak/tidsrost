@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-08T11:07:47.088Z",
+  "hentet": "2026-12-08T13:15:08.792Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,34 +7,8 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-08T11:06:46+00:00",
+  "sistEndretHosMet": "2026-12-08T13:12:46+00:00",
   "varsler": [
-    {
-      "id": "2.49.0.1.578.0.20261206092110.084",
-      "niva": "gult",
-      "hendelse": "Snø",
-      "omrade": "Deler av Møre og Romsdal, Trøndelag og Helgeland",
-      "domene": "land",
-      "start": "2026-12-07T09:00:00+00:00",
-      "slutt": "2026-12-08T12:00:00+00:00",
-      "beskrivelse": "Det er ventet 15-25 cm snø på 24 timer. Enkelte områder vil oppleve mindre eller ingen snø og i lavlandet kan nedbøren komme periodevis som sludd.",
-      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme. Mulighet for stengte veier på fjellet: Snøfokk i fjellet gir redusert sikt og mulighet for kolonnekjøring eller stengte veier.",
-      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261207085042.045",
-      "niva": "gult",
-      "hendelse": "Kraftig snøfokk",
-      "omrade": "Fjelloverganger i Nordland",
-      "domene": "land",
-      "start": "2026-12-07T14:00:00+00:00",
-      "slutt": "2026-12-08T12:00:00+00:00",
-      "beskrivelse": "Det ventes lokal snøfokk i fjellet på grunn av nysnø og kraftig vind.",
-      "konsekvenser": "Lokalt vanskelig kjøreforhold: Snøfokk gir stedvis redusert sikt og snø som pakker seg i veibanen. Veier kan bli stengt og kolonnekjøring kan bli innført på kort varsel. Kle deg etter forholdene: Snø og vind kan gjøre det vanskelig å bevege seg utendørs.",
-      "rad": "Lokalt vanskelig kjøreforhold: Bruk riktige dekk og kjør etter forholdene. Beregn ekstra tid til transport og kjøring. Følg råd og sjekk status fra transportaktører. Sjekk veimeldinger på vegvesen.no/trafikk. Kle deg etter forholdene: Unngå unødvendig ferdsel på utsatte steder, og kle deg etter forholdene.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/snofokk"
-    },
     {
       "id": "2.49.0.1.578.0.261208100000.0838_1_0",
       "niva": "gult",
@@ -465,6 +439,19 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261208115502.001",
+      "niva": "gult",
+      "hendelse": "Snø",
+      "omrade": "Deler av Nordvestlandet og Trøndelag",
+      "domene": "land",
+      "start": "2026-12-09T18:00:00+00:00",
+      "slutt": "2026-12-10T20:00:00+00:00",
+      "beskrivelse": "Det er ventet rundt 25-35 cm snø på 24 timer, lokalt mer i fjellet. Fram til torsdag morgen er det ventet perioder med snøbyger også i lavlandet. Fra torsdag formiddag kan det lokalt bli litt høyere snøgrense.",
+      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme. Mulighet for stengte veier på fjellet: Snøfokk i fjellet gir redusert sikt og mulighet for kolonnekjøring eller stengte veier. Tung snø kan gjøre skade: Snømengdene kan påvirke strømledninger og annen infrastruktur.",
+      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører. Tung snø kan gjøre skade: Beskytt sårbar infrastruktur og gjenstander som ikke tåler den ventede snømengden.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
+    },
+    {
       "id": "2.49.0.1.578.0.261208100000.7080_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -504,5 +491,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-08T11:07:47.088Z"
+  "endret": "2026-12-08T13:15:08.792Z"
 }
