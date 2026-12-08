@@ -1,0 +1,34 @@
+{
+ "tittel": "Støtten tok over halvparten av prisen i kvartalet med høyest pris",
+ "under": "Strøm og nett inkludert avgifter, øre per kWh, tredje kvartal",
+ "enhet": "Strøm og nett inkludert avgifter, øre per kWh, tredje kvartal",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Pris og støtte",
+   "punkter": [
+    {
+     "x": "Pris før støtte",
+     "y": 317.6
+    },
+    {
+     "x": "Strømstøtte",
+     "y": -176.1
+    }
+   ]
+  },
+  {
+   "navn": "Pris etter støtte",
+   "punkter": [
+    {
+     "x": "Pris etter støtte",
+     "y": 141.5
+    }
+   ]
+  }
+ ]
+}

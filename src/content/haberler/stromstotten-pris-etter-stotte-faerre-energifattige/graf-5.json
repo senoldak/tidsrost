@@ -1,0 +1,94 @@
+{
+ "tittel": "Strømstøtten var størst da prisen før støtte toppet seg",
+ "under": "Pris etter støtte og strømstøtte, strøm og nett inkludert avgifter, øre per kWh",
+ "enhet": "Pris etter støtte og strømstøtte, strøm og nett inkludert avgifter, øre per kWh",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "flate",
+ "serier": [
+  {
+   "navn": "Pris etter støtte",
+   "punkter": [
+    {
+     "x": "4. kv. 2021",
+     "y": 164.8
+    },
+    {
+     "x": "1. kv. 2022",
+     "y": 133.5
+    },
+    {
+     "x": "2. kv. 2022",
+     "y": 137.3
+    },
+    {
+     "x": "3. kv. 2022",
+     "y": 141.5
+    },
+    {
+     "x": "4. kv. 2022",
+     "y": 162.2
+    },
+    {
+     "x": "1. kv. 2023",
+     "y": 143.8
+    },
+    {
+     "x": "2. kv. 2023",
+     "y": 143.5
+    },
+    {
+     "x": "3. kv. 2023",
+     "y": 113.9
+    },
+    {
+     "x": "4. kv. 2023",
+     "y": 136.2
+    }
+   ]
+  },
+  {
+   "navn": "Strømstøtte",
+   "punkter": [
+    {
+     "x": "4. kv. 2021",
+     "y": 21.8
+    },
+    {
+     "x": "1. kv. 2022",
+     "y": 55.3
+    },
+    {
+     "x": "2. kv. 2022",
+     "y": 68
+    },
+    {
+     "x": "3. kv. 2022",
+     "y": 176.1
+    },
+    {
+     "x": "4. kv. 2022",
+     "y": 102.7
+    },
+    {
+     "x": "1. kv. 2023",
+     "y": 38.6
+    },
+    {
+     "x": "2. kv. 2023",
+     "y": 16.5
+    },
+    {
+     "x": "3. kv. 2023",
+     "y": 1
+    },
+    {
+     "x": "4. kv. 2023",
+     "y": 26.6
+    }
+   ]
+  }
+ ]
+}

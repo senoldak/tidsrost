@@ -1,0 +1,38 @@
+{
+ "tittel": "Med støtte lå årssnittet nær fjorårets nivå",
+ "under": "Strøm og nett inkludert avgifter, uveid snitt av kvartalene, øre per kWh",
+ "enhet": "Strøm og nett inkludert avgifter, uveid snitt av kvartalene, øre per kWh",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Årssnitt",
+   "punkter": [
+    {
+     "x": "2020",
+     "y": 79
+    },
+    {
+     "x": "2021",
+     "y": 142.4
+    },
+    {
+     "x": "2022 før støtte",
+     "y": 244.15
+    },
+    {
+     "x": "2022 etter støtte",
+     "y": 143.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2022 etter støtte"
+  ]
+ }
+}
