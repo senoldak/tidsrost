@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "ostoya-sprengning-militaerovelse-fikk-hus-til-a-riste-rundt-oslofjorden": {
-    "tarih": "2026-11-30T23:07:28.968Z",
-    "ig_story": "18119521178025102",
-    "fb_post": "1343803192154866_122122016397509504",
-    "fb_story": "1140925412081775"
-  },
-  "innenlands-energibruk-212-twh-i-2025-husholdningene-sto-for-45-twh": {
-    "tarih": "2026-12-01T07:09:41.888Z",
-    "ig_story": "18403726375161925",
-    "fb_post": "1343803192154866_122122084923509504",
-    "fb_story": "29199919539635534",
-    "ig_post": "18060961463569792",
-    "zaman": {
-      "ig_post": "2026-12-01T23:06:07.598Z"
-    }
-  },
   "zaporizjzja-atomkraftverket-kan-fa-lokal-vapenhvile-for-reparasjoner": {
     "tarih": "2026-12-01T09:10:47.801Z",
     "ig_story": "18134673769691817",
@@ -499,5 +483,27 @@
       "gun": "2026-12-08",
       "dilim": "morgen"
     }
+  },
+  "tolletaten-har-beslaglagt-over-600-000-e-sigaretter-hittil-i-ar": {
+    "tarih": "2026-12-08T07:12:04.927Z",
+    "ig_post": "18123790999764211",
+    "zaman": {
+      "ig_post": "2026-12-08T07:12:16.670Z"
+    },
+    "ig_story": "18118499186146816",
+    "fb_post": "1343803192154866_122123558973509504",
+    "fb_story": "1480945577554913"
+  },
+  "hundrevis-av-barnehageansatte-i-streik-etter-brudd-i-meklingen": {
+    "tarih": "2026-12-08T07:12:52.466Z",
+    "ig_story": "18509654596103819",
+    "fb_post": "1343803192154866_122123559249509504",
+    "fb_story": "1160101376911359"
+  },
+  "unge-utenfor-arbeid-og-utdanning-oppleves-oftest-kortvarig": {
+    "tarih": "2026-12-08T07:13:27.332Z",
+    "ig_story": "18648999358011782",
+    "fb_post": "1343803192154866_122123559471509504",
+    "fb_story": "1721681036294096"
   }
 }
