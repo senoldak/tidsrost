@@ -1,53 +1,5 @@
 {
   "_sinir": {},
-  "sas-og-norwegian-under-lupen-av-konkurransetilsynet-med-bevissikring": {
-    "tarih": "2026-12-01T11:11:09.995Z",
-    "ig_story": "17991724991882576",
-    "fb_post": "1343803192154866_122122119087509504",
-    "fb_story": "2158219738120325",
-    "ig_post": "18132360016864701",
-    "zaman": {
-      "ig_post": "2026-12-02T09:16:25.495Z"
-    }
-  },
-  "kim-jong-un-pa-statsbesok-i-kina-og-har-mott-xi-jinping": {
-    "tarih": "2026-12-01T11:11:47.116Z",
-    "ig_story": "18105958601417652",
-    "fb_post": "1343803192154866_122122119291509504",
-    "fb_story": "1326824316237752",
-    "ig_post": "18419902363089466",
-    "zaman": {
-      "ig_post": "2026-12-02T09:16:53.712Z"
-    }
-  },
-  "nybilsalget-i-november-setter-historisk-rekord-med-over-20-000-registrerte-kjore": {
-    "tarih": "2026-12-01T11:12:22.347Z",
-    "ig_story": "17912811156657407",
-    "fb_post": "1343803192154866_122122119507509504",
-    "fb_story": "2215582009392179",
-    "ig_post": "17918383257603170",
-    "zaman": {
-      "ig_post": "2026-12-02T09:17:21.292Z"
-    }
-  },
-  "minst-fem-personer-drept-i-omfattende-russiske-angrep-mot-ukraina": {
-    "tarih": "2026-12-01T13:12:50.522Z",
-    "ig_story": "18124408949089707",
-    "fb_post": "1343803192154866_122122140207509504",
-    "fb_story": "2369194877253383",
-    "ig_reels": "18124321160278794",
-    "fb_reels": "1161226113435951",
-    "reels": {
-      "gun": "2026-12-01",
-      "dilim": "kveld"
-    }
-  },
-  "fiskeforbat-og-fregatt-i-nestenkollisjon-sor-for-floro": {
-    "tarih": "2026-12-01T13:13:33.293Z",
-    "ig_story": "18123930488008343",
-    "fb_post": "1343803192154866_122122140453509504",
-    "fb_story": "1430148909106562"
-  },
   "unge-bruker-smertestillende-mot-stress-og-press-ifolge-helsedirektoratet": {
     "tarih": "2026-12-01T15:16:54.170Z",
     "ig_story": "18107180501161306",
@@ -488,7 +440,11 @@
     "tarih": "2026-12-08T07:12:52.466Z",
     "ig_story": "18509654596103819",
     "fb_post": "1343803192154866_122123559249509504",
-    "fb_story": "1160101376911359"
+    "fb_story": "1160101376911359",
+    "ig_post": "17900563080417895",
+    "zaman": {
+      "ig_post": "2026-12-08T13:17:48.416Z"
+    }
   },
   "unge-utenfor-arbeid-og-utdanning-oppleves-oftest-kortvarig": {
     "tarih": "2026-12-08T07:13:27.332Z",
@@ -507,5 +463,11 @@
     "ig_story": "18067110695661590",
     "fb_post": "1343803192154866_122123596941509504",
     "fb_story": "961619116882084"
+  },
+  "afd-far-regjeringsmakt-i-den-tyske-delstaten-sachsen-anhalt": {
+    "tarih": "2026-12-08T13:18:03.635Z",
+    "ig_story": "18002063178013070",
+    "fb_post": "1343803192154866_122123616195509504",
+    "fb_story": "1168371515686867"
   }
 }
