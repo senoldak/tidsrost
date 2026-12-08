@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-08T17:13:42.759Z",
+  "hentet": "2026-12-08T19:14:05.788Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-08T17:11:10+00:00",
+  "sistEndretHosMet": "2026-12-08T19:13:26+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261208100000.0838_1_0",
@@ -335,6 +335,32 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261208183819.044",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Frøya - Rørvik",
+      "domene": "hav",
+      "start": "2026-12-09T07:00:00+00:00",
+      "slutt": "2026-12-09T20:00:00+00:00",
+      "beskrivelse": "Fra onsdag formiddag sørvest stiv kuling 15 m/s, dreiende nordvest.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261208184437.052",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Ona - Frøya",
+      "domene": "hav",
+      "start": "2026-12-09T07:00:00+00:00",
+      "slutt": "2026-12-09T20:00:00+00:00",
+      "beskrivelse": "Fra onsdag formiddag sørvest stiv kuling 15 m/s, dreiende nordvest.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.261208100000.7076_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -530,5 +556,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-08T17:13:42.759Z"
+  "endret": "2026-12-08T19:14:05.788Z"
 }
