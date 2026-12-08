@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-08",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-08T09:50:54.832Z",
+  "saker": [
+    {
+      "slug": "volodymyr-zelenskyj-uttaler-at-donald-trump-ikke-er-hans-venn",
+      "tittel": "Volodymyr Zelenskyj uttaler at Donald Trump ikke er hans venn",
+      "ingress": "Ukrainas president Volodymyr Zelenskyj retter hard kritikk mot USA og sier han ikke anser Donald Trump som en venn. Han mener amerikanerne legger et uforholdsmessig stort press på Kyiv."
+    },
+    {
+      "slug": "tolletaten-har-beslaglagt-over-600-000-e-sigaretter-hittil-i-ar",
+      "tittel": "Tolletaten har beslaglagt over 600 000 e-sigaretter hittil i år",
+      "ingress": "Tolletaten melder om et rekordstort antall beslaglagte e-sigaretter så langt i år. Flere mindreårige har blitt tatt i forsøk på å smugle vape."
+    },
+    {
+      "slug": "hundrevis-av-barnehageansatte-i-streik-etter-brudd-i-meklingen",
+      "tittel": "Hundrevis av barnehageansatte i streik etter brudd i meklingen",
+      "ingress": "311 ansatte i 26 private barnehager er tatt ut i streik etter at meklingen mellom partene brøt sammen da fristen gikk ut."
+    },
+    {
+      "slug": "unge-utenfor-arbeid-og-utdanning-oppleves-oftest-kortvarig",
+      "tittel": "Unge utenfor arbeid og utdanning oppleves oftest kortvarig",
+      "ingress": "Statistisk sentralbyrå opplyser at 100 000 unge i alderen 15 til 29 år står utenfor arbeid, utdanning og arbeidsmarkedstiltak, men for de fleste er dette en kortvarig situasjon."
+    },
+    {
+      "slug": "equinor-betalte-380-000-kroner-i-minuttet-i-skatt-til-norge",
+      "tittel": "Equinor betalte 380 000 kroner i minuttet i skatt til Norge",
+      "ingress": "Siden børsnoteringen i 2001 har Equinor bidratt med 2 400 milliarder kroner i skatt til den norske staten, og selskapet forventer en betydelig økning i skattebeløpet for inneværende år."
+    }
+  ]
+}
