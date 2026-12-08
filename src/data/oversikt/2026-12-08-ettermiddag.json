@@ -1,0 +1,28 @@
+{
+  "dato": "2026-12-08",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-08T13:50:54.187Z",
+  "saker": [
+    {
+      "slug": "stor-snoskredfare-i-svalbard-ost",
+      "tittel": "Stor snøskredfare i Svalbard øst",
+      "ingress": "NVE varsler stor snøskredfare (faregrad 4) i Svalbard øst tirsdag 8. desember."
+    },
+    {
+      "slug": "kine-asper-vistnes-retter-krass-kritikk-mot-budsjettavtale",
+      "tittel": "Kine Asper Vistnes retter krass kritikk mot budsjettavtale",
+      "ingress": "LO-lederen mener Arbeiderpartiet svikter egne landsmøtevedtak i budsjettforhandlingene og er særlig opprørt over Miljøpartiet de Grønnes gjennomslag."
+    },
+    {
+      "slug": "kort-fortalt-8-desember-2026",
+      "tittel": "Kort fortalt 8. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 8. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "afd-far-regjeringsmakt-i-den-tyske-delstaten-sachsen-anhalt",
+      "tittel": "AfD får regjeringsmakt i den tyske delstaten Sachsen-Anhalt",
+      "ingress": "Ulrich Siegmund fra partiet AfD er valgt til ny leder for delstatsregjeringen i Sachsen-Anhalt. Dette er første gang siden andre verdenskrig at ytre høyre leder en tysk delstat."
+    }
+  ]
+}
