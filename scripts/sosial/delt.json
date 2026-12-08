@@ -1,11 +1,5 @@
 {
   "_sinir": {},
-  "michael-caine-er-dod": {
-    "tarih": "2026-12-01T19:09:51.931Z",
-    "ig_story": "18124117078988863",
-    "fb_post": "1343803192154866_122122195959509504",
-    "fb_story": "1214132781384447"
-  },
   "1-5-millioner-mennesker-er-internt-fordrevne-pa-haiti": {
     "tarih": "2026-12-01T23:06:48.456Z",
     "ig_story": "17912270619324930",
@@ -461,5 +455,14 @@
     "ig_story": "17994130223871765",
     "fb_post": "1343803192154866_122123678589509504",
     "fb_story": "1481341567477395"
+  },
+  "trondelag-og-nordvestlandet-varselet-melder-opptil-35-centimeter-sno": {
+    "tarih": "2026-12-08T19:18:04.942Z",
+    "son_hata": "kap: Graph 400: Only photo or video can be accepted as media type. (#9004/2207052) [Medya indirme işlemi başarısız oldu. Medya URI'si gereksinimlerimizi karşılamıyor.: Medya şu URI'den alınamadı: https://tidsrost.com/sosial/trondelag-og-nordvestlandet-varselet-melder-opptil-35-centimeter-sno-story.png.Daha fazla bilgi için lütfen geliştirme belgelerimizdeki kısıtlamalar kısmını kontrol edin: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creat",
+    "deneme": {
+      "ig_story": 1
+    },
+    "fb_post": "1343803192154866_122123687043509504",
+    "fb_story": "1633112491466998"
   }
 }
