@@ -448,7 +448,13 @@
     },
     "fb_post": "1343803192154866_122123668161509504",
     "fb_story": "2692138617960180",
-    "ig_story": "18019511564969897"
+    "ig_story": "18019511564969897",
+    "ig_reels": "18097270742204511",
+    "fb_reels": "1696508098362895",
+    "reels": {
+      "gun": "2026-12-08",
+      "dilim": "kveld"
+    }
   },
   "stromstotten-pris-etter-stotte-faerre-energifattige": {
     "tarih": "2026-12-08T18:19:57.356Z",
