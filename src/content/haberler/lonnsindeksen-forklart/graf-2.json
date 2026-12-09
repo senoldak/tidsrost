@@ -1,6 +1,6 @@
 {
  "tittel": "Lønnsindeksen steg mest i jordbruk, skogbruk og fiske",
- "under": "Endring i indeks for gjennomsnittlig avtalt månedslønn over ti år, andre kvartal, prosent",
+ "under": "Endring i indeks for gjennomsnittlig avtalt månedslønn over ti år, tredje kvartal, prosent",
  "enhet": "prosent",
  "desimaler": 1,
  "kilde": {
@@ -13,63 +13,63 @@
    "punkter": [
     {
      "x": "Jordbruk, skogbruk og fiske",
-     "y": 56.2
+     "y": 59.1
     },
     {
      "x": "Bergverksdrift og utvinning",
-     "y": 35.6
+     "y": 37.2
     },
     {
      "x": "Industri",
-     "y": 43.1
+     "y": 43.4
     },
     {
      "x": "Elektrisitet, vann og renovasjon",
-     "y": 46.3
+     "y": 48.2
     },
     {
      "x": "Bygge- og anleggsvirksomhet",
-     "y": 44.3
+     "y": 47.1
     },
     {
      "x": "Varehandel, reparasjon av motorvogner",
-     "y": 45.2
+     "y": 46.7
     },
     {
      "x": "Transport og lagring",
-     "y": 38.3
+     "y": 39.6
     },
     {
      "x": "Overnattings- og serveringsvirksomhet",
-     "y": 46
+     "y": 47.9
     },
     {
      "x": "Informasjon og kommunikasjon",
-     "y": 48.5
+     "y": 49.5
     },
     {
      "x": "Finansiering og forsikring",
-     "y": 51.3
+     "y": 54.6
     },
     {
      "x": "Teknisk tjenesteyting, eiendomsdrift",
-     "y": 44.6
+     "y": 46.2
     },
     {
      "x": "Forretningsmessig tjenesteyting",
-     "y": 46.8
+     "y": 48.7
     },
     {
      "x": "Undervisning",
-     "y": 39.7
+     "y": 42.2
     },
     {
      "x": "Helse- og sosialtjenester",
-     "y": 42.7
+     "y": 43.8
     },
     {
      "x": "Personlig tjenesteyting",
-     "y": 44.6
+     "y": 45.6
     }
    ]
   }
@@ -83,8 +83,8 @@
  "merknader": [
   {
    "type": "mal",
-   "y": 44.4,
-   "tekst": "Alle næringer: 44,4 %"
+   "y": 46,
+   "tekst": "Alle næringer: 46,0 %"
   }
  ]
 }
