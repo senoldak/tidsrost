@@ -1,0 +1,46 @@
+{
+ "tittel": "Den laveste desilen lå langt over hele befolkningen alle årene",
+ "under": "Andel energifattige husholdninger, prosent; laveste desil avrundet til hele prosent de to siste årene, siste år etter strømstøtte",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Laveste desil",
+   "punkter": [
+    {
+     "x": "2020",
+     "y": 10.2
+    },
+    {
+     "x": "2021",
+     "y": 27
+    },
+    {
+     "x": "2022",
+     "y": 19
+    }
+   ]
+  },
+  {
+   "navn": "Hele befolkningen",
+   "punkter": [
+    {
+     "x": "2020",
+     "y": 1.17
+    },
+    {
+     "x": "2021",
+     "y": 5.24
+    },
+    {
+     "x": "2022",
+     "y": 4.48
+    }
+   ]
+  }
+ ]
+}

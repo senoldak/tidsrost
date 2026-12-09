@@ -1,0 +1,22 @@
+{
+ "tittel": "Andelen energifattige i den laveste desilen var mange ganger så høy som i hele befolkningen",
+ "under": "Andelen i den laveste inntektsdesilen delt på andelen i hele befolkningen, indikator uten ekvivalensvekting",
+ "enhet": "Andelen i den laveste inntektsdesilen delt på andelen i hele befolkningen, indikator uten ekvivalensvekting",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Forholdstall",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2020",
+     "y": 8.7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "tittel": "Over hele perioden økte andelen mer i den laveste desilen enn i hele befolkningen",
+ "under": "Endring i andelen energifattige husholdninger fra første til siste år, prosentpoeng",
+ "enhet": "Endring i andelen energifattige husholdninger fra første til siste år, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Laveste desil",
+     "y": 8.8
+    },
+    {
+     "x": "Hele befolkningen",
+     "y": 3.31
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Laveste desil"
+  ]
+ }
+}
