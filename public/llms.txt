@@ -19,11 +19,28 @@ tidsrøst er en uavhengig, ikke-kommersiell nyhetsformidler som samler og formid
 - [Sport](https://tidsrost.com/kategori/sport/): Norsk og internasjonal idrett, mesterskap og idrettsnyheter.
 - [Kultur](https://tidsrost.com/kategori/kultur/): Kunst, litteratur, medier, samfunnsdebatt og kulturliv.
 - [Teknologi](https://tidsrost.com/kategori/teknologi/): Digitalisering, kunstig intelligens, IT-sikkerhet, telekom og teknologiske fremskritt.
+- [Forklart](https://tidsrost.com/forklart/): Forklarende saker med tall, tabeller og grafer fra offentlige kilder som SSB, Norges Bank og regjeringen.
+- [Analyse](https://tidsrost.com/analyse/): Analyser av økonomi og samfunn, bygget på tall fra offentlige kilder. Analysene er ikke investeringsråd.
 
 ## Temaer og datasider
 - [Temaer](https://tidsrost.com/tema/): Saker samlet etter institusjon og tema (Norges Bank, Stortinget, regjeringen, SSB, Meteorologisk institutt m.fl.).
 - [Styringsrenten nå](https://tidsrost.com/styringsrenten/): Gjeldende styringsrente og siste endringer, hentet automatisk fra Norges Banks åpne data.
 - [Farevarsler i dag](https://tidsrost.com/farevarsler/): Gjeldende farevarsler fra Meteorologisk institutt (MET Norway, CC BY 4.0), hentet automatisk.
+- [Tall og data om Norge](https://tidsrost.com/tall/): Oversikt over datasidene med oppdaterte tall fra SSB, Norges Bank og Meteorologisk institutt.
+- [Prisstigning og KPI](https://tidsrost.com/prisstigning/): Konsumprisindeksen fra SSB og hva som har steget mest.
+- [Boligpriser](https://tidsrost.com/boligpriser/): Prisutviklingen for brukte boliger i hele landet og per region, fra SSB.
+- [Boliglånsrente](https://tidsrost.com/boliglansrente/): Gjennomsnittsrenten på nye boliglån, flytende og fast, fra SSBs rentestatistikk.
+- [Arbeidsledighet](https://tidsrost.com/arbeidsledighet/): Arbeidsledigheten fra SSBs arbeidskraftundersøkelse, med forskjeller mellom kjønn og alder.
+- [Valutakurser](https://tidsrost.com/valutakurser/): Euro, dollar, svenske og danske kroner og pund mot norske kroner, fra Norges Bank.
+- [Strømpris](https://tidsrost.com/strompris/): Kraftpris, nettleie og avgifter for husholdninger, fra SSB og NVE.
+- [Priskalkulator](https://tidsrost.com/prisomregner/): Regn om kroner mellom år og måneder med SSBs konsumprisindeks.
+- [Lønn etter yrke](https://tidsrost.com/lonn/): Median månedslønn per yrke fra SSB, for kvinner og menn og etter sektor.
+- [Kommunene i Norge](https://tidsrost.com/kommune/): Folketall, alder, flytting, areal og inntekt per kommune fra SSB.
+- [Navnestatistikk](https://tidsrost.com/navn/): SSBs tall for fornavn og etternavn i Norge.
+- [Flomvarsel og jordskredvarsel](https://tidsrost.com/flomvarsel/): Gjeldende varsler fra NVE per fylke.
+- [Snøskredvarsel](https://tidsrost.com/snoskredvarsel/): Faregrad og varseltekst per region fra NVE (Varsom).
+- [Røde dager](https://tidsrost.com/rode-dager/): Helligdager og arbeidsdager i Norge.
+- [Grensehandelkalkulator](https://tidsrost.com/grensehandel/): Regn ut om handleturen til Sverige lønner seg med drivstoff, bompenger, valutakurs og tollkvoter.
 
 ## Innholdsstrømmer og dokumentasjon
 - [Fulltekststrøm for LLM-er](https://tidsrost.com/llms-full.txt)
