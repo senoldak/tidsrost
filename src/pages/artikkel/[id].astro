@@ -29,6 +29,7 @@ import { serieSaker } from '../../lib/serie.mjs';
 import { REDAKTOR, erSerieKjede, signaturLinje } from '../../lib/kinote.mjs';
 import { tidligereSaker } from '../../lib/tidligere';
 import { normaliserKilder } from '../../lib/kilder.mjs';
+import { lisansNotu } from '../../lib/lisans-notu.mjs';
 import { erEgenTekst, stegFor } from '../../lib/redaksjon.mjs';
 import { matchEntities } from '../../lib/entities';
 import { indekserbar, ordtelling } from '../../lib/ordtelling.mjs';
@@ -117,6 +118,8 @@ const forfatterUrl = synligForfatter !== SITE.name ? `/forfatter/${forfatterSlug
 
 // Kaynaklar adıyla ve bağlantıyla (src/lib/kilder.mjs); eski haberlerde alan yoktur, boş liste döner.
 const kilder = normaliserKilder(haber.data.kilder);
+// Åpent lisensierte data (CC BY): kilde, lisens og «bearbeidet» under teksten (src/lib/lisans-notu.mjs).
+const lisens = lisansNotu({ govde: haber.body, adresler: kilder.map((k) => k.url), dil: 'nb', site: SITE.name });
 const egenTekst = erEgenTekst({ author, sjanger: haber.data.sjanger, dizi: haber.data.dizi, produksjon });
 // «Slik ble saken laget»: her tür kendi trinnlerini alır. Zincir yazısı (ki-redigert) som ikke er sjefens egen
 // og manuell/ukjent saker beholder den gamle KI-noten (KiNotat).
@@ -287,6 +290,8 @@ const jsonLd = {
       <Endringer rettelse={rettelse} endret={endret} />
 
       {analyse && <p class="ikke-rad">Analysen er ikke investeringsråd.</p>}
+
+      {lisens.map((s) => <p class="ikke-rad">{s.onEk}<a href={s.lisans.url} rel="license noopener">{s.lisans.ad}</a>{s.sonEk}</p>)}
 
       {forfatterUrl && <ForfatterKort name={synligForfatter} heading="h3" />}
 
