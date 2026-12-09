@@ -87,3 +87,75 @@ test('sayfa hatası tüm sonucu düşürür', async () => {
   const hent = async () => (++n === 1 ? svar(Array.from({ length: 250 }, () => RAW())) : svar([], false, 500));
   await assert.rejects(hentPeriode('2026-11-30', '2026-12-06', { hent }));
 });
+
+// ── Görev 3: haftalık özet ──────────────────────────────────────────────
+import { forrigeUke, ukeSak, kroner, MIN_KUNNGJORINGER } from './kilder/ted.mjs';
+
+const K = (o) => ({ nr: 'x', dato: '2026-12-02', type: 'utlysning', kjoper: 'Oslo kommune', by: 'Oslo', vinner: null,
+  omrade: 'Bygge- og anleggsarbeid', verdiNok: null, url: 'https://ted.europa.eu/en/notice/-/detail/x', ...o });
+const UKE49 = { fra: '2026-11-30', til: '2026-12-06', uke: '2026-W49' };
+
+test('forrigeUke: onsdag 9. desember 2026 gir uke 49 (30. nov–6. des)', () => {
+  assert.deepEqual(forrigeUke(new Date('2026-12-09T10:00:00Z')), UKE49);
+});
+
+test('hafta Oslo saatine göre', () => {
+  // Søndag 23.30 UTC er mandag 00.30 i Oslo: forrige uke er da uke 49.
+  assert.deepEqual(forrigeUke(new Date('2026-12-06T23:30:00Z')), UKE49);
+  const liste = [...Array.from({ length: MIN_KUNNGJORINGER }, () => K()), K({ dato: '2026-12-06', nr: 'inne' }), K({ dato: '2026-12-07', nr: 'ute' })];
+  const sak = ukeSak(liste, UKE49);
+  assert.equal(sak.antall.utlysninger, MIN_KUNNGJORINGER + 1);
+});
+
+test('az ilanlı hafta haber üretmez', () => {
+  assert.equal(MIN_KUNNGJORINGER, 20);
+  assert.equal(ukeSak(Array.from({ length: 19 }, () => K()), UKE49), null);
+});
+
+const UKELISTE = [
+  ...Array.from({ length: 25 }, (_, i) => K({ nr: `u${i}`, omrade: i < 12 ? 'Bygge- og anleggsarbeid' : i < 20 ? 'IT-tjenester' : 'Transporttjenester' })),
+  K({ type: 'tildeling', nr: 't1', verdiNok: 45_000_000, kjoper: 'Rogaland fylkeskommune', vinner: 'Konsulent AS' }),
+  K({ type: 'tildeling', nr: 't2', verdiNok: 2_000_000_000, kjoper: 'Statens vegvesen', vinner: 'Bygg | Anlegg AS' }),
+  K({ type: 'tildeling', nr: 't3', verdiNok: 10_000_000, vinner: 'Lime AS' }),
+  K({ type: 'tildeling', nr: 't4', verdiNok: 3_000_000, vinner: 'Skadedyr AS' }),
+  K({ type: 'tildeling', nr: 't5', verdiNok: null, vinner: 'Euro AS' }),
+  K({ type: 'tildeling', nr: 't6', verdiNok: null, vinner: 'Uten verdi AS' }),
+  K({ type: null, nr: 'endring' }),
+];
+
+test('özet: sayı, toplam ve ilk 5 tablo', async () => {
+  const sak = ukeSak(UKELISTE, UKE49);
+  assert.equal(sak.id, 'ted:uke:2026-W49');
+  const a = await sak.lag();
+  assert.equal(a.title, '25 offentlige anbud lyst ut i uke 49');
+  assert.equal(a.category, 'okonomi');
+  assert.equal(a.produksjon, 'automatisk');
+  assert.match(a.body, /\b25\b/);
+  assert.match(a.body, /4 av 6/);
+  assert.match(a.body, /2,06 milliarder kroner/);
+  const rader = a.body.split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| Oppdragsgiver'));
+  assert.equal(rader.length, 4, 'bare tildelinger med oppgitt NOK-verdi');
+  assert.match(rader[0], /Statens vegvesen/);
+  assert.ok(!rader[0].includes('Bygg | Anlegg'), 'loddrett strek i navn ødelegger ikke tabellen');
+  assert.match(a.body, /bygge- og anleggsarbeid, IT-tjenester og transporttjenester/);
+  assert.equal(a.kilde.navn, 'TED (EUs kunngjøringsdatabase)');
+});
+
+test('beløp formateres på bokmål', () => {
+  assert.equal(kroner(1_250_000_000), '1,25 milliarder kroner');
+  assert.equal(kroner(1_000_000_000), '1 milliard kroner');
+  assert.equal(kroner(45_000_000), '45 millioner kroner');
+  assert.equal(kroner(2_500_000), '2,5 millioner kroner');
+  assert.equal(kroner(850_000), '850 000 kroner');
+});
+
+test('kapsam notu her zaman var', async () => {
+  const a = await ukeSak(UKELISTE, UKE49).lag();
+  assert.match(a.body, /Doffin/);
+  assert.match(a.body, /rammeavtaler/);
+});
+
+test('forrigeUke over årsskiftet: 2026 har 53 uker', () => {
+  assert.deepEqual(forrigeUke(new Date('2027-01-05T10:00:00Z')), { fra: '2026-12-28', til: '2027-01-03', uke: '2026-W53' });
+  assert.equal(forrigeUke(new Date('2027-01-12T10:00:00Z')).uke, '2027-W01');
+});

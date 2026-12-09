@@ -2,13 +2,17 @@
 //  - Haftalık özet: pazartesi–çarşamba, geçen haftanın ilan ve sözleşmeleri.
 //  - Büyük sözleşme: belirtilen değeri STOR_KONTRAKT_NOK'u aşan sözleşme verildiğinde tek haber.
 // API: TED Search API v3, anahtarsız (docs.ted.europa.eu). Norveç AEA üyesi olduğu için eşik üstü ilanlarını TED'de yayımlar.
-import { USER_AGENT } from '../lib.mjs';
+import { USER_AGENT, osloIso, norskDato, mdMetin } from '../lib.mjs';
+import { tallkort } from '../bilde.mjs';
 import { cpvOmrade } from './cpv-nb.mjs';
 
 const SOK_URL = 'https://api.ted.europa.eu/v3/notices/search';
 // data.europa.eu'daki resmî TED veri setinin (Publications Office) lisansı: COM_REUSE.
 const LISENS = 'EU-kommisjonens gjenbruksvedtak 2011/833/EU';
 const SIDE = 250;
+// Bundan az ilanlı haftada (Noel, yılbaşı) özet yazılmaz.
+export const MIN_KUNNGJORINGER = 20;
+const TOPP = 5;
 const MAKS_SIDER = 20;
 export const FELTER = ['publication-number', 'publication-date', 'notice-type', 'buyer-name', 'buyer-city', 'winner-name',
   'classification-cpv', 'total-value', 'total-value-cur', 'links'];
@@ -64,3 +68,97 @@ export async function hentPeriode(fra, til, { hent = fetch } = {}) {
 }
 
 export const KILDE = { navn: 'TED (EUs kunngjøringsdatabase)', url: 'https://ted.europa.eu/', lisens: LISENS };
+
+// ── Ortak metin ────────────────────────────────────────────────────────
+
+const OM_TED =
+  'TED viser bare anskaffelser over EØS-terskelverdiene. Mindre kunngjøringer ligger bare i Doffin, den nasjonale kunngjøringsdatabasen. For rammeavtaler er oppgitt verdi ofte en øvre grense, ikke det som faktisk blir kjøpt.';
+
+const tall = (n, d) => n.toLocaleString('nb-NO', { maximumFractionDigits: d });
+
+export function kroner(n) {
+  if (n >= 1e9) return n === 1e9 ? '1 milliard kroner' : `${tall(n / 1e9, 2)} milliarder kroner`;
+  if (n >= 1e6) return n === 1e6 ? '1 million kroner' : `${tall(n / 1e6, 1)} millioner kroner`;
+  return `${tall(n, 0)} kroner`;
+}
+
+const celle = (s) => mdMetin(s ?? '–').replaceAll('|', '/');
+// "Bygge- og anleggsarbeid" cümle içinde küçük harfle; "IT-tjenester" gibi kısaltmalar olduğu gibi kalır.
+const iSetning = (s) => (/^\p{Lu}\p{Ll}/u.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
+const liste = (a) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} og ${a.at(-1)}`);
+const dag = (iso) => new Date(`${iso}T12:00:00Z`);
+
+// ── Haftalık özet ──────────────────────────────────────────────────────
+
+const osloDag = (d) => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Oslo' }).format(d);
+const pluss = (iso, n) => new Date(dag(iso).getTime() + n * 864e5).toISOString().slice(0, 10);
+
+function isoUke(iso) {
+  const d = dag(iso);
+  const torsdag = new Date(d.getTime() + (3 - ((d.getUTCDay() + 6) % 7)) * 864e5);
+  const ar = torsdag.getUTCFullYear();
+  // ISO haftası: haftanın perşembesi hangi yıldaysa hafta o yılındır.
+  const uke = Math.floor((torsdag - Date.UTC(ar, 0, 1)) / 864e5 / 7) + 1;
+  return `${ar}-W${String(uke).padStart(2, '0')}`;
+}
+
+// Oslo saatine göre bir önceki ISO haftası (pazartesi–pazar).
+export function forrigeUke(na = new Date()) {
+  const idag = osloDag(na);
+  const mandag = pluss(idag, -((dag(idag).getUTCDay() + 6) % 7));
+  const fra = pluss(mandag, -7);
+  return { fra, til: pluss(fra, 6), uke: isoUke(fra) };
+}
+
+export function ukeSak(alle, { fra, til, uke }) {
+  const iUka = alle.filter((k) => k.dato >= fra && k.dato <= til);
+  const utlysninger = iUka.filter((k) => k.type === 'utlysning');
+  const tildelinger = iUka.filter((k) => k.type === 'tildeling');
+  if (utlysninger.length < MIN_KUNNGJORINGER) return null;
+  const medVerdi = tildelinger.filter((k) => k.verdiNok != null).sort((a, b) => b.verdiNok - a.verdiNok);
+  const sum = medVerdi.reduce((s, k) => s + k.verdiNok, 0);
+  const ukenr = Number(uke.slice(-2));
+  const periode = `${norskDato(dag(fra))}–${norskDato(dag(til))}`;
+
+  const omrader = Object.entries(Object.groupBy(utlysninger, (k) => k.omrade))
+    .filter(([o]) => o !== 'Annet')
+    .sort((a, b) => b[1].length - a[1].length)
+    .slice(0, 3)
+    .map(([o]) => iSetning(o));
+
+  return {
+    id: `ted:uke:${uke}`,
+    tid: dag(til),
+    tittel: `TED uke ${uke}`,
+    antall: { utlysninger: utlysninger.length, tildelinger: tildelinger.length },
+    async lag() {
+      const tittel = `${utlysninger.length} offentlige anbud lyst ut i uke ${ukenr}`;
+      const tildelt = tildelinger.length
+        ? ` Samme uke ble ${tildelinger.length} kontrakter tildelt. ${medVerdi.length} av ${tildelinger.length} tildelinger oppga verdi i kroner${medVerdi.length ? `, til sammen ${kroner(sum)}` : ''}.`
+        : '';
+      const avsnitt = [
+        `Offentlige oppdragsgivere i Norge lyste ut ${utlysninger.length} anbud i EUs kunngjøringsdatabase TED i uke ${ukenr} (${periode}).${tildelt}`,
+        medVerdi.length
+          ? ['| Oppdragsgiver | Leverandør | Område | Oppgitt verdi |', '|---|---|---|---:|',
+              ...medVerdi.slice(0, TOPP).map((k) => `| ${celle(k.kjoper)} | ${celle(k.vinner)} | ${celle(k.omrade)} | ${kroner(k.verdiNok)} |`)].join('\n')
+          : null,
+        omrader.length ? `Flest utlysninger gjaldt ${liste(omrader)}.` : null,
+        OM_TED,
+      ].filter(Boolean);
+      return {
+        title: tittel,
+        description: `${utlysninger.length} anbud ble lyst ut og ${tildelinger.length} kontrakter tildelt i uke ${ukenr}, viser EUs kunngjøringsdatabase TED.`,
+        body: avsnitt.join('\n\n'),
+        category: 'okonomi',
+        date: osloIso(),
+        produksjon: 'automatisk',
+        kilde: KILDE,
+        bilde: {
+          svg: () => tallkort({ overlinje: 'Offentlige anbud', tall: String(utlysninger.length), underlinje: `lyst ut i uke ${ukenr}` }),
+          alt: `${utlysninger.length} offentlige anbud ble lyst ut i uke ${ukenr}.`,
+          kreditt: 'Grafikk: tidsrøst. Data: TED.',
+        },
+      };
+    },
+  };
+}
