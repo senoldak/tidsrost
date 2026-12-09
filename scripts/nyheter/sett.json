@@ -19296,7 +19296,39 @@
     "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2775": "2026-12-09T15:00:56.462Z",
     "medier:5101ca7cc8bf613b": "2026-12-09T15:00:56.462Z",
     "medier:78d88b24bb9e76d3": "2026-12-09T15:00:56.462Z",
-    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-er-videre-som-gruppevinner/": "2026-12-09T15:00:56.462Z"
+    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-er-videre-som-gruppevinner/": "2026-12-09T15:00:56.462Z",
+    "medier:49bfedad82db9961": "2026-12-09T17:01:04.732Z",
+    "medier:491a5b51deea17b0": "2026-12-09T17:01:04.732Z",
+    "medier:6797bdb33032504f": "2026-12-09T17:01:04.732Z",
+    "medier:b462820438939704": "2026-12-09T17:01:04.732Z",
+    "medier:68bf922a76f5f5bc": "2026-12-09T17:01:04.732Z",
+    "medier:29cb01641f4b94cd": "2026-12-09T17:01:04.732Z",
+    "medier:e77ae1ea84003f7d": "2026-12-09T17:01:04.732Z",
+    "regjeringen:3196052": "2026-12-09T17:01:04.732Z",
+    "sykling:https://sykling.no/?p=28551": "2026-12-09T17:01:04.732Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168967": "2026-12-09T17:01:04.732Z",
+    "medier:dd58e964f82b0e91": "2026-12-09T17:01:04.732Z",
+    "medier:60bf30dd5ef905d6": "2026-12-09T17:01:04.732Z",
+    "medier:62192ec933244c47": "2026-12-09T17:01:04.732Z",
+    "medier:cc73335ce3936315": "2026-12-09T17:01:04.732Z",
+    "medier:eafb08a904c81fb9": "2026-12-09T17:01:04.732Z",
+    "medier:dd7cbfe37287c0e4": "2026-12-09T17:01:04.732Z",
+    "medier:f5396dd861f36338": "2026-12-09T17:01:04.732Z",
+    "medier:8e11611a6ea01fb3": "2026-12-09T17:01:04.732Z",
+    "medier:d9c0654053862e6e": "2026-12-09T17:01:04.732Z",
+    "medier:05b06e5c7d14965e": "2026-12-09T17:01:04.732Z",
+    "medier:4b3842493a656991": "2026-12-09T17:01:04.732Z",
+    "medier:64dfef76488b817d": "2026-12-09T17:01:04.732Z",
+    "medier:032cb097e3f600f8": "2026-12-09T17:01:04.732Z",
+    "medier:0c519d07f42a45e6": "2026-12-09T17:01:04.732Z",
+    "medier:e6628d77f8dce7f5": "2026-12-09T17:01:04.732Z",
+    "medier:df6404a6b5e3232f": "2026-12-09T17:01:04.732Z",
+    "medier:660f137855f98dae": "2026-12-09T17:01:04.732Z",
+    "medier:0bf7e9adf1797cc4": "2026-12-09T17:01:04.732Z",
+    "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/": "2026-12-09T17:01:04.732Z",
+    "medier:18a7d8fc344ac633": "2026-12-09T17:01:04.732Z",
+    "medier:7e14c8e76c737ac3": "2026-12-09T17:01:04.732Z",
+    "medier:29c9201d28cba205": "2026-12-09T17:01:04.732Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19405,24 +19437,6 @@
     "digdir": "2026-12-06T01:00:59.690Z"
   },
   "puan": {
-    "medier:b51fe46f0232556d": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T17:02:33.787Z",
-      "k": "karar"
-    },
-    "medier:2431bbfb3bcbfd96": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T17:02:33.787Z",
-      "k": "karar"
-    },
-    "medier:9500e2f17611fccd": {
-      "p": 78,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T17:02:33.787Z",
-      "k": "karar"
-    },
     "medier:8197fcb265cd654c": {
       "p": 79,
       "v": "d4603fe2f6aa",
@@ -21419,6 +21433,78 @@
       "p": 55,
       "v": "d4603fe2f6aa",
       "t": "2026-12-09T15:03:20.152Z",
+      "k": "karar"
+    },
+    "medier:6797bdb33032504f": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:dd58e964f82b0e91": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:e9173a616ac94f4f": {
+      "p": 81,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:4016d658f4b33106": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:18a7d8fc344ac633": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:dd7cbfe37287c0e4": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:0c519d07f42a45e6": {
+      "p": 81,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:05b06e5c7d14965e": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "regjeringen:3196052": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "sykling:https://sykling.no/?p=28551": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168967": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T17:03:27.229Z",
       "k": "karar"
     }
   }
