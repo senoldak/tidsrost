@@ -30,6 +30,8 @@ test('lisansNotu: CC BY-SA ayrı satır; lisanssız ya da benzer adlı alan not 
   // ECB europa.eu altında ama CC BY değil; aynı yazıdaki Eurostat bağlantısı notu yine verir.
   assert.deepEqual(lisansNotu({ govde: '[e](https://www.ecb.europa.eu/stats/x)', dil: 'tr', site: 'X' }), []);
   assert.equal(lisansNotu({ govde: '[e](https://www.ecb.europa.eu/a) [s](https://ec.europa.eu/eurostat/b)', dil: 'tr', site: 'X' }).length, 1);
+  // TED (ihale ilanları) europa.eu altında ama lisansı 2011/833/AB yeniden kullanım kararı, CC BY değil.
+  assert.deepEqual(lisansNotu({ govde: '', adresler: ['https://ted.europa.eu/en/notice/-/detail/849022-2026'], dil: 'nb', site: 'X' }), []);
 });
 
 test('lisansNotu: geçersiz dil ya da site adı fırlatır', () => {

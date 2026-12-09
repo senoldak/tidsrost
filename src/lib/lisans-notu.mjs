@@ -21,8 +21,9 @@ export const KURUMLAR = [
   { alan: 'uis.unesco.org', lisans: CC_BY_SA, ad: { nb: 'UNESCOs statistikkinstitutt', tr: 'UNESCO İstatistik Enstitüsü', en: 'the UNESCO Institute for Statistics' } },
 ];
 
-// Bir kurumun alan adı altında kendi (açık olmayan) lisansıyla duran alt alanlar: not vermez (ECB'nin şartları CC BY değil).
-export const HARIC = ['ecb.europa.eu'];
+// Bir kurumun alan adı altında kendi (açık olmayan) lisansıyla duran alt alanlar: not vermez (ECB'nin şartları CC BY değil;
+// TED verisi 2011/833/AB yeniden kullanım kararıyla kullanılır).
+export const HARIC = ['ecb.europa.eu', 'ted.europa.eu'];
 
 const VE = { nb: 'og', tr: 've', en: 'and' };
 
