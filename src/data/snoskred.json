@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-09T13:13:18.424Z",
+  "hentet": "2026-12-09T15:03:26.318Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -21,7 +21,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Det finnes svake lag i snødekket som kan påvirkes av en skiløper eller skuter, spesielt der snødekket er tynt. Fjernutløsning av skred er mulig."
+          "tekst": "Det finnes svake lag i snødekket som kan påvirkes av en skiløper eller skuter, spesielt der snødekket er tynt. Fjernutløsning av skred er mulig.\nFersk fokksnø kan også føre til snøskred."
         }
       ]
     },
@@ -38,7 +38,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 1,
-          "tekst": "Snøen og skredproblemet er å finne i enkelte forsenkinger og renner. Det er lite snø og avblåst ellers i terrenget."
+          "tekst": "Snøen og skredproblemet er å finne i enkelte forsenkinger og renner. Det er lite snø og avblåst ellers i terrenget. Usikre nedbørsprognoser rundt Nordkyn."
         }
       ]
     },
@@ -55,7 +55,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Vinden har dreid, og fokksnø legger seg nå i nordvendte og vestvendte heng. Ferske flak kan være lette å løse ut i bratt terreng."
+          "tekst": "Vind fra øst danner fokksnøflak i leheng som kan være lett å løse ut i enkelte bratte heng."
         }
       ]
     },
@@ -72,7 +72,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Vinden fra sørøst danner fokksnøflak i leheng som kan være lett å løse ut. Naturlige utløste skred kan fortsatt forekomme i enkelte heng."
+          "tekst": "Vind fra øst danner fokksnøflak i leheng som kan være lett å løse ut. Naturlige utløste skred kan fortsatt forekomme i enkelte heng."
         }
       ]
     },
@@ -89,7 +89,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Vinden fra sørøst fortsetter og naturlige utløste skred kan forekomme noen få steder der det lastes inn mest snø."
+          "tekst": "Østavinden fortsetter. En skikjører kan lett løse ut skred i fokksnøen og naturlige utløste skred kan forekomme noen få steder."
         }
       ]
     },
@@ -105,8 +105,8 @@
         },
         {
           "dato": "2026-12-10",
-          "nivaa": 1,
-          "tekst": "Fokksnøflak i leheng stabiliserer seg gradvis utover dagen."
+          "nivaa": 2,
+          "tekst": "Vær varsom i terrengformasjoner hvor det har lagt seg fokksnø de siste dagene, særlig i høyden."
         }
       ]
     },
@@ -122,7 +122,7 @@
         },
         {
           "dato": "2026-12-10",
-          "nivaa": 1,
+          "nivaa": 2,
           "tekst": "Vær forsiktig i områder med fersk fokksnø i høyden."
         }
       ]
@@ -140,7 +140,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Vinden fra sørøst danner fokksnøflak i leheng som kan være lett å løse ut. Naturlige utløste skred kan fortsatt forekomme i enkelte heng."
+          "tekst": "Vinden fra sørøst danner fokksnøflak i leheng, som kan være lett å løse ut til store skred. Naturlige utløste skred kan fortsatt forekomme i enkelte heng."
         }
       ]
     },
@@ -242,7 +242,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 3,
-          "tekst": "En kraftig nedbørsfront med kuling fra vest-nordvest vil gi mye snø i regionen torsdag. I heng med stor pålagring kan flakskred løsne av seg selv og bli middels store (str.2)."
+          "tekst": "Tørre flakskred kan løsne av seg selv på grunn av svært mye nysnø og vind. Unngå skredterreng."
         }
       ]
     },
@@ -259,7 +259,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 3,
-          "tekst": "En kraftig nedbørsfront med kuling fra vest-nordvest vil gi mye snø i regionen torsdag. I heng med stor pålagring kan flakskred løsne av seg selv og bli middels store (str.2)."
+          "tekst": "Tørre flakskred kan løsne av seg selv på grunn av svært mye nysnø og vind. Unngå skredterreng."
         }
       ]
     },
@@ -276,7 +276,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 3,
-          "tekst": "En kraftig nedbørsfront med kuling fra vest-nordvest vil gi mye snø i regionen torsdag. I heng med stor pålagring kan flakskred løsne av seg selv og bli middels store (str.2)."
+          "tekst": "Tørre flakskred kan løsne av seg selv på grunn av svært mye nysnø og vind. Unngå skredterreng."
         }
       ]
     },
@@ -293,7 +293,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 3,
-          "tekst": "En kraftig nedbørsfront med kuling fra vest-nordvest vil gi mye snø i regionen torsdag. I heng med stor pålagring kan flakskred løsne av seg selv og bli middels store (str.2)."
+          "tekst": "Tørre flakskred kan løsne av seg selv på grunn av mye nysnø og vind. Unngå skredterreng."
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Unngå østvendte leområder der vedvarende svakt lag har snødd/føyket ned. Sprekker i snødekket og drønnelyder er tydelige tegn på ustabilitet."
+          "tekst": "Unngå østvendte leområder med sammenhengende snø der vedvarende svakt lag har snødd/føyket ned. Sprekker i snødekket og drønnelyder er tydelige tegn på ustabilitet."
         }
       ]
     },
@@ -344,7 +344,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Pågående snøvær i fjellet gjør at nysnøflakene blir større og i noen få heng kan en person løse ut middels store skred(str.2). Det er fremdeles lite snø, men der det er skiføre, vil sannsynligvis også skredproblemet være tilstede."
+          "tekst": "Det kan være mulig å løse ut små skred der det ligger nysnøflak i høyden, ellers stabile forhold."
         }
       ]
     },
@@ -378,7 +378,7 @@
         {
           "dato": "2026-12-10",
           "nivaa": 2,
-          "tekst": "Pågående snøvær i fjellet gjør at nysnøflakene blir større og i noen få heng kan en person løse ut middels store skred(str.2). Det er fremdeles lite snø, men der det er skiføre, vil sannsynligvis også skredproblemet være tilstede."
+          "tekst": "Det kan være mulig å løse ut små skred der det ligger nysnøflak i høyden, ellers stabile forhold."
         }
       ]
     },
@@ -412,10 +412,10 @@
         {
           "dato": "2026-12-10",
           "nivaa": 1,
-          "tekst": "Vær forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
+          "tekst": "Vær forsiktig i leområder i høyfjellet som samler fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
         }
       ]
     }
   ],
-  "endret": "2026-12-08T23:03:26.428Z"
+  "endret": "2026-12-09T15:03:26.318Z"
 }
