@@ -189,3 +189,28 @@ test('eşik üstü tek haber, id ilan numarasından', async () => {
 test('3 günden eski ilan haber üretmez', () => assert.deepEqual(storeKontrakter([STOR({ dato: '2026-12-05' })], NA), []));
 
 test('utlysning büyük olsa da haber üretmez', () => assert.deepEqual(storeKontrakter([STOR({ type: 'utlysning' })], NA), []));
+
+// ── Görev 5: kaynak ─────────────────────────────────────────────────────
+import ted, { hentSaker } from './kilder/ted.mjs';
+
+const fanger = () => {
+  const sporringer = [];
+  const hent = async (url, init) => { sporringer.push(JSON.parse(init.body).query); return svar([]); };
+  return { sporringer, hent };
+};
+
+test('mandag: én henting dekker forrige uke og de siste tre dagene', async () => {
+  const { sporringer, hent } = fanger();
+  await hentSaker(new Date('2026-12-07T08:00:00Z'), { hent });
+  assert.equal(sporringer.length, 1);
+  assert.match(sporringer[0], /publication-date>=20261130 AND publication-date<=20261207/);
+});
+
+test('fredag: bare de siste tre dagene', async () => {
+  const { sporringer, hent } = fanger();
+  await hentSaker(new Date('2026-12-11T08:00:00Z'), { hent });
+  assert.equal(sporringer.length, 1);
+  assert.match(sporringer[0], /publication-date>=20261208 AND publication-date<=20261211/);
+});
+
+test('kilden heter ted', () => assert.equal(ted.navn, 'ted'));

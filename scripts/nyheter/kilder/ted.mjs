@@ -205,3 +205,21 @@ export function storeKontrakter(alle, na = new Date()) {
       },
     }));
 }
+
+// ── Kaynak ─────────────────────────────────────────────────────────────
+
+// Pazartesi–çarşamba geçen haftanın özeti de aranır; iki aralık tek çekimde birleşir.
+export async function hentSaker(na = new Date(), { hent = fetch } = {}) {
+  const idag = osloDag(na);
+  const ukedag = (dag(idag).getUTCDay() + 6) % 7;
+  const uke = ukedag <= 2 ? forrigeUke(na) : null;
+  const fersk = pluss(idag, -FERSK_DAGER);
+  const alle = await hentPeriode(uke && uke.fra < fersk ? uke.fra : fersk, idag, { hent });
+  const sak = uke && ukeSak(alle, uke);
+  return [...(sak ? [sak] : []), ...storeKontrakter(alle, na)];
+}
+
+export default {
+  navn: 'ted',
+  hent: () => hentSaker(),
+};
