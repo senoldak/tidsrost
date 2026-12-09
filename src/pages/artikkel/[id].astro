@@ -41,6 +41,7 @@ import { datakortFor } from '../../lib/datalenker.mjs';
 import ForfatterKort, { forfatterBeskrivelse } from '../../components/ForfatterKort.astro';
 import { aktiveTemaer, temaerPerSak, temaUrl, type Tema } from '../../lib/temaer';
 import { kiLenkerFor } from '../../lib/ki-lenker.mjs';
+import { govdeKaynaklari } from '../../lib/govde-kaynaklari.mjs';
 
 export async function getStaticPaths() {
   const news = await getNews();
@@ -153,7 +154,8 @@ const sti = [
 ];
 const alanlar = haberAlanlari({
   produksjon,
-  kilder,
+  // Forklart ve Analyse kaynaklarını gövdedeki "## Kilder" listesinde taşır; ön bilgide kilder yoksa o liste.
+  kilder: kilder.length ? kilder : govdeKaynaklari(haber.body).map((k) => ({ navn: k.ad, url: k.url })),
   sted: haber.data.sted,
   rettelse,
   oppdatert: endret,
