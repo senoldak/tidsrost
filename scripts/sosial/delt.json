@@ -1,11 +1,5 @@
 {
   "_sinir": {},
-  "e6-stengt-i-grong-etter-at-vogntog-med-laks-kjorte-av-veien": {
-    "tarih": "2026-12-02T21:06:05.818Z",
-    "ig_story": "18162727750509422",
-    "fb_post": "1343803192154866_122122416033509504",
-    "fb_story": "1673568707768563"
-  },
   "visund-plattformen-ute-av-drift-etter-brann": {
     "tarih": "2026-12-03T07:09:27.237Z",
     "ig_story": "18097431269705645",
@@ -434,13 +428,21 @@
     "tarih": "2026-12-09T07:11:01.720Z",
     "ig_story": "18086403152354169",
     "fb_post": "1343803192154866_122123773287509504",
-    "fb_story": "1888880935578086"
+    "fb_story": "1888880935578086",
+    "ig_post": "18113303159227770",
+    "zaman": {
+      "ig_post": "2026-12-09T21:11:30.956Z"
+    }
   },
   "ukraina-usa-og-europa-motes-til-samtaler-om-fredsprosessen": {
     "tarih": "2026-12-09T13:15:51.860Z",
     "ig_story": "18140459827575892",
     "fb_post": "1343803192154866_122123835591509504",
-    "fb_story": "905502662620521"
+    "fb_story": "905502662620521",
+    "ig_post": "18014371655776617",
+    "zaman": {
+      "ig_post": "2026-12-09T21:11:57.031Z"
+    }
   },
   "navi-pillay-ber-norge-innfore-strengere-regler-for-vapeneksport": {
     "tarih": "2026-12-09T13:16:28.887Z",
@@ -453,5 +455,17 @@
     "ig_story": "18110646056338941",
     "fb_post": "1343803192154866_122123878719509504",
     "fb_story": "1732559361994925"
+  },
+  "tusenvis-av-norske-webservere-star-fortsatt-ubeskyttet-etter-sikkerhetsadvarsel": {
+    "tarih": "2026-12-09T21:12:12.353Z",
+    "ig_story": "17975768141981426",
+    "fb_post": "1343803192154866_122123907123509504",
+    "fb_story": "1502809895108768"
+  },
+  "usas-sentralbank-hever-styringsrenten-tross-press-fra-donald-trump": {
+    "tarih": "2026-12-09T21:12:47.030Z",
+    "ig_story": "18144514348616068",
+    "fb_post": "1343803192154866_122123907345509504",
+    "fb_story": "29583818874607546"
   }
 }
