@@ -13,6 +13,9 @@ const SIDE = 250;
 // Bundan az ilanlı haftada (Noel, yılbaşı) özet yazılmaz.
 export const MIN_KUNNGJORINGER = 20;
 const TOPP = 5;
+// Bu değerin üstündeki sözleşme ayrı haber olur.
+export const STOR_KONTRAKT_NOK = 1_000_000_000;
+const FERSK_DAGER = 3;
 const MAKS_SIDER = 20;
 export const FELTER = ['publication-number', 'publication-date', 'notice-type', 'buyer-name', 'buyer-city', 'winner-name',
   'classification-cpv', 'total-value', 'total-value-cur', 'links'];
@@ -161,4 +164,44 @@ export function ukeSak(alle, { fra, til, uke }) {
       };
     },
   };
+}
+
+// ── Büyük sözleşme ─────────────────────────────────────────────────────
+
+// TED bazı şehirleri büyük harfle verir ("OSLO"): okur metninde "Oslo".
+const stedsnavn = (s) => (s && s === s.toUpperCase() ? s.toLowerCase().replace(/(^|[\s-])\p{L}/gu, (m) => m.toUpperCase()) : s);
+const kortKroner = (n) => (n >= 1e9 ? `${tall(n / 1e9, 1)} mrd. kr` : `${tall(n / 1e6, 0)} mill. kr`);
+
+export function storeKontrakter(alle, na = new Date()) {
+  const grense = pluss(osloDag(na), -FERSK_DAGER);
+  return alle
+    .filter((k) => k.type === 'tildeling' && k.verdiNok >= STOR_KONTRAKT_NOK && k.dato >= grense)
+    .map((k) => ({
+      id: `ted:kontrakt:${k.nr}`,
+      tid: dag(k.dato),
+      tittel: `TED kontrakt ${k.nr}`,
+      async lag() {
+        const verdi = kroner(k.verdiNok);
+        const by = stedsnavn(k.by);
+        const avsnitt = [
+          `${k.kjoper} har tildelt en kontrakt med oppgitt verdi ${verdi}${k.vinner ? ` til ${k.vinner}` : ''}. Kontrakten gjelder ${iSetning(k.omrade)}.`,
+          `Tildelingen ble kunngjort i EUs kunngjøringsdatabase TED ${norskDato(dag(k.dato))} (nr. ${k.nr}).${by ? ` Oppdragsgiveren holder til i ${by}.` : ''} [Les kunngjøringen i TED](${k.url}).`,
+          OM_TED,
+        ];
+        return {
+          title: `${k.kjoper} tildeler kontrakt på ${verdi}`,
+          description: `${k.kjoper} har tildelt ${k.vinner ? `${k.vinner} ` : ''}en kontrakt med oppgitt verdi ${verdi}, viser EUs kunngjøringsdatabase TED.`,
+          body: avsnitt.join('\n\n'),
+          category: 'okonomi',
+          date: osloIso(),
+          produksjon: 'automatisk',
+          kilde: { ...KILDE, url: k.url },
+          bilde: {
+            svg: () => tallkort({ overlinje: 'Tildelt kontrakt', tall: kortKroner(k.verdiNok), underlinje: k.kjoper }),
+            alt: `${k.kjoper} har tildelt en kontrakt med oppgitt verdi ${verdi}.`,
+            kreditt: 'Grafikk: tidsrøst. Data: TED.',
+          },
+        };
+      },
+    }));
 }

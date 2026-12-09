@@ -159,3 +159,33 @@ test('forrigeUke over årsskiftet: 2026 har 53 uker', () => {
   assert.deepEqual(forrigeUke(new Date('2027-01-05T10:00:00Z')), { fra: '2026-12-28', til: '2027-01-03', uke: '2026-W53' });
   assert.equal(forrigeUke(new Date('2027-01-12T10:00:00Z')).uke, '2027-W01');
 });
+
+// ── Görev 4: büyük sözleşme ─────────────────────────────────────────────
+import { storeKontrakter, STOR_KONTRAKT_NOK } from './kilder/ted.mjs';
+
+const NA = new Date('2026-12-09T10:00:00Z');
+const STOR = (o) => K({ type: 'tildeling', nr: '840001-2026', dato: '2026-12-08', verdiNok: 2_500_000_000, kjoper: 'Statens vegvesen',
+  vinner: 'Anlegg AS', by: 'Bergen', url: 'https://ted.europa.eu/en/notice/-/detail/840001-2026', ...o });
+
+test('eşik altı haber üretmez', () => {
+  assert.equal(STOR_KONTRAKT_NOK, 1_000_000_000);
+  assert.deepEqual(storeKontrakter([STOR({ verdiNok: 999_999_999 })], NA), []);
+});
+
+test('eşik üstü tek haber, id ilan numarasından', async () => {
+  const [sak, ...rest] = storeKontrakter([STOR(), STOR({ verdiNok: 5_000_000 })], NA);
+  assert.equal(rest.length, 0);
+  assert.equal(sak.id, 'ted:kontrakt:840001-2026');
+  const a = await sak.lag();
+  assert.equal(a.title, 'Statens vegvesen tildeler kontrakt på 2,5 milliarder kroner');
+  assert.match(a.body, /Anlegg AS/);
+  assert.match(a.body, /Bergen/);
+  assert.match(a.body, /840001-2026/);
+  assert.match(a.body, /Doffin/);
+  assert.equal(a.kilde.url, 'https://ted.europa.eu/en/notice/-/detail/840001-2026');
+  assert.equal(a.category, 'okonomi');
+});
+
+test('3 günden eski ilan haber üretmez', () => assert.deepEqual(storeKontrakter([STOR({ dato: '2026-12-05' })], NA), []));
+
+test('utlysning büyük olsa da haber üretmez', () => assert.deepEqual(storeKontrakter([STOR({ type: 'utlysning' })], NA), []));
