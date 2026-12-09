@@ -19328,7 +19328,26 @@
     "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/": "2026-12-09T17:01:04.732Z",
     "medier:18a7d8fc344ac633": "2026-12-09T17:01:04.732Z",
     "medier:7e14c8e76c737ac3": "2026-12-09T17:01:04.732Z",
-    "medier:29c9201d28cba205": "2026-12-09T17:01:04.732Z"
+    "medier:29c9201d28cba205": "2026-12-09T17:01:04.732Z",
+    "medier:ed7c7fad422d8357": "2026-12-09T19:00:59.510Z",
+    "medier:e9173a616ac94f4f": "2026-12-09T19:00:59.510Z",
+    "skiforbundet:https://www.skiforbundet.no/freeski/nyhetsarkiv/2026/12/sesongstart-slopestyle-i-usa/": "2026-12-09T19:00:59.510Z",
+    "skiforbundet:https://www.skiforbundet.no/sor-trondelag/nyhetsarkiv/2026/12/stor-skiglede-da-minilekene-ble-lansert-i-granasen/": "2026-12-09T19:00:59.510Z",
+    "medier:be1b81285e496842": "2026-12-09T19:00:59.510Z",
+    "medier:23e0d7fb0b8b469c": "2026-12-09T19:00:59.510Z",
+    "medier:970834be76a65432": "2026-12-09T19:00:59.510Z",
+    "medier:54be01220098332b": "2026-12-09T19:00:59.510Z",
+    "medier:6fb87b39c684eb6d": "2026-12-09T19:00:59.510Z",
+    "medier:c1c06d1a592746c5": "2026-12-09T19:00:59.510Z",
+    "medier:1b52296f37becb04": "2026-12-09T19:00:59.510Z",
+    "medier:588f771ac64a0579": "2026-12-09T19:00:59.510Z",
+    "medier:b8176a877ab90ed5": "2026-12-09T19:00:59.510Z",
+    "medier:7bbc065ffaee57d7": "2026-12-09T19:00:59.510Z",
+    "medier:8e641deeaa9b8b2b": "2026-12-09T19:00:59.510Z",
+    "medier:9b4eebd25b8398bd": "2026-12-09T19:00:59.510Z",
+    "medier:4124da1d403ed2ec": "2026-12-09T19:00:59.510Z",
+    "medier:1931b8a99d5eb100": "2026-12-09T19:00:59.510Z",
+    "medier:321d6d0c99386009": "2026-12-09T19:00:59.510Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19437,36 +19456,6 @@
     "digdir": "2026-12-06T01:00:59.690Z"
   },
   "puan": {
-    "medier:8197fcb265cd654c": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T19:02:28.523Z",
-      "k": "karar"
-    },
-    "medier:97b758106dce674c": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T19:02:28.523Z",
-      "k": "karar"
-    },
-    "medier:0d2b759459deebe9": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T19:02:28.523Z",
-      "k": "karar"
-    },
-    "medier:613d7ddaea94dfb5": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T19:02:28.523Z",
-      "k": "karar"
-    },
-    "medier:ecc175a66945d5dd": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-06T19:02:28.523Z",
-      "k": "karar"
-    },
     "medier:749584c82d9e84d7": {
       "p": 46,
       "v": "d4603fe2f6aa",
@@ -21505,6 +21494,66 @@
       "p": 56,
       "v": "d4603fe2f6aa",
       "t": "2026-12-09T17:03:27.229Z",
+      "k": "karar"
+    },
+    "medier:dd3cecd3cd6607c6": {
+      "p": 86,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "medier:be1b81285e496842": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "medier:970834be76a65432": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "medier:c1c06d1a592746c5": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "medier:b8176a877ab90ed5": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "medier:8e641deeaa9b8b2b": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "medier:1931b8a99d5eb100": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "skiforbundet:https://www.skiforbundet.no/freeski/nyhetsarkiv/2026/12/sesongstart-slopestyle-i-usa/": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "skiforbundet:https://www.skiforbundet.no/sor-trondelag/nyhetsarkiv/2026/12/stor-skiglede-da-minilekene-ble-lansert-i-granasen/": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168969": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-09T19:03:14.785Z",
       "k": "karar"
     }
   }
