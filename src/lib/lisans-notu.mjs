@@ -22,8 +22,8 @@ export const KURUMLAR = [
 ];
 
 // Bir kurumun alan adı altında kendi (açık olmayan) lisansıyla duran alt alanlar: not vermez (ECB'nin şartları CC BY değil;
-// TED verisi 2011/833/AB yeniden kullanım kararıyla kullanılır).
-export const HARIC = ['ecb.europa.eu', 'ted.europa.eu'];
+// TED ve EUR-Lex 2011/833/AB yeniden kullanım kararıyla kullanılır).
+export const HARIC = ['ecb.europa.eu', 'ted.europa.eu', 'eur-lex.europa.eu'];
 
 const VE = { nb: 'og', tr: 've', en: 'and' };
 

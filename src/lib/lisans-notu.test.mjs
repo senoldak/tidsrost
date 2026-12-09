@@ -32,6 +32,8 @@ test('lisansNotu: CC BY-SA ayrı satır; lisanssız ya da benzer adlı alan not 
   assert.equal(lisansNotu({ govde: '[e](https://www.ecb.europa.eu/a) [s](https://ec.europa.eu/eurostat/b)', dil: 'tr', site: 'X' }).length, 1);
   // TED (ihale ilanları) europa.eu altında ama lisansı 2011/833/AB yeniden kullanım kararı, CC BY değil.
   assert.deepEqual(lisansNotu({ govde: '', adresler: ['https://ted.europa.eu/en/notice/-/detail/849022-2026'], dil: 'nb', site: 'X' }), []);
+  // EUR-Lex de aynı karar (COM_REUSE) altında; AB'nin başka bir bağlantısı notu yine verir.
+  assert.deepEqual(lisansNotu({ govde: '[r](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2487)', dil: 'tr', site: 'X' }), []);
 });
 
 test('lisansNotu: geçersiz dil ya da site adı fırlatır', () => {
