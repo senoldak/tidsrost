@@ -1,0 +1,90 @@
+{
+ "tittel": "Østfold har den høyeste andelen unge utenfor arbeid og utdanning",
+ "under": "Unge 15–29 år, andel av bosatte som verken er i arbeid eller utdanning, 2025",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Fylke",
+   "punkter": [
+    {
+     "x": "Østfold",
+     "y": 11.8
+    },
+    {
+     "x": "Akershus",
+     "y": 10.2
+    },
+    {
+     "x": "Oslo",
+     "y": 10
+    },
+    {
+     "x": "Innlandet",
+     "y": 10.7
+    },
+    {
+     "x": "Buskerud",
+     "y": 11.3
+    },
+    {
+     "x": "Vestfold",
+     "y": 11.3
+    },
+    {
+     "x": "Telemark",
+     "y": 11.2
+    },
+    {
+     "x": "Agder",
+     "y": 10.2
+    },
+    {
+     "x": "Rogaland",
+     "y": 8.6
+    },
+    {
+     "x": "Vestland",
+     "y": 9.1
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 9.4
+    },
+    {
+     "x": "Trøndelag",
+     "y": 10.2
+    },
+    {
+     "x": "Nordland",
+     "y": 9.9
+    },
+    {
+     "x": "Troms",
+     "y": 9.2
+    },
+    {
+     "x": "Finnmark",
+     "y": 10.3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Østfold"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 10.1,
+   "tekst": "Hele landet: 10,1 %"
+  }
+ ]
+}

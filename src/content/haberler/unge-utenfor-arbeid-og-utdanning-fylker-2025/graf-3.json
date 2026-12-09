@@ -1,0 +1,34 @@
+{
+ "tittel": "De eldste i gruppen er oftest utenfor arbeid og utdanning",
+ "under": "Hele landet, andel av bosatte som verken er i arbeid eller utdanning, 2025",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Aldersgruppe",
+   "punkter": [
+    {
+     "x": "15–19 år",
+     "y": 5.1
+    },
+    {
+     "x": "20–24 år",
+     "y": 11.2
+    },
+    {
+     "x": "25–29 år",
+     "y": 13.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "25–29 år"
+  ]
+ }
+}

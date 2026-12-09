@@ -1,0 +1,89 @@
+{
+ "tittel": "Andelen unge utenfor arbeid og utdanning er lavere enn toppen i 2015",
+ "under": "Hele landet, unge 15–29 år, andel av bosatte som verken er i arbeid eller utdanning",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Hele landet",
+   "punkter": [
+    {
+     "x": "2008",
+     "y": 9.3
+    },
+    {
+     "x": "2009",
+     "y": 10.4
+    },
+    {
+     "x": "2010",
+     "y": 10.9
+    },
+    {
+     "x": "2011",
+     "y": 10.7
+    },
+    {
+     "x": "2012",
+     "y": 10.7
+    },
+    {
+     "x": "2013",
+     "y": 11.1
+    },
+    {
+     "x": "2014",
+     "y": 11.1
+    },
+    {
+     "x": "2015",
+     "y": 12.1
+    },
+    {
+     "x": "2016",
+     "y": 11.7
+    },
+    {
+     "x": "2017",
+     "y": 10.9
+    },
+    {
+     "x": "2018",
+     "y": 10.7
+    },
+    {
+     "x": "2019",
+     "y": 10.5
+    },
+    {
+     "x": "2020",
+     "y": 11
+    },
+    {
+     "x": "2021",
+     "y": 9.5
+    },
+    {
+     "x": "2022",
+     "y": 9.5
+    },
+    {
+     "x": "2023",
+     "y": 9.9
+    },
+    {
+     "x": "2024",
+     "y": 9.9
+    },
+    {
+     "x": "2025",
+     "y": 10.1
+    }
+   ]
+  }
+ ]
+}
