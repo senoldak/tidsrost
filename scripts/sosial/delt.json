@@ -1,29 +1,5 @@
 {
   "_sinir": {},
-  "1-5-millioner-mennesker-er-internt-fordrevne-pa-haiti": {
-    "tarih": "2026-12-01T23:06:48.456Z",
-    "ig_story": "17912270619324930",
-    "fb_post": "1343803192154866_122122221843509504",
-    "fb_story": "2392462088302074"
-  },
-  "oljepris-til-fondet": {
-    "tarih": "2026-12-02T07:07:00.963Z",
-    "ig_story": "18114442439221812",
-    "fb_post": "1343803192154866_122122282575509504",
-    "fb_story": "2117130715585121",
-    "ig_reels": "17919976431492042",
-    "fb_reels": "1102479486171337",
-    "reels": {
-      "gun": "2026-12-03",
-      "dilim": "morgen"
-    }
-  },
-  "e6-stengt-pa-saltfjellet-etter-trafikkulykke-i-rana": {
-    "tarih": "2026-12-02T07:07:36.270Z",
-    "ig_story": "18109906385526896",
-    "fb_post": "1343803192154866_122122282917509504",
-    "fb_story": "1445938677702708"
-  },
   "warren-buffett-er-dod-i-en-alder-av-96-ar": {
     "tarih": "2026-12-02T09:17:36.671Z",
     "ig_story": "17919786891509117",
@@ -424,7 +400,11 @@
     "tarih": "2026-12-08T09:16:13.880Z",
     "ig_story": "18128751706921012",
     "fb_post": "1343803192154866_122123577201509504",
-    "fb_story": "918159884657866"
+    "fb_story": "918159884657866",
+    "ig_post": "18180786220453836",
+    "zaman": {
+      "ig_post": "2026-12-09T07:10:46.481Z"
+    }
   },
   "kine-asper-vistnes-retter-krass-kritikk-mot-budsjettavtale": {
     "tarih": "2026-12-08T11:10:12.195Z",
@@ -497,5 +477,11 @@
     "ig_story": "17873200632659638",
     "fb_post": "1343803192154866_122123702067509504",
     "fb_story": "2232790590949345"
+  },
+  "togpassasjerer-pa-ostlandet-ma-belage-seg-pa-maneder-med-trengsel": {
+    "tarih": "2026-12-09T07:11:01.720Z",
+    "ig_story": "18086403152354169",
+    "fb_post": "1343803192154866_122123773287509504",
+    "fb_story": "1888880935578086"
   }
 }
