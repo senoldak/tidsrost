@@ -37,8 +37,9 @@ test('tildeling leses med kjøper, vinner, område og NOK-verdi', () => {
   assert.equal(k.nr, '831923-2026');
   assert.equal(k.type, 'tildeling');
   assert.equal(k.kjoper, 'Integrerings- og mangfoldsdirektoratet (IMDi)');
-  assert.equal(k.vinner, 'Lime Technologies Norway AS');
-  assert.equal(k.by, 'OSLO');
+  assert.deepEqual(k.vinnere, ['Lime Technologies Norway AS']);
+  assert.equal(k.rammeavtale, false);
+  assert.equal(k.by, 'Oslo');
   assert.equal(k.omrade, cpvOmrade('48000000'));
   assert.equal(k.verdiNok, 10_000_000);
   assert.equal(k.url, 'https://ted.europa.eu/en/notice/-/detail/831923-2026');
@@ -47,7 +48,7 @@ test('tildeling leses med kjøper, vinner, område og NOK-verdi', () => {
 test('utlysning uten vinner og verdi', () => {
   const k = lesKunngjoring(RAW({ 'notice-type': 'cn-standard', 'winner-name': undefined, 'total-value': undefined, 'total-value-cur': undefined }));
   assert.equal(k.type, 'utlysning');
-  assert.equal(k.vinner, null);
+  assert.deepEqual(k.vinnere, []);
   assert.equal(k.verdiNok, null);
 });
 
@@ -64,7 +65,7 @@ test('dato er Oslo-dato', () => {
   assert.ok(k.tid instanceof Date);
 });
 
-const svar = (notices, ok = true, status = 200) => ({ ok, status, json: async () => ({ notices, totalNoticeCount: 253 }) });
+const svar = (notices, ok = true, status = 200, totalNoticeCount) => ({ ok, status, json: async () => ({ notices, totalNoticeCount }) });
 
 test('hentPeriode blar til siste side', async () => {
   const kropper = [];
@@ -72,7 +73,7 @@ test('hentPeriode blar til siste side', async () => {
   const hent = async (url, init) => {
     kropper.push(JSON.parse(init.body));
     assert.equal(init.method, 'POST');
-    return svar(sider[kropper.length - 1]);
+    return svar(sider[kropper.length - 1], true, 200, 253);
   };
   const liste = await hentPeriode('2026-11-30', '2026-12-06', { hent });
   assert.equal(liste.length, 253);
@@ -91,7 +92,7 @@ test('sayfa hatası tüm sonucu düşürür', async () => {
 // ── Görev 3: haftalık özet ──────────────────────────────────────────────
 import { forrigeUke, ukeSak, kroner, MIN_KUNNGJORINGER } from './kilder/ted.mjs';
 
-const K = (o) => ({ nr: 'x', dato: '2026-12-02', type: 'utlysning', kjoper: 'Oslo kommune', by: 'Oslo', vinner: null,
+const K = (o) => ({ nr: 'x', dato: '2026-12-02', type: 'utlysning', kjoper: 'Oslo kommune', by: 'Oslo', vinnere: [], rammeavtale: false, delkontrakter: 1,
   omrade: 'Bygge- og anleggsarbeid', verdiNok: null, url: 'https://ted.europa.eu/en/notice/-/detail/x', ...o });
 const UKE49 = { fra: '2026-11-30', til: '2026-12-06', uke: '2026-W49' };
 
@@ -114,12 +115,12 @@ test('az ilanlı hafta haber üretmez', () => {
 
 const UKELISTE = [
   ...Array.from({ length: 25 }, (_, i) => K({ nr: `u${i}`, omrade: i < 12 ? 'Bygge- og anleggsarbeid' : i < 20 ? 'IT-tjenester' : 'Transporttjenester' })),
-  K({ type: 'tildeling', nr: 't1', verdiNok: 45_000_000, kjoper: 'Rogaland fylkeskommune', vinner: 'Konsulent AS' }),
-  K({ type: 'tildeling', nr: 't2', verdiNok: 2_000_000_000, kjoper: 'Statens vegvesen', vinner: 'Bygg | Anlegg AS' }),
-  K({ type: 'tildeling', nr: 't3', verdiNok: 10_000_000, vinner: 'Lime AS' }),
-  K({ type: 'tildeling', nr: 't4', verdiNok: 3_000_000, vinner: 'Skadedyr AS' }),
-  K({ type: 'tildeling', nr: 't5', verdiNok: null, vinner: 'Euro AS' }),
-  K({ type: 'tildeling', nr: 't6', verdiNok: null, vinner: 'Uten verdi AS' }),
+  K({ type: 'tildeling', nr: 't1', verdiNok: 45_000_000, kjoper: 'Rogaland fylkeskommune', vinnere: ['Konsulent AS'] }),
+  K({ type: 'tildeling', nr: 't2', verdiNok: 2_000_000_000, kjoper: 'Statens vegvesen', vinnere: ['Bygg | Anlegg AS'] }),
+  K({ type: 'tildeling', nr: 't3', verdiNok: 10_000_000, vinnere: ['Lime AS', 'Annen AS'] }),
+  K({ type: 'tildeling', nr: 't4', verdiNok: 3_000_000, vinnere: ['Skadedyr AS'] }),
+  K({ type: 'tildeling', nr: 't5', verdiNok: null, vinnere: ['Euro AS'] }),
+  K({ type: 'tildeling', nr: 't6', verdiNok: null, vinnere: ['Uten verdi AS'] }),
   K({ type: null, nr: 'endring' }),
 ];
 
@@ -137,7 +138,10 @@ test('özet: sayı, toplam ve ilk 5 tablo', async () => {
   assert.equal(rader.length, 4, 'bare tildelinger med oppgitt NOK-verdi');
   assert.match(rader[0], /Statens vegvesen/);
   assert.ok(!rader[0].includes('Bygg | Anlegg'), 'loddrett strek i navn ødelegger ikke tabellen');
-  assert.match(a.body, /bygge- og anleggsarbeid, IT-tjenester og transporttjenester/);
+  assert.match(a.body, /bygge- og anleggsarbeid \(12\), IT-tjenester \(8\) og transporttjenester \(5\)/);
+  assert.match(a.body, /kunngjort 6 tildelinger/);
+  assert.ok(!/kontrakter tildelt/.test(a.body + a.description));
+  assert.ok(rader.some((r) => r.includes('| 2 leverandører |')), 'flere vinnere vises som antall');
   assert.equal(a.kilde.navn, 'TED (EUs kunngjøringsdatabase)');
 });
 
@@ -165,7 +169,7 @@ import { storeKontrakter, STOR_KONTRAKT_NOK } from './kilder/ted.mjs';
 
 const NA = new Date('2026-12-09T10:00:00Z');
 const STOR = (o) => K({ type: 'tildeling', nr: '840001-2026', dato: '2026-12-08', verdiNok: 2_500_000_000, kjoper: 'Statens vegvesen',
-  vinner: 'Anlegg AS', by: 'Bergen', url: 'https://ted.europa.eu/en/notice/-/detail/840001-2026', ...o });
+  vinnere: ['Anlegg AS'], by: 'Bergen', url: 'https://ted.europa.eu/en/notice/-/detail/840001-2026', ...o });
 
 test('eşik altı haber üretmez', () => {
   assert.equal(STOR_KONTRAKT_NOK, 1_000_000_000);
@@ -214,3 +218,63 @@ test('fredag: bare de siste tre dagene', async () => {
 });
 
 test('kilden heter ted', () => assert.equal(ted.navn, 'ted'));
+
+// ── Son inceleme düzeltmeleri ───────────────────────────────────────────
+import { UTEN_VURDERING } from './viktighet.mjs';
+import { navn } from './kilder/ted.mjs';
+
+test('ted-saker går utenom KI-vurderingen (malbasert kilde, egne terskler)', () => assert.ok(UTEN_VURDERING.has('ted')));
+
+test('flere vinnere og delkontrakter leses fra kunngjøringen (849022-2026)', () => {
+  const k = lesKunngjoring(RAW({ 'winner-name': { eng: ['Ragn-Sells AS', 'Norsk Gjenvinning AS (Hovedenhet)', 'Ragn-Sells AS'] },
+    'result-lot-identifier': ['LOT-0001', 'LOT-0002', 'LOT-0003'], 'framework-agreement-lot': ['none', 'none', 'none'] }));
+  assert.deepEqual(k.vinnere, ['Ragn-Sells AS', 'Norsk Gjenvinning AS (Hovedenhet)']);
+  assert.equal(k.delkontrakter, 3);
+  assert.equal(k.rammeavtale, false);
+});
+
+test('rammeavtale med mange leverandører navngir ingen enkeltvinner (849639-2026)', async () => {
+  const k = lesKunngjoring(RAW({ 'publication-number': '849639-2026', 'publication-date': '2026-12-07+01:00', 'buyer-name': { eng: ['HELSE SØR-ØST RHF'] },
+    'winner-name': { eng: ['FALCK NORGE AS', 'HLF REHABILITERING AS', 'PTØ Norge'] }, 'framework-agreement-lot': ['fa-wo-rc'],
+    'result-lot-identifier': ['LOT-0000'], 'total-value': 17_600_000_000 }));
+  assert.equal(k.rammeavtale, true);
+  const a = await storeKontrakter([k], NA)[0].lag();
+  assert.equal(a.title, 'Helse Sør-Øst RHF inngår rammeavtale på inntil 17,6 milliarder kroner');
+  assert.match(a.body, /3 leverandører/);
+  assert.match(a.body.split('\n\n')[0], /øvre grense/);
+  assert.ok(!/FALCK|Falck/.test(a.title + a.description + a.body.split('\n\n')[0]));
+});
+
+test('flere delkontrakter med ulike vinnere tilskrives ikke én leverandør', async () => {
+  const [sak] = storeKontrakter([STOR({ vinnere: ['Ragn-Sells AS', 'Norsk Gjenvinning AS'], delkontrakter: 3 })], NA);
+  const a = await sak.lag();
+  assert.match(a.title, /tildeler kontrakter for 2,5 milliarder kroner$/);
+  assert.match(a.body, /3 delkontrakter/);
+  assert.match(a.body, /Ragn-Sells AS og Norsk Gjenvinning AS/);
+  assert.ok(!/til Ragn-Sells AS\./.test(a.body));
+});
+
+test('navn: store bokstaver normaliseres, forkortelser beholdes', () => {
+  assert.equal(navn('HELSE SØR-ØST RHF'), 'Helse Sør-Øst RHF');
+  assert.equal(navn('FORSVARSMATERIELL'), 'Forsvarsmateriell');
+  assert.equal(navn('FALCK NORGE AS'), 'Falck Norge AS');
+  assert.equal(navn('Datelco AS'), 'Datelco AS');
+  assert.equal(navn('Vestfold avfall og ressurs AS, VESAR'), 'Vestfold avfall og ressurs AS (VESAR)');
+  assert.equal(navn(null), null);
+});
+
+test('manglende oppdragsgiver gir ikke «null» i teksten', async () => {
+  const a = await storeKontrakter([STOR({ kjoper: null })], NA)[0].lag();
+  assert.ok(!/null/.test(a.title + a.description + a.body));
+  assert.match(a.title, /^En offentlig oppdragsgiver/);
+});
+
+test('200-svar uten notices-liste avbryter', async () => {
+  const hent = async () => ({ ok: true, status: 200, json: async () => ({ error: 'throttled' }) });
+  await assert.rejects(hentPeriode('2026-11-30', '2026-12-06', { hent }));
+});
+
+test('færre kunngjøringer enn totalNoticeCount avbryter', async () => {
+  const hent = async () => svar([RAW(), RAW()], true, 200, 296);
+  await assert.rejects(hentPeriode('2026-11-30', '2026-12-06', { hent }));
+});

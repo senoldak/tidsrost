@@ -8,7 +8,7 @@ import { puanla, kararAcik, soruMetni } from './karar.mjs';
 // 2026-10-17 site sahibinin kararıyla ölçek 1–5'ten 1–100'e geçti, eşik 3/5'ten 3,5/5'e, yani 70/100'e çıktı
 // (tam sayılı 1–5'te 3,5 pratikte 4 olurdu).
 export const MIN_VIKTIGHET = 70;
-export const UTEN_VURDERING = new Set(['met', 'nve', 'norgesbank', 'udi']);
+export const UTEN_VURDERING = new Set(['met', 'nve', 'norgesbank', 'udi', 'ted']);
 // Puanlanmayan veri kaynakları (resmî uyarılar vb.) sıralamada sıradan bir haberin önünde durur.
 const DATA_POENG = 80;
 const MAKS_I_KALL = 150;

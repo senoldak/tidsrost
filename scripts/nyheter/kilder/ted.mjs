@@ -18,7 +18,7 @@ export const STOR_KONTRAKT_NOK = 1_000_000_000;
 const FERSK_DAGER = 3;
 const MAKS_SIDER = 20;
 export const FELTER = ['publication-number', 'publication-date', 'notice-type', 'buyer-name', 'buyer-city', 'winner-name',
-  'classification-cpv', 'total-value', 'total-value-cur', 'links'];
+  'classification-cpv', 'total-value', 'total-value-cur', 'framework-agreement-lot', 'result-lot-identifier', 'links'];
 
 const TYPER = {
   'cn-standard': 'utlysning', 'cn-social': 'utlysning',
@@ -32,6 +32,25 @@ const forste = (v) => {
   if (typeof v === 'object') return forste(Object.values(v)[0]);
   return String(v);
 };
+const alle = (v) => (v == null ? [] : Array.isArray(v) ? v.map(String) : typeof v === 'object' ? alle(Object.values(v)[0]) : [String(v)]);
+
+// TED bazı adları tamamen büyük harfle verir ("HELSE SØR-ØST RHF"): okur metninde "Helse Sør-Øst RHF".
+// Şirket ve kurum kısaltmaları büyük kalır; sondaki ", VESAR" gibi ek ad paranteze alınır ki cümlenin öznesi liste gibi okunmasın.
+const BEHOLD = new Set(['AS', 'ASA', 'RHF', 'HF', 'KF', 'IKS', 'SA', 'BA', 'DA', 'ANS', 'NUF', 'NAV', 'KO', 'IT']);
+const SMAORD = new Set(['og', 'for', 'i', 'av', 'til', 'på', 'med']);
+export function navn(s) {
+  if (s == null) return null;
+  let t = String(s).trim();
+  if (/\p{Lu}/u.test(t) && t === t.toUpperCase()) {
+    t = t.split(/\s+/).map((w, i) => {
+      if (BEHOLD.has(w.replace(/[(),.]/g, ''))) return w;
+      const liten = w.toLowerCase();
+      if (i > 0 && SMAORD.has(liten)) return liten;
+      return liten.replace(/(^|[-(])(\p{L})/gu, (_, a, b) => a + b.toUpperCase());
+    }).join(' ');
+  }
+  return t.replace(/,\s*(\p{Lu}{2,})$/u, ' ($1)');
+}
 
 export function lesKunngjoring(r) {
   const dato = String(r['publication-date'] ?? '').slice(0, 10);
@@ -41,9 +60,12 @@ export function lesKunngjoring(r) {
     dato,
     tid: new Date(`${dato}T12:00:00Z`),
     type: TYPER[r['notice-type']] ?? null,
-    kjoper: forste(r['buyer-name']),
-    by: forste(r['buyer-city']),
-    vinner: forste(r['winner-name']),
+    kjoper: navn(forste(r['buyer-name'])),
+    by: navn(forste(r['buyer-city'])),
+    // Bir ilan birden çok parça (lot) ve kazanan taşıyabilir; çerçeve anlaşmasında değer üst sınırdır.
+    vinnere: [...new Set(alle(r['winner-name']).map(navn))],
+    rammeavtale: alle(r['framework-agreement-lot']).some((x) => x && x !== 'none'),
+    delkontrakter: new Set(alle(r['result-lot-identifier'])).size || 1,
     omrade: cpvOmrade(forste(r['classification-cpv'])),
     verdiNok: forste(r['total-value-cur']) === 'NOK' && Number.isFinite(verdi) && verdi > 0 ? verdi : null,
     url: r.links?.html?.ENG ?? `https://ted.europa.eu/en/notice/-/detail/${r['publication-number']}`,
@@ -55,7 +77,7 @@ const tedDato = (iso) => iso.replaceAll('-', '');
 // fra/til: 'YYYY-MM-DD' (dahil). Yarım sonuçla haber çıkmasın diye her hata fırlatılır.
 export async function hentPeriode(fra, til, { hent = fetch } = {}) {
   const query = `buyer-country=NOR AND publication-date>=${tedDato(fra)} AND publication-date<=${tedDato(til)}`;
-  const alle = [];
+  const hentet = [];
   for (let page = 1; page <= MAKS_SIDER; page++) {
     const svar = await hent(SOK_URL, {
       method: 'POST',
@@ -63,9 +85,15 @@ export async function hentPeriode(fra, til, { hent = fetch } = {}) {
       body: JSON.stringify({ query, fields: FELTER, limit: SIDE, page }),
     });
     if (!svar.ok) throw new Error(`TED ${svar.status} (side ${page})`);
-    const { notices = [] } = await svar.json();
-    alle.push(...notices);
-    if (notices.length < SIDE) return alle.map(lesKunngjoring);
+    const { notices, totalNoticeCount } = await svar.json();
+    if (!Array.isArray(notices)) throw new Error(`TED: svar uten kunngjøringsliste (side ${page})`);
+    hentet.push(...notices);
+    if (notices.length < SIDE) {
+      if (Number.isFinite(totalNoticeCount) && hentet.length !== totalNoticeCount) {
+        throw new Error(`TED: fikk ${hentet.length} av ${totalNoticeCount} kunngjøringer for ${fra}–${til}`);
+      }
+      return hentet.map(lesKunngjoring);
+    }
   }
   throw new Error(`TED: mer enn ${MAKS_SIDER * SIDE} kunngjøringer for ${fra}–${til}`);
 }
@@ -127,7 +155,9 @@ export function ukeSak(alle, { fra, til, uke }) {
     .filter(([o]) => o !== 'Annet')
     .sort((a, b) => b[1].length - a[1].length)
     .slice(0, 3)
-    .map(([o]) => iSetning(o));
+    // Sayı, kendi içinde virgül ve "og" taşıyan alan adlarını ("avløp, avfall, renhold og miljø") birbirinden ayırır.
+    .map(([o, l]) => `${iSetning(o)} (${l.length})`);
+  const leverandor = (v) => (v.length === 1 ? celle(v[0]) : v.length ? `${v.length} leverandører` : '–');
 
   return {
     id: `ted:uke:${uke}`,
@@ -137,20 +167,20 @@ export function ukeSak(alle, { fra, til, uke }) {
     async lag() {
       const tittel = `${utlysninger.length} offentlige anbud lyst ut i uke ${ukenr}`;
       const tildelt = tildelinger.length
-        ? ` Samme uke ble ${tildelinger.length} kontrakter tildelt. ${medVerdi.length} av ${tildelinger.length} tildelinger oppga verdi i kroner${medVerdi.length ? `, til sammen ${kroner(sum)}` : ''}.`
+        ? ` Samme uke ble det kunngjort ${tildelinger.length} tildelinger. ${medVerdi.length} av ${tildelinger.length} oppga verdi i kroner${medVerdi.length ? `, med samlet oppgitt verdi ${kroner(sum)}` : ''}.`
         : '';
       const avsnitt = [
         `Offentlige oppdragsgivere i Norge lyste ut ${utlysninger.length} anbud i EUs kunngjøringsdatabase TED i uke ${ukenr} (${periode}).${tildelt}`,
         medVerdi.length
           ? ['| Oppdragsgiver | Leverandør | Område | Oppgitt verdi |', '|---|---|---|---:|',
-              ...medVerdi.slice(0, TOPP).map((k) => `| ${celle(k.kjoper)} | ${celle(k.vinner)} | ${celle(k.omrade)} | ${kroner(k.verdiNok)} |`)].join('\n')
+              ...medVerdi.slice(0, TOPP).map((k) => `| ${celle(k.kjoper)} | ${leverandor(k.vinnere)} | ${celle(k.omrade)} | ${kroner(k.verdiNok)} |`)].join('\n')
           : null,
         omrader.length ? `Flest utlysninger gjaldt ${liste(omrader)}.` : null,
         OM_TED,
       ].filter(Boolean);
       return {
         title: tittel,
-        description: `${utlysninger.length} anbud ble lyst ut og ${tildelinger.length} kontrakter tildelt i uke ${ukenr}, viser EUs kunngjøringsdatabase TED.`,
+        description: `${utlysninger.length} anbud ble lyst ut og ${tildelinger.length} tildelinger kunngjort i uke ${ukenr}, viser EUs kunngjøringsdatabase TED.`,
         body: avsnitt.join('\n\n'),
         category: 'okonomi',
         date: osloIso(),
@@ -168,8 +198,6 @@ export function ukeSak(alle, { fra, til, uke }) {
 
 // ── Büyük sözleşme ─────────────────────────────────────────────────────
 
-// TED bazı şehirleri büyük harfle verir ("OSLO"): okur metninde "Oslo".
-const stedsnavn = (s) => (s && s === s.toUpperCase() ? s.toLowerCase().replace(/(^|[\s-])\p{L}/gu, (m) => m.toUpperCase()) : s);
 const kortKroner = (n) => (n >= 1e9 ? `${tall(n / 1e9, 1)} mrd. kr` : `${tall(n / 1e6, 0)} mill. kr`);
 
 export function storeKontrakter(alle, na = new Date()) {
@@ -182,23 +210,40 @@ export function storeKontrakter(alle, na = new Date()) {
       tittel: `TED kontrakt ${k.nr}`,
       async lag() {
         const verdi = kroner(k.verdiNok);
-        const by = stedsnavn(k.by);
+        const kjoper = k.kjoper ?? 'En offentlig oppdragsgiver';
+        const v = k.vinnere;
+        const omrade = iSetning(k.omrade);
+        // Tek kazanan yalnız gerçekten tek kazanan varsa anılır: çerçeve anlaşması ve çok parçalı sözleşme tek şirkete yazılmaz.
+        let title, lead, description;
+        if (k.rammeavtale) {
+          title = `${kjoper} inngår rammeavtale på inntil ${verdi}`;
+          lead = `${kjoper} har inngått en rammeavtale med oppgitt verdi ${verdi}${v.length > 1 ? ` med ${v.length} leverandører` : v.length ? ` med ${v[0]}` : ''}. Verdien er en øvre grense for hva som kan kjøpes på avtalen, ikke et beløp som allerede er brukt. Avtalen gjelder ${omrade}.`;
+          description = `${kjoper} har inngått en rammeavtale med oppgitt verdi på inntil ${verdi}, viser EUs kunngjøringsdatabase TED.`;
+        } else if (k.delkontrakter > 1 || v.length > 1) {
+          title = `${kjoper} tildeler kontrakter for ${verdi}`;
+          lead = `${kjoper} har tildelt ${k.delkontrakter > 1 ? `${k.delkontrakter} delkontrakter` : 'kontrakter'} med samlet oppgitt verdi ${verdi}${v.length > 1 ? `, fordelt på ${liste(v)}` : v.length ? ` til ${v[0]}` : ''}. Kontraktene gjelder ${omrade}.`;
+          description = `${kjoper} har tildelt kontrakter med samlet oppgitt verdi ${verdi}, viser EUs kunngjøringsdatabase TED.`;
+        } else {
+          title = `${kjoper} tildeler kontrakt på ${verdi}`;
+          lead = `${kjoper} har tildelt en kontrakt med oppgitt verdi ${verdi}${v.length ? ` til ${v[0]}` : ''}. Kontrakten gjelder ${omrade}.`;
+          description = `${kjoper} har tildelt ${v.length ? `${v[0]} ` : ''}en kontrakt med oppgitt verdi ${verdi}, viser EUs kunngjøringsdatabase TED.`;
+        }
         const avsnitt = [
-          `${k.kjoper} har tildelt en kontrakt med oppgitt verdi ${verdi}${k.vinner ? ` til ${k.vinner}` : ''}. Kontrakten gjelder ${iSetning(k.omrade)}.`,
-          `Tildelingen ble kunngjort i EUs kunngjøringsdatabase TED ${norskDato(dag(k.dato))} (nr. ${k.nr}).${by ? ` Oppdragsgiveren holder til i ${by}.` : ''} [Les kunngjøringen i TED](${k.url}).`,
+          lead,
+          `Tildelingen ble kunngjort i EUs kunngjøringsdatabase TED ${norskDato(dag(k.dato))} (nr. ${k.nr}).${k.by ? ` Oppdragsgiveren holder til i ${k.by}.` : ''} [Les kunngjøringen i TED](${k.url}).`,
           OM_TED,
         ];
         return {
-          title: `${k.kjoper} tildeler kontrakt på ${verdi}`,
-          description: `${k.kjoper} har tildelt ${k.vinner ? `${k.vinner} ` : ''}en kontrakt med oppgitt verdi ${verdi}, viser EUs kunngjøringsdatabase TED.`,
+          title,
+          description,
           body: avsnitt.join('\n\n'),
           category: 'okonomi',
           date: osloIso(),
           produksjon: 'automatisk',
           kilde: { ...KILDE, url: k.url },
           bilde: {
-            svg: () => tallkort({ overlinje: 'Tildelt kontrakt', tall: kortKroner(k.verdiNok), underlinje: k.kjoper }),
-            alt: `${k.kjoper} har tildelt en kontrakt med oppgitt verdi ${verdi}.`,
+            svg: () => tallkort({ overlinje: k.rammeavtale ? 'Rammeavtale' : 'Tildelt kontrakt', tall: kortKroner(k.verdiNok), underlinje: kjoper }),
+            alt: `${title}.`,
             kreditt: 'Grafikk: tidsrøst. Data: TED.',
           },
         };
