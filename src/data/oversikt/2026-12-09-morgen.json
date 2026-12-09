@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-09",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-09T09:50:54.418Z",
+  "saker": [
+    {
+      "slug": "donald-trump-varsler-kutt-i-ukraina-stotte-og-tilbaketrekking",
+      "tittel": "Donald Trump varsler kutt i Ukraina-støtte og tilbaketrekking",
+      "ingress": "Donald Trump truer med å stanse støtten til Ukraina og trekke ut amerikanske soldater dersom det føderale budsjettet i USA ikke blir vedtatt innen fristen fredag."
+    },
+    {
+      "slug": "mann-i-60-arene-funnet-dod-med-stikkskader-i-sandefjord",
+      "tittel": "Mann i 60-årene funnet død med stikkskader i Sandefjord",
+      "ingress": "Politiet etterforsker et mistenkelig dødsfall etter at en mann ble funnet død i en leilighet tirsdag 8. desember. Ingen er foreløpig pågrepet eller siktet i saken."
+    },
+    {
+      "slug": "russisk-militaerkonvoi-med-sanksjonerte-skip-seiler-mot-skagerrak",
+      "tittel": "Russisk militærkonvoi med sanksjonerte skip seiler mot Skagerrak",
+      "ingress": "En russisk fregatt og tre lasteskip er på vei nordover i Nordsjøen og ventes å passere sør for Kristiansand tirsdag."
+    },
+    {
+      "slug": "trondelag-og-nordvestlandet-varselet-melder-opptil-35-centimeter-sno",
+      "tittel": "Trøndelag og Nordvestlandet: Varselet melder opptil 35 centimeter snø",
+      "ingress": "Meteorologisk institutt har sendt ut gult farevarsel for store snømengder i Trøndelag og deler av Nordvestlandet."
+    },
+    {
+      "slug": "nesten-fire-millioner-syrere-har-returnert-hjem-etter-politisk-overgang",
+      "tittel": "Nesten fire millioner syrere har returnert hjem etter politisk overgang",
+      "ingress": "Ifølge FNs nyhetstjeneste (UN News) har nesten fire millioner syriske flyktninger og internt fordrevne vendt tilbake til hjemlandet i løpet av de to årene som har gått siden den politiske overgangen."
+    },
+    {
+      "slug": "togpassasjerer-pa-ostlandet-ma-belage-seg-pa-maneder-med-trengsel",
+      "tittel": "Togpassasjerer på Østlandet må belage seg på måneder med trengsel",
+      "ingress": "Vy sliter med akutt vognmangel som fører til overfylte tog, samtidig som en viktig tunnel skal stenges for vedlikehold tidlig neste år."
+    }
+  ]
+}
