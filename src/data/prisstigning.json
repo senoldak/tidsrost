@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-10T01:02:35.234Z",
+  "hentet": "2026-12-10T07:04:18.041Z",
   "kilde": {
     "navn": "Statistisk sentralbyrå (SSB)",
     "url": "https://www.ssb.no/",
@@ -8,68 +8,68 @@
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
   "tabell": "14700",
-  "oppdatert": "2026-11-10T07:00:00Z",
-  "sisteMaaned": "2026-10",
-  "tolvMnd": 3.6,
+  "oppdatert": "2026-12-10T07:00:00Z",
+  "sisteMaaned": "2026-11",
+  "tolvMnd": 3.3,
   "grupper": [
     {
       "kode": "01",
       "navn": "Matvarer og alkoholfrie drikkevarer",
-      "tolvMnd": 1.4,
+      "tolvMnd": 3.1,
       "vekt": 104.7
     },
     {
       "kode": "01.1",
       "navn": "Matvarer",
-      "tolvMnd": 1.6,
+      "tolvMnd": 3,
       "vekt": 90.6
     },
     {
       "kode": "02",
       "navn": "Alkoholholdige drikkevarer og tobakk",
-      "tolvMnd": 2.5,
+      "tolvMnd": 2.8,
       "vekt": 34.1
     },
     {
       "kode": "03",
       "navn": "Klær og skotøy",
-      "tolvMnd": 0.4,
+      "tolvMnd": 0.8,
       "vekt": 42.8
     },
     {
       "kode": "04",
       "navn": "Bolig, elektrisitet og brensel",
-      "tolvMnd": 5.1,
+      "tolvMnd": 3.5,
       "vekt": 312.3
     },
     {
       "kode": "05",
       "navn": "Møbler, husholdningsartikler og vedlikehold av innbo",
-      "tolvMnd": -1.4,
+      "tolvMnd": -0.9,
       "vekt": 58.5
     },
     {
       "kode": "06",
       "navn": "Helse",
-      "tolvMnd": 4.8,
+      "tolvMnd": 4.7,
       "vekt": 31.6
     },
     {
       "kode": "07",
       "navn": "Transport",
-      "tolvMnd": 5.4,
+      "tolvMnd": 4.1,
       "vekt": 138.1
     },
     {
       "kode": "08",
       "navn": "Informasjon og kommunikasjon",
-      "tolvMnd": -0.6,
+      "tolvMnd": 2.8,
       "vekt": 52.5
     },
     {
       "kode": "09",
       "navn": "Fritid, sport og kultur",
-      "tolvMnd": 3.5,
+      "tolvMnd": 3.6,
       "vekt": 84.5
     },
     {
@@ -81,7 +81,7 @@
     {
       "kode": "11",
       "navn": "Serverings- og overnattingstjenester",
-      "tolvMnd": 6.1,
+      "tolvMnd": 4.5,
       "vekt": 59.4
     },
     {
@@ -93,15 +93,11 @@
     {
       "kode": "13",
       "navn": "Andre varer og tjenester",
-      "tolvMnd": 3.9,
+      "tolvMnd": 3.8,
       "vekt": 48.3
     }
   ],
   "serie": [
-    {
-      "maaned": "2024-11",
-      "tolvMnd": 2.4
-    },
     {
       "maaned": "2024-12",
       "tolvMnd": 2.3
@@ -193,7 +189,11 @@
     {
       "maaned": "2026-10",
       "tolvMnd": 3.6
+    },
+    {
+      "maaned": "2026-11",
+      "tolvMnd": 3.3
     }
   ],
-  "endret": "2026-12-05T21:04:06.657Z"
+  "endret": "2026-12-10T07:04:18.041Z"
 }
