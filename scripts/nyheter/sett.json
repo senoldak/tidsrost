@@ -19557,7 +19557,34 @@
     "medier:6a60b93db6887441": "2026-12-10T11:01:02.799Z",
     "medier:2fbf54c6b4db84b4": "2026-12-10T11:01:02.799Z",
     "medier:7a4c937d47cf002d": "2026-12-10T11:01:02.799Z",
-    "regjeringen:3196570": "2026-12-10T11:01:02.799Z"
+    "regjeringen:3196570": "2026-12-10T11:01:02.799Z",
+    "medier:557191b0de2b40ab": "2026-12-10T13:01:10.742Z",
+    "medier:7e2ce41236a7d25b": "2026-12-10T13:01:10.742Z",
+    "medier:c55effa8de7fab4f": "2026-12-10T13:01:10.742Z",
+    "medier:df2e560dc7464f5e": "2026-12-10T13:01:10.742Z",
+    "medier:57fbb9f1f4f39733": "2026-12-10T13:01:10.742Z",
+    "medier:14962b2d8a72302f": "2026-12-10T13:01:10.742Z",
+    "medier:6570f7b9a825218e": "2026-12-10T13:01:10.742Z",
+    "medier:39c50f7df4f25034": "2026-12-10T13:01:10.742Z",
+    "medier:8a4db87c7773c0f5": "2026-12-10T13:01:10.742Z",
+    "medier:e640af5fb037b30d": "2026-12-10T13:01:10.742Z",
+    "medier:221abb532104fe2b": "2026-12-10T13:01:10.742Z",
+    "medier:f1d5742220c238db": "2026-12-10T13:01:10.742Z",
+    "medier:c4b71a293af43c2c": "2026-12-10T13:01:10.742Z",
+    "medier:fc2c9cfe44b76617": "2026-12-10T13:01:10.742Z",
+    "regjeringen:3196556": "2026-12-10T13:01:10.742Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-verdipapirforskriften--nytt-format-for-innsidelister/": "2026-12-10T13:01:10.742Z",
+    "handball:https://www.handball.no/nyheter/2026/12/til-minne-om-yngve-walstad-1952-2026/": "2026-12-10T13:01:10.742Z",
+    "svomming:https://svomming.no/?post_type=nyheter&p=45094": "2026-12-10T13:01:10.742Z",
+    "medier:e19cc46713252891": "2026-12-10T13:01:10.742Z",
+    "medier:6ece3895b7f29fce": "2026-12-10T13:01:10.742Z",
+    "medier:830dc2ed713ddf75": "2026-12-10T13:01:10.742Z",
+    "regjeringen:3196763": "2026-12-10T13:01:10.742Z",
+    "handball:https://www.handball.no/nyheter/2026/12/en-ny-kjelling-pa-vei-mot-stjernehimmelen/": "2026-12-10T13:01:10.742Z",
+    "medier:61cc9536cea16d99": "2026-12-10T13:01:10.742Z",
+    "medier:c5c770fbe9ede2e4": "2026-12-10T13:01:10.742Z",
+    "medier:b38c7bb779efcc3b": "2026-12-10T13:01:10.742Z",
+    "medier:698e9f89cec133a2": "2026-12-10T13:01:10.742Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19669,57 +19696,10 @@
     "svomming": "2026-11-02T07:01:18.169Z",
     "skiforbundet": "2026-11-02T07:01:18.169Z",
     "digdir": "2026-12-06T01:00:59.690Z",
-    "ted": "2026-12-09T23:00:59.232Z"
+    "ted": "2026-12-09T23:00:59.232Z",
+    "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "regjeringen:3196046": {
-      "p": 37,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/na-blir-det-mindre-stenging-ved-e39-skiparvik-bru/": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
-    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/et-statsbudsjett-for-bade-topp--og-breddeidretten/": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
-    "sykling:https://sykling.no/?p=28507": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
-    "sykling:https://sykling.no/?p=28527": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168944": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
-    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/nye-granhaug-stasjon-i-nore-og-uvdal-skal-legge-til-rette-for-mer-vannkraft/": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
-    "kystverket:https://www.kystverket.no/nyheter/kontrakt-signert-for-utslippsfri-mudring-i-drammen-havn/": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T13:04:50.093Z",
-      "k": "karar"
-    },
     "medier:ecb35d6e08e57694": {
       "p": 26,
       "v": "d4603fe2f6aa",
@@ -22010,6 +21990,60 @@
       "p": 66,
       "v": "d4603fe2f6aa",
       "t": "2026-12-10T11:03:25.479Z",
+      "k": "karar"
+    },
+    "medier:e19cc46713252891": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "medier:61cc9536cea16d99": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "medier:b38c7bb779efcc3b": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "regjeringen:3196556": {
+      "p": 63,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "regjeringen:3196763": {
+      "p": 67,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-verdipapirforskriften--nytt-format-for-innsidelister/": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/til-minne-om-yngve-walstad-1952-2026/": {
+      "p": 38,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/en-ny-kjelling-pa-vei-mot-stjernehimmelen/": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
+      "k": "karar"
+    },
+    "svomming:https://svomming.no/?post_type=nyheter&p=45094": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T13:04:00.164Z",
       "k": "karar"
     }
   }
