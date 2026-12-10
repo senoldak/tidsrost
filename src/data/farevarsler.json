@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-10T21:06:09.665Z",
+  "hentet": "2026-12-10T23:03:27.263Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-10T21:05:18+00:00",
+  "sistEndretHosMet": "2026-12-10T23:02:50+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261210090133.086",
@@ -49,19 +49,6 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.261210100000.7006_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Storegga",
-      "domene": "hav",
-      "start": "2026-12-10T10:00:00+00:00",
-      "slutt": "2026-12-10T22:00:00+00:00",
-      "beskrivelse": "Nordvest sterk kuling 20 m/s fra 10 desember 10:00 UTC til 12:00 UTC, nordlig sterk kuling 20 m/s fra 10 desember 12:00 UTC til 22:00 UTC.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
       "id": "2.49.0.1.578.0.20261210091708.083",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -73,19 +60,6 @@
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.261210100000.7007_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Aust-Tampen",
-      "domene": "hav",
-      "start": "2026-12-10T12:00:00+00:00",
-      "slutt": "2026-12-10T22:00:00+00:00",
-      "beskrivelse": "Nordvest sterk kuling 20 m/s fra 10 desember 12:00 UTC til 16:00 UTC, nordlig sterk kuling 20 m/s fra 10 desember 16:00 UTC til 22:00 UTC.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
     },
     {
       "id": "2.49.0.1.578.0.20261210092025.092",
@@ -127,32 +101,6 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.261210100000.7009_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Utsira Nord",
-      "domene": "hav",
-      "start": "2026-12-10T16:00:00+00:00",
-      "slutt": "2026-12-11T06:00:00+00:00",
-      "beskrivelse": "Nordvest periodevis sterk kuling 20 m/s fra 10 desember 16:00 UTC til 19:00 UTC, nordlig periodevis sterk kuling 20 m/s fra 10 desember 19:00 UTC til 11 desember 06:00 UTC.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261210100000.7008_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Viking",
-      "domene": "hav",
-      "start": "2026-12-10T16:00:00+00:00",
-      "slutt": "2026-12-11T03:00:00+00:00",
-      "beskrivelse": "Nordvest sterk kuling 20 m/s fra 10 desember 16:00 UTC til 19:00 UTC, nordlig sterk kuling 20 m/s fra 10 desember 19:00 UTC til 11 desember 03:00 UTC.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
       "id": "2.49.0.1.578.0.20261210085027.094",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -164,32 +112,6 @@
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.261210100000.52077_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "BnS",
-      "domene": "hav",
-      "start": "2026-12-10T19:00:00+00:00",
-      "slutt": "2026-12-11T04:00:00+00:00",
-      "beskrivelse": "Sørlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261210100000.4023_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "LiD",
-      "domene": "hav",
-      "start": "2026-12-10T19:00:00+00:00",
-      "slutt": "2026-12-11T00:00:00+00:00",
-      "beskrivelse": "Sørlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
     },
     {
       "id": "2.49.0.1.578.0.20261210094854.029",
@@ -205,44 +127,96 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.261210100000.7011_1_0",
+      "id": "2.49.0.1.578.0.261210220000.7007_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
-      "omrade": "Utsira Sør",
+      "omrade": "Aust-Tampen",
       "domene": "hav",
-      "start": "2026-12-10T20:00:00+00:00",
-      "slutt": "2026-12-11T07:00:00+00:00",
-      "beskrivelse": "Nordvest periodevis sterk kuling 20 m/s fra 10 desember 20:00 UTC til 11 desember 00:00 UTC, nordlig periodevis sterk kuling 20 m/s fra 11 desember 00:00 UTC til 07:00 UTC.",
+      "start": "2026-12-10T22:00:00+00:00",
+      "slutt": "2026-12-11T03:00:00+00:00",
+      "beskrivelse": "Nordlig sterk kuling 20 m/s.",
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261210100000.7010_1_0",
+      "id": "2.49.0.1.578.0.261210220000.52077_1_0",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "BnS",
+      "domene": "hav",
+      "start": "2026-12-10T22:00:00+00:00",
+      "slutt": "2026-12-11T05:00:00+00:00",
+      "beskrivelse": "Sørlig sterk kuling 20 m/s.",
+      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.261210220000.7010_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Fladen",
       "domene": "hav",
-      "start": "2026-12-10T21:00:00+00:00",
-      "slutt": "2026-12-11T06:00:00+00:00",
-      "beskrivelse": "Nordvest periodevis sterk kuling 20 m/s fra 10 desember 21:00 UTC til 11 desember 03:00 UTC, nordlig periodevis sterk kuling 20 m/s fra 11 desember 03:00 UTC til 06:00 UTC.",
+      "start": "2026-12-10T22:00:00+00:00",
+      "slutt": "2026-12-11T09:00:00+00:00",
+      "beskrivelse": "Nordvest sterk kuling 20 m/s.",
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261210100000.7012_1_0",
+      "id": "2.49.0.1.578.0.261210220000.7011_1_0",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Utsira Sør",
+      "domene": "hav",
+      "start": "2026-12-10T22:00:00+00:00",
+      "slutt": "2026-12-11T08:00:00+00:00",
+      "beskrivelse": "Nordvest sterk kuling 20 m/s.",
+      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.261210220000.7008_1_0",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Viking",
+      "domene": "hav",
+      "start": "2026-12-10T22:00:00+00:00",
+      "slutt": "2026-12-11T06:00:00+00:00",
+      "beskrivelse": "Nordlig sterk kuling 20 m/s.",
+      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.261210220000.7012_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Fisker",
       "domene": "hav",
-      "start": "2026-12-10T22:00:00+00:00",
+      "start": "2026-12-10T23:00:00+00:00",
+      "slutt": "2026-12-11T10:00:00+00:00",
+      "beskrivelse": "Nordvest sterk kuling 20 m/s.",
+      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.261210220000.7009_1_0",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Utsira Nord",
+      "domene": "hav",
+      "start": "2026-12-11T01:00:00+00:00",
       "slutt": "2026-12-11T07:00:00+00:00",
-      "beskrivelse": "Nordvest periodevis sterk kuling 20 m/s",
+      "beskrivelse": "Nordlig sterk kuling 20 m/s.",
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
     }
   ],
-  "endret": "2026-12-10T21:06:09.665Z"
+  "endret": "2026-12-10T23:03:27.263Z"
 }
