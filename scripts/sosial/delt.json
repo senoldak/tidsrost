@@ -1,35 +1,5 @@
 {
   "_sinir": {},
-  "kort-fortalt-3-desember-2026": {
-    "tarih": "2026-12-03T17:12:20.750Z",
-    "ig_story": "18130527260488997",
-    "fb_post": "1343803192154866_122122593609509504",
-    "fb_story": "1148994267533199",
-    "ig_post": "18105692501190382",
-    "zaman": {
-      "ig_post": "2026-12-04T09:12:30.565Z"
-    }
-  },
-  "troms-og-nordre-nordland-rammes-av-mye-nedbor-og-fare-for-skred": {
-    "tarih": "2026-12-03T17:12:55.308Z",
-    "ig_story": "18108890474641199",
-    "fb_post": "1343803192154866_122122593945509504",
-    "fb_story": "1114568021341034",
-    "ig_post": "18418591363095502",
-    "zaman": {
-      "ig_post": "2026-12-04T09:52:49.463Z"
-    }
-  },
-  "folkehelseinstituttet-advarer-om-krevende-uker-for-helsetjenesten-pa-grunn-av-ok": {
-    "tarih": "2026-12-03T17:13:28.453Z",
-    "ig_story": "18080729285576416",
-    "fb_post": "1343803192154866_122122594137509504",
-    "fb_story": "1823615415590666",
-    "ig_post": "18085455908430402",
-    "zaman": {
-      "ig_post": "2026-12-04T11:16:07.451Z"
-    }
-  },
   "redningshelikopteret-og-ambulanseflybasen-i-tromso-rammet-av-eksosproblemer": {
     "tarih": "2026-12-03T19:15:25.663Z",
     "ig_story": "17969585802211760",
@@ -446,7 +416,11 @@
     "tarih": "2026-12-09T21:12:12.353Z",
     "ig_story": "17975768141981426",
     "fb_post": "1343803192154866_122123907123509504",
-    "fb_story": "1502809895108768"
+    "fb_story": "1502809895108768",
+    "ig_post": "18101266511407995",
+    "zaman": {
+      "ig_post": "2026-12-10T19:12:25.935Z"
+    }
   },
   "usas-sentralbank-hever-styringsrenten-tross-press-fra-donald-trump": {
     "tarih": "2026-12-09T21:12:47.030Z",
@@ -471,5 +445,11 @@
       "gun": "2026-12-10",
       "dilim": "kveld"
     }
+  },
+  "eier-slukket-brann-i-enebolig-i-levanger": {
+    "tarih": "2026-12-10T19:12:41.276Z",
+    "ig_story": "17910976992605480",
+    "fb_post": "1343803192154866_122124118863509504",
+    "fb_story": "1467179894968442"
   }
 }
