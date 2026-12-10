@@ -1,23 +1,5 @@
 {
   "_sinir": {},
-  "visund-plattformen-ute-av-drift-etter-brann": {
-    "tarih": "2026-12-03T07:09:27.237Z",
-    "ig_story": "18097431269705645",
-    "fb_post": "1343803192154866_122122501809509504",
-    "fb_story": "3044620265876215"
-  },
-  "energifattigdom-i-norge-males-pa-ulike-mater-ifolge-ny-ssb-rapport": {
-    "tarih": "2026-12-03T07:10:03.112Z",
-    "ig_story": "18040350590910885",
-    "fb_post": "1343803192154866_122122502139509504",
-    "fb_story": "1666410741636606"
-  },
-  "jakob-ingebrigtsen-bryter-med-sandnes-il-og-melder-overgang-til-ny-klubb": {
-    "tarih": "2026-12-03T09:08:01.441Z",
-    "ig_story": "17916592743507804",
-    "fb_post": "1343803192154866_122122519227509504",
-    "fb_story": "4593176787564390"
-  },
   "meta-risikerer-gigantbot-etter-anklager-om-svindelannonser": {
     "tarih": "2026-12-03T13:18:09.128Z",
     "ig_story": "18123780997984784",
@@ -454,13 +436,21 @@
     "tarih": "2026-12-09T13:16:28.887Z",
     "ig_story": "18134840593919675",
     "fb_post": "1343803192154866_122123835969509504",
-    "fb_story": "1481028637533005"
+    "fb_story": "1481028637533005",
+    "ig_post": "18121845821137010",
+    "zaman": {
+      "ig_post": "2026-12-10T09:13:26.495Z"
+    }
   },
   "sas-fly-matte-evakueres-etter-brann-i-batteri": {
     "tarih": "2026-12-09T17:17:02.794Z",
     "ig_story": "18110646056338941",
     "fb_post": "1343803192154866_122123878719509504",
-    "fb_story": "1732559361994925"
+    "fb_story": "1732559361994925",
+    "ig_post": "18119770637028339",
+    "zaman": {
+      "ig_post": "2026-12-10T09:13:52.682Z"
+    }
   },
   "tusenvis-av-norske-webservere-star-fortsatt-ubeskyttet-etter-sikkerhetsadvarsel": {
     "tarih": "2026-12-09T21:12:12.353Z",
