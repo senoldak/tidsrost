@@ -10,7 +10,7 @@ import { kortMelding } from '../kortfortalt.mjs';
 const { kontroll } = JSON.parse(await readFile(new URL('../../../src/lib/redaksjon.json', import.meta.url), 'utf8'));
 
 // Sadece son birkaç gündeki bültenler; eski birikim yayınlanmaz.
-const MAKS_ALDER_DAGER = 3;
+export const MAKS_ALDER_DAGER = 3;
 
 // İki işaret arasındaki HTML'i düz metne çevirir (işaret bulunamazsa boş metin).
 export function mellom(html, start, slutt) {
