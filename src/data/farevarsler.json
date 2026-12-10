@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-10T19:09:37.059Z",
+  "hentet": "2026-12-10T21:06:09.665Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,21 +7,8 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-10T19:07:50+00:00",
+  "sistEndretHosMet": "2026-12-10T21:05:18+00:00",
   "varsler": [
-    {
-      "id": "2.49.0.1.578.0.20261209185707.020",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "Frøya - Halten",
-      "domene": "hav",
-      "start": "2026-12-09T07:00:00+00:00",
-      "slutt": "2026-12-10T21:00:00+00:00",
-      "beskrivelse": "Onsdag kveld sørvest stiv kuling 15 m/s, natt til torsdag sørvest liten storm 22, fra torsdag morgen vestlig sterk kuling 20, om ettermiddagen dreiende nordlig.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
     {
       "id": "2.49.0.1.578.0.20261210090133.086",
       "niva": "gult",
@@ -34,19 +21,6 @@
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261208115502.001",
-      "niva": "gult",
-      "hendelse": "Snø",
-      "omrade": "Deler av Nordvestlandet og Trøndelag",
-      "domene": "land",
-      "start": "2026-12-09T18:00:00+00:00",
-      "slutt": "2026-12-10T20:00:00+00:00",
-      "beskrivelse": "Det er ventet rundt 25-35 cm snø på 24 timer, lokalt mer i fjellet. Fram til torsdag morgen er det ventet perioder med snøbyger også i lavlandet. Fra torsdag formiddag kan det lokalt bli litt høyere snøgrense.",
-      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme. Mulighet for stengte veier på fjellet: Snøfokk i fjellet gir redusert sikt og mulighet for kolonnekjøring eller stengte veier. Tung snø kan gjøre skade: Snømengdene kan påvirke strømledninger og annen infrastruktur.",
-      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører. Tung snø kan gjøre skade: Beskytt sårbar infrastruktur og gjenstander som ikke tåler den ventede snømengden.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     },
     {
       "id": "2.49.0.1.578.0.20261210090831.030",
@@ -73,19 +47,6 @@
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.261210100000.7005_1_0",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "Frøyabanken",
-      "domene": "hav",
-      "start": "2026-12-10T10:00:00+00:00",
-      "slutt": "2026-12-10T21:00:00+00:00",
-      "beskrivelse": "Nordvest sterk kuling 20 m/s fra 10 desember 10:00 UTC til 12:00 UTC, nordlig liten storm 22 m/s fra 10 desember 12:00 UTC til 21:00 UTC.",
-      "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
     },
     {
       "id": "2.49.0.1.578.0.261210100000.7006_1_0",
@@ -192,19 +153,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261210100000.0835_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "A4",
-      "domene": "hav",
-      "start": "2026-12-10T18:00:00+00:00",
-      "slutt": "2026-12-10T21:00:00+00:00",
-      "beskrivelse": "Sørlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
       "id": "2.49.0.1.578.0.20261210085027.094",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -296,5 +244,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-10T19:09:37.059Z"
+  "endret": "2026-12-10T21:06:09.665Z"
 }

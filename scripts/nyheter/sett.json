@@ -19692,7 +19692,28 @@
     "medier:7c8663443ab8b6d7": "2026-12-10T19:01:06.654Z",
     "medier:036966ec708aa0f5": "2026-12-10T19:01:06.654Z",
     "medier:21b937cba74e5bc5": "2026-12-10T19:01:06.654Z",
-    "medier:9208ed60ff84d683": "2026-12-10T19:01:06.654Z"
+    "medier:9208ed60ff84d683": "2026-12-10T19:01:06.654Z",
+    "medier:a2ce7b9961db7f56": "2026-12-10T21:00:59.811Z",
+    "regjeringen:3196809": "2026-12-10T21:00:59.811Z",
+    "handball:https://www.handball.no/nyheter/2026/12/vant-over-montenegro-i-forste-kamp-i-hovedrunden/": "2026-12-10T21:00:59.811Z",
+    "medier:fea344b65fb19973": "2026-12-10T21:00:59.811Z",
+    "medier:45fff7e2f75d202e": "2026-12-10T21:00:59.811Z",
+    "medier:1b1820643e18904f": "2026-12-10T21:00:59.811Z",
+    "medier:24d8be0ed172c6d6": "2026-12-10T21:00:59.811Z",
+    "medier:b264d02ffba18885": "2026-12-10T21:00:59.811Z",
+    "medier:42dbc09e03d84e4b": "2026-12-10T21:00:59.811Z",
+    "medier:ac201fd914b6fa8b": "2026-12-10T21:00:59.811Z",
+    "medier:a1992246b63d5888": "2026-12-10T21:00:59.811Z",
+    "medier:5d41847a6bc81735": "2026-12-10T21:00:59.811Z",
+    "medier:5724c7512e637056": "2026-12-10T21:00:59.811Z",
+    "medier:5f19f42f4266623f": "2026-12-10T21:00:59.811Z",
+    "medier:159404907276f7b2": "2026-12-10T21:00:59.811Z",
+    "medier:93842ced666339e0": "2026-12-10T21:00:59.811Z",
+    "medier:6de6e02ae8e456b0": "2026-12-10T21:00:59.811Z",
+    "medier:2a2b6b3098ab8e5f": "2026-12-10T21:00:59.811Z",
+    "medier:3d114df61643d708": "2026-12-10T21:00:59.811Z",
+    "medier:9d51eaed65683b15": "2026-12-10T21:00:59.811Z",
+    "medier:572ebeb7843696ea": "2026-12-10T21:00:59.811Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19813,42 +19834,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:50108f7d0d1171ac": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T21:03:13.580Z",
-      "k": "karar"
-    },
-    "medier:3e54ed6bd6dd026a": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T21:03:13.580Z",
-      "k": "karar"
-    },
-    "medier:da30737a4fd29371": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T21:03:13.580Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168949": {
-      "p": 66,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T21:03:13.580Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168950": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T21:03:13.580Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2716": {
-      "p": 38,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-07T21:03:13.580Z",
-      "k": "karar"
-    },
     "medier:02da06543a3cfbb1": {
       "p": 65,
       "v": "d4603fe2f6aa",
@@ -22193,6 +22178,48 @@
       "p": 45,
       "v": "d4603fe2f6aa",
       "t": "2026-12-10T19:03:17.175Z",
+      "k": "karar"
+    },
+    "medier:584c138f5c3aea02": {
+      "p": 87,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T21:02:40.960Z",
+      "k": "karar"
+    },
+    "medier:42ed977fd64bf165": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T21:02:40.960Z",
+      "k": "karar"
+    },
+    "medier:fea344b65fb19973": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T21:02:40.960Z",
+      "k": "karar"
+    },
+    "medier:24d8be0ed172c6d6": {
+      "p": 64,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T21:02:40.960Z",
+      "k": "karar"
+    },
+    "medier:5f19f42f4266623f": {
+      "p": 79,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T21:02:40.960Z",
+      "k": "karar"
+    },
+    "regjeringen:3196809": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T21:02:40.960Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/vant-over-montenegro-i-forste-kamp-i-hovedrunden/": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-10T21:02:40.960Z",
       "k": "karar"
     }
   }
