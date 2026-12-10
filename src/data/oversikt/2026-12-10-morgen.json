@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-10",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-10T09:51:23.658Z",
+  "saker": [
+    {
+      "slug": "sas-fly-matte-evakueres-etter-brann-i-batteri",
+      "tittel": "SAS-fly måtte evakueres etter brann i batteri",
+      "ingress": "Omkring 50 passasjerer måtte evakueres etter at det brøt ut brann i en koffert om bord på et SAS-fly på Gardermoen. Ifølge Havarikommisjonen var årsaken trolig en produksjonsfeil i et batteri."
+    },
+    {
+      "slug": "tusenvis-av-norske-webservere-star-fortsatt-ubeskyttet-etter-sikkerhetsadvarsel",
+      "tittel": "Tusenvis av norske webservere står fortsatt ubeskyttet etter sikkerhetsadvarsel",
+      "ingress": "Til tross for klare instrukser fra Nasjonal sikkerhetsmyndighet om å tette sikkerhetshull, er over 10 000 servere fremdeles sårbare tre uker senere."
+    },
+    {
+      "slug": "usas-sentralbank-hever-styringsrenten-tross-press-fra-donald-trump",
+      "tittel": "USAs sentralbank hever styringsrenten tross press fra Donald Trump",
+      "ingress": "Den amerikanske sentralbanken Federal Reserve har enstemmig vedtatt å øke styringsrenten med 0,25 prosentpoeng. Beslutningen kommer til tross for et betydelig press fra president Donald Trump om å kutte renten."
+    },
+    {
+      "slug": "kraftmagasiner-tommes-og-aasland-advarer-om-svaert-hoye-strompriser-i-vinter",
+      "tittel": "Kraftmagasiner tømmes og Aasland advarer om svært høye strømpriser i vinter",
+      "ingress": "Vannstanden i de norske kraftmagasinene fortsetter å synke, og det er under halvfullt i sør. Energiminister Terje Aasland varsler at prisene i perioder kan bli svært høye."
+    },
+    {
+      "slug": "statens-innkjopssenter-v-dfo-inngar-rammeavtale-pa-inntil-2-milliarder-kroner",
+      "tittel": "Statens innkjøpssenter v/DFØ inngår rammeavtale på inntil 2 milliarder kroner",
+      "ingress": "Statens innkjøpssenter v/DFØ har inngått en rammeavtale med oppgitt verdi på inntil 2 milliarder kroner, viser EUs kunngjøringsdatabase TED."
+    },
+    {
+      "slug": "unge-utenfor-arbeid-og-utdanning-fylker-2025",
+      "tittel": "Unge utenfor arbeid og utdanning: andelen høyest i Østfold i 2025",
+      "ingress": "I 2025 var 10,1 prosent av alle bosatte i alderen 15–29 år verken i arbeid eller utdanning. Andelen var 11,8 prosent i Østfold og 8,6 prosent i Rogaland."
+    }
+  ]
+}
