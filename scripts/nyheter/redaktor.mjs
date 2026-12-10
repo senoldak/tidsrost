@@ -17,6 +17,7 @@ import { gemini } from './lib.mjs';
 import { RELATIV_TID, MEDIER, lokalRett, ilgiliKisim } from './tekstverktoy.mjs';
 import { ordtelling } from '../../src/lib/ordtelling.mjs';
 import { olcekKontrol } from './olcek.mjs';
+import { baslikKurallari } from './baslik-kural.mjs';
 import { naerhet, kildefriOmskriving } from './faktaark.mjs';
 import { readFileSync, readdirSync } from 'node:fs';
 import { rettNb, sprakProblemerNb, kesinProblemer as kesinNb, problemListe, korpusOrd, ukjenteOrdNb, KI_MONSTRE_NB } from './dil-nb.mjs';
@@ -37,7 +38,9 @@ export const LENGDE_REGEL = `- Lengde: 250–400 ord i brødteksten, fordelt på
 - Bakgrunn og betydning skal også komme fra materialet: forklar med opplysninger som står der (tidligere vedtak, tall, begrunnelser, frister, hvem som berøres). Aldri legg til fakta, tall, navn eller vurderinger fra egen kunnskap, og aldri spekuler. Har materialet for lite stoff, skriv heller en kortere sak enn å fylle ut.`;
 
 export const TITTEL_REGEL = `- Tittelen skal begynne med det leserne søker etter: selve saken (hvem eller hva det gjelder), f.eks. navnet på institusjonen, personen, stedet eller ordningen. Start aldri tittelen med avsenderen og kolon, som «Departementet: …», «Utenriksdepartementet: …» eller «Statsministerens kontor: …», og bruk heller ikke kolon tidlig i tittelen («Oslo: …», «Støre: …»). Skriv f.eks. «Norge gir 150 millioner til glemte kriser», ikke «Utenriksdepartementet: Norge gir 150 millioner til glemte kriser». Hvem som sier det, kommer fram i ingressen og brødteksten.
-- Tittelen skal være konkret og fortelle hva som har skjedd. Ikke vage titler som «Dette må du vite», «Nå skjer det», «Viktig melding», «Nye tall» eller «Departementet foreslår endringer», og ikke spørsmål som tittel.`;
+- Tittelen skal være konkret og fortelle hva som har skjedd. Ikke vage titler som «Dette må du vite», «Nå skjer det», «Viktig melding», «Nye tall» eller «Departementet foreslår endringer», og ikke spørsmål som tittel.
+- Én ting per tittel, maks 80 tegn (helst 50–70). Ikke lim inn en ny opplysning med «og», komma eller semikolon; den hører hjemme i ingressen. Ingen semikolon, ingen lang tankestrek (—) og ikke punktum til slutt. Bruk kort tankestrek (–) bare når tittelen bevisst har en undertittel.
+- Si hvem som gjør hva med et aktivt verb: «Folkehelseinstituttet venter flere luftveisinfeksjoner», ikke «Folkehelseinstituttet advarer om krevende uker for helsetjenesten på grunn av økende luftveisinfeksjoner». Unngå «ifølge ny rapport» og «uttaler at» i tittelen.`;
 
 // Başlık denetimi (kesin, yapay zekâsız): aranan kelimeyle başlamayan ya da belirsiz başlıklar düzelttirilir.
 // Mevcut haberlerin başlıklarına ve adreslerine dokunulmaz; yalnızca botun yeni yazdığı taslaklar denetlenir.
@@ -61,6 +64,8 @@ export function sjekkTittel(tittel = '') {
   }
   if (/\?\s*$/.test(t)) problemer.push('Tittelen er et spørsmål; skriv en konkret påstand om hva som har skjedd');
   if (ordIListe(t).length < 4) problemer.push('Tittelen er for kort til å si hva saken gjelder (minst fire ord)');
+  // Felles regler (mecmua/standartlar/BASLIK-VE-ADRES.md): maks 80 tegn, semikolon, lang tankestrek, punktum til slutt.
+  problemer.push(...baslikKurallari(t, { dil: 'nb' }));
   return problemer;
 }
 

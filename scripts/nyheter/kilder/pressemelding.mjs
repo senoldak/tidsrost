@@ -23,7 +23,7 @@ export function mellom(html, start, slutt) {
 const SKJEMA = {
   type: 'object',
   properties: {
-    title: { type: 'string', description: 'Nyhetstittel, maks 90 tegn' },
+    title: { type: 'string', description: 'Nyhetstittel om én ting, maks 80 tegn (helst 50–70)' },
     description: { type: 'string', description: 'Ingress, 1–2 setninger' },
     body: { type: 'string', description: 'Brødtekst i Markdown, 250–400 ord i 4–6 avsnitt, uten overskrift' },
     category: { type: 'string', enum: KATEGORIER },

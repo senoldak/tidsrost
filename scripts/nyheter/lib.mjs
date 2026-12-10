@@ -1,6 +1,7 @@
 // Haber botu için ortak yardımcılar: indirme, RSS okuma, HTML temizleme, Gemini, dosya yazma.
 import { mkdir, readFile, writeFile, access } from 'node:fs/promises';
 import path from 'node:path';
+import { haberAdresi } from './haber-adresi.mjs';
 import { geminiCagir } from './istemci.mjs';
 import { normaliserKilder } from '../../src/lib/kilder.mjs';
 import { sakKapagi, kapakCiz, tilPng, stedkart, STEDER } from './bilde.mjs';
@@ -268,9 +269,12 @@ export async function skrivSak(rot, sak) {
       .filter(Boolean),
   );
   const finnes = (s) => access(path.join(base, s)).then(() => true, () => false);
-  let slug = slugify(sak.title) || 'sak';
+  // Yeni adres kelime sınırında en çok 70 karakter, kesilirse sonda bağlaç yok (mecmua/standartlar/BASLIK-VE-ADRES.md);
+  // yayımlanmış adresler değişmez. slugify başka kimlikler (met.mjs) için kalır.
+  const taban = haberAdresi(sak.title, { dil: 'nb' }) || 'sak';
+  let slug = taban;
   for (let i = 2; yonlenen.has(slug) || (await finnes(slug)); i++) {
-    slug = `${slugify(sak.title) || 'sak'}-${i}`;
+    slug = `${taban}-${i}`;
   }
   const fm = [
     '---',
