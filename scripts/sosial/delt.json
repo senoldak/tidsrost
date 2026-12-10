@@ -428,18 +428,38 @@
     "reels": {
       "gun": "2026-12-10",
       "dilim": "kveld"
+    },
+    "ig_post": "18197187184409500",
+    "zaman": {
+      "ig_post": "2026-12-10T23:06:46.127Z"
     }
   },
   "eier-slukket-brann-i-enebolig-i-levanger": {
     "tarih": "2026-12-10T19:12:41.276Z",
     "ig_story": "17910976992605480",
     "fb_post": "1343803192154866_122124118863509504",
-    "fb_story": "1467179894968442"
+    "fb_story": "1467179894968442",
+    "ig_post": "17926354362525627",
+    "zaman": {
+      "ig_post": "2026-12-10T23:07:13.619Z"
+    }
   },
   "wegovy-blir-tilgjengelig-som-tablett-pa-norske-apotek-i-januar": {
     "tarih": "2026-12-10T21:08:37.061Z",
     "ig_story": "18364230058217662",
     "fb_post": "1343803192154866_122124135777509504",
     "fb_story": "1182137647803397"
+  },
+  "trondheim-spektrum-rammet-av-storbrann": {
+    "tarih": "2026-12-10T23:07:28.841Z",
+    "ig_story": "18409815196203000",
+    "fb_post": "1343803192154866_122124149337509504",
+    "fb_story": "2981557322206521"
+  },
+  "gadi-eisenkot-overtar-som-ny-statsminister-i-israel": {
+    "tarih": "2026-12-10T23:08:03.480Z",
+    "ig_story": "18042885833895353",
+    "fb_post": "1343803192154866_122124149589509504",
+    "fb_story": "1492930476140680"
   }
 }
