@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-10T07:04:15.600Z",
+  "hentet": "2026-12-10T09:11:00.731Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-10T07:02:52+00:00",
+  "sistEndretHosMet": "2026-12-10T09:09:38+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261209185707.020",
@@ -36,19 +36,6 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261209084142.090",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Slettnes fyr - Vardø",
-      "domene": "hav",
-      "start": "2026-12-09T10:00:00+00:00",
-      "slutt": "2026-12-10T09:00:00+00:00",
-      "beskrivelse": "Fra onsdag formiddag aust eller søraust stiv kuling 15 m/s, periodevis sterk kuling 20 m/s nær Slettnes. Torsdag formiddag minkende.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.20261208115502.001",
       "niva": "gult",
       "hendelse": "Snø",
@@ -62,14 +49,14 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     },
     {
-      "id": "2.49.0.1.578.0.20261209185037.002",
+      "id": "2.49.0.1.578.0.20261210071208.034",
       "niva": "gult",
-      "hendelse": "Storm",
+      "hendelse": "Kuling",
       "omrade": "Halten - Rørvik",
       "domene": "hav",
       "start": "2026-12-09T18:58:00+00:00",
-      "slutt": "2026-12-10T08:00:00+00:00",
-      "beskrivelse": "Onsdag kveld sørvest stiv kuling 15 m/s, natt til torsdag sørvest liten storm 22, torsdag morgen vestlig sterk kuling 20. Minkende torsdag formiddag.",
+      "slutt": "2026-12-10T15:00:00+00:00",
+      "beskrivelse": "I dag, torsdag framleis sørvest stiv kuling 15 m/s, i ettermiddag dreiande søraust, seint i ettermiddag minkande.",
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
@@ -86,19 +73,6 @@
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.261209220000.0847_1_0",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "C4",
-      "domene": "hav",
-      "start": "2026-12-09T22:00:00+00:00",
-      "slutt": "2026-12-10T08:00:00+00:00",
-      "beskrivelse": "Østlig periodevis liten storm 22 m/s",
-      "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
     },
     {
       "id": "2.49.0.1.578.0.261209220000.0853_1_0",
@@ -296,6 +270,19 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
+      "id": "2.49.0.1.578.0.20261210082109.010",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Støtt - Bodø",
+      "domene": "hav",
+      "start": "2026-12-10T08:30:00+00:00",
+      "slutt": "2026-12-10T13:00:00+00:00",
+      "beskrivelse": "Østlig periodevis stiv kuling 15 m/s, minkende torsdag ettermiddag",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.261209220000.7007_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -426,6 +413,19 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261210085027.094",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Åna-Sira - Obrestad",
+      "domene": "hav",
+      "start": "2026-12-10T18:00:00+00:00",
+      "slutt": "2026-12-11T08:00:00+00:00",
+      "beskrivelse": "I kveld, torsdag, auking til nordvest stiv og periodevis sterk kuling 20 m/s, minkande fredag føremiddag.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.261209220000.52077_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -491,5 +491,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-10T07:04:15.600Z"
+  "endret": "2026-12-10T09:11:00.731Z"
 }
