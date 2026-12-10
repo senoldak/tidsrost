@@ -81,6 +81,8 @@ ${side.body ? `Tekst:\n${side.body.slice(0, 12000)}` : ''}`;
 //   pressemelding?: false,          kontrol masası "basın bülteni" ifadesini aramasın (ör. istatistik)
 //   filter?: (item) => boolean,     haber olmayan girdileri ele
 //   les: (html) => ({ ingress, body }),
+//   side?: async (item) => ({ ingress, body })   sayfayı item.link'ten indirmek yerine metni kaynak getirir
+//                                   (ör. EUR-Lex: eur-lex.europa.eu bota WAF sınaması döndürür, metin Cellar'dan alınır)
 // }
 export function lagKilde(etat) {
   return {
@@ -101,11 +103,14 @@ export function lagKilde(etat) {
           tittel: item.title,
           async lag() {
             let side;
-            try {
-              side = etat.les(await hentTekst(item.link));
-            } catch (e) {
-              if (!/^40[13] /.test(e.message)) throw e;
-              side = { ingress: item.description, body: '' };
+            if (etat.side) side = await etat.side(item);
+            else {
+              try {
+                side = etat.les(await hentTekst(item.link));
+              } catch (e) {
+                if (!/^40[13] /.test(e.message)) throw e;
+                side = { ingress: item.description, body: '' };
+              }
             }
             if (!side.ingress) side.ingress = htmlTilTekst(item.description);
             const kilde = { navn: etat.avsender, url: item.link, ...(etat.lisens && { lisens: etat.lisens }) };
