@@ -80,7 +80,7 @@ ${side.body ? `Tekst:\n${side.body.slice(0, 12000)}` : ''}`;
 //   lisens?: 'CC BY 4.0',           kaynak satırında gösterilir
 //   pressemelding?: false,          kontrol masası "basın bülteni" ifadesini aramasın (ör. istatistik)
 //   filter?: (item) => boolean,     haber olmayan girdileri ele
-//   les: (html) => ({ ingress, body }),
+//   les: (html) => ({ ingress, body }),   side verilmişse gerekmez
 //   tilskriving?: '- …'             istemdeki iki tilskriving satırının yerine (kaynak bir yayın yeri, avsender değilse)
 //   side?: async (item) => ({ ingress, body })   sayfayı item.link'ten indirmek yerine metni kaynak getirir
 //                                   (ör. EUR-Lex: eur-lex.europa.eu bota WAF sınaması döndürür, metin Cellar'dan alınır)

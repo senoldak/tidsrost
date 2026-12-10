@@ -54,16 +54,33 @@ export function lesSonuclar(json) {
 // globalThis.fetch çağrı anında okunur (testler onu değiştirir).
 const agFetch = (...a) => globalThis.fetch(...a);
 
+// Cellar metni FORMEX dosya adıyla başlar ("-", "L_202602323EN.000101.fmx.xml"); isteme gürültü olarak girmesin.
+const FORMEX_BASI = /^[\s-]*[A-Z]+_[\dA-Z]+\.\d+\.fmx\.xml\s*/;
+// Birden çok dosyalı işlemlerde Cellar 300 Multiple Choices ile DOC_n listesi döndürebilir; fetch 300'ü izlemez.
+const DOC_LENKE = /https?:\/\/publications\.europa\.eu\/resource\/cellar\/[^"'<>\s]+\/DOC_\d+/;
+
 export async function belgeTekst(celex, { getir = agFetch } = {}) {
-  const res = await getir(`http://publications.europa.eu/resource/celex/${celex}`, {
+  const al = (url) => getir(url, {
     headers: { 'User-Agent': USER_AGENT, Accept: 'application/xhtml+xml, text/html;q=0.9', 'Accept-Language': 'eng' },
     redirect: 'follow',
     signal: AbortSignal.timeout(ZAMAN_ASIMI_MS),
   });
-  if (!res.ok) throw new Error(`EUR-Lex ${celex}: Cellar ${res.status}`);
+  let res = await al(`http://publications.europa.eu/resource/celex/${celex}`);
+  if (res.status === 300) {
+    const doc = (await res.text()).match(DOC_LENKE)?.[0];
+    if (!doc) throw new Error(`EUR-Lex ${celex}: Cellar 300 uten DOC-lenke`);
+    res = await al(doc);
+  }
+  if (!res.ok) {
+    await res.body?.cancel();
+    throw new Error(`EUR-Lex ${celex}: Cellar ${res.status}`);
+  }
   const tur = res.headers.get('content-type') ?? '';
-  if (!/html/i.test(tur)) throw new Error(`EUR-Lex ${celex}: uventet innholdstype ${tur || '(ingen)'}`);
-  const tekst = htmlTilTekst(await res.text()).trim();
+  if (!/html/i.test(tur)) {
+    await res.body?.cancel();
+    throw new Error(`EUR-Lex ${celex}: uventet innholdstype ${tur || '(ingen)'}`);
+  }
+  const tekst = htmlTilTekst(await res.text()).trim().replace(FORMEX_BASI, '');
   if (!tekst) throw new Error(`EUR-Lex ${celex}: tomt dokument`);
   return tekst.slice(0, TEKST_ENCOK);
 }
@@ -98,7 +115,6 @@ export const eurlexEtat = {
   lisens: 'EU-kommisjonens gjenbruksvedtak 2011/833/EU',
   pressemelding: false,
   liste,
-  les: () => ({ ingress: '', body: '' }), // kullanılmaz: metni side() getirir
   side: async (item) => ({ ingress: '', body: await belgeTekst(item.guid) }),
   tilskriving: TILSKRIVING,
 };

@@ -117,3 +117,29 @@ test('prompt: EUR-Lex tilskriver institusjonen, ikke databasen; andre kilder uen
   const vanlig = prompt({ ...eurlexEtat, tilskriving: undefined, avsender: 'Statnett', kortnavn: 'Statnett' }, item, { ingress: '', body: 'tekst' });
   assert.match(vanlig, /«ifølge Statnett»/);
 });
+
+// ── Utsatte småfeil ────────────────────────────────────────────────────
+test('belgeTekst: FORMEX-filnavnet i starten av Cellar-teksten fjernes', async () => {
+  const getir = async () => new Response('<html><body><p>-</p><p>L_202602323EN.000101.fmx.xml</p><p>Official Journal of the European Union</p><p>The Kingdom of Norway shall participate.</p></body></html>', { headers: XHTML });
+  const t = await belgeTekst('22026A02323', { getir });
+  assert.doesNotMatch(t, /fmx\.xml/);
+  assert.match(t, /^Official Journal/);
+});
+
+test('belgeTekst: 300 Multiple Choices følger første DOC-lenke', async () => {
+  const kall = [];
+  const DOC1 = 'http://publications.europa.eu/resource/cellar/abc.0006.03/DOC_1';
+  const getir = async (url) => {
+    kall.push(String(url));
+    if (String(url).endsWith('/DOC_1')) return new Response('<html><body><p>Annex text for Norway.</p></body></html>', { headers: XHTML });
+    return new Response(`<html><body><a href="${DOC1}">DOC_1</a> <a href="http://publications.europa.eu/resource/cellar/abc.0006.03/DOC_2">DOC_2</a></body></html>`, { status: 300, headers: { 'content-type': 'text/html' } });
+  };
+  const t = await belgeTekst('22026A02323', { getir });
+  assert.deepEqual(kall, ['http://publications.europa.eu/resource/celex/22026A02323', DOC1]);
+  assert.match(t, /Annex text for Norway/);
+});
+
+test('belgeTekst: 300 uten DOC-lenke kaster med CELEX', async () => {
+  const getir = async () => new Response('<html>ingen</html>', { status: 300, headers: { 'content-type': 'text/html' } });
+  await assert.rejects(belgeTekst('22026A02323', { getir }), /22026A02323.*300/);
+});
