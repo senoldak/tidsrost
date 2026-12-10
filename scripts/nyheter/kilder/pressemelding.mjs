@@ -32,14 +32,14 @@ const SKJEMA = {
   required: ['egnet', 'title', 'description', 'body', 'category'],
 };
 
-function prompt(etat, item, side) {
+export function prompt(etat, item, side) {
   return `Du er nyhetsjournalist i nettavisen tidsrøst, som arbeider etter Vær Varsom-plakaten. Skriv en nøytral, fullverdig nyhetssak på norsk bokmål basert på ${etat.sjanger} under fra ${etat.avsender}.
 
 Materialet er avsenderens egen publisering, ikke uavhengig dokumentert fakta. Følg disse reglene nøye:
 
 Kilde og tilskriving (VVP 2.7, 3.1, 4.2):
-- Si tydelig i første eller andre avsnitt at opplysningene kommer fra ${etat.avsender}.
-- Alt som er avsenderens påstander, vurderinger, mål eller forventninger, skal tilskrives avsenderen («ifølge ${etat.kortnavn}», «skriver ${etat.kortnavn}»). Presenter dem aldri som fakta.
+${etat.tilskriving ?? `- Si tydelig i første eller andre avsnitt at opplysningene kommer fra ${etat.avsender}.
+- Alt som er avsenderens påstander, vurderinger, mål eller forventninger, skal tilskrives avsenderen («ifølge ${etat.kortnavn}», «skriver ${etat.kortnavn}»). Presenter dem aldri som fakta.`}
 - Ikke legg til egne vurderinger, kommentarer, konklusjoner eller vinklinger.
 
 Nøyaktighet (VVP 3.2, 3.7, 4.4):
@@ -81,6 +81,7 @@ ${side.body ? `Tekst:\n${side.body.slice(0, 12000)}` : ''}`;
 //   pressemelding?: false,          kontrol masası "basın bülteni" ifadesini aramasın (ör. istatistik)
 //   filter?: (item) => boolean,     haber olmayan girdileri ele
 //   les: (html) => ({ ingress, body }),
+//   tilskriving?: '- …'             istemdeki iki tilskriving satırının yerine (kaynak bir yayın yeri, avsender değilse)
 //   side?: async (item) => ({ ingress, body })   sayfayı item.link'ten indirmek yerine metni kaynak getirir
 //                                   (ör. EUR-Lex: eur-lex.europa.eu bota WAF sınaması döndürür, metin Cellar'dan alınır)
 // }

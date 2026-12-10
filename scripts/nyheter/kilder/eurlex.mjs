@@ -16,6 +16,7 @@ const ZAMAN_ASIMI_MS = 60_000;
 export const TURLER = new Set(['AGREE_INTERNATION', 'DEC', 'DEC_IMPL', 'REG', 'REG_IMPL', 'NOTICE', 'OPIN', 'ANNOUNC', 'COMMUNIC']);
 const ELENEN_CELEX = /R\(\d+\)$/;
 const ELENEN_BASLIK = /^Corrigendum\b/i;
+const INNGAAELSE = /\bon the (?:conclusion|signing)\b.*\bAgreement\b/i;
 
 export function sorgu(fra) {
   return `PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
@@ -44,6 +45,9 @@ export function lesSonuclar(json) {
     if (!celex || tekil.has(celex) || !TURLER.has(tur) || ELENEN_CELEX.test(celex) || ELENEN_BASLIK.test(baslik)) continue;
     tekil.set(celex, { celex, tur, baslik, girdi: s.girdi?.value });
   }
+  // Anlaşma ile onu imzalayan ya da onaylayan Konsey kararı aynı gün girer: aynı haberin ikinci kopyası olur.
+  const avtaleVar = [...tekil.values()].some((k) => k.tur === 'AGREE_INTERNATION');
+  if (avtaleVar) for (const [c, k] of tekil) if (/^DEC/.test(k.tur) && INNGAAELSE.test(k.baslik)) tekil.delete(c);
   return [...tekil.values()].sort((a, b) => new Date(b.girdi) - new Date(a.girdi));
 }
 
@@ -80,7 +84,11 @@ async function liste() {
   }));
 }
 
-export default lagKilde({
+// İstem: EUR-Lex bir yayın yeridir; içerik karar veren ya da gönderen kuruma bağlanır.
+const TILSKRIVING = `- Rettsakten er vedtatt eller sendt av en bestemt institusjon (Rådet, Europakommisjonen, Europaparlamentet, EFTAs overvåkingsorgan ESA eller norske myndigheter). Si i første eller andre avsnitt hvem den kommer fra, og tilskriv innholdet den institusjonen («ifølge Rådet», «skriver ESA»). Nevn EUR-Lex bare som stedet rettsakten er publisert, aldri som avsender.
+- Presenter aldri vurderinger, mål eller forventninger i rettsakten som fakta.`;
+
+export const eurlexEtat = {
   navn: 'eurlex',
   avsender: 'EU (EUR-Lex)',
   kortnavn: 'EUR-Lex',
@@ -92,4 +100,7 @@ export default lagKilde({
   liste,
   les: () => ({ ingress: '', body: '' }), // kullanılmaz: metni side() getirir
   side: async (item) => ({ ingress: '', body: await belgeTekst(item.guid) }),
-});
+  tilskriving: TILSKRIVING,
+};
+
+export default lagKilde(eurlexEtat);

@@ -39,7 +39,7 @@ test('lesSonuclar: rettsakter med, rettssaker, forslag og rettelser ut', () => {
     rad('32026D2322R(01)', 'DEC', 'Corrigendum to Council Decision (EU) 2026/2322 … Norway'),
     rad('32026D9999', 'DEC', 'Corrigendum to Council Decision (EU) 2026/9999 … Norway'),
   ));
-  assert.deepEqual(k.map((x) => x.celex).sort(), ['22026A02323', '32026A04089', '32026D2322', 'E2026C03564', 'E2026C06132', 'E2026C1748']);
+  assert.deepEqual(k.map((x) => x.celex).sort(), ['22026A02323', '32026A04089', 'E2026C03564', 'E2026C06132', 'E2026C1748']); // 32026D2322 = avtalens inngåelse
   assert.deepEqual(k.find((x) => x.celex === '22026A02323'), { celex: '22026A02323', tur: 'AGREE_INTERNATION', baslik: AVTALE, girdi: '2026-10-20T09:00:00Z' });
 });
 
@@ -96,4 +96,24 @@ test('belgeTekst: ikke-HTML, tom kropp og 404 kaster med CELEX', async () => {
 
 test('liste.mjs: eurlex er med i KILDER', () => {
   assert.ok(KILDER.some((k) => k.navn === 'eurlex'));
+});
+
+// ── Sluttgjennomgang ───────────────────────────────────────────────────
+import { eurlexEtat } from './kilder/eurlex.mjs';
+import { prompt } from './kilder/pressemelding.mjs';
+
+test('lesSonuclar: Rådets vedtak om inngåelse faller ut når avtalen selv er med', () => {
+  const vedtak = rad('32026D2322', 'DEC', 'Council Decision (EU) 2026/2322 of 9 October 2026 on the conclusion of the Agreement between the European Union and the Kingdom of Norway laying down the rules for participation');
+  assert.deepEqual(lesSonuclar(svar(rad('22026A02323', 'AGREE_INTERNATION', AVTALE), vedtak)).map((x) => x.celex), ['22026A02323']);
+  const signering = rad('32026D0442', 'DEC', 'Council Decision 2026/442 of 17 February 2026 on the signing of the Agreement between the European Union and the Kingdom of Norway laying down the rules');
+  assert.deepEqual(lesSonuclar(svar(signering)).map((x) => x.celex), ['32026D0442'], 'uten avtalen i samme svar beholdes vedtaket');
+});
+
+test('prompt: EUR-Lex tilskriver institusjonen, ikke databasen; andre kilder uendret', () => {
+  const item = { title: 'EFTA Surveillance Authority Decision … Norway', description: '' };
+  const p = prompt(eurlexEtat, item, { ingress: '', body: 'tekst' });
+  assert.match(p, /Nevn EUR-Lex bare som stedet/);
+  assert.doesNotMatch(p, /«ifølge EUR-Lex»/);
+  const vanlig = prompt({ ...eurlexEtat, tilskriving: undefined, avsender: 'Statnett', kortnavn: 'Statnett' }, item, { ingress: '', body: 'tekst' });
+  assert.match(vanlig, /«ifølge Statnett»/);
 });
