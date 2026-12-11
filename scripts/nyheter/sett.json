@@ -19955,7 +19955,27 @@
     "medier:dfe35c5e51aac032": "2026-12-11T15:01:00.710Z",
     "medier:466231bcbc91728a": "2026-12-11T15:01:00.710Z",
     "medier:7cbf5fab6dfb6cd1": "2026-12-11T15:01:00.710Z",
-    "medier:fc36bfb90a8ef3fa": "2026-12-11T15:01:00.710Z"
+    "medier:fc36bfb90a8ef3fa": "2026-12-11T15:01:00.710Z",
+    "medier:78f1bc34d581e768": "2026-12-11T17:01:02.876Z",
+    "medier:21a37266f3ad7fac": "2026-12-11T17:01:02.876Z",
+    "medier:22704913384e8e63": "2026-12-11T17:01:02.876Z",
+    "medier:377051f545a6bfe4": "2026-12-11T17:01:02.876Z",
+    "medier:d6fcdf471d10b375": "2026-12-11T17:01:02.876Z",
+    "medier:c4c9d1a2847685e0": "2026-12-11T17:01:02.876Z",
+    "medier:fcf85cf89eef03f5": "2026-12-11T17:01:02.876Z",
+    "norgesbank-presse:12a22cc9-5b8b-4a37-a8fd-cf23fec44534": "2026-12-11T17:01:02.876Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168985": "2026-12-11T17:01:02.876Z",
+    "medier:3d313f695aed3f14": "2026-12-11T17:01:02.876Z",
+    "medier:171b5ae742d45754": "2026-12-11T17:01:02.876Z",
+    "medier:c03dccdae9e33caa": "2026-12-11T17:01:02.876Z",
+    "medier:0b081c9752b2ccf1": "2026-12-11T17:01:02.876Z",
+    "medier:c360448c6e9fd0e4": "2026-12-11T17:01:02.876Z",
+    "medier:596bd1308c544548": "2026-12-11T17:01:02.876Z",
+    "medier:afd88d22dc413875": "2026-12-11T17:01:02.876Z",
+    "medier:207244ff8c69a299": "2026-12-11T17:01:02.876Z",
+    "medier:4c90e3c323c68288": "2026-12-11T17:01:02.876Z",
+    "medier:0872c1f18a6ef444": "2026-12-11T17:01:02.876Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-rosten-apnet-etter-omfattende-fjellsikringsarbeid/": "2026-12-11T17:01:02.876Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20032,11 +20052,6 @@
       "antall": 1,
       "melding": "Gemini: çok fazla deneme",
       "tid": "2026-12-10T17:01:07.801Z"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-rosten-apnet-etter-omfattende-fjellsikringsarbeid/": {
-      "antall": 1,
-      "melding": "Gemini: çok fazla deneme",
-      "tid": "2026-12-11T11:01:04.539Z"
     }
   },
   "kilder": {
@@ -20081,60 +20096,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:46a5f909d2542c36": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "medier:4145fe7b550ea849": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "medier:31af7f0e946d773e": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "medier:6153ebbebd3708fb": {
-      "p": 83,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "medier:68c0cc168b58fbb1": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "medier:1c9eee020354906c": {
-      "p": 73,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "medier:fb362901a1c1be78": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "medier:c793acc78c4f554d": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
-    "regjeringen:3196278": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T17:03:46.633Z",
-      "k": "karar"
-    },
     "medier:1fab1683f7fddab3": {
       "p": 56,
       "v": "d4603fe2f6aa",
@@ -22263,6 +22224,42 @@
       "p": 54,
       "v": "d4603fe2f6aa",
       "t": "2026-12-11T15:03:49.482Z",
+      "k": "karar"
+    },
+    "medier:3d313f695aed3f14": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T17:03:11.939Z",
+      "k": "karar"
+    },
+    "medier:c360448c6e9fd0e4": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T17:03:11.939Z",
+      "k": "karar"
+    },
+    "medier:afd88d22dc413875": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T17:03:11.939Z",
+      "k": "karar"
+    },
+    "medier:4c90e3c323c68288": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T17:03:11.939Z",
+      "k": "karar"
+    },
+    "norgesbank-presse:12a22cc9-5b8b-4a37-a8fd-cf23fec44534": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T17:03:11.939Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168985": {
+      "p": 43,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T17:03:11.939Z",
       "k": "karar"
     }
   }
