@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-11T21:06:37.390Z",
+  "hentet": "2026-12-11T23:05:50.476Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -14,12 +14,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 2,
-          "tekst": "Det finnes svake lag i snødekket som kan påvirkes av en skiløper eller snøskuter. Fjernutløsning av skred er mulig.\nFersk fokksnø kan også føre til snøskred."
+          "tekst": "Snøskred kan løses ut av skiløpere eller snøskutere i mange himmelretninger. Fjernutløsning av skred er mulig."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 2,
           "tekst": "Snøskred kan løses ut av skiløpere eller snøskutere i mange himmelretninger. Fjernutløsning av skred er mulig."
         }
@@ -31,12 +31,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Snøen og skredproblemet er å finne i enkelte forsenkinger og renner. Det er lite snø og avblåst ellers i terrenget."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
           "tekst": "Snøen og skredproblemet er å finne i enkelte forsenkinger og renner. Det er lite snø og avblåst ellers i terrenget."
         }
@@ -48,14 +48,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 1,
-          "tekst": "Fokksnøflakene stabiliserer seg gradvis. Vær obs der det har lastet inn mye snø de siste dagene."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Fokksnøflakene stabiliserer seg gradvis. Vær obs der det har lastet inn mye snø tidligere i uken."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Økende vind kan danne ferske fokksnøflak i enkelte heng som kan være lett å løse ut."
         }
       ]
     },
@@ -65,14 +65,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Fokksnøflakene stabiliserer seg gradvis. Vær obs der det har lastet inn mye snø de siste dagene."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 2,
-          "tekst": "Fokksnøflakene stabiliserer seg gradvis. Vær obs der det har lastet inn mye snø de siste dagene."
+          "tekst": "Økende vind kan danne ferske fokksnøflak i enkelte heng som kan være lett å løse ut."
         }
       ]
     },
@@ -82,14 +82,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "Vær forsiktig der det ligger fokksnø i høyden."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Vær forsiktig der det ligger ferske fokksnøflak, særlig der de er myke og tynne nok til at skikjører kan påvirke dem."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Vindøkning fra sørøst kan danne ferske fokksnøflak som kan være lett å løse ut for en skikjører."
         }
       ]
     },
@@ -99,14 +99,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "Vær varsom i terrengformasjoner hvor det har lagt seg fokksnø de siste dagene, særlig i høyden."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Generelt stabilt, men vær varsom i bratt terreng der det ligger små fokksnøflak som kan være lett å løse ut."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 1,
+          "tekst": "Vær varsom i bratt terreng der det ligger fokksnøflak. Vindøkning kan danne ferske fokksnøflak som kan være lette å påvirke."
         }
       ]
     },
@@ -116,12 +116,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "En skikjører kan lett løse ut skred. Vær forsiktig i områder med fersk fokksnø i høyden."
+          "dato": "2026-12-12",
+          "nivaa": 1,
+          "tekst": "Vær forsiktig i områder med fersk fokksnø i høyden."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
           "tekst": "Vær forsiktig i områder med fersk fokksnø i høyden."
         }
@@ -133,14 +133,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "Fokksnøflakene stabiliserer seg gradvis. Der det har lastet inn mye snø de siste dagene kan skred bli store."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Fokksnøflakene stabiliserer seg gradvis. Vær obs der det har lastet inn mye snø de siste dagene."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Økende vind kan danne ferske fokksnøflak i enkelte heng som kan være lett å løse ut."
         }
       ]
     },
@@ -150,12 +150,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Vær forsiktig i områder med fersk fokksnø i høyden."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
           "tekst": "Vær forsiktig i områder med fersk fokksnø i høyden."
         }
@@ -167,14 +167,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "En skikjører kan lett løse ut skred. Vær forsiktig i områder med fersk fokksnø i høyden."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fokksnøflak i høyden."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Vindøkning vil gi ferske fokksnøflak i leheng, hvor det vil være lett å løse ut skred."
         }
       ]
     },
@@ -184,14 +184,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "En skikjører kan lett løse ut skred. Vær forsiktig i områder med fersk fokksnø i høyden."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fokksnøflak i høyden."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Vindøkning vil gi ferske fokksnøflak i leheng, hvor det vil være lett å løse ut skred."
         }
       ]
     },
@@ -201,14 +201,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "En skikjører kan lett løse ut skred. Vær forsiktig i områder med fersk fokksnø i høyden."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fokksnøflak i høyden."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Vindøkning vil gi ferske fokksnøflak i leheng, hvor det vil være lett å løse ut skred."
         }
       ]
     },
@@ -218,14 +218,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "Vær forsiktig i områder med fersk fokksnø i høyden."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fokksnøflak i høyden."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Vindøkning vil gi ferske fokksnøflak i leheng, hvor det vil være lett å løse ut skred."
         }
       ]
     },
@@ -235,14 +235,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 3,
-          "tekst": "Stedvis krevende forhold i fjellet. Store fokksnøflak fra torsdag trenger tid på å stabilisere seg. En skiløper kan løse ut store skred (str.3)."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Vær varsom i terreng som har samla fokksnø tidligere i uka. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Vær varsom i terreng som har samla fokksnø. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
         }
       ]
     },
@@ -252,12 +252,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 3,
-          "tekst": "Stedvis krevende forhold i fjellet. Store fokksnøflak fra torsdag trenger tid på å stabilisere seg. En skiløper kan løse ut store skred (str.3)."
+          "dato": "2026-12-12",
+          "nivaa": 2,
+          "tekst": "Vær varsom i terreng som har samla fokksnø. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 2,
           "tekst": "Vær varsom i terreng som har samla fokksnø. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
         }
@@ -269,12 +269,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 3,
-          "tekst": "Stedvis krevende forhold i fjellet. Store fokksnøflak fra torsdag trenger tid på å stabilisere seg. En skiløper kan løse ut store skred (str.3)."
+          "dato": "2026-12-12",
+          "nivaa": 2,
+          "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fersk fokksnø. Det finst også områder med vedvarende svake lag i fjellet."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 2,
           "tekst": "Lokalt ustabile forhold. Vær forsiktig i leområder med fersk fokksnø. Det finst også områder med vedvarende svake lag i fjellet."
         }
@@ -286,14 +286,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "Vær varsom i terreng som har samla fokksnø. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 2,
           "tekst": "Vær varsom i terreng som har samla fokksnø tidligere i uka. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 2,
+          "tekst": "Vær varsom i terreng som har samla fokksnø. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
         }
       ]
     },
@@ -303,12 +303,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 2,
-          "tekst": "Unngå bratte leområder. Et vedvarende svakt lag har snødd/føyket ned. Sprekker i snødekket og drønnelyder er tydelige tegn på ustabilitet."
+          "tekst": "Vær varsom i leområder der et vedvarende svakt lag har snødd/føyket ned. Sprekker i snødekket og drønnelyder er tydelige tegn på ustabilitet."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 2,
           "tekst": "Vær varsom i leområder der et vedvarende svakt lag har snødd/føyket ned. Sprekker i snødekket og drønnelyder er tydelige tegn på ustabilitet."
         }
@@ -320,12 +320,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 2,
-          "tekst": "Vær forsiktig der det ligger fersk fokksnø i høyfjellet. Husk at også mindre skred kan føre til store konsekvenser pga oppstikkende stein."
+          "dato": "2026-12-12",
+          "nivaa": 1,
+          "tekst": "Vær varsom i bratt terreng der det ligger fokksnøflak.\nHusk at også små skred kan føre til store konsekvenser pga oppstikkende stein."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
           "tekst": "Vær varsom i bratt terreng der det ligger fokksnøflak.\nHusk at også små skred kan føre til store konsekvenser pga oppstikkende stein."
         }
@@ -337,14 +337,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Vær varsom der det ligger fersk vindtransportert snø, ellers stort sett stabile forhold."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
-          "tekst": "Vær varsom der det ligger fersk vindtransportert snø, ellers stort sett stabile forhold."
+          "tekst": "Litt nysnø fører til ustabile nysnøflak i enkelte leområder, ellers stort sett stabile forhold."
         }
       ]
     },
@@ -354,12 +354,12 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 1,
-          "tekst": "Lite snø og liten snøskredfare."
+          "tekst": "Vær varsom i bratt terreng i høyfjellet der det ligger fokksnøflak."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
           "tekst": "Vær varsom i bratt terreng i høyfjellet der det ligger fokksnøflak."
         }
@@ -371,14 +371,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Vær varsom der det ligger fersk vindtransportert snø, ellers stort sett stabile forhold."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
-          "tekst": "Vær varsom der det ligger fersk vindtransportert snø, ellers stort sett stabile forhold."
+          "tekst": "Ver forsiktig i leområder som samlar fokksnø. Hugs at også små skred kan få store konsekvensar pga oppstikkande stein."
         }
       ]
     },
@@ -388,14 +388,14 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
-          "nivaa": 1,
-          "tekst": "Lite snø og liten snøskredfare."
-        },
-        {
           "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Vær varsom i bratt terreng i høyfjellet der det ligger fokksnøflak."
+        },
+        {
+          "dato": "2026-12-13",
+          "nivaa": 1,
+          "tekst": "Nysnø fører til ustabile nysnøflak i enkelte leområder i høyfjellet, ellers stort sett stabile forhold."
         }
       ]
     },
@@ -405,17 +405,17 @@
       "type": "A",
       "dager": [
         {
-          "dato": "2026-12-11",
+          "dato": "2026-12-12",
           "nivaa": 1,
           "tekst": "Vær varsom i leområder i høyfjellet som har samlet fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
         },
         {
-          "dato": "2026-12-12",
+          "dato": "2026-12-13",
           "nivaa": 1,
-          "tekst": "Vær varsom i leområder i høyfjellet som har samlet fokksnø. Husk at også små skred kan få store konsekvenser pga oppstikkende stein."
+          "tekst": "Nysnø fører til ustabile nysnøflak i enkelte leområder, ellers stort sett stabile forhold."
         }
       ]
     }
   ],
-  "endret": "2026-12-11T15:13:01.551Z"
+  "endret": "2026-12-11T23:05:50.476Z"
 }
