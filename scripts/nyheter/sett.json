@@ -19835,7 +19835,39 @@
     "medier:41005151967bcc95": "2026-12-11T09:01:05.485Z",
     "medier:4d4eb3bf9531b755": "2026-12-11T09:01:05.485Z",
     "medier:71b28da3c9412d03": "2026-12-11T09:01:05.485Z",
-    "regjeringen:3196829": "2026-12-11T09:01:05.485Z"
+    "regjeringen:3196829": "2026-12-11T09:01:05.485Z",
+    "medier:52ff4df640fbfd92": "2026-12-11T11:01:04.539Z",
+    "medier:17e9e3a37ba94cc4": "2026-12-11T11:01:04.539Z",
+    "medier:276003025425d921": "2026-12-11T11:01:04.539Z",
+    "regjeringen:3196879": "2026-12-11T11:01:04.539Z",
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-tysvaer-kommune-i-rogaland": "2026-12-11T11:01:04.539Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812": "2026-12-11T11:01:04.539Z",
+    "medier:1c1b1742e44a2001": "2026-12-11T11:01:04.539Z",
+    "medier:a7bee948c94a5fbc": "2026-12-11T11:01:04.539Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/rv13-sor-for-hjelmeland-stenges-en-kort-periode-grunnet-sprengningsarbeid-ved-utsikten-motell/": "2026-12-11T11:01:04.539Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810": "2026-12-11T11:01:04.539Z",
+    "medier:576c1b0e7ede0275": "2026-12-11T11:01:04.539Z",
+    "medier:9829421e762d013f": "2026-12-11T11:01:04.539Z",
+    "medier:939097a81132d1a5": "2026-12-11T11:01:04.539Z",
+    "medier:af973ffb70e69548": "2026-12-11T11:01:04.539Z",
+    "medier:c3a8c0e1b4d311cf": "2026-12-11T11:01:04.539Z",
+    "regjeringen:3196764": "2026-12-11T11:01:04.539Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/utvidet-nattestenging-i-byfjordtunnelen/": "2026-12-11T11:01:04.539Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806": "2026-12-11T11:01:04.539Z",
+    "medier:7986bfd9346108a9": "2026-12-11T11:01:04.539Z",
+    "medier:4c5bf12e0cdcbae9": "2026-12-11T11:01:04.539Z",
+    "medier:803d12f0e34b3bce": "2026-12-11T11:01:04.539Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805": "2026-12-11T11:01:04.539Z",
+    "medier:36af0bcdc8973036": "2026-12-11T11:01:04.539Z",
+    "medier:8a3daeb1514623b2": "2026-12-11T11:01:04.539Z",
+    "regjeringen:3196682": "2026-12-11T11:01:04.539Z",
+    "met:snow:deler-av-vestlandet-sor-for-stad:2026-12-13": "2026-12-11T11:01:04.539Z",
+    "met:snow:deler-av-agder:2026-12-12": "2026-12-11T11:01:04.539Z",
+    "medier:d8e35b80c6103497": "2026-12-11T11:01:04.539Z",
+    "medier:a62bdf3dd72e239d": "2026-12-11T11:01:04.539Z",
+    "medier:6cb4cd77e39bb8fb": "2026-12-11T11:01:04.539Z",
+    "regjeringen:3196877": "2026-12-11T11:01:04.539Z",
+    "regjeringen:3196891": "2026-12-11T11:01:04.539Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19912,6 +19944,11 @@
       "antall": 1,
       "melding": "Gemini: çok fazla deneme",
       "tid": "2026-12-10T17:01:07.801Z"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-rosten-apnet-etter-omfattende-fjellsikringsarbeid/": {
+      "antall": 1,
+      "melding": "Gemini: çok fazla deneme",
+      "tid": "2026-12-11T11:01:04.539Z"
     }
   },
   "kilder": {
@@ -19956,132 +19993,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:6ffb7ab384c5b447": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:87d0f8ba07dd8842": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:67b2f8b7c808bf03": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:fa42d201ef390dca": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:99202bfd39be8ebd": {
-      "p": 38,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:4d93f04fedf7ad1d": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:f5e5ac677ec95568": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:ae01fa38268904eb": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:3cf91e9102638057": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "medier:6117205124611c6f": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/tre-av-fire-kommunar-har-lagterskeltilbod-innan-psykisk-helse-for-barn-og-unge": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "regjeringen:3195364": {
-      "p": 83,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "regjeringen:3196250": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "regjeringen:3196238": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "nkom:b9322d7a-4588-4851-bedd-b9c101c89075": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "sykling:https://sykling.no/?p=28541": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/skrev-hopphistorie--na-haper-hopplandslaget-pa-mer-suksess-i-titisee-neustadt/": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168952": {
-      "p": 33,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2723": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2719": {
-      "p": 30,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712": {
-      "p": 42,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T11:03:08.999Z",
-      "k": "karar"
-    },
     "medier:7886552674d3b29c": {
       "p": 49,
       "v": "d4603fe2f6aa",
@@ -22228,6 +22139,114 @@
       "p": 54,
       "v": "d4603fe2f6aa",
       "t": "2026-12-11T09:03:40.366Z",
+      "k": "karar"
+    },
+    "medier:d8e35b80c6103497": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "medier:1c1b1742e44a2001": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "medier:576c1b0e7ede0275": {
+      "p": 64,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "medier:7986bfd9346108a9": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "medier:36af0bcdc8973036": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "regjeringen:3196879": {
+      "p": 67,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "regjeringen:3196877": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "regjeringen:3196764": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "regjeringen:3196891": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "regjeringen:3196682": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-tysvaer-kommune-i-rogaland": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-rosten-apnet-etter-omfattende-fjellsikringsarbeid/": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/rv13-sor-for-hjelmeland-stenges-en-kort-periode-grunnet-sprengningsarbeid-ved-utsikten-motell/": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/utvidet-nattestenging-i-byfjordtunnelen/": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810": {
+      "p": 34,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806": {
+      "p": 39,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T11:03:29.731Z",
       "k": "karar"
     }
   }

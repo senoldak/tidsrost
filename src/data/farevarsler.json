@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-11T09:03:50.401Z",
+  "hentet": "2026-12-11T11:05:25.415Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,21 +7,34 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-11T09:01:10+00:00",
+  "sistEndretHosMet": "2026-12-11T11:05:15+00:00",
   "varsler": [
     {
-      "id": "2.49.0.1.578.0.261210220000.7012_1_0",
+      "id": "2.49.0.1.578.0.20261211075153.008",
       "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Fisker",
-      "domene": "hav",
-      "start": "2026-12-10T23:00:00+00:00",
-      "slutt": "2026-12-11T10:00:00+00:00",
-      "beskrivelse": "Nordvest sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
+      "hendelse": "Snø",
+      "omrade": "Deler av Agder",
+      "domene": "land",
+      "start": "2026-12-12T23:00:00+00:00",
+      "slutt": "2026-12-13T23:00:00+00:00",
+      "beskrivelse": "Det er ventet 10-20 cm snø på 24 timer, mest i ytre strøk. På kysten kan nedbøren i perioder komme som sludd.",
+      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme.",
+      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261211090459.038",
+      "niva": "gult",
+      "hendelse": "Snø",
+      "omrade": "Deler av Vestlandet sør for Stad",
+      "domene": "land",
+      "start": "2026-12-13T03:00:00+00:00",
+      "slutt": "2026-12-14T03:00:00+00:00",
+      "beskrivelse": "Det er ventet 5–15 cm snø på 24 timer. Faren øker først i sør. Enkelte områder i ytre strøk kan oppleve mindre snø. På kysten kan nedbøren komme periodevis som sludd, særlig fra søndag kveld.",
+      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme. Mulighet for stengte veier på fjellet: Snøfokk i fjellet gir redusert sikt og mulighet for kolonnekjøring eller stengte veier.",
+      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     }
   ],
-  "endret": "2026-12-11T09:03:50.401Z"
+  "endret": "2026-12-11T11:05:25.415Z"
 }
