@@ -19867,7 +19867,41 @@
     "medier:a62bdf3dd72e239d": "2026-12-11T11:01:04.539Z",
     "medier:6cb4cd77e39bb8fb": "2026-12-11T11:01:04.539Z",
     "regjeringen:3196877": "2026-12-11T11:01:04.539Z",
-    "regjeringen:3196891": "2026-12-11T11:01:04.539Z"
+    "regjeringen:3196891": "2026-12-11T11:01:04.539Z",
+    "medier:545ac6341b0b425c": "2026-12-11T13:01:07.678Z",
+    "medier:e4bcb5e21ba196ae": "2026-12-11T13:01:07.678Z",
+    "medier:a4f8f5878fc2f5f5": "2026-12-11T13:01:07.678Z",
+    "regjeringen:3196931": "2026-12-11T13:01:07.678Z",
+    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/regjeringens-spillemiddeltildeling-sikrer-fortsatt-god-fart-i-norsk-idrett/": "2026-12-11T13:01:07.678Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2799": "2026-12-11T13:01:07.678Z",
+    "eurlex:32026R2724": "2026-12-11T13:01:07.678Z",
+    "medier:3d54d941302d695d": "2026-12-11T13:01:07.678Z",
+    "medier:6925d4741b38f877": "2026-12-11T13:01:07.678Z",
+    "medier:741b201fa8647d71": "2026-12-11T13:01:07.678Z",
+    "medier:792c5c41f8648d24": "2026-12-11T13:01:07.678Z",
+    "medier:849de42b47dd4ddd": "2026-12-11T13:01:07.678Z",
+    "medier:bae67af3c88cb7d6": "2026-12-11T13:01:07.678Z",
+    "medier:9eefc63222cdb6ad": "2026-12-11T13:01:07.678Z",
+    "medier:dc838763b17d2cea": "2026-12-11T13:01:07.678Z",
+    "medier:13f774382fdd2fb3": "2026-12-11T13:01:07.678Z",
+    "medier:17569e429d0d7c8b": "2026-12-11T13:01:07.678Z",
+    "medier:5fa7c41cf904336d": "2026-12-11T13:01:07.678Z",
+    "medier:31e2b47bf878034a": "2026-12-11T13:01:07.678Z",
+    "medier:9dcaf21b4bde8de1": "2026-12-11T13:01:07.678Z",
+    "medier:c2d6335a33bf2ae3": "2026-12-11T13:01:07.678Z",
+    "medier:a8c3c2ecd2d0d8a1": "2026-12-11T13:01:07.678Z",
+    "medier:5591d43b417c12a5": "2026-12-11T13:01:07.678Z",
+    "medier:9522932009c7822c": "2026-12-11T13:01:07.678Z",
+    "medier:f2a9fd36c46967b7": "2026-12-11T13:01:07.678Z",
+    "medier:d14c9997ca0349b1": "2026-12-11T13:01:07.678Z",
+    "medier:42af2e296ee704af": "2026-12-11T13:01:07.678Z",
+    "medier:e24a07c8f39e0f68": "2026-12-11T13:01:07.678Z",
+    "medier:9bec905a91ebf139": "2026-12-11T13:01:07.678Z",
+    "medier:adb66346edaa8128": "2026-12-11T13:01:07.678Z",
+    "medier:d21e9ee3b1c750cf": "2026-12-11T13:01:07.678Z",
+    "medier:894a72ea330d6725": "2026-12-11T13:01:07.678Z",
+    "medier:eb08163448592410": "2026-12-11T13:01:07.678Z",
+    "medier:cae86f9c1358209d": "2026-12-11T13:01:07.678Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -19993,96 +20027,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:7886552674d3b29c": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "medier:a2295fa16a1e4199": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "medier:0eb1a57ad1d279ed": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "medier:ebc76b8902cc641d": {
-      "p": 86,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "medier:d58f8e0a2551ee24": {
-      "p": 37,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "medier:95b803913cc1cece": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "medier:d6e11b191df434f9": {
-      "p": 81,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "regjeringen:3196244": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-snasavatnet/": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/spillemidler-til-utstyr-snart-apner-soknadsportalen/": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "svomming:https://svomming.no/?post_type=nyheter&p=45065": {
-      "p": 40,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168955": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168954": {
-      "p": 35,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2715": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
-    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/kjoper-du-transporttjenester-snart-ma-du-passe-pa-dette/": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-08T13:03:28.826Z",
-      "k": "karar"
-    },
     "medier:5d7f379faceb47d9": {
       "p": 37,
       "v": "d4603fe2f6aa",
@@ -22247,6 +22191,96 @@
       "p": 58,
       "v": "d4603fe2f6aa",
       "t": "2026-12-11T11:03:29.731Z",
+      "k": "karar"
+    },
+    "medier:d21e9ee3b1c750cf": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:5591d43b417c12a5": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:3d54d941302d695d": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:1e96c629f817797f": {
+      "p": 80,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:849de42b47dd4ddd": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:dc838763b17d2cea": {
+      "p": 27,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:9bec905a91ebf139": {
+      "p": 76,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:17569e429d0d7c8b": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:d14c9997ca0349b1": {
+      "p": 79,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:31e2b47bf878034a": {
+      "p": 43,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "medier:c2d6335a33bf2ae3": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "regjeringen:3196931": {
+      "p": 64,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/regjeringens-spillemiddeltildeling-sikrer-fortsatt-god-fart-i-norsk-idrett/": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2799": {
+      "p": 41,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
+      "k": "karar"
+    },
+    "eurlex:32026R2724": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-11T13:03:30.687Z",
       "k": "karar"
     }
   }
