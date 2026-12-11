@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-11",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-11T09:51:05.239Z",
+  "saker": [
+    {
+      "slug": "kort-fortalt-10-desember-2026",
+      "tittel": "Kort fortalt 10. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 10. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "eier-slukket-brann-i-enebolig-i-levanger",
+      "tittel": "Eier slukket brann i enebolig i Levanger",
+      "ingress": "En beboer klarte selv å slukke en brann i en panelovn i en bolig i Levanger. Vedkommende ble sjekket av helsepersonell etter å ha fått i seg røyk."
+    },
+    {
+      "slug": "wegovy-blir-tilgjengelig-som-tablett-pa-norske-apotek-i-januar",
+      "tittel": "Wegovy blir tilgjengelig som tablett på norske apotek i januar",
+      "ingress": "Fra 4. januar kan pasienter få tak i den nye slankemedisinen i pilleform. Legemiddelet krever daglig inntak, i motsetning til sprøytevarianten som tas ukentlig."
+    },
+    {
+      "slug": "trondheim-spektrum-rammet-av-storbrann",
+      "tittel": "Trondheim Spektrum rammet av storbrann",
+      "ingress": "Det brenner kraftig i Trondheim Spektrum torsdag kveld, og deler av bygget har kollapset. Nødetatene har ikke kontroll på brannen."
+    },
+    {
+      "slug": "gadi-eisenkot-overtar-som-ny-statsminister-i-israel",
+      "tittel": "Gadi Eisenkot overtar som ny statsminister i Israel",
+      "ingress": "Benjamin Netanyahus tid som israelsk statsminister er over ettersom Knesset torsdag godkjente Gadi Eisenkots nye regjering."
+    },
+    {
+      "slug": "kort-fortalt-11-desember-2026",
+      "tittel": "Kort fortalt 11. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 11. desember 2026, med lenke til hele saken hos avsenderen."
+    }
+  ]
+}
