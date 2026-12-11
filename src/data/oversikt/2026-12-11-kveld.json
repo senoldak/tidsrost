@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-11",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-11T17:51:00.456Z",
+  "saker": [
+    {
+      "slug": "bensin-og-diesel-blir-billigere-for-bilister",
+      "tittel": "Bensin og diesel blir billigere for bilister",
+      "ingress": "Fredag morgen falt drivstoffprisene markant over hele landet. Ifølge DrivstoffAppen er det nå mulig å fylle tanken til en langt lavere kostnad enn tidligere denne måneden."
+    },
+    {
+      "slug": "kronen-styrket-seg-denne-uken-5",
+      "tittel": "Kronen styrket seg denne uken",
+      "ingress": "En euro kostet 10,73 kroner, 2 øre mindre enn en uke tidligere. En dollar kostet 9,91 kroner, 4 øre mindre enn en uke tidligere."
+    },
+    {
+      "slug": "e6-i-rosten-er-ferdig-sikret-og-apen-for-trafikk",
+      "tittel": "E6 i Rosten er ferdig sikret og åpen for trafikk",
+      "ingress": "Statens vegvesen har avsluttet det omfattende sikringsarbeidet i Gudbrandsdalen. Vegen er nå åpnet for vanlig ferdsel etter en markering tirsdag."
+    }
+  ]
+}
