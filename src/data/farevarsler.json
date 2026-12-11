@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-11T19:07:44.607Z",
+  "hentet": "2026-12-11T21:06:30.246Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-11T19:07:38+00:00",
+  "sistEndretHosMet": "2026-12-11T21:05:43+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261211075153.008",
@@ -36,5 +36,5 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     }
   ],
-  "endret": "2026-12-11T19:07:44.607Z"
+  "endret": "2026-12-11T21:06:30.246Z"
 }
