@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-12T09:03:57.987Z",
+  "hentet": "2026-12-12T11:04:04.811Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -321,7 +321,7 @@
       "dager": [
         {
           "dato": "2026-12-12",
-          "nivaa": 1,
+          "nivaa": 2,
           "tekst": "Vær varsom i bratt terreng der det ligger fokksnøflak.\nHusk at også små skred kan føre til store konsekvenser pga oppstikkende stein."
         },
         {
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-11T23:05:50.476Z"
+  "endret": "2026-12-12T11:04:04.811Z"
 }
