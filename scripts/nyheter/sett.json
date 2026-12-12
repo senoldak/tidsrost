@@ -20086,7 +20086,17 @@
     "medier:81352fc6143537c7": "2026-12-12T07:00:59.855Z",
     "medier:f85e8f1b02dc2880": "2026-12-12T07:00:59.855Z",
     "medier:98ddd9eb545c2988": "2026-12-12T07:00:59.855Z",
-    "medier:61c917980262adc2": "2026-12-12T07:00:59.855Z"
+    "medier:61c917980262adc2": "2026-12-12T07:00:59.855Z",
+    "medier:d52946969334b294": "2026-12-12T09:00:57.658Z",
+    "medier:18f2c0d167ed9dbf": "2026-12-12T09:00:57.658Z",
+    "medier:5b5b81349268bd6a": "2026-12-12T09:00:57.658Z",
+    "medier:8f66298385e194e1": "2026-12-12T09:00:57.658Z",
+    "medier:0d2edf881a3eaa34": "2026-12-12T09:00:57.658Z",
+    "medier:52c1d2e1c2e21903": "2026-12-12T09:00:57.658Z",
+    "medier:887382b80e4d08b4": "2026-12-12T09:00:57.658Z",
+    "medier:2a39c176d112169c": "2026-12-12T09:00:57.658Z",
+    "medier:7c269299dc54fdb0": "2026-12-12T09:00:57.658Z",
+    "medier:8f65256c1714054d": "2026-12-12T09:00:57.658Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20207,84 +20217,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:37b6264e4736e4d5": {
-      "p": 33,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "medier:030c8216734a65af": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "medier:ce20535b4e1b5721": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "medier:e397f0430ee64b89": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "medier:693235fccd2e37ed": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "medier:5ffd8504d21b4e16": {
-      "p": 84,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "regjeringen:3196051": {
-      "p": 35,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "regjeringen:3196228": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "regjeringen:3196478": {
-      "p": 42,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/kunstbransjane-omsette-for-over-19-milliardar-kroner-i-2025": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/registrerte-aif-forvalteres-etterlevelse-av-hvitvaskingsloven/": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-publiserer-retningslinjer-for-risikovurdering-og-lopende-oppfolging/": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
-    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/uttak-icoc-og-fis-cup/": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T09:03:02.062Z",
-      "k": "karar"
-    },
     "medier:3c110957807a1316": {
       "p": 81,
       "v": "d4603fe2f6aa",
@@ -22257,6 +22189,12 @@
       "p": 52,
       "v": "d4603fe2f6aa",
       "t": "2026-12-12T07:02:21.327Z",
+      "k": "karar"
+    },
+    "medier:d52946969334b294": {
+      "p": 64,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T09:03:06.089Z",
       "k": "karar"
     }
   }
