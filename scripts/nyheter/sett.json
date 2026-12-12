@@ -20176,7 +20176,22 @@
     "medier:ba5c4c6cb907f5e8": "2026-12-12T15:00:56.970Z",
     "medier:b48c5da77e0ff1a5": "2026-12-12T15:00:56.970Z",
     "medier:5bc1dabda83414ec": "2026-12-12T15:00:56.970Z",
-    "medier:75b7e781a408fe4c": "2026-12-12T15:00:56.970Z"
+    "medier:75b7e781a408fe4c": "2026-12-12T15:00:56.970Z",
+    "medier:b7bc4997ddd57a91": "2026-12-12T17:01:02.476Z",
+    "medier:bb692006e6cd4c22": "2026-12-12T17:01:02.476Z",
+    "medier:d09faeb05a41fadd": "2026-12-12T17:01:02.476Z",
+    "medier:dcb1cd3f6a032a72": "2026-12-12T17:01:02.476Z",
+    "medier:47ce9aa1181bbdf2": "2026-12-12T17:01:02.476Z",
+    "medier:6f18a5be7cbdda97": "2026-12-12T17:01:02.476Z",
+    "medier:98b06f5831db89ee": "2026-12-12T17:01:02.476Z",
+    "medier:99ee898107606746": "2026-12-12T17:01:02.476Z",
+    "medier:32baa509eae3c913": "2026-12-12T17:01:02.476Z",
+    "medier:7c6c50c7d78f9307": "2026-12-12T17:01:02.476Z",
+    "medier:3e1f35f5ad2f4afe": "2026-12-12T17:01:02.476Z",
+    "medier:020ecf1ee3e23e09": "2026-12-12T17:01:02.476Z",
+    "medier:1f8f5e3ac357fda5": "2026-12-12T17:01:02.476Z",
+    "medier:a8c544ad95ac9b64": "2026-12-12T17:01:02.476Z",
+    "medier:4d534d71b8207277": "2026-12-12T17:01:02.476Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20297,138 +20312,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:25e2d0591bacae82": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "medier:5101ca7cc8bf613b": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "regjeringen:3196527": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/planter-og-dyrking/plantevernmidler/nytt-om-godkjenning-av-plantevernmidler": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/nhf-og-bama-pa-lag-for-sunnere-vaner/": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-er-videre-som-gruppevinner/": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "sykling:https://sykling.no/?p=28549": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "norfund:https://www.norfund.no/?p=29041": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168966": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2775": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T15:03:20.152Z",
-      "k": "karar"
-    },
-    "medier:6797bdb33032504f": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "medier:dd58e964f82b0e91": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "medier:e9173a616ac94f4f": {
-      "p": 81,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "medier:4016d658f4b33106": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "medier:18a7d8fc344ac633": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "medier:dd7cbfe37287c0e4": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "medier:0c519d07f42a45e6": {
-      "p": 81,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "medier:05b06e5c7d14965e": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "regjeringen:3196052": {
-      "p": 40,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/": {
-      "p": 73,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "sykling:https://sykling.no/?p=28551": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168967": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-09T17:03:27.229Z",
-      "k": "karar"
-    },
     "medier:dd3cecd3cd6607c6": {
       "p": 86,
       "v": "d4603fe2f6aa",
@@ -22203,6 +22086,48 @@
       "p": 42,
       "v": "d4603fe2f6aa",
       "t": "2026-12-12T15:02:42.580Z",
+      "k": "karar"
+    },
+    "medier:b7bc4997ddd57a91": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T17:02:53.460Z",
+      "k": "karar"
+    },
+    "medier:d09faeb05a41fadd": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T17:02:53.460Z",
+      "k": "karar"
+    },
+    "medier:47ce9aa1181bbdf2": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T17:02:53.460Z",
+      "k": "karar"
+    },
+    "medier:a8c544ad95ac9b64": {
+      "p": 78,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T17:02:53.460Z",
+      "k": "karar"
+    },
+    "medier:99ee898107606746": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T17:02:53.460Z",
+      "k": "karar"
+    },
+    "medier:7c6c50c7d78f9307": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T17:02:53.460Z",
+      "k": "karar"
+    },
+    "medier:020ecf1ee3e23e09": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-12T17:02:53.460Z",
       "k": "karar"
     }
   }

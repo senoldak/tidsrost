@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-12T15:02:44.909Z",
+  "hentet": "2026-12-12T17:03:32.546Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-12T15:02:41+00:00",
+  "sistEndretHosMet": "2026-12-12T17:03:23+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261212100000.4023_7_0",
@@ -231,5 +231,5 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
     }
   ],
-  "endret": "2026-12-12T15:02:44.909Z"
+  "endret": "2026-12-12T17:03:32.546Z"
 }
