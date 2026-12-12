@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-12",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-12T13:50:56.377Z",
+  "saker": [
+    {
+      "slug": "jens-stoltenberg-apner-for-okte-skattelettelser-pa-arbeid",
+      "tittel": "Jens Stoltenberg åpner for økte skattelettelser på arbeid",
+      "ingress": "Finansministeren signaliserer muligheten for større kutt i skatt på arbeidsinntekt i det kommende skatteforliket, samtidig som regjeringen vurderer å fjerne enkelte subsidier."
+    },
+    {
+      "slug": "oslo-universitetssykehus-setter-inn-tiltak-for-a-sikre-tidlig-ultralyd",
+      "tittel": "Oslo universitetssykehus setter inn tiltak for å sikre tidlig ultralyd",
+      "ingress": "Etter to måneder med avvisninger av gravide ved Ullevål sykehus, iverksettes nå hastetiltak for å sikre at alle får tilbudet de har krav på."
+    }
+  ]
+}
