@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-12T13:05:44.675Z",
+  "hentet": "2026-12-12T15:02:44.909Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-12T13:04:52+00:00",
+  "sistEndretHosMet": "2026-12-12T15:02:41+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261212100000.4023_7_0",
@@ -60,19 +60,6 @@
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261211075153.008",
-      "niva": "gult",
-      "hendelse": "Snø",
-      "omrade": "Deler av Agder",
-      "domene": "land",
-      "start": "2026-12-12T23:00:00+00:00",
-      "slutt": "2026-12-13T23:00:00+00:00",
-      "beskrivelse": "Det er ventet 10-20 cm snø på 24 timer, mest i ytre strøk. På kysten kan nedbøren i perioder komme som sludd.",
-      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme.",
-      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     },
     {
       "id": "2.49.0.1.578.0.20261212104237.016",
@@ -244,5 +231,5 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
     }
   ],
-  "endret": "2026-12-12T13:05:44.675Z"
+  "endret": "2026-12-12T15:02:44.909Z"
 }
