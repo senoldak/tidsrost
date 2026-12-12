@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-12",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-12T09:50:58.738Z",
+  "saker": [
+    {
+      "slug": "barnehagestreiken-utvides-med-337-nye-ansatte-fra-mandag",
+      "tittel": "Barnehagestreiken utvides med 337 nye ansatte fra mandag",
+      "ingress": "Fagforbundet, Utdanningsforbundet og Delta utvider streiken i barnehagesektoren fra mandag 14. desember. Totalt vil 648 ansatte være i streik etter opptrappingen."
+    },
+    {
+      "slug": "usas-ambassador-i-mote-om-gruvedrift-i-finnmark",
+      "tittel": "USAs ambassadør i møte om gruvedrift i Finnmark",
+      "ingress": "USAs ambassadør Michael Edward Kavoukjian møtte torsdag kveld ledelsen i gruveselskapet Grangex og ordføreren i Sør-Varanger til en samtale i Tromsø om Sydvaranger Gruve."
+    },
+    {
+      "slug": "regjeringen-setter-av-milliarder-til-billigere-manedskort",
+      "tittel": "Regjeringen setter av milliarder til billigere månedskort",
+      "ingress": "Fra våren 2027 kan månedskort på kollektivtransport bli billigere. Målet er en gjennomsnittspris på 499 kroner, men fylkene skal bestemme prisene."
+    },
+    {
+      "slug": "skyting-ved-islamsk-senter-i-milwaukee-i-usa",
+      "tittel": "Skyting ved islamsk senter i Milwaukee i USA",
+      "ingress": "Én person er drept og en annen kritisk såret etter en skyting ved et islamsk senter i Milwaukee. Politiet betegner angrepet som målrettet mot det muslimske miljøet."
+    },
+    {
+      "slug": "ukraina-og-russland-enige-om-tre-korte-vapenhviler",
+      "tittel": "Ukraina og Russland enige om tre korte våpenhviler",
+      "ingress": "Ukrainske og russiske myndigheter har kommet fram til en avtale om tre korte stanser i kampene i løpet av jule- og nyttårsfeiringen, viser det seg etter samtaler med USAs leder."
+    }
+  ]
+}
