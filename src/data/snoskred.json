@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-13T01:02:59.545Z",
+  "hentet": "2026-12-13T09:03:25.436Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -15,7 +15,7 @@
       "dager": [
         {
           "dato": "2026-12-13",
-          "nivaa": 2,
+          "nivaa": 3,
           "tekst": "Snøskred kan løses ut av skiløpere eller snøskutere i mange himmelretninger. Fjernutløsning av skred er mulig."
         },
         {
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-12T23:03:10.127Z"
+  "endret": "2026-12-13T09:03:25.436Z"
 }
