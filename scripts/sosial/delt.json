@@ -1,31 +1,5 @@
 {
   "_sinir": {},
-  "norge-tok-seier-og-andreplass-pa-skiskytterstafettene-i-hochfilzen": {
-    "tarih": "2026-12-06T15:06:16.777Z",
-    "ig_story": "18124665175760798",
-    "fb_post": "1343803192154866_122123233173509504",
-    "fb_story": "2673948339788511",
-    "ig_reels": "18424591573085087",
-    "fb_reels": "2527782584426807",
-    "reels": {
-      "gun": "2026-12-07",
-      "dilim": "morgen"
-    },
-    "ig_post": "18361205374171996",
-    "zaman": {
-      "ig_post": "2026-12-07T12:50:48.341Z"
-    }
-  },
-  "handballjentene-sikret-plass-i-hovedrunden-i-em-2026-etter-tremalsseier-mot-svei": {
-    "tarih": "2026-12-06T23:04:55.508Z",
-    "ig_story": "18374132224210614",
-    "fb_post": "1343803192154866_122123302647509504",
-    "fb_story": "1510252630978689",
-    "ig_post": "18109910246198930",
-    "zaman": {
-      "ig_post": "2026-12-07T19:54:09.626Z"
-    }
-  },
   "levekarsundersokelsen-om-helse-2025-kartlegger-befolkningens-helsetilstand": {
     "tarih": "2026-12-07T07:06:23.173Z",
     "ig_story": "18120840938611546",
@@ -431,5 +405,25 @@
       "gun": "2026-12-13",
       "dilim": "kveld"
     }
+  },
+  "bergen-lufthavn-flesland-stengt-etter-roykutvikling-i-wideroe-fly": {
+    "tarih": "2026-12-13T23:06:58.891Z",
+    "ig_post": "17919778716561601",
+    "zaman": {
+      "ig_post": "2026-12-13T23:07:09.706Z"
+    },
+    "ig_story": "18126200720067789",
+    "fb_post": "1343803192154866_122124811581509504",
+    "fb_story": "2242590986611905"
+  },
+  "169-offentlige-anbud-lyst-ut-i-uke-50": {
+    "tarih": "2026-12-13T23:07:43.715Z",
+    "ig_post": "18434187373144512",
+    "zaman": {
+      "ig_post": "2026-12-13T23:07:54.980Z"
+    },
+    "ig_story": "18108003737437318",
+    "fb_post": "1343803192154866_122124811893509504",
+    "fb_story": "2567228520352760"
   }
 }
