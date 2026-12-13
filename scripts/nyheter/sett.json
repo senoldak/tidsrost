@@ -20243,7 +20243,10 @@
     "medier:0d04fe7065db98ba": "2026-12-12T23:00:57.399Z",
     "medier:0c741a449875298f": "2026-12-12T23:00:57.399Z",
     "medier:3c835cc9793b1a33": "2026-12-12T23:00:57.399Z",
-    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-vant-over-danmark/": "2026-12-12T23:00:57.399Z"
+    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-vant-over-danmark/": "2026-12-12T23:00:57.399Z",
+    "medier:e61da18937c35d75": "2026-12-13T01:00:57.799Z",
+    "medier:6445ac504ead245e": "2026-12-13T01:00:57.799Z",
+    "medier:cd95831d08e419dc": "2026-12-13T01:00:57.799Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20364,24 +20367,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:37d842711873c692": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T01:01:58.208Z",
-      "k": "karar"
-    },
-    "medier:36c1cdc3e3ddb2cc": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T01:01:58.208Z",
-      "k": "karar"
-    },
-    "medier:585bfe3788b95a9b": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T01:01:58.208Z",
-      "k": "karar"
-    },
     "unnews:https://news.un.org/en/story/2026/12/1168960": {
       "p": 36,
       "v": "d4603fe2f6aa",
@@ -22114,6 +22099,12 @@
       "p": 39,
       "v": "d4603fe2f6aa",
       "t": "2026-12-12T23:02:10.368Z",
+      "k": "karar"
+    },
+    "medier:e61da18937c35d75": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T01:01:53.175Z",
       "k": "karar"
     }
   }
