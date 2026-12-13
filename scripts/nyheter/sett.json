@@ -20289,7 +20289,38 @@
     "medier:4a9ce972a19d777c": "2026-12-13T11:00:57.345Z",
     "medier:8dc4b1c765c8d6d0": "2026-12-13T11:00:57.345Z",
     "medier:a3105e3fe010d7d4": "2026-12-13T11:00:57.345Z",
-    "medier:02e8324c758bbacf": "2026-12-13T11:00:57.345Z"
+    "medier:02e8324c758bbacf": "2026-12-13T11:00:57.345Z",
+    "medier:3fe49470c94775b3": "2026-12-13T13:00:57.994Z",
+    "medier:de13b043597c31b3": "2026-12-13T13:00:57.994Z",
+    "medier:857e2ea4e30bcf10": "2026-12-13T13:00:57.994Z",
+    "medier:4d943a438df43b83": "2026-12-13T13:00:57.994Z",
+    "medier:5275abae2e8d1492": "2026-12-13T13:00:57.994Z",
+    "medier:7d1f8d8a9d144280": "2026-12-13T13:00:57.994Z",
+    "medier:9d7642222846ceba": "2026-12-13T13:00:57.994Z",
+    "medier:8b989d789749d5f3": "2026-12-13T13:00:57.994Z",
+    "medier:b7a723f601602803": "2026-12-13T13:00:57.994Z",
+    "medier:bea4925aa194cec7": "2026-12-13T13:00:57.994Z",
+    "medier:c56732c5f3cda15c": "2026-12-13T13:00:57.994Z",
+    "medier:3158f31ae244c0cc": "2026-12-13T13:00:57.994Z",
+    "medier:89b1c678cc1e181f": "2026-12-13T13:00:57.994Z",
+    "medier:25a12a98d4fa5a9b": "2026-12-13T13:00:57.994Z",
+    "medier:ac8584b1aa66faa4": "2026-12-13T13:00:57.994Z",
+    "medier:7cafe7ee7a8e5686": "2026-12-13T13:00:57.994Z",
+    "medier:2f8e0e8bd4d7d2ed": "2026-12-13T13:00:57.994Z",
+    "medier:7627e72060f214d0": "2026-12-13T13:00:57.994Z",
+    "medier:34bd3051aac11cdd": "2026-12-13T13:00:57.994Z",
+    "medier:8adb96f61083b448": "2026-12-13T13:00:57.994Z",
+    "medier:294d6a0a3abfc244": "2026-12-13T13:00:57.994Z",
+    "medier:7f7e64141e525661": "2026-12-13T13:00:57.994Z",
+    "medier:e2cba38f7682a811": "2026-12-13T13:00:57.994Z",
+    "medier:356dc3ece4e05b34": "2026-12-13T13:00:57.994Z",
+    "medier:6a52d05e84a9d051": "2026-12-13T13:00:57.994Z",
+    "medier:a3b7bf4577ae57f5": "2026-12-13T13:00:57.994Z",
+    "medier:d5d695e0c5361c7d": "2026-12-13T13:00:57.994Z",
+    "medier:6b444ed37651fa44": "2026-12-13T13:00:57.994Z",
+    "met:ice:deler-av-trondelag:2026-12-14": "2026-12-13T13:00:57.994Z",
+    "met:ice:deler-av-agder-og-telemark:2026-12-14": "2026-12-13T13:00:57.994Z",
+    "met:ice:deler-av-agder:2026-12-14": "2026-12-13T13:00:57.994Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20410,60 +20441,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:e19cc46713252891": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "medier:61cc9536cea16d99": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "medier:b38c7bb779efcc3b": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "regjeringen:3196556": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "regjeringen:3196763": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-verdipapirforskriften--nytt-format-for-innsidelister/": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/til-minne-om-yngve-walstad-1952-2026/": {
-      "p": 38,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/en-ny-kjelling-pa-vei-mot-stjernehimmelen/": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
-    "svomming:https://svomming.no/?post_type=nyheter&p=45094": {
-      "p": 40,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T13:04:00.164Z",
-      "k": "karar"
-    },
     "unnews:https://news.un.org/en/story/2026/12/1168973": {
       "p": 45,
       "v": "d4603fe2f6aa",
@@ -21908,6 +21885,60 @@
       "p": 45,
       "v": "d4603fe2f6aa",
       "t": "2026-12-13T11:02:31.018Z",
+      "k": "karar"
+    },
+    "medier:3fe49470c94775b3": {
+      "p": 67,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:857e2ea4e30bcf10": {
+      "p": 19,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:7f7e64141e525661": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:4bcaccfee3688067": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:25a12a98d4fa5a9b": {
+      "p": 84,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:5275abae2e8d1492": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:9d7642222846ceba": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:b7a723f601602803": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
+      "k": "karar"
+    },
+    "medier:c56732c5f3cda15c": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T13:02:42.112Z",
       "k": "karar"
     }
   }
