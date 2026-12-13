@@ -20273,7 +20273,23 @@
     "medier:3b2417423deb246d": "2026-12-13T09:01:01.922Z",
     "medier:b87034f1a117a5b5": "2026-12-13T09:01:01.922Z",
     "medier:b06e8b37d38f064d": "2026-12-13T09:01:01.922Z",
-    "medier:674a3c8757199118": "2026-12-13T09:01:01.922Z"
+    "medier:674a3c8757199118": "2026-12-13T09:01:01.922Z",
+    "regjeringen:3196999": "2026-12-13T11:00:57.345Z",
+    "medier:d207a8b1dbee4c61": "2026-12-13T11:00:57.345Z",
+    "medier:5a276a2e8480d3c8": "2026-12-13T11:00:57.345Z",
+    "medier:19ddb311063650f6": "2026-12-13T11:00:57.345Z",
+    "medier:1f586dbab9e3f9b1": "2026-12-13T11:00:57.345Z",
+    "medier:becfc8bebb91315b": "2026-12-13T11:00:57.345Z",
+    "met:ice:more-og-romsdal:2026-12-14": "2026-12-13T11:00:57.345Z",
+    "met:ice:vestlandet-sor-for-stad:2026-12-13": "2026-12-13T11:00:57.345Z",
+    "medier:6d700b6df18a67c6": "2026-12-13T11:00:57.345Z",
+    "medier:63d14ffa1e93b09b": "2026-12-13T11:00:57.345Z",
+    "medier:282bb47b64275b98": "2026-12-13T11:00:57.345Z",
+    "medier:cabd4d0fcfce3c86": "2026-12-13T11:00:57.345Z",
+    "medier:4a9ce972a19d777c": "2026-12-13T11:00:57.345Z",
+    "medier:8dc4b1c765c8d6d0": "2026-12-13T11:00:57.345Z",
+    "medier:a3105e3fe010d7d4": "2026-12-13T11:00:57.345Z",
+    "medier:02e8324c758bbacf": "2026-12-13T11:00:57.345Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20394,282 +20410,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:e13721b324d6be22": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:79f5b53aa8c580b1": {
-      "p": 42,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:f5c878c4a8f7d78a": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:c63e0a431e29a834": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:af30638df1f20200": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:931ca7bf6c04028d": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:c81c467e55ac6b3a": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:0434d0a61825bded": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:7231429aac48aad9": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:a9c522a5dd2a9d1b": {
-      "p": 87,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:7434ca65587acef4": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:453dbc4e1765e5b0": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "medier:abadde3266ca6185": {
-      "p": 78,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "regjeringen:3196562": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "regjeringen:3196649": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "regjeringen:3196642": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "regjeringen:3196643": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "regjeringen:3196637": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "norgesbank-presse:4b91f01f-38e9-4eba-a031-f9fac3f5c74b": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "konkurransetilsynet:https://konkurransetilsynet.no/?p=56369": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/ledebil-i-eidfjordtunnelen-ei-natt/": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "fhi:https://www.fhi.no/nyheter/2026/no-er-det-hogsesong-for-omgangssjuke--hugs-handvask-med-sape-og-vatn/": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/her-kan-feil-vegval-koste-dyrt": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/kvoterad-for-rognkjeks-i-2027-270-tonn-ra-rogn": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "forbrukerradet:https://www.forbrukerradet.no/?p=57622": {
-      "p": 66,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "forbrukerradet:https://www.forbrukerradet.no/?p=57647": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T09:03:47.220Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168972": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "medier:a1201f5295760908": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "medier:9e9f056bdf34dfcf": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "medier:ce30735ef1a372da": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "medier:ccdfb3451781b849": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "medier:6417c2588c24cbb9": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "medier:8d4fe7350b600e1b": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "regjeringen:3196636": {
-      "p": 66,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "regjeringen:3196653": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "regjeringen:3196239": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "regjeringen:3196761": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "regjeringen:3196657": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "regjeringen:3196570": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-stavanger-kommune-i-rogaland": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/vil-ha-meir-kunnskap-om-arbeidsforholda-til-kunstnarar-med-minoritetsbakgrunn": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "konkurransetilsynet:https://konkurransetilsynet.no/?p=56383": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
-    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/systemutviklingsplanen-2026-statnett-oker-tempoet/": {
-      "p": 66,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-10T11:03:25.479Z",
-      "k": "karar"
-    },
     "medier:e19cc46713252891": {
       "p": 45,
       "v": "d4603fe2f6aa",
@@ -22132,6 +21872,42 @@
       "p": 60,
       "v": "d4603fe2f6aa",
       "t": "2026-12-13T09:02:35.034Z",
+      "k": "karar"
+    },
+    "medier:d207a8b1dbee4c61": {
+      "p": 67,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T11:02:31.018Z",
+      "k": "karar"
+    },
+    "medier:1371fc911c3dd020": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T11:02:31.018Z",
+      "k": "karar"
+    },
+    "medier:1f586dbab9e3f9b1": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T11:02:31.018Z",
+      "k": "karar"
+    },
+    "medier:282bb47b64275b98": {
+      "p": 77,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T11:02:31.018Z",
+      "k": "karar"
+    },
+    "medier:6d700b6df18a67c6": {
+      "p": 80,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T11:02:31.018Z",
+      "k": "karar"
+    },
+    "regjeringen:3196999": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-13T11:02:31.018Z",
       "k": "karar"
     }
   }
