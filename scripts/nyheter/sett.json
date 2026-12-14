@@ -20717,7 +20717,42 @@
     "medier:1674e9b1eed99f63": "2026-12-14T19:01:07.958Z",
     "medier:be4275922f776fee": "2026-12-14T19:01:07.958Z",
     "medier:2f6916a23f4c209c": "2026-12-14T19:01:07.958Z",
-    "medier:0e46eba939b543b5": "2026-12-14T19:01:07.958Z"
+    "medier:0e46eba939b543b5": "2026-12-14T19:01:07.958Z",
+    "medier:b116fd79189df81a": "2026-12-14T21:01:00.089Z",
+    "svomming:https://svomming.no/?post_type=nyheter&p=45107": "2026-12-14T21:01:00.089Z",
+    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/i-coc-og-fis-cup-pa-hjemmebane/": "2026-12-14T21:01:00.089Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832": "2026-12-14T21:01:00.089Z",
+    "medier:ad9fc6ea06d3860c": "2026-12-14T21:01:00.089Z",
+    "medier:df417657bece194c": "2026-12-14T21:01:00.089Z",
+    "medier:3c455bfa26d284c3": "2026-12-14T21:01:00.089Z",
+    "medier:55698b507ae86354": "2026-12-14T21:01:00.089Z",
+    "medier:775bcd8bd4d774ca": "2026-12-14T21:01:00.089Z",
+    "medier:390ed6998a0cb9c8": "2026-12-14T21:01:00.089Z",
+    "medier:08fe43f2f36d37d8": "2026-12-14T21:01:00.089Z",
+    "medier:3abe6de487238a9f": "2026-12-14T21:01:00.089Z",
+    "medier:535d3ebd895d689b": "2026-12-14T21:01:00.089Z",
+    "medier:b74499153f51c195": "2026-12-14T21:01:00.089Z",
+    "medier:5bb3240165b0cc30": "2026-12-14T21:01:00.089Z",
+    "medier:6a829377d8120848": "2026-12-14T21:01:00.089Z",
+    "medier:884809bf176b753f": "2026-12-14T21:01:00.089Z",
+    "medier:420a1582cb8c9386": "2026-12-14T21:01:00.089Z",
+    "medier:95580fd5e63147dc": "2026-12-14T21:01:00.089Z",
+    "medier:1a8a18192dad2d91": "2026-12-14T21:01:00.089Z",
+    "medier:e38e0875b6f79073": "2026-12-14T21:01:00.089Z",
+    "medier:b9d4b66b45efdf18": "2026-12-14T21:01:00.089Z",
+    "medier:7b2c9f101dd7096f": "2026-12-14T21:01:00.089Z",
+    "medier:e4b9a1f2cecc486a": "2026-12-14T21:01:00.089Z",
+    "medier:cbf9d16c93ebde87": "2026-12-14T21:01:00.089Z",
+    "medier:795fd6c4932483aa": "2026-12-14T21:01:00.089Z",
+    "medier:8d477dea50179f68": "2026-12-14T21:01:00.089Z",
+    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-er-klare-for-semifinale-i-em/": "2026-12-14T21:01:00.089Z",
+    "medier:7c1c572d1ff3dcea": "2026-12-14T21:01:00.089Z",
+    "medier:7e9b4f883b474ba1": "2026-12-14T21:01:00.089Z",
+    "medier:3dd471f9f612c02c": "2026-12-14T21:01:00.089Z",
+    "medier:32e0b586c386d270": "2026-12-14T21:01:00.089Z",
+    "medier:9c467142d94773d9": "2026-12-14T21:01:00.089Z",
+    "medier:c3cb4bfcc6daaf60": "2026-12-14T21:01:00.089Z",
+    "medier:e14fe8f97d3d3ddf": "2026-12-14T21:01:00.089Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20838,36 +20873,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:ca4953e463618aee": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T21:03:36.697Z",
-      "k": "karar"
-    },
-    "medier:ae6b609f11182283": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T21:03:36.697Z",
-      "k": "karar"
-    },
-    "medier:f5f1cbb6a6b75947": {
-      "p": 76,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T21:03:36.697Z",
-      "k": "karar"
-    },
-    "medier:8dc0a7ffc3a95011": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T21:03:36.697Z",
-      "k": "karar"
-    },
-    "medier:0c461061d3df562a": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T21:03:36.697Z",
-      "k": "karar"
-    },
     "medier:8e37fc4248723d16": {
       "p": 89,
       "v": "d4603fe2f6aa",
@@ -22210,6 +22215,60 @@
       "p": 44,
       "v": "d4603fe2f6aa",
       "t": "2026-12-14T19:02:38.336Z",
+      "k": "karar"
+    },
+    "medier:af38e721291c6b32": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "medier:535d3ebd895d689b": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "medier:ad9fc6ea06d3860c": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "medier:55698b507ae86354": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "medier:7c1c572d1ff3dcea": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "medier:08fe43f2f36d37d8": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "svomming:https://svomming.no/?post_type=nyheter&p=45107": {
+      "p": 43,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/i-coc-og-fis-cup-pa-hjemmebane/": {
+      "p": 42,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/read_26_2832": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T21:03:34.815Z",
       "k": "karar"
     }
   }
