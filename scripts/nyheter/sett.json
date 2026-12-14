@@ -20501,7 +20501,19 @@
     "ssb:8ecf508c-fd2b-470d-91e3-f9e27963999e": "2026-12-14T07:01:03.446Z",
     "medier:41cb8e36993589b3": "2026-12-14T07:01:03.446Z",
     "medier:0ba108d3289cd830": "2026-12-14T07:01:03.446Z",
-    "regjeringen:3197007": "2026-12-14T07:01:03.446Z"
+    "regjeringen:3197007": "2026-12-14T07:01:03.446Z",
+    "medier:6505766d700d4de0": "2026-12-14T09:00:58.000Z",
+    "medier:e98dfe41a485f7e5": "2026-12-14T09:00:58.000Z",
+    "medier:4c48599b34a16c28": "2026-12-14T09:00:58.000Z",
+    "regjeringen:3197036": "2026-12-14T09:00:58.000Z",
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/lang-lange-tung-torsk-og-darleg-ver": "2026-12-14T09:00:58.000Z",
+    "skiforbundet:https://www.skiforbundet.no/troms/nyhetsarkiv/2026/12/nordnorsk-fartssamling-2027/": "2026-12-14T09:00:58.000Z",
+    "regjeringen:3197023": "2026-12-14T09:00:58.000Z",
+    "regjeringen:3197015": "2026-12-14T09:00:58.000Z",
+    "regjeringen:3197012": "2026-12-14T09:00:58.000Z",
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57640": "2026-12-14T09:00:58.000Z",
+    "regjeringen:3197021": "2026-12-14T09:00:58.000Z",
+    "skiskyting:https://skiskyting.no/?p=53841": "2026-12-14T09:00:58.000Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20622,66 +20634,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:c4550a4fef53821b": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "medier:87f19296b23a251d": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "medier:f681c50b65081a6c": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "medier:ac6ea7be496d0698": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "medier:41005151967bcc95": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "medier:a2d67617f3d1f993": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "medier:db97dfb65aba1ef2": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "regjeringen:3196829": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "regjeringen:3196811": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
-    "miljodirektoratet:https://www.miljodirektoratet.no/aktuelt/nyheter/2026/desember-2026/funn-av-plastkjemikaliar-i-hybelkaninar/": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T09:03:40.366Z",
-      "k": "karar"
-    },
     "medier:d8e35b80c6103497": {
       "p": 74,
       "v": "d4603fe2f6aa",
@@ -21934,6 +21886,78 @@
       "p": 79,
       "v": "d4603fe2f6aa",
       "t": "2026-12-14T07:03:05.342Z",
+      "k": "karar"
+    },
+    "medier:8f0700eaf529386b": {
+      "p": 75,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "medier:22025ed3913632b7": {
+      "p": 77,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "medier:1cf7389fbad59008": {
+      "p": 88,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "regjeringen:3197036": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "regjeringen:3197023": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "regjeringen:3197021": {
+      "p": 76,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "regjeringen:3197015": {
+      "p": 63,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "regjeringen:3197012": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/tilbakekallinger/thorbjornrud-brilliant-brie-250-gr-tilbakekalles-pa-grunn-av-e.coli": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/lang-lange-tung-torsk-og-darleg-ver": {
+      "p": 36,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "skiskyting:https://skiskyting.no/?p=53841": {
+      "p": 75,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "skiforbundet:https://www.skiforbundet.no/troms/nyhetsarkiv/2026/12/nordnorsk-fartssamling-2027/": {
+      "p": 41,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T09:03:11.809Z",
       "k": "karar"
     }
   }
