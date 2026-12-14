@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-14T15:09:20.959Z",
+  "hentet": "2026-12-14T17:09:10.765Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-14T15:08:30+00:00",
+  "sistEndretHosMet": "2026-12-14T17:08:53+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261214081821.072",
@@ -200,19 +200,6 @@
       "start": "2026-12-14T10:00:00+00:00",
       "slutt": "2026-12-15T18:00:00+00:00",
       "beskrivelse": "Sørlig sterk kuling 20 m/s fra 14 desember 10:00 UTC til 19:00 UTC og sørvest sterk kuling 20 m/s fra 15 desember 09:00 UTC til 18:00 UTC.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261214100000.7009_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Utsira Nord",
-      "domene": "hav",
-      "start": "2026-12-14T10:00:00+00:00",
-      "slutt": "2026-12-14T17:00:00+00:00",
-      "beskrivelse": "Sørlig sterk kuling 20 m/s.",
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
@@ -489,7 +476,33 @@
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.20261214144236.009",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Andenes - Hekkingen",
+      "domene": "hav",
+      "start": "2026-12-15T09:00:00+00:00",
+      "slutt": "2026-12-15T18:00:00+00:00",
+      "beskrivelse": "Fra tirsdag formiddag sørlig stiv kuling 15 m/s . Tirsdag kveld minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261214144038.063",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Melbu - Andenes",
+      "domene": "hav",
+      "start": "2026-12-15T09:00:00+00:00",
+      "slutt": "2026-12-15T16:00:00+00:00",
+      "beskrivelse": "Fra tirsdag formiddag sørøst stiv kuling 15 m/s. Sent tirsdag ettermiddag minkende",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     }
   ],
-  "endret": "2026-12-14T15:09:20.959Z"
+  "endret": "2026-12-14T17:09:10.765Z"
 }
