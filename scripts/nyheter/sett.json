@@ -20513,7 +20513,53 @@
     "regjeringen:3197012": "2026-12-14T09:00:58.000Z",
     "forbrukerradet:https://www.forbrukerradet.no/?p=57640": "2026-12-14T09:00:58.000Z",
     "regjeringen:3197021": "2026-12-14T09:00:58.000Z",
-    "skiskyting:https://skiskyting.no/?p=53841": "2026-12-14T09:00:58.000Z"
+    "skiskyting:https://skiskyting.no/?p=53841": "2026-12-14T09:00:58.000Z",
+    "medier:5f704ceec0b12fca": "2026-12-14T11:01:01.252Z",
+    "medier:410472af8562fb29": "2026-12-14T11:01:01.252Z",
+    "medier:1cf7389fbad59008": "2026-12-14T11:01:01.252Z",
+    "medier:22025ed3913632b7": "2026-12-14T11:01:01.252Z",
+    "regjeringen:3197047": "2026-12-14T11:01:01.252Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-lanserer-oversikt-over-utviklinga-av-eus-felles-kvitvaskingsregelverk/": "2026-12-14T11:01:01.252Z",
+    "skatteetaten:/presse/nyhetsrommet/store-besparelser-for-naringslivet-med-e-faktura/": "2026-12-14T11:01:01.252Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820": "2026-12-14T11:01:01.252Z",
+    "mattilsynet:https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/infeksios-lakseanemi-ila/forskrift-om-restriksjonssone-for-ila-i-froya-kommune-trondelag-ble-opphevet-14.desember-2026": "2026-12-14T11:01:01.252Z",
+    "regjeringen:3197045": "2026-12-14T11:01:01.252Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2816": "2026-12-14T11:01:01.252Z",
+    "regjeringen:3197044": "2026-12-14T11:01:01.252Z",
+    "medier:7c9cb895139e86e1": "2026-12-14T11:01:01.252Z",
+    "medier:772a395266b79308": "2026-12-14T11:01:01.252Z",
+    "medier:af3780f6a37f6cc7": "2026-12-14T11:01:01.252Z",
+    "medier:1e65ce85097764e8": "2026-12-14T11:01:01.252Z",
+    "medier:2d67267dbfa37b72": "2026-12-14T11:01:01.252Z",
+    "medier:dcb6c91516485e6a": "2026-12-14T11:01:01.252Z",
+    "medier:60fbd729893f98f8": "2026-12-14T11:01:01.252Z",
+    "medier:8ac35a63c7f7f801": "2026-12-14T11:01:01.252Z",
+    "medier:ed1d5990f90bbda2": "2026-12-14T11:01:01.252Z",
+    "medier:52d887b8ef28281b": "2026-12-14T11:01:01.252Z",
+    "medier:788d415274d5591b": "2026-12-14T11:01:01.252Z",
+    "medier:2c1b4322205bc26e": "2026-12-14T11:01:01.252Z",
+    "medier:3099509536569a77": "2026-12-14T11:01:01.252Z",
+    "medier:5c3f3b0da513cfb4": "2026-12-14T11:01:01.252Z",
+    "medier:db766cca72160226": "2026-12-14T11:01:01.252Z",
+    "medier:c3974e0f40216b3d": "2026-12-14T11:01:01.252Z",
+    "medier:c0282eebe12081f3": "2026-12-14T11:01:01.252Z",
+    "medier:4713883aea9f7871": "2026-12-14T11:01:01.252Z",
+    "medier:7ded14860c2d2b31": "2026-12-14T11:01:01.252Z",
+    "medier:b9f9f20757c40a90": "2026-12-14T11:01:01.252Z",
+    "met:ice:deler-av-nordland:2026-12-14": "2026-12-14T11:01:01.252Z",
+    "medier:8f0700eaf529386b": "2026-12-14T11:01:01.252Z",
+    "medier:161d276597279d67": "2026-12-14T11:01:01.252Z",
+    "medier:b63bba6a7bcdeeb2": "2026-12-14T11:01:01.252Z",
+    "medier:eab64bbcbcf68b35": "2026-12-14T11:01:01.252Z",
+    "medier:0e8935f9ffdd34f6": "2026-12-14T11:01:01.252Z",
+    "medier:2822d4ce779af9b4": "2026-12-14T11:01:01.252Z",
+    "medier:c379d03dd55cb7cf": "2026-12-14T11:01:01.252Z",
+    "medier:ea48a6dde3358ce0": "2026-12-14T11:01:01.252Z",
+    "medier:d66be8e0099b9790": "2026-12-14T11:01:01.252Z",
+    "medier:16eb7f47d549db98": "2026-12-14T11:01:01.252Z",
+    "medier:6945916a4cb6ce9f": "2026-12-14T11:01:01.252Z",
+    "medier:d7af0ca1d91bf9b9": "2026-12-14T11:01:01.252Z",
+    "medier:56184fafcac1bbd1": "2026-12-14T11:01:01.252Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20634,114 +20680,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:d8e35b80c6103497": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "medier:1c1b1742e44a2001": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "medier:576c1b0e7ede0275": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "medier:7986bfd9346108a9": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "medier:36af0bcdc8973036": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "regjeringen:3196879": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "regjeringen:3196877": {
-      "p": 73,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "regjeringen:3196764": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "regjeringen:3196891": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "regjeringen:3196682": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-tysvaer-kommune-i-rogaland": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/e6-rosten-apnet-etter-omfattende-fjellsikringsarbeid/": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/rv13-sor-for-hjelmeland-stenges-en-kort-periode-grunnet-sprengningsarbeid-ved-utsikten-motell/": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/utvidet-nattestenging-i-byfjordtunnelen/": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810": {
-      "p": 34,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T11:03:29.731Z",
-      "k": "karar"
-    },
     "medier:d21e9ee3b1c750cf": {
       "p": 72,
       "v": "d4603fe2f6aa",
@@ -21958,6 +21896,96 @@
       "p": 41,
       "v": "d4603fe2f6aa",
       "t": "2026-12-14T09:03:11.809Z",
+      "k": "karar"
+    },
+    "medier:b73e0e04f4885a3c": {
+      "p": 76,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "medier:7c9cb895139e86e1": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "medier:1e65ce85097764e8": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "medier:60fbd729893f98f8": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "medier:52d887b8ef28281b": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "medier:d7af0ca1d91bf9b9": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "medier:5c3f3b0da513cfb4": {
+      "p": 85,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/infeksios-lakseanemi-ila/forskrift-om-restriksjonssone-for-ila-i-froya-kommune-trondelag-ble-opphevet-14.desember-2026": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "regjeringen:3197047": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "regjeringen:3197045": {
+      "p": 37,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "regjeringen:3197044": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/amla-lanserer-oversikt-over-utviklinga-av-eus-felles-kvitvaskingsregelverk/": {
+      "p": 42,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "skatteetaten:/presse/nyhetsrommet/store-besparelser-for-naringslivet-med-e-faktura/": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2820": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2816": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T11:03:36.304Z",
       "k": "karar"
     }
   }
