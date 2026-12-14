@@ -20616,7 +20616,41 @@
     "medier:2ca37ef931872661": "2026-12-14T13:01:02.053Z",
     "medier:19b7058889d4de9c": "2026-12-14T13:01:02.053Z",
     "medier:a14c3b4d86df1f87": "2026-12-14T13:01:02.053Z",
-    "medier:6ffd7d1806b2e453": "2026-12-14T13:01:02.053Z"
+    "medier:6ffd7d1806b2e453": "2026-12-14T13:01:02.053Z",
+    "medier:9d44b7dbb0f35c7e": "2026-12-14T15:01:04.076Z",
+    "medier:6ea0cc2e7bbe7ed3": "2026-12-14T15:01:04.076Z",
+    "medier:9addd1f4c15db6e4": "2026-12-14T15:01:04.076Z",
+    "medier:68779f359bd1ec85": "2026-12-14T15:01:04.076Z",
+    "regjeringen:3197103": "2026-12-14T15:01:04.076Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/costa-blanca-eiendom-s.l.---markedsforing-av-salg-av-eiendom-i-spania-til-norske-kjopere": "2026-12-14T15:01:04.076Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/nytt-koyremonster-i-alesund-sentrum-fra-kvelden-17.-desember": "2026-12-14T15:01:04.076Z",
+    "dsb:https://www.dsb.no/aktuelt/strenge-krav-til-sprengstoffprodusenter-i-norge/": "2026-12-14T15:01:04.076Z",
+    "sykling:https://sykling.no/?p=28557": "2026-12-14T15:01:04.076Z",
+    "unnews:https://news.un.org/en/story/2026/12/1168997": "2026-12-14T15:01:04.076Z",
+    "medier:ff47dfa0c528f164": "2026-12-14T15:01:04.076Z",
+    "medier:1029da217e17b9d1": "2026-12-14T15:01:04.076Z",
+    "medier:04f86c1e2120d246": "2026-12-14T15:01:04.076Z",
+    "medier:34e3dec7fba478b0": "2026-12-14T15:01:04.076Z",
+    "medier:5e988b898e767d10": "2026-12-14T15:01:04.076Z",
+    "medier:7e7494708ea3f4cd": "2026-12-14T15:01:04.076Z",
+    "medier:c3467372569a6afd": "2026-12-14T15:01:04.076Z",
+    "medier:abc41abc961c68d0": "2026-12-14T15:01:04.076Z",
+    "medier:239a3f393aac57e5": "2026-12-14T15:01:04.076Z",
+    "medier:70ea531df2c67156": "2026-12-14T15:01:04.076Z",
+    "medier:57a530488d96a13d": "2026-12-14T15:01:04.076Z",
+    "medier:485f7e130ab855a8": "2026-12-14T15:01:04.076Z",
+    "medier:473de013be62cd60": "2026-12-14T15:01:04.076Z",
+    "medier:ae33a9734474417a": "2026-12-14T15:01:04.076Z",
+    "medier:6a464fd30af06574": "2026-12-14T15:01:04.076Z",
+    "medier:67062c2fb879e3b6": "2026-12-14T15:01:04.076Z",
+    "medier:1eee0c1cc7c2e3c4": "2026-12-14T15:01:04.076Z",
+    "medier:02ade574198503e1": "2026-12-14T15:01:04.076Z",
+    "medier:2d3d94cf720dd686": "2026-12-14T15:01:04.076Z",
+    "medier:fa06e8a40489ef22": "2026-12-14T15:01:04.076Z",
+    "medier:25ca983d4809921a": "2026-12-14T15:01:04.076Z",
+    "medier:1dc1701748130444": "2026-12-14T15:01:04.076Z",
+    "medier:3e803a0dc38297d4": "2026-12-14T15:01:04.076Z",
+    "norgesbank:valuta:2026-12-14": "2026-12-14T15:01:04.076Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20737,102 +20771,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:2877828000284292": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:8f349e2ddda9314c": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:39d637b732ec1f5f": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:6ed446f230363178": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:fa7afaf6585ed0eb": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:91ffc0eb30065507": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:6743f132fac20364": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:d454860a8a621d64": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:d4f27691194b2a86": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:67a10c054609d0fb": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:e9ebd6a2cad48fe2": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:8cf6b963bdd2aefe": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:fcf85cf89eef03f5": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "medier:bbefc50676a57e16": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "regjeringen:3196963": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168984": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-11T15:03:49.482Z",
-      "k": "karar"
-    },
     "medier:3d313f695aed3f14": {
       "p": 66,
       "v": "d4603fe2f6aa",
@@ -22103,6 +22041,84 @@
       "p": 48,
       "v": "d4603fe2f6aa",
       "t": "2026-12-14T13:03:27.951Z",
+      "k": "karar"
+    },
+    "medier:7271acba852f72cc": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "medier:ff47dfa0c528f164": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "medier:5e988b898e767d10": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "medier:708a3ae24fbd4767": {
+      "p": 88,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "medier:c3467372569a6afd": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "medier:57a530488d96a13d": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "medier:851394cec039c36e": {
+      "p": 85,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "regjeringen:3197103": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/costa-blanca-eiendom-s.l.---markedsforing-av-salg-av-eiendom-i-spania-til-norske-kjopere": {
+      "p": 22,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/nytt-koyremonster-i-alesund-sentrum-fra-kvelden-17.-desember": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "dsb:https://www.dsb.no/aktuelt/strenge-krav-til-sprengstoffprodusenter-i-norge/": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "sykling:https://sykling.no/?p=28557": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1168997": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-14T15:03:38.670Z",
       "k": "karar"
     }
   }
