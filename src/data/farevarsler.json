@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-14T11:07:27.714Z",
+  "hentet": "2026-12-14T13:15:02.366Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-14T11:07:25+00:00",
+  "sistEndretHosMet": "2026-12-14T13:14:02+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261214081821.072",
@@ -62,19 +62,6 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261213113209.038",
-      "niva": "gult",
-      "hendelse": "Moderat ising på skip",
-      "omrade": "Kyst- og fjordstrøk i deler av Øst-Finnmark",
-      "domene": "hav",
-      "start": "2026-12-13T11:00:00+00:00",
-      "slutt": "2026-12-15T00:00:00+00:00",
-      "beskrivelse": "Fra søndag ettermiddag lokalt moderat ising på skip i utsatte kyst- og fjordstrøk.",
-      "konsekvenser": "Moderat isvekst på overflater: Det ventes moderat isvekst på fronten/styrhuset til båten. Det er mulighet for glatte dekk, gelender og stiger, og operasjoner utendørs kan bli utfordrende.",
-      "rad": "Moderat isvekst på overflater: Fjern is fra båten eller flytt båten til et område med mindre ising.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/ising-pa-fartoyer"
-    },
-    {
       "id": "2.49.0.1.578.0.20261214083245.037",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -111,32 +98,6 @@
       "beskrivelse": "I dag, måndag, søraust stiv kuling 15 m/s, frå i ettermiddag sørleg sterk kuling 20. Minkande natt til tirsdag.",
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261213175850.038",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Bodø - Lødingen",
-      "domene": "hav",
-      "start": "2026-12-13T18:00:00+00:00",
-      "slutt": "2026-12-14T21:00:00+00:00",
-      "beskrivelse": "Fra i kveld, søndag, fortsatt søraustlig periodevis stiv kuling 15 m/s utsatte steder i sør. Mandag ettermiddag økning til søraustlig periodevis sterk kuling 20.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261213181000.097",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Rørvik - Støtt",
-      "domene": "hav",
-      "start": "2026-12-13T18:00:00+00:00",
-      "slutt": "2026-12-14T21:00:00+00:00",
-      "beskrivelse": "Fra i kveld, søndag, fortsatt søraustlig stiv kuling 15 m/s utsatte steder. Fra mandag formiddag økning til søraustlig sterk kuling 20.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
@@ -283,19 +244,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261214100000.7008_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Viking",
-      "domene": "hav",
-      "start": "2026-12-14T10:00:00+00:00",
-      "slutt": "2026-12-14T13:00:00+00:00",
-      "beskrivelse": "Sørlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
       "id": "2.49.0.1.578.0.261214100000.0861_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -320,6 +268,45 @@
       "konsekvenser": "Lokalt vanskelige kjøreforhold: Det kan være lokalt vanskelige kjøreforhold. Transporttjenester kan også bli påvirket. Våt is i veibanen: Veibanen kan lokalt bli dekket av våt is. Vurder bruk av brodder eller piggsko: Fare for hålkeføre.",
       "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Våt is i veibanen: Tilpass farten og kjør etter forholdene. Vurder bruk av brodder eller piggsko: Vær oppmerksom på at isen kan være vanskelig å se. Følg utviklingen: Følg med på oppdaterte farevarsler. Sjekk veimeldinger på vegvesen.no/trafikk.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261214115211.002",
+      "niva": "gult",
+      "hendelse": "Moderat ising på skip",
+      "omrade": "Kyst- og fjordstrøk i deler av Øst-Finnmark",
+      "domene": "hav",
+      "start": "2026-12-14T12:00:00+00:00",
+      "slutt": "2026-12-16T15:00:00+00:00",
+      "beskrivelse": "Fra mandag til onsdag lokalt moderat ising på skip i utsatte kyst- og fjordstrøk, minkende onsdag ettermiddag.",
+      "konsekvenser": "Moderat isvekst på overflater: Det ventes moderat isvekst på fronten/styrhuset til båten. Det er mulighet for glatte dekk, gelender og stiger, og operasjoner utendørs kan bli utfordrende.",
+      "rad": "Moderat isvekst på overflater: Fjern is fra båten eller flytt båten til et område med mindre ising.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/ising-pa-fartoyer"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261214121837.069",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Bodø - Lødingen",
+      "domene": "hav",
+      "start": "2026-12-14T13:00:00+00:00",
+      "slutt": "2026-12-15T14:00:00+00:00",
+      "beskrivelse": "Mandag fortsatt søraustlig periodevis stiv eller sterk kuling 20 m/s utsatte steder i sør. Tirsdag ettermiddag minkende.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261214120533.029",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Rørvik - Bodø",
+      "domene": "hav",
+      "start": "2026-12-14T13:00:00+00:00",
+      "slutt": "2026-12-15T14:00:00+00:00",
+      "beskrivelse": "Mandag fortsatt søraustlig stiv eller sterk kuling 20 m/s utsatte steder, natt til tirsdag dreiende sørlig. Tirsdag ettermiddag minkende.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.261214100000.0852_1_0",
@@ -478,6 +465,32 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
     },
     {
+      "id": "2.49.0.1.578.0.20261214122642.055",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Skomvær - Melbu",
+      "domene": "hav",
+      "start": "2026-12-14T23:00:00+00:00",
+      "slutt": "2026-12-15T14:00:00+00:00",
+      "beskrivelse": "Fra natt til tirsdag søraust stiv kuling utsatte steder, fra tirsdag morgen sørlig stiv eller sterk kuling. Tirsdag ettermiddag minkende.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261214113240.086",
+      "niva": "gult",
+      "hendelse": "Moderat ising på skip",
+      "omrade": "Kyst- og fjordstrøk i deler av Vest-Finnmark",
+      "domene": "hav",
+      "start": "2026-12-15T00:00:00+00:00",
+      "slutt": "2026-12-15T21:00:00+00:00",
+      "beskrivelse": "Fra natt til tirsdag lokalt moderat ising på skip i utsatte kyst- og fjordstrøk. Tirsdag kveld minkende.",
+      "konsekvenser": "Moderat isvekst på overflater: Det ventes moderat isvekst på fronten/styrhuset til båten. Det er mulighet for glatte dekk, gelender og stiger, og operasjoner utendørs kan bli utfordrende.",
+      "rad": "Moderat isvekst på overflater: Fjern is fra båten eller flytt båten til et område med mindre ising.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/ising-pa-fartoyer"
+    },
+    {
       "id": "2.49.0.1.578.0.261214100000.0846_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -504,5 +517,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-14T11:07:27.714Z"
+  "endret": "2026-12-14T13:15:02.366Z"
 }
