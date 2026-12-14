@@ -1,0 +1,28 @@
+{
+  "dato": "2026-12-14",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-14T17:50:56.738Z",
+  "saker": [
+    {
+      "slug": "kronen-svekket-seg-1-0-prosent-mot-dollar",
+      "tittel": "Kronen svekket seg 1,0 prosent mot dollar",
+      "ingress": "En dollar kostet 10,01 kroner, 10 øre mer enn dagen før. Det viser Norges Banks referansekurs fra mandag 14. desember."
+    },
+    {
+      "slug": "jonas-gahr-store-vil-presse-usa-til-a-kreve-varig-vapenhvile",
+      "tittel": "Jonas Gahr Støre vil presse USA til å kreve varig våpenhvile",
+      "ingress": "Statsminister Jonas Gahr Støre (Ap) mener midlertidige julepauser i krigføringen er utilstrekkelige og vil be amerikanske forhandlere om å øke presset mot Russland."
+    },
+    {
+      "slug": "minst-14-mennesker-mistet-livet-i-eksplosjon-i-serbia",
+      "tittel": "Minst 14 mennesker mistet livet i eksplosjon i Serbia",
+      "ingress": "Minst 14 mennesker mistet livet og rundt 1800 ble skadet etter en voldsom eksplosjon ved en sprengstoffabrikk i Baric i Serbia."
+    },
+    {
+      "slug": "thorbjornrud-brilliant-brie-trekkes-tilbake-fra-butikkhyllene",
+      "tittel": "Thorbjørnrud Brilliant brie trekkes tilbake fra butikkhyllene",
+      "ingress": "Oluf Lorentzen fjerner osteproduktet Thorbjørnrud Brilliant brie fra markedet etter at det er oppdaget store mengder E. coli i flere prøver av varen."
+    }
+  ]
+}
