@@ -20974,7 +20974,36 @@
     "medier:b9e7c8e83741bee9": "2026-12-15T15:01:10.236Z",
     "medier:744e5b5b27ed19a4": "2026-12-15T15:01:10.236Z",
     "medier:af74b0cd137fe789": "2026-12-15T15:01:10.236Z",
-    "medier:9baf744259f52317": "2026-12-15T15:01:10.236Z"
+    "medier:9baf744259f52317": "2026-12-15T15:01:10.236Z",
+    "medier:a0d076dbf8618639": "2026-12-15T17:01:00.761Z",
+    "medier:d0e9eb19f9700704": "2026-12-15T17:01:00.761Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169006": "2026-12-15T17:01:00.761Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2833": "2026-12-15T17:01:00.761Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169005": "2026-12-15T17:01:00.761Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807": "2026-12-15T17:01:00.761Z",
+    "medier:1a91a9ad92ebd27b": "2026-12-15T17:01:00.761Z",
+    "medier:65a10de373efc521": "2026-12-15T17:01:00.761Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2827": "2026-12-15T17:01:00.761Z",
+    "met:ice:deler-av-ostlandet:2026-12-16": "2026-12-15T17:01:00.761Z",
+    "medier:a18b04a29138ae5a": "2026-12-15T17:01:00.761Z",
+    "medier:62fc2cc4161a6669": "2026-12-15T17:01:00.761Z",
+    "medier:dc1049abfecef1b9": "2026-12-15T17:01:00.761Z",
+    "medier:29727246818f6f5d": "2026-12-15T17:01:00.761Z",
+    "medier:f3c3bddf2c023d9c": "2026-12-15T17:01:00.761Z",
+    "medier:d2a6142c6d71c8ff": "2026-12-15T17:01:00.761Z",
+    "medier:1de5921bcafe6d27": "2026-12-15T17:01:00.761Z",
+    "medier:c661cfc7006b0022": "2026-12-15T17:01:00.761Z",
+    "medier:473511a18812db51": "2026-12-15T17:01:00.761Z",
+    "medier:6c52b0ac7bc8e487": "2026-12-15T17:01:00.761Z",
+    "medier:d9726d91052621b2": "2026-12-15T17:01:00.761Z",
+    "medier:f4dc38874d1fb311": "2026-12-15T17:01:00.761Z",
+    "medier:93d0a3623946beeb": "2026-12-15T17:01:00.761Z",
+    "medier:c4dca49ff9c20796": "2026-12-15T17:01:00.761Z",
+    "medier:3b34d2a3e1214d8e": "2026-12-15T17:01:00.761Z",
+    "medier:a94a5ebc77fc61c2": "2026-12-15T17:01:00.761Z",
+    "medier:054411ee24f0fa93": "2026-12-15T17:01:00.761Z",
+    "medier:a0fe16dd915c6fd7": "2026-12-15T17:01:00.761Z",
+    "medier:a717737623ead67d": "2026-12-15T17:01:00.761Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21095,48 +21124,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:b7bc4997ddd57a91": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T17:02:53.460Z",
-      "k": "karar"
-    },
-    "medier:d09faeb05a41fadd": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T17:02:53.460Z",
-      "k": "karar"
-    },
-    "medier:47ce9aa1181bbdf2": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T17:02:53.460Z",
-      "k": "karar"
-    },
-    "medier:a8c544ad95ac9b64": {
-      "p": 78,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T17:02:53.460Z",
-      "k": "karar"
-    },
-    "medier:99ee898107606746": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T17:02:53.460Z",
-      "k": "karar"
-    },
-    "medier:7c6c50c7d78f9307": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T17:02:53.460Z",
-      "k": "karar"
-    },
-    "medier:020ecf1ee3e23e09": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T17:02:53.460Z",
-      "k": "karar"
-    },
     "medier:3d5e11c7e36ebec6": {
       "p": 52,
       "v": "d4603fe2f6aa",
@@ -22719,6 +22706,54 @@
       "p": 48,
       "v": "d4603fe2f6aa",
       "t": "2026-12-15T15:04:11.860Z",
+      "k": "karar"
+    },
+    "medier:a18b04a29138ae5a": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "medier:a0fe16dd915c6fd7": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "medier:1a91a9ad92ebd27b": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169006": {
+      "p": 43,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169005": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2833": {
+      "p": 25,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2827": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T17:02:56.436Z",
       "k": "karar"
     }
   }
