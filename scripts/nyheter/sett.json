@@ -20781,7 +20781,39 @@
     "medier:d9269d079bdac229": "2026-12-15T01:01:00.044Z",
     "medier:962df511411a6a43": "2026-12-15T01:01:00.044Z",
     "medier:bcb9fec058ce8b0d": "2026-12-15T01:01:00.044Z",
-    "medier:8384061388d57a92": "2026-12-15T01:01:00.044Z"
+    "medier:8384061388d57a92": "2026-12-15T01:01:00.044Z",
+    "medier:b10c5dd565d59c0e": "2026-12-15T07:00:58.280Z",
+    "medier:01454addd4d9f375": "2026-12-15T07:00:58.280Z",
+    "medier:c9e85fffabe3e226": "2026-12-15T07:00:58.280Z",
+    "medier:f6966049937cf639": "2026-12-15T07:00:58.280Z",
+    "medier:302e2153cb43f1db": "2026-12-15T07:00:58.280Z",
+    "medier:777e6bf405b81eaf": "2026-12-15T07:00:58.280Z",
+    "medier:241bbcc7efec6235": "2026-12-15T07:00:58.280Z",
+    "medier:c2fc03fae22caf25": "2026-12-15T07:00:58.280Z",
+    "medier:4b378086a824908d": "2026-12-15T07:00:58.280Z",
+    "medier:d1e72a5ce7831942": "2026-12-15T07:00:58.280Z",
+    "ssb:3783b2e4-7374-47ce-a0b8-304d78db0b4f": "2026-12-15T07:00:58.280Z",
+    "medier:364d1e3c6b4bd2ca": "2026-12-15T07:00:58.280Z",
+    "medier:c772fd5fbbf328df": "2026-12-15T07:00:58.280Z",
+    "medier:c9153d821f068a6c": "2026-12-15T07:00:58.280Z",
+    "regjeringen:3197195": "2026-12-15T07:00:58.280Z",
+    "ssb:c16a627b-95ab-43a4-bf58-638cd216cc3b": "2026-12-15T07:00:58.280Z",
+    "medier:19b7d0563beb25a5": "2026-12-15T07:00:58.280Z",
+    "medier:9f17597c874ad128": "2026-12-15T07:00:58.280Z",
+    "regjeringen:3197178": "2026-12-15T07:00:58.280Z",
+    "medier:46c5242d92b2d753": "2026-12-15T07:00:58.280Z",
+    "medier:3f74f0ae66df225a": "2026-12-15T07:00:58.280Z",
+    "medier:da3a9e073437263a": "2026-12-15T07:00:58.280Z",
+    "medier:06a26fc6db74c011": "2026-12-15T07:00:58.280Z",
+    "medier:568c58279d23ca23": "2026-12-15T07:00:58.280Z",
+    "medier:efbd140b0c1179db": "2026-12-15T07:00:58.280Z",
+    "medier:a292db7e922c291b": "2026-12-15T07:00:58.280Z",
+    "medier:eb6603fec6982430": "2026-12-15T07:00:58.280Z",
+    "met:ice:store-deler-av-ostlandet:2026-12-15": "2026-12-15T07:00:58.280Z",
+    "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/kraftig-okning-i-meldinger-om-dataangrep-til-datatilsynet/": "2026-12-15T07:00:58.280Z",
+    "regjeringen:3197219": "2026-12-15T07:00:58.280Z",
+    "medier:2086b5e9001357cc": "2026-12-15T07:00:58.280Z",
+    "medier:525d7d0e7d51b540": "2026-12-15T07:00:58.280Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20902,60 +20934,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:1e23afe2026ec8f3": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:52c1d2e1c2e21903": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:f85e8f1b02dc2880": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:41bf9e144f97d84e": {
-      "p": 80,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:133afc681989033d": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:386e735978fca1a2": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:0ee752e4d9547d6d": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:9dd79828d3cde880": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
-    "medier:39167d261692659b": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T07:02:21.327Z",
-      "k": "karar"
-    },
     "medier:d52946969334b294": {
       "p": 64,
       "v": "d4603fe2f6aa",
@@ -22298,6 +22276,84 @@
       "p": 69,
       "v": "d4603fe2f6aa",
       "t": "2026-12-15T01:02:34.471Z",
+      "k": "karar"
+    },
+    "medier:b10c5dd565d59c0e": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "medier:364d1e3c6b4bd2ca": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "medier:19b7d0563beb25a5": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "medier:4426fc47a521163c": {
+      "p": 79,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "medier:46c5242d92b2d753": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "medier:2086b5e9001357cc": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "regjeringen:3197219": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "regjeringen:3197195": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "regjeringen:3197178": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "ssb:3783b2e4-7374-47ce-a0b8-304d78db0b4f": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "ssb:c16a627b-95ab-43a4-bf58-638cd216cc3b": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/kraftig-okning-i-meldinger-om-dataangrep-til-datatilsynet/": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/helsedirektoratet-publiserer-nye-rad-om-utmattelse-etter-infeksjon-og-me-cfs": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T07:02:34.838Z",
       "k": "karar"
     }
   }
