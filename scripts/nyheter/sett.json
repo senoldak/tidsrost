@@ -20813,7 +20813,42 @@
     "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/kraftig-okning-i-meldinger-om-dataangrep-til-datatilsynet/": "2026-12-15T07:00:58.280Z",
     "regjeringen:3197219": "2026-12-15T07:00:58.280Z",
     "medier:2086b5e9001357cc": "2026-12-15T07:00:58.280Z",
-    "medier:525d7d0e7d51b540": "2026-12-15T07:00:58.280Z"
+    "medier:525d7d0e7d51b540": "2026-12-15T07:00:58.280Z",
+    "medier:4426fc47a521163c": "2026-12-15T09:00:58.582Z",
+    "regjeringen:3197223": "2026-12-15T09:00:58.582Z",
+    "eurlex:32026R2790": "2026-12-15T09:00:58.582Z",
+    "miljodirektoratet:https://www.miljodirektoratet.no/aktuelt/nyheter/2026/desember-2026/346-millionar-til-energieffektive-hurtigbatar/": "2026-12-15T09:00:58.582Z",
+    "regjeringen:3197222": "2026-12-15T09:00:58.582Z",
+    "medier:fbd705c37adf812d": "2026-12-15T09:00:58.582Z",
+    "medier:7a6178f4be3a54e2": "2026-12-15T09:00:58.582Z",
+    "medier:997326bb04840c8f": "2026-12-15T09:00:58.582Z",
+    "medier:b036d42c31c6e358": "2026-12-15T09:00:58.582Z",
+    "medier:ef2c8f24ac72b162": "2026-12-15T09:00:58.582Z",
+    "medier:70dc31713191c762": "2026-12-15T09:00:58.582Z",
+    "medier:a0d4fa8bb5c84d1b": "2026-12-15T09:00:58.582Z",
+    "medier:82bdd546ce479b25": "2026-12-15T09:00:58.582Z",
+    "medier:ed4b968d747576f9": "2026-12-15T09:00:58.582Z",
+    "medier:ecb7cc1c776b6e79": "2026-12-15T09:00:58.582Z",
+    "medier:c12db0017633830f": "2026-12-15T09:00:58.582Z",
+    "medier:c6a2765943182aa1": "2026-12-15T09:00:58.582Z",
+    "medier:e28a0bfb737dd42b": "2026-12-15T09:00:58.582Z",
+    "medier:bfdcf4400ba80018": "2026-12-15T09:00:58.582Z",
+    "medier:d399c6123cbbf03e": "2026-12-15T09:00:58.582Z",
+    "medier:9a3811240fc87a4c": "2026-12-15T09:00:58.582Z",
+    "medier:b70a49c78b47d0cf": "2026-12-15T09:00:58.582Z",
+    "medier:3989011ae906ad88": "2026-12-15T09:00:58.582Z",
+    "met:ice:deler-av-nordland:2026-12-15": "2026-12-15T09:00:58.582Z",
+    "medier:4f7fe33fb8fd01bf": "2026-12-15T09:00:58.582Z",
+    "medier:372114b8725639ea": "2026-12-15T09:00:58.582Z",
+    "medier:4065426cf9863614": "2026-12-15T09:00:58.582Z",
+    "medier:62f3c2cfa5ef404a": "2026-12-15T09:00:58.582Z",
+    "medier:7a42e8ab12079991": "2026-12-15T09:00:58.582Z",
+    "regjeringen:3197212": "2026-12-15T09:00:58.582Z",
+    "medier:ab2b80ef613607d1": "2026-12-15T09:00:58.582Z",
+    "medier:a14db31cc2f2aa08": "2026-12-15T09:00:58.582Z",
+    "medier:ee6006ccc5f5ab11": "2026-12-15T09:00:58.582Z",
+    "medier:695039e7d3fd1634": "2026-12-15T09:00:58.582Z",
+    "medier:67be4d1906cb0a04": "2026-12-15T09:00:58.582Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -20934,12 +20969,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:d52946969334b294": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T09:03:06.089Z",
-      "k": "karar"
-    },
     "medier:59babae1b09ffe93": {
       "p": 80,
       "v": "d4603fe2f6aa",
@@ -22354,6 +22383,84 @@
       "p": 70,
       "v": "d4603fe2f6aa",
       "t": "2026-12-15T07:02:34.838Z",
+      "k": "karar"
+    },
+    "medier:ab2b80ef613607d1": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "medier:4f7fe33fb8fd01bf": {
+      "p": 78,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "medier:fbd705c37adf812d": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "medier:997326bb04840c8f": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "medier:70dc31713191c762": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "medier:c12db0017633830f": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "medier:e28a0bfb737dd42b": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "medier:9a3811240fc87a4c": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "regjeringen:3197223": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "regjeringen:3197222": {
+      "p": 39,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "regjeringen:3197212": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "eurlex:32026R2790": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
+      "k": "karar"
+    },
+    "miljodirektoratet:https://www.miljodirektoratet.no/aktuelt/nyheter/2026/desember-2026/346-millionar-til-energieffektive-hurtigbatar/": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T09:03:24.279Z",
       "k": "karar"
     }
   }
