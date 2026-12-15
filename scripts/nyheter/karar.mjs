@@ -1,8 +1,14 @@
 // Kaynak: mecmua/site-ortak/gemini/karar.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Gemini Decisions API istemcisi (gemini-decision-1): önem puanı ve aynı-olay eşleştirmesi için sınıflandırma soruları.
+// `model` seçeneği yalnız ölçüm içindir (aynı soruyu ikinci bir modele sormak); verilmezse KARAR_MODELI.
+// Gölge ölçüm (Decision 2 geçişi, 16 Aralık 2026): GEMINI_KARAR_GOLGE=<model> ise puanla ve esle aynı soruları o modele
+// de sorar ve soru başına bir "karar-gölge {...}" log satırı yazar (iki modelin puanı ya da noul'u, sorunun 8 haneli özeti;
+// içerik yok). Dönüş değeri ana modelindir. Gölge çağrısı tek denemedir, beklemez, devre kesiciye ve hata sayaçlarına
+// girmez (kullanımı kendi model satırına yazılır). Satırları mecmua/site-ortak/gemini/karar-golge-olcum.mjs toplar.
 // Soruları parçalara böler (istek başına en çok 1.000 soru, dakikada en çok 45.000 tahmini giriş tokeni), 429 ve
 // geçici hatalarda yeniden dener, güvenlik reddinde parçayı ikiye böler. Hata fırlatmaz: her soru anahtarı ya
 // `cevaplar`'dadır (cevap, ya da güvenlik reddiyle null) ya da `basarisiz`'dadır; çağıran eski yola düşer.
+import { createHash } from 'node:crypto';
 import { kullanimEkle, hataEkle } from './kullanim.mjs';
 
 export const KARAR_MODELI = 'gemini-decision-1';
@@ -54,16 +60,18 @@ async function hizBekle(tahmin, bekle) {
 
 // Tek parça için bir istek (yeniden denemeli). Dönüş: { durum: 'tamam', cevaplar } | 'guvenlik' | 'basarisiz'.
 // hiz: her denemeden önce çağrılır (dakikalık token hesabı; yeniden gönderilen istek de aynı tokenları harcar).
-async function parcaIste({ girdi, sorular, amac, anahtar, fetchFn, bekle, log, hiz = async () => {} }) {
+async function parcaIste({ girdi, sorular, amac, model, golge = false, anahtar, fetchFn, bekle, log, hiz = async () => {} }) {
+  const hataSay = golge ? () => {} : hataEkle; // gölge hataları sayaca ve alarma girmez
+  const azami = golge ? 1 : 3;
   const init = {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-goog-api-key': anahtar },
-    body: JSON.stringify({ model: KARAR_MODELI, input: girdi, questions: sorular }),
+    body: JSON.stringify({ model, input: girdi, questions: sorular }),
   };
   let kotaDenendi = false;
   let kesinti = false; // son deneme geçici hatayla bittiyse true
   let kotaSonrasi = false; // 429 beklemesinden sonraki deneme: geçici hata beklemesi eklenmez
-  for (let deneme = 1; deneme <= 3; deneme++) {
+  for (let deneme = 1; deneme <= azami; deneme++) {
     if (deneme > 1 && !kotaSonrasi) await bekle(ARA[deneme - 2]);
     kotaSonrasi = false;
     kesinti = false;
@@ -72,14 +80,14 @@ async function parcaIste({ girdi, sorular, amac, anahtar, fetchFn, bekle, log, h
     try {
       res = await fetchFn(KARAR_URL, { ...init, signal: AbortSignal.timeout(ZAMAN_ASIMI) });
     } catch (e) {
-      hataEkle(KARAR_MODELI, amac, 0); // ağ hatası: sayaç satırı oluşur, 429/5xx sayılmaz
-      log(`  karar: ağ hatası (${String(e?.name ?? e)}), deneme ${deneme}/3`);
+      hataSay(model, amac, 0); // ağ hatası: sayaç satırı oluşur, 429/5xx sayılmaz
+      log(`  karar: ağ hatası (${String(e?.name ?? e)}), deneme ${deneme}/${azami}`);
       kesinti = true;
       continue;
     }
     if (res.status === 429) {
-      hataEkle(KARAR_MODELI, amac, 429);
-      if (kotaDenendi) {
+      hataSay(model, amac, 429);
+      if (kotaDenendi || golge) {
         log('  karar: kota (429) yeniden denemede de sürdü, parça başarısız');
         return { durum: 'basarisiz', kesinti: true };
       }
@@ -92,15 +100,15 @@ async function parcaIste({ girdi, sorular, amac, anahtar, fetchFn, bekle, log, h
     }
     if (res.status === 400) {
       const govde = typeof res.text === 'function' ? await res.text().catch(() => '') : '';
-      hataEkle(KARAR_MODELI, amac, 400);
+      hataSay(model, amac, 400);
       if (GUVENLIK_KODU.test(govde)) return { durum: 'guvenlik' };
       log('  karar: 400 (istek reddedildi)');
       return { durum: 'basarisiz', kesinti: true };
     }
     if (!res.ok) {
-      hataEkle(KARAR_MODELI, amac, res.status);
+      hataSay(model, amac, res.status);
       if (res.status >= 500) {
-        log(`  karar: ${res.status}, deneme ${deneme}/3`);
+        log(`  karar: ${res.status}, deneme ${deneme}/${azami}`);
         kesinti = true;
         continue;
       }
@@ -110,11 +118,11 @@ async function parcaIste({ girdi, sorular, amac, anahtar, fetchFn, bekle, log, h
     const j = await res.json().catch(() => null);
     const cevaplar = j?.answers;
     if (!cevaplar || typeof cevaplar !== 'object' || !Object.keys(cevaplar).length) {
-      hataEkle(KARAR_MODELI, amac, 200);
+      hataSay(model, amac, 200);
       log('  karar: yanıtta answers yok ya da boş');
       return { durum: 'basarisiz' };
     }
-    kullanimEkle({ promptTokenCount: j?.usage?.total_input_tokens ?? 0 }, { model: KARAR_MODELI, amac });
+    kullanimEkle({ promptTokenCount: j?.usage?.total_input_tokens ?? 0 }, { model, amac });
     return { durum: 'tamam', cevaplar };
   }
   return { durum: 'basarisiz', kesinti };
@@ -124,6 +132,8 @@ export async function kararSor({
   girdi,
   sorular,
   amac,
+  model = KARAR_MODELI,
+  golge = false,
   env = process.env,
   fetchFn = fetch,
   bekle = (ms) => new Promise((r) => setTimeout(r, ms)),
@@ -151,13 +161,13 @@ export async function kararSor({
   if (simdiki.length) parcalar.push(simdiki);
 
   async function isle(anahtarlar) {
-    if (devre) {
+    if (devre && !golge) {
       for (const k of anahtarlar) basarisiz.add(k);
       return;
     }
     const alt = Object.fromEntries(anahtarlar.map((k) => [k, sorular[k]]));
     const tahmin = girdiToken + anahtarlar.reduce((n, k) => n + tokenTahmini(JSON.stringify(sorular[k])), 0);
-    const s = await parcaIste({ girdi, sorular: alt, amac, anahtar, fetchFn, bekle, log, hiz: () => hizBekle(tahmin, bekle) });
+    const s = await parcaIste({ girdi, sorular: alt, amac, model, golge, anahtar, fetchFn, bekle, log, hiz: () => hizBekle(tahmin, bekle) });
     if (s.durum === 'tamam') {
       for (const k of anahtarlar) {
         if (k in s.cevaplar) cevaplar[k] = s.cevaplar[k];
@@ -174,11 +184,11 @@ export async function kararSor({
       }
     } else {
       for (const k of anahtarlar) basarisiz.add(k);
-      if (s.kesinti) devre = true;
+      if (s.kesinti && !golge) devre = true;
     }
   }
 
-  if (devre && !devreLogladi) {
+  if (devre && !devreLogladi && !golge) {
     devreLogladi = true;
     log('  karar: önceki kesinti nedeniyle Decisions atlanıyor, eski yola düşülür');
   }
@@ -193,7 +203,7 @@ export async function kararSor({
       }
     }
   }
-  if (devre && !devreLogladi) {
+  if (devre && !devreLogladi && !golge) {
     devreLogladi = true;
     log('  karar: kesinti görüldü, süreç boyunca Decisions atlanacak');
   }
@@ -231,19 +241,25 @@ export async function puanla({ yonerge, metinler, bantlar, soru, amac, ...secene
   const sorular = Object.fromEntries(metinler.map((m, i) => [`q${i}`, { type: 'score', instructions: soru(m), criteria }]));
   const { cevaplar, basarisiz } = await kararSor({ girdi: yonerge, sorular, amac, ...secenek });
   const log = secenek.log ?? console.log;
-  return metinler.map((_, i) => {
+  const sonuc = metinler.map((_, i) => {
     const k = `q${i}`;
     if (basarisiz.has(k) || !(k in cevaplar)) return undefined;
     if (cevaplar[k] === null) return null; // yalnız güvenlik reddi: puansız kalır
     const puan = puanCevir(cevaplar[k], temsiller);
     if (puan === null) {
       // Bozuk cevap sessizce puansız bırakılmaz: sayaçta görünür, çağıran yedek yola düşer.
-      hataEkle(KARAR_MODELI, amac, 'bozuk');
+      hataEkle(secenek.model ?? KARAR_MODELI, amac, 'bozuk');
       log(`  karar: ${k} cevabı bozuk (olasılık yok), yedek yola`);
       return undefined;
     }
     return puan;
   });
+  await golgeKarsilastir({
+    tur: 'puan', yonerge, sorular, amac, secenek,
+    ana: sonuc.map((p, i) => [`q${i}`, p]).filter(([, p]) => Number.isInteger(p)),
+    olc: (c) => puanCevir(c, temsiller),
+  });
+  return sonuc;
 }
 
 export const ESIK_AYNI = 0.7;
@@ -261,5 +277,37 @@ export async function esle({ yonerge, ciftler, soru, kriter, esik = ESIK_AYNI, a
     if (sonuc.basarisiz.has(`q${i}`) || typeof n !== 'number' || !Number.isFinite(n)) basarisiz.add(i); // cevapsız ya da sayısal olmayan noul
     else if (n >= esik) ayni.add(i);
   });
+  await golgeKarsilastir({
+    tur: 'esle', yonerge, sorular, amac, secenek,
+    ana: ciftler.map((_, i) => [`q${i}`, sonuc.cevaplar[`q${i}`]?.noul]).filter(([k, n]) => !sonuc.basarisiz.has(k) && Number.isFinite(n)),
+    olc: (c) => (Number.isFinite(c?.noul) ? c.noul : null),
+  });
   return { ayni, basarisiz };
+}
+
+// Gölge modeli: GEMINI_KARAR_GOLGE boş değilse ve ana modelden farklıysa o model, yoksa null.
+export function golgeModeli(env = process.env) {
+  const m = String(env?.GEMINI_KARAR_GOLGE ?? '').trim();
+  return m && m !== KARAR_MODELI ? m : null;
+}
+
+const golgeYuvarla = (x) => (Number.isInteger(x) ? x : Math.round(x * 1e4) / 1e4);
+
+// ana: [[soru anahtarı, ana modelin değeri]] (yalnız cevaplananlar). Gölge modele aynı sorular sorulur, her soru için
+// "karar-gölge {amac, t, a, g, id}" yazılır (g: gölge cevapsızsa null). Hiçbir koşulda fırlatmaz.
+async function golgeKarsilastir({ tur, yonerge, sorular, amac, secenek, ana, olc }) {
+  const model = golgeModeli(secenek.env ?? process.env);
+  if (!model || !ana.length) return;
+  const log = secenek.log ?? console.log;
+  try {
+    const alt = Object.fromEntries(ana.map(([k]) => [k, sorular[k]]));
+    const g = await kararSor({ ...secenek, girdi: yonerge, sorular: alt, amac, model, golge: true });
+    for (const [k, a] of ana) {
+      const gd = g.cevaplar[k] ? olc(g.cevaplar[k]) : null;
+      const id = createHash('sha256').update(String(sorular[k].instructions)).digest('hex').slice(0, 8);
+      log(`karar-gölge ${JSON.stringify({ amac, t: tur, a: golgeYuvarla(a), g: gd === null ? null : golgeYuvarla(gd), id })}`);
+    }
+  } catch (e) {
+    log(`  karar: gölge karşılaştırması atlandı (${String(e?.message ?? e).slice(0, 80)})`);
+  }
 }
