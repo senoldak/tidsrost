@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "volodymyr-zelenskyj-uttaler-at-donald-trump-ikke-er-hans-venn": {
-    "tarih": "2026-12-07T23:06:08.927Z",
-    "ig_post": "18100069847475196",
-    "zaman": {
-      "ig_post": "2026-12-07T23:06:19.782Z"
-    },
-    "ig_story": "17955862431049606",
-    "fb_post": "1343803192154866_122123491839509504",
-    "fb_story": "1158638343412954",
-    "ig_reels": "17928045624445911",
-    "fb_reels": "1188885063818442",
-    "reels": {
-      "gun": "2026-12-08",
-      "dilim": "morgen"
-    }
-  },
   "tolletaten-har-beslaglagt-over-600-000-e-sigaretter-hittil-i-ar": {
     "tarih": "2026-12-08T07:12:04.927Z",
     "ig_post": "18123790999764211",
@@ -456,7 +440,11 @@
     "tarih": "2026-12-14T13:18:51.770Z",
     "ig_story": "18179431216490793",
     "fb_post": "1343803192154866_122124919827509504",
-    "fb_story": "1545539187386795"
+    "fb_story": "1545539187386795",
+    "ig_post": "18081202685453166",
+    "zaman": {
+      "ig_post": "2026-12-15T07:07:42.346Z"
+    }
   },
   "jonas-gahr-store-vil-presse-usa-til-a-kreve-varig-vapenhvile": {
     "tarih": "2026-12-14T17:11:56.370Z",
@@ -473,6 +461,10 @@
     "reels": {
       "gun": "2026-12-14",
       "dilim": "kveld"
+    },
+    "ig_post": "18143808871631237",
+    "zaman": {
+      "ig_post": "2026-12-15T07:08:08.320Z"
     }
   },
   "minst-14-mennesker-mistet-livet-i-eksplosjon-i-serbia": {
@@ -504,5 +496,29 @@
     "ig_story": "17894789436688271",
     "fb_post": "1343803192154866_122124998169509504",
     "fb_story": "1478502201153354"
+  },
+  "648-ansatte-i-52-private-barnehager-er-na-i-streik": {
+    "tarih": "2026-12-15T07:08:23.607Z",
+    "ig_story": "18050651033829571",
+    "fb_post": "1343803192154866_122125066455509504",
+    "fb_story": "1012552448593145"
+  },
+  "andelen-energifattige-storst-i-laveste-inntektsdesil": {
+    "tarih": "2026-12-15T07:08:58.922Z",
+    "ig_story": "18144175297652042",
+    "fb_post": "1343803192154866_122125066683509504",
+    "fb_story": "4376226876004273"
+  },
+  "datatilsynet-registrerer-rekordmange-dataangrep-mot-norske-bedrifter": {
+    "tarih": "2026-12-15T07:09:34.475Z",
+    "ig_story": "18038579660674124",
+    "fb_post": "1343803192154866_122125066899509504",
+    "fb_story": "1949178856069453"
+  },
+  "regjeringen-strammer-inn-reglene-for-solarium": {
+    "tarih": "2026-12-15T07:10:08.400Z",
+    "ig_story": "18004100265020949",
+    "fb_post": "1343803192154866_122125067133509504",
+    "fb_story": "1209068898614549"
   }
 }
