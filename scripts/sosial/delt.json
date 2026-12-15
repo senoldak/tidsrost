@@ -1,57 +1,5 @@
 {
   "_sinir": {},
-  "donald-trump-varsler-kutt-i-ukraina-stotte-og-tilbaketrekking": {
-    "tarih": "2026-12-08T17:16:38.094Z",
-    "son_hata": "kap: Graph 400: Only photo or video can be accepted as media type. (#9004/2207052) [Medya indirme işlemi başarısız oldu. Medya URI'si gereksinimlerimizi karşılamıyor.: Medya şu URI'den alınamadı: https://tidsrost.com/sosial/donald-trump-varsler-kutt-i-ukraina-stotte-og-tilbaketrekking-story.png.Daha fazla bilgi için lütfen geliştirme belgelerimizdeki kısıtlamalar kısmını kontrol edin: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating]",
-    "deneme": {
-      "ig_story": 1
-    },
-    "fb_post": "1343803192154866_122123668161509504",
-    "fb_story": "2692138617960180",
-    "ig_story": "18019511564969897",
-    "ig_reels": "18097270742204511",
-    "fb_reels": "1696508098362895",
-    "reels": {
-      "gun": "2026-12-08",
-      "dilim": "kveld"
-    },
-    "ig_post": "17923874334533224",
-    "zaman": {
-      "ig_post": "2026-12-09T13:53:38.129Z"
-    }
-  },
-  "stromstotten-pris-etter-stotte-faerre-energifattige": {
-    "tarih": "2026-12-08T18:19:57.356Z",
-    "ig_story": "17994130223871765",
-    "fb_post": "1343803192154866_122123678589509504",
-    "fb_story": "1481341567477395",
-    "ig_post": "18129990832677984",
-    "zaman": {
-      "ig_post": "2026-12-08T21:06:31.030Z"
-    }
-  },
-  "trondelag-og-nordvestlandet-varselet-melder-opptil-35-centimeter-sno": {
-    "tarih": "2026-12-08T19:18:04.942Z",
-    "son_hata": "kap: Graph 400: Only photo or video can be accepted as media type. (#9004/2207052) [Medya indirme işlemi başarısız oldu. Medya URI'si gereksinimlerimizi karşılamıyor.: Medya şu URI'den alınamadı: https://tidsrost.com/sosial/trondelag-og-nordvestlandet-varselet-melder-opptil-35-centimeter-sno-story.png.Daha fazla bilgi için lütfen geliştirme belgelerimizdeki kısıtlamalar kısmını kontrol edin: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creat",
-    "deneme": {
-      "ig_story": 1
-    },
-    "fb_post": "1343803192154866_122123687043509504",
-    "fb_story": "1633112491466998",
-    "ig_story": "18017721554764122"
-  },
-  "mann-i-60-arene-funnet-dod-med-stikkskader-i-sandefjord": {
-    "tarih": "2026-12-08T19:53:25.331Z",
-    "ig_story": "18659697643017117",
-    "fb_post": "1343803192154866_122123692731509504",
-    "fb_story": "1617627010032769",
-    "ig_reels": "17973507084244292",
-    "fb_reels": "1161671656506686",
-    "reels": {
-      "gun": "2026-12-09",
-      "dilim": "morgen"
-    }
-  },
   "russisk-militaerkonvoi-med-sanksjonerte-skip-seiler-mot-skagerrak": {
     "tarih": "2026-12-08T19:54:01.183Z",
     "ig_story": "18129383839901255",
