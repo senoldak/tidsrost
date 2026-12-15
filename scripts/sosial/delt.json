@@ -1,11 +1,5 @@
 {
   "_sinir": {},
-  "afd-far-regjeringsmakt-i-den-tyske-delstaten-sachsen-anhalt": {
-    "tarih": "2026-12-08T13:18:03.635Z",
-    "ig_story": "18002063178013070",
-    "fb_post": "1343803192154866_122123616195509504",
-    "fb_story": "1168371515686867"
-  },
   "donald-trump-varsler-kutt-i-ukraina-stotte-og-tilbaketrekking": {
     "tarih": "2026-12-08T17:16:38.094Z",
     "son_hata": "kap: Graph 400: Only photo or video can be accepted as media type. (#9004/2207052) [Medya indirme işlemi başarısız oldu. Medya URI'si gereksinimlerimizi karşılamıyor.: Medya şu URI'den alınamadı: https://tidsrost.com/sosial/donald-trump-varsler-kutt-i-ukraina-stotte-og-tilbaketrekking-story.png.Daha fazla bilgi için lütfen geliştirme belgelerimizdeki kısıtlamalar kısmını kontrol edin: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating]",
@@ -447,6 +441,10 @@
     "reels": {
       "gun": "2026-12-15",
       "dilim": "morgen"
+    },
+    "ig_post": "17997802086082483",
+    "zaman": {
+      "ig_post": "2026-12-15T13:53:58.586Z"
     }
   },
   "handballjentene-sikret-semifinaleplass-i-em-etter-seier-mot-spania": {
