@@ -1,23 +1,5 @@
 {
   "_sinir": {},
-  "russisk-militaerkonvoi-med-sanksjonerte-skip-seiler-mot-skagerrak": {
-    "tarih": "2026-12-08T19:54:01.183Z",
-    "ig_story": "18129383839901255",
-    "fb_post": "1343803192154866_122123692977509504",
-    "fb_story": "1444884914297953",
-    "ig_reels": "18361973524175243",
-    "fb_reels": "2095934257778124",
-    "reels": {
-      "gun": "2026-12-09",
-      "dilim": "kveld"
-    }
-  },
-  "nesten-fire-millioner-syrere-har-returnert-hjem-etter-politisk-overgang": {
-    "tarih": "2026-12-08T21:07:14.623Z",
-    "ig_story": "17873200632659638",
-    "fb_post": "1343803192154866_122123702067509504",
-    "fb_story": "2232790590949345"
-  },
   "togpassasjerer-pa-ostlandet-ma-belage-seg-pa-maneder-med-trengsel": {
     "tarih": "2026-12-09T07:11:01.720Z",
     "ig_story": "18086403152354169",
@@ -448,5 +430,11 @@
     "ig_story": "18121963922131670",
     "fb_post": "1343803192154866_122125182447509504",
     "fb_story": "2275805526675616"
+  },
+  "nettleie-stortinget-sa-nei-til-hasteforslag-om-prisfrys": {
+    "tarih": "2026-12-15T21:09:52.120Z",
+    "ig_story": "18086579462356392",
+    "fb_post": "1343803192154866_122125217223509504",
+    "fb_story": "3165685946972213"
   }
 }
