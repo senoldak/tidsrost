@@ -21003,7 +21003,16 @@
     "medier:a94a5ebc77fc61c2": "2026-12-15T17:01:00.761Z",
     "medier:054411ee24f0fa93": "2026-12-15T17:01:00.761Z",
     "medier:a0fe16dd915c6fd7": "2026-12-15T17:01:00.761Z",
-    "medier:a717737623ead67d": "2026-12-15T17:01:00.761Z"
+    "medier:a717737623ead67d": "2026-12-15T17:01:00.761Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/oppdatert-veiledning-om-vurdering-av-risiko-og-kapitalbehov-srep/": "2026-12-15T19:01:01.968Z",
+    "medier:071fefe1c625ca9a": "2026-12-15T19:01:01.968Z",
+    "medier:cc7518e829e04a3c": "2026-12-15T19:01:01.968Z",
+    "medier:7c392c6fe1bdf7c2": "2026-12-15T19:01:01.968Z",
+    "medier:620c0544b676a3a0": "2026-12-15T19:01:01.968Z",
+    "medier:b967ce93c3e94496": "2026-12-15T19:01:01.968Z",
+    "medier:808e023ea31410a6": "2026-12-15T19:01:01.968Z",
+    "medier:88b1b6e1798fd895": "2026-12-15T19:01:01.968Z",
+    "medier:cdb45b56da4a81f4": "2026-12-15T19:01:01.968Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21124,24 +21133,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:3d5e11c7e36ebec6": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T19:02:54.192Z",
-      "k": "karar"
-    },
-    "medier:70215ae60cf965b1": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T19:02:54.192Z",
-      "k": "karar"
-    },
-    "medier:f42a5572eeaad894": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-12T19:02:54.192Z",
-      "k": "karar"
-    },
     "medier:caaacfb835b117b9": {
       "p": 85,
       "v": "d4603fe2f6aa",
@@ -22754,6 +22745,48 @@
       "p": 51,
       "v": "d4603fe2f6aa",
       "t": "2026-12-15T17:02:56.436Z",
+      "k": "karar"
+    },
+    "medier:88b1b6e1798fd895": {
+      "p": 78,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T19:03:18.632Z",
+      "k": "karar"
+    },
+    "medier:ed8861555978faff": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T19:03:18.632Z",
+      "k": "karar"
+    },
+    "medier:071fefe1c625ca9a": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T19:03:18.632Z",
+      "k": "karar"
+    },
+    "medier:7c392c6fe1bdf7c2": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T19:03:18.632Z",
+      "k": "karar"
+    },
+    "medier:b967ce93c3e94496": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T19:03:18.632Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/oppdatert-veiledning-om-vurdering-av-risiko-og-kapitalbehov-srep/": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T19:03:18.632Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169007": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-15T19:03:18.632Z",
       "k": "karar"
     }
   }
