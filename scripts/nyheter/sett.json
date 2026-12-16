@@ -21363,7 +21363,35 @@
     "medier:4b384e58f8b7046a": "2026-12-16T13:01:02.693Z",
     "medier:6d492fc14e259be6": "2026-12-16T13:01:02.693Z",
     "medier:f665ea6388805894": "2026-12-16T13:01:02.693Z",
-    "medier:53e0211f5cf5ea8d": "2026-12-16T13:01:02.693Z"
+    "medier:53e0211f5cf5ea8d": "2026-12-16T13:01:02.693Z",
+    "medier:fa9d2fed96da1759": "2026-12-16T15:01:03.316Z",
+    "medier:b30b78eecbdd5bb9": "2026-12-16T15:01:03.316Z",
+    "medier:acafb499009b11e1": "2026-12-16T15:01:03.316Z",
+    "medier:8e39c309a3b07b9f": "2026-12-16T15:01:03.316Z",
+    "regjeringen:3197569": "2026-12-16T15:01:03.316Z",
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-lindesnes-kommune-i-agder": "2026-12-16T15:01:03.316Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169013": "2026-12-16T15:01:03.316Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169011": "2026-12-16T15:01:03.316Z",
+    "medier:0b76db65860ec968": "2026-12-16T15:01:03.316Z",
+    "medier:1789d3260b029e6e": "2026-12-16T15:01:03.316Z",
+    "medier:1fa99ffe42420628": "2026-12-16T15:01:03.316Z",
+    "medier:e88eb41eb8d00259": "2026-12-16T15:01:03.316Z",
+    "medier:20010349fa284bb0": "2026-12-16T15:01:03.316Z",
+    "medier:9cf27973861c0462": "2026-12-16T15:01:03.316Z",
+    "medier:1871b34ce59c5319": "2026-12-16T15:01:03.316Z",
+    "medier:420ec3a67c007b7c": "2026-12-16T15:01:03.316Z",
+    "medier:5fee0c314bb215cd": "2026-12-16T15:01:03.316Z",
+    "medier:a4f3cf824c0b73ed": "2026-12-16T15:01:03.316Z",
+    "medier:de2a8ba805ad8f61": "2026-12-16T15:01:03.316Z",
+    "medier:755e685fb868b462": "2026-12-16T15:01:03.316Z",
+    "medier:06acaa06b1631d58": "2026-12-16T15:01:03.316Z",
+    "medier:6d368754ae6da61a": "2026-12-16T15:01:03.316Z",
+    "medier:1a822b52e21670b9": "2026-12-16T15:01:03.316Z",
+    "medier:986c1c27f0960b3d": "2026-12-16T15:01:03.316Z",
+    "medier:69ed8abb7df09e6d": "2026-12-16T15:01:03.316Z",
+    "medier:d6e91d884c16de06": "2026-12-16T15:01:03.316Z",
+    "medier:6e0c3fd73508f3bc": "2026-12-16T15:01:03.316Z",
+    "medier:f1f00b9ec31d9c35": "2026-12-16T15:01:03.316Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21484,36 +21512,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:37194f372ae4ac1f": {
-      "p": 37,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T15:02:45.152Z",
-      "k": "karar"
-    },
-    "medier:3110d9bdf61d4095": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T15:02:45.152Z",
-      "k": "karar"
-    },
-    "medier:a7954237fa0a8566": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T15:02:45.152Z",
-      "k": "karar"
-    },
-    "medier:1f979954d63b554d": {
-      "p": 85,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T15:02:45.152Z",
-      "k": "karar"
-    },
-    "medier:1efb49111ffa47db": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T15:02:45.152Z",
-      "k": "karar"
-    },
     "medier:4b59aa151e153ab5": {
       "p": 66,
       "v": "d4603fe2f6aa",
@@ -23468,6 +23466,66 @@
       "p": 31,
       "v": "d4603fe2f6aa",
       "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169013": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169012": {
+      "p": 77,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169011": {
+      "p": 41,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "medier:0b76db65860ec968": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "medier:06acaa06b1631d58": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "medier:e88eb41eb8d00259": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "medier:9cf27973861c0462": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "medier:420ec3a67c007b7c": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "regjeringen:3197569": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-lindesnes-kommune-i-agder": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T15:03:25.835Z",
       "k": "karar"
     }
   }
