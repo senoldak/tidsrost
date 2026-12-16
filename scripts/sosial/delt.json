@@ -417,13 +417,21 @@
     "reels": {
       "gun": "2026-12-15",
       "dilim": "kveld"
+    },
+    "ig_post": "17923996143524579",
+    "zaman": {
+      "ig_post": "2026-12-16T07:09:55.078Z"
     }
   },
   "nye-veier-advarer-bilister-mot-a-snu-pa-ny-e6-strekning": {
     "tarih": "2026-12-15T13:09:33.345Z",
     "ig_story": "18140335280496679",
     "fb_post": "1343803192154866_122125127193509504",
-    "fb_story": "1161611156464571"
+    "fb_story": "1161611156464571",
+    "ig_post": "18396562597231842",
+    "zaman": {
+      "ig_post": "2026-12-16T07:10:22.244Z"
+    }
   },
   "norske-gassgeneratorer-til-ukraina-lar-vente-pa-seg": {
     "tarih": "2026-12-15T17:09:47.589Z",
@@ -442,5 +450,23 @@
       "gun": "2026-12-16",
       "dilim": "morgen"
     }
+  },
+  "skattekortet-for-2027-er-klart-slik-unngar-du-feil-skattetrekk": {
+    "tarih": "2026-12-16T07:10:37.482Z",
+    "ig_story": "18139693096781820",
+    "fb_post": "1343803192154866_122125293411509504",
+    "fb_story": "1055569450913706"
+  },
+  "glatte-veier-skaper-utfordringer-pa-ostlandet": {
+    "tarih": "2026-12-16T07:11:12.474Z",
+    "ig_story": "17928100026225031",
+    "fb_post": "1343803192154866_122125293633509504",
+    "fb_story": "30837049199228061"
+  },
+  "65-prosent-av-ukrainske-flyktninger-er-i-jobb": {
+    "tarih": "2026-12-16T07:11:46.918Z",
+    "ig_story": "18060738389807742",
+    "fb_post": "1343803192154866_122125293915509504",
+    "fb_story": "28688473697492726"
   }
 }
