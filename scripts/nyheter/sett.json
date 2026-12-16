@@ -21110,7 +21110,34 @@
     "medier:c2af2969d4da68ca": "2026-12-16T01:00:58.378Z",
     "medier:0736e2a8a101d8b5": "2026-12-16T01:00:58.378Z",
     "medier:fc6d67d2f81a57c7": "2026-12-16T01:00:58.378Z",
-    "medier:8b37c4b235296791": "2026-12-16T01:00:58.378Z"
+    "medier:8b37c4b235296791": "2026-12-16T01:00:58.378Z",
+    "regjeringen:3197484": "2026-12-16T07:00:58.335Z",
+    "medier:54832b79d5177861": "2026-12-16T07:00:58.335Z",
+    "medier:34e3e0b8f1653aea": "2026-12-16T07:00:58.335Z",
+    "medier:03065e3d28a48e96": "2026-12-16T07:00:58.335Z",
+    "medier:8ad74cbf5c79c2d4": "2026-12-16T07:00:58.335Z",
+    "medier:30d7c1141abc5ada": "2026-12-16T07:00:58.335Z",
+    "ssb:e282e071-a985-4c8e-ba93-d7c2d85f3c87": "2026-12-16T07:00:58.335Z",
+    "medier:bf577b6434d273d1": "2026-12-16T07:00:58.335Z",
+    "medier:df48e8eca39a1f5e": "2026-12-16T07:00:58.335Z",
+    "medier:2575016e575d4770": "2026-12-16T07:00:58.335Z",
+    "medier:cc7f8a2b4c833b79": "2026-12-16T07:00:58.335Z",
+    "medier:16956e80970cc3bf": "2026-12-16T07:00:58.335Z",
+    "ssb:43ba760f-cf5c-40d8-b2c2-78408a9354c0": "2026-12-16T07:00:58.335Z",
+    "ssb:a7979c0e-517c-4ac9-a70b-087612cbcfc9": "2026-12-16T07:00:58.335Z",
+    "medier:758076c78c364855": "2026-12-16T07:00:58.335Z",
+    "medier:f120547e545397fa": "2026-12-16T07:00:58.335Z",
+    "ssb:2a5ce6f3-cdac-4eea-a60d-be02bb8b2c05": "2026-12-16T07:00:58.335Z",
+    "medier:b607a87f3288af2d": "2026-12-16T07:00:58.335Z",
+    "medier:9d921d9391a98af5": "2026-12-16T07:00:58.335Z",
+    "skatteetaten:/presse/nyhetsrommet/na-kommer-skattekortet-for-2027-dette-bestemmer-hvor-mye-skatt-du-trekkes-neste-ar/": "2026-12-16T07:00:58.335Z",
+    "medier:7d4c976aa3dc04c2": "2026-12-16T07:00:58.335Z",
+    "medier:73a93d8474b94a6c": "2026-12-16T07:00:58.335Z",
+    "medier:3b1d75713e9284fc": "2026-12-16T07:00:58.335Z",
+    "medier:ebd86e9cb6833989": "2026-12-16T07:00:58.335Z",
+    "skatteetaten:/presse/nyhetsrommet/alt-du-ma-vite-om-bolig-i-skattekortet/": "2026-12-16T07:00:58.335Z",
+    "ssb:7499e404-686d-4010-8b3d-c7058aee16ca": "2026-12-16T07:00:58.335Z",
+    "regjeringen:3196592": "2026-12-16T07:00:58.335Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21231,42 +21258,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:edb57b2198741bfd": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T07:03:07.032Z",
-      "k": "karar"
-    },
-    "medier:14f6b27987fbb485": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T07:03:07.032Z",
-      "k": "karar"
-    },
-    "medier:0c4f0e7e2b24d9f8": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T07:03:07.032Z",
-      "k": "karar"
-    },
-    "medier:c3f2ab1f865d6083": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T07:03:07.032Z",
-      "k": "karar"
-    },
-    "medier:e5389ca088da079d": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T07:03:07.032Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1168994": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T07:03:07.032Z",
-      "k": "karar"
-    },
     "medier:b06e8b37d38f064d": {
       "p": 71,
       "v": "d4603fe2f6aa",
@@ -22993,6 +22984,90 @@
       "p": 86,
       "v": "d4603fe2f6aa",
       "t": "2026-12-16T01:02:04.072Z",
+      "k": "karar"
+    },
+    "medier:54832b79d5177861": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "medier:bf577b6434d273d1": {
+      "p": 36,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "medier:7d4c976aa3dc04c2": {
+      "p": 78,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "medier:758076c78c364855": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "medier:b607a87f3288af2d": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "regjeringen:3197484": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "regjeringen:3196592": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "ssb:7499e404-686d-4010-8b3d-c7058aee16ca": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "ssb:e282e071-a985-4c8e-ba93-d7c2d85f3c87": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "ssb:43ba760f-cf5c-40d8-b2c2-78408a9354c0": {
+      "p": 21,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "ssb:a7979c0e-517c-4ac9-a70b-087612cbcfc9": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "ssb:2a5ce6f3-cdac-4eea-a60d-be02bb8b2c05": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "skatteetaten:/presse/nyhetsrommet/alt-du-ma-vite-om-bolig-i-skattekortet/": {
+      "p": 75,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "skatteetaten:/presse/nyhetsrommet/na-kommer-skattekortet-for-2027-dette-bestemmer-hvor-mye-skatt-du-trekkes-neste-ar/": {
+      "p": 81,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T07:02:12.698Z",
       "k": "karar"
     }
   }
