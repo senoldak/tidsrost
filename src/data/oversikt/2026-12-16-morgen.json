@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-16",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-16T09:51:09.028Z",
+  "saker": [
+    {
+      "slug": "norske-gassgeneratorer-til-ukraina-lar-vente-pa-seg",
+      "tittel": "Norske gassgeneratorer til Ukraina lar vente på seg",
+      "ingress": "En milliardgave med 28 generatorer skulle gi Ukraina sårt tiltrengt strøm, men to år etter løftet er ingen av de store enhetene operative."
+    },
+    {
+      "slug": "nettleie-stortinget-sa-nei-til-hasteforslag-om-prisfrys",
+      "tittel": "Nettleie: Stortinget sa nei til hasteforslag om prisfrys",
+      "ingress": "Senterpartiets ønske om å stanse økningen i nettleien før jul ble nedstemt i Stortinget. Dermed øker prisene fra nyttår."
+    },
+    {
+      "slug": "skattekortet-for-2027-er-klart-slik-unngar-du-feil-skattetrekk",
+      "tittel": "Skattekortet for 2027 er klart: Slik unngår du feil skattetrekk",
+      "ingress": "Skatteetaten har publisert skattekortet for 2027 for 4,4 millioner innbyggere. Myndighetene understreker at hver enkelt må kontrollere tallene for å sikre korrekt skattetrekk gjennom året."
+    },
+    {
+      "slug": "glatte-veier-skaper-utfordringer-pa-ostlandet",
+      "tittel": "Glatte veier skaper utfordringer på Østlandet",
+      "ingress": "Underkjølt regn og is har ført til svært glatte kjøreforhold, flere trafikkulykker og innstilte bussavganger på Østlandet onsdag."
+    },
+    {
+      "slug": "65-prosent-av-ukrainske-flyktninger-er-i-jobb",
+      "tittel": "65 prosent av ukrainske flyktninger er i jobb etter introduksjonsprogrammet",
+      "ingress": "Nye tall fra Statistisk sentralbyrå viser hvordan det går med ukrainske flyktninger som har fullført introduksjonsprogrammet."
+    }
+  ]
+}
