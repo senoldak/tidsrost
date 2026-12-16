@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-16T11:04:22.007Z",
+  "hentet": "2026-12-16T13:07:47.326Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-16T11:04:16+00:00",
+  "sistEndretHosMet": "2026-12-16T13:07:30+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261216091345.009",
@@ -153,30 +153,17 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
     },
     {
-      "id": "2.49.0.1.578.0.261216100000.7076_1_0",
+      "id": "2.49.0.1.578.0.20261216114039.034",
       "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Trænabanken",
-      "domene": "hav",
-      "start": "2026-12-16T10:00:00+00:00",
-      "slutt": "2026-12-16T12:00:00+00:00",
-      "beskrivelse": "Sørvest sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261216100000.7016_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Ytre Vestfjorden",
-      "domene": "hav",
-      "start": "2026-12-16T10:00:00+00:00",
-      "slutt": "2026-12-16T12:00:00+00:00",
-      "beskrivelse": "Sørlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
+      "hendelse": "Is",
+      "omrade": "Indre deler av Nordland og Troms",
+      "domene": "land",
+      "start": "2026-12-16T18:00:00+00:00",
+      "slutt": "2026-12-18T09:00:00+00:00",
+      "beskrivelse": "Fra onsdag kveld til fredag formiddag ventes det underkjølt regn i indre deler av Nordland og Troms i forbindelse med regnbyger, først i sør. Regnet fryser til is på bakken, og kan gi lokalt vanskelige kjøreforhold.",
+      "konsekvenser": "Lokalt vanskelige kjøreforhold: Det kan være lokalt vanskelige kjøreforhold. Transporttjenester kan også bli påvirket. Vurder bruk av brodder eller piggsko: Fare for hålkeføre.",
+      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Vurder bruk av brodder eller piggsko: Vær oppmerksom på at isen kan være vanskelig å se. Følg utviklingen: Følg med på oppdaterte farevarsler. Sjekk veimeldinger på vegvesen.no/trafikk.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
     },
     {
       "id": "2.49.0.1.578.0.261216100000.7005_1_0",
@@ -231,5 +218,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-16T11:04:22.007Z"
+  "endret": "2026-12-16T13:07:47.326Z"
 }

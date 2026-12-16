@@ -21326,7 +21326,44 @@
     "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2844": "2026-12-16T11:01:06.752Z",
     "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2831": "2026-12-16T11:01:06.752Z",
     "met:ice:indre-deler-av-nordland:2026-12-16": "2026-12-16T11:01:06.752Z",
-    "regjeringen:3197437": "2026-12-16T11:01:06.752Z"
+    "regjeringen:3197437": "2026-12-16T11:01:06.752Z",
+    "medier:c234001c951279b6": "2026-12-16T13:01:02.693Z",
+    "medier:172e09da6a930660": "2026-12-16T13:01:02.693Z",
+    "medier:b6a95a219db3519a": "2026-12-16T13:01:02.693Z",
+    "medier:1cc1738ed0b6c50f": "2026-12-16T13:01:02.693Z",
+    "medier:3d5585751333b801": "2026-12-16T13:01:02.693Z",
+    "medier:c88d08769ad225b9": "2026-12-16T13:01:02.693Z",
+    "regjeringen:3196634": "2026-12-16T13:01:02.693Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynet-advarer-mot-tjenester-fra-christiania-bank-og-kreditkasse-asa/": "2026-12-16T13:01:02.693Z",
+    "fhi:https://www.fhi.no/nyheter/2026/store-forskjellar-i-reguleringa-av-nye-nikotinprodukt-i-europa/": "2026-12-16T13:01:02.693Z",
+    "idrettsforbundet:https://www.teamnor.no/idrettsgalla/idrettsgallaseminar-2027/": "2026-12-16T13:01:02.693Z",
+    "skiskyting:https://skiskyting.no/?p=53855": "2026-12-16T13:01:02.693Z",
+    "svomming:https://svomming.no/?post_type=nyheter&p=45173": "2026-12-16T13:01:02.693Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2691": "2026-12-16T13:01:02.693Z",
+    "medier:32c4ec30f5cbfe61": "2026-12-16T13:01:02.693Z",
+    "medier:b62bb7198afd811c": "2026-12-16T13:01:02.693Z",
+    "regjeringen:3197559": "2026-12-16T13:01:02.693Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/esma-advarer-mot-a-bruke-kryptotilbydere-uten-tillatelse/": "2026-12-16T13:01:02.693Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690": "2026-12-16T13:01:02.693Z",
+    "medier:0e6788a99c50fb7f": "2026-12-16T13:01:02.693Z",
+    "medier:32e59566eab27bf8": "2026-12-16T13:01:02.693Z",
+    "medier:5efc5f35ddde18fc": "2026-12-16T13:01:02.693Z",
+    "medier:9fa89c738641b748": "2026-12-16T13:01:02.693Z",
+    "medier:5b09f54aa81bebbf": "2026-12-16T13:01:02.693Z",
+    "medier:e1c9546f9be42f47": "2026-12-16T13:01:02.693Z",
+    "medier:c4b802e3cb0d878a": "2026-12-16T13:01:02.693Z",
+    "medier:c8fa593ec775bae9": "2026-12-16T13:01:02.693Z",
+    "medier:bcdbc95c9d470f32": "2026-12-16T13:01:02.693Z",
+    "medier:f7aa8841f3c01285": "2026-12-16T13:01:02.693Z",
+    "medier:34857cf346121f74": "2026-12-16T13:01:02.693Z",
+    "medier:c5cccb743681acf5": "2026-12-16T13:01:02.693Z",
+    "medier:952792e83900a893": "2026-12-16T13:01:02.693Z",
+    "met:ice:indre-deler-av-nordland-og-troms:2026-12-16": "2026-12-16T13:01:02.693Z",
+    "skatteetaten:/presse/nyhetsrommet/slik-prover-svindlere-a-lure-deg-nar-skattekortet-sendes-ut/": "2026-12-16T13:01:02.693Z",
+    "medier:4b384e58f8b7046a": "2026-12-16T13:01:02.693Z",
+    "medier:6d492fc14e259be6": "2026-12-16T13:01:02.693Z",
+    "medier:f665ea6388805894": "2026-12-16T13:01:02.693Z",
+    "medier:53e0211f5cf5ea8d": "2026-12-16T13:01:02.693Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21447,60 +21484,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:3fe49470c94775b3": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:857e2ea4e30bcf10": {
-      "p": 19,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:7f7e64141e525661": {
-      "p": 82,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:4bcaccfee3688067": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:25a12a98d4fa5a9b": {
-      "p": 84,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:5275abae2e8d1492": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:9d7642222846ceba": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:b7a723f601602803": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
-    "medier:c56732c5f3cda15c": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T13:02:42.112Z",
-      "k": "karar"
-    },
     "medier:37194f372ae4ac1f": {
       "p": 37,
       "v": "d4603fe2f6aa",
@@ -23353,6 +23336,138 @@
       "p": 48,
       "v": "d4603fe2f6aa",
       "t": "2026-12-16T11:03:42.905Z",
+      "k": "karar"
+    },
+    "medier:3d5585751333b801": {
+      "p": 43,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:32c4ec30f5cbfe61": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:0e6788a99c50fb7f": {
+      "p": 41,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:5efc5f35ddde18fc": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:a4f3cf824c0b73ed": {
+      "p": 79,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:e1c9546f9be42f47": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:f7aa8841f3c01285": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:b4f54558b441abc2": {
+      "p": 83,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:3e4c358ddd6759de": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:4b384e58f8b7046a": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "medier:c5cccb743681acf5": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "regjeringen:3196634": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "regjeringen:3197559": {
+      "p": 64,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynet-advarer-mot-tjenester-fra-christiania-bank-og-kreditkasse-asa/": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/esma-advarer-mot-a-bruke-kryptotilbydere-uten-tillatelse/": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "skatteetaten:/presse/nyhetsrommet/slik-prover-svindlere-a-lure-deg-nar-skattekortet-sendes-ut/": {
+      "p": 76,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "fhi:https://www.fhi.no/nyheter/2026/store-forskjellar-i-reguleringa-av-nye-nikotinprodukt-i-europa/": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "idrettsforbundet:https://www.teamnor.no/idrettsgalla/idrettsgallaseminar-2027/": {
+      "p": 39,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "skiskyting:https://skiskyting.no/?p=53855": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "svomming:https://svomming.no/?post_type=nyheter&p=45173": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2691": {
+      "p": 30,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690": {
+      "p": 31,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T13:03:45.485Z",
       "k": "karar"
     }
   }
