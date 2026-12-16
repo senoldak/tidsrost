@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-16",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-16T17:50:55.500Z",
+  "saker": [
+    {
+      "slug": "kort-fortalt-16-desember-2026",
+      "tittel": "Kort fortalt 16. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 16. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "g20-toppmotet-i-miami-utelater-ukraina-i-sin-felles-slutterklaering",
+      "tittel": "G20-toppmøtet i Miami utelater Ukraina i sin felles slutterklæring",
+      "ingress": "Under toppmøtet i Miami ble det publisert en felles erklæring som ikke nevner Ukraina. Norge har valgt å støtte dokumentet, selv om myndighetene mener det mangler offensiv omtale av krigen."
+    },
+    {
+      "slug": "en-person-alvorlig-skadet-etter-fjernvarmelekkasje-i-oslo-sentrum",
+      "tittel": "Én person alvorlig skadet etter fjernvarmelekkasje i Oslo sentrum",
+      "ingress": "En person er sendt til sykehus med alvorlige brannskader etter at et fjernvarmerør sprang lekk i Rosenkrantz' gate onsdag. Store mengder varmt vann og damp trengte opp fra bakken."
+    }
+  ]
+}
