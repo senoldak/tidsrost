@@ -21137,7 +21137,25 @@
     "medier:ebd86e9cb6833989": "2026-12-16T07:00:58.335Z",
     "skatteetaten:/presse/nyhetsrommet/alt-du-ma-vite-om-bolig-i-skattekortet/": "2026-12-16T07:00:58.335Z",
     "ssb:7499e404-686d-4010-8b3d-c7058aee16ca": "2026-12-16T07:00:58.335Z",
-    "regjeringen:3196592": "2026-12-16T07:00:58.335Z"
+    "regjeringen:3196592": "2026-12-16T07:00:58.335Z",
+    "medier:7ed78c137f344347": "2026-12-16T09:00:58.635Z",
+    "medier:1258e980e4b8a878": "2026-12-16T09:00:58.635Z",
+    "medier:24686722f04ec06b": "2026-12-16T09:00:58.635Z",
+    "medier:66bc42410230c8fc": "2026-12-16T09:00:58.635Z",
+    "medier:d982307155f81f5a": "2026-12-16T09:00:58.635Z",
+    "regjeringen:3197425": "2026-12-16T09:00:58.635Z",
+    "nkom:f4ca1adc-f9ea-4ef4-9ac1-32cd9e0a6b1d": "2026-12-16T09:00:58.635Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/full-fart-mot-jul--men-ikke-pa-veien/": "2026-12-16T09:00:58.635Z",
+    "norfund:https://www.norfund.no/?p=29072": "2026-12-16T09:00:58.635Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848": "2026-12-16T09:00:58.635Z",
+    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/onsker-innspill-til-revidert-retningslinje-om-overvekt-og-fedme-hos-barn-og-unge": "2026-12-16T09:00:58.635Z",
+    "medier:7e7ffb73bff5553c": "2026-12-16T09:00:58.635Z",
+    "medier:736592a92b2827fc": "2026-12-16T09:00:58.635Z",
+    "regjeringen:3197488": "2026-12-16T09:00:58.635Z",
+    "medier:1bf24229f7defac7": "2026-12-16T09:00:58.635Z",
+    "medier:01c109f8e3799832": "2026-12-16T09:00:58.635Z",
+    "medier:e731ab6ab0e33b56": "2026-12-16T09:00:58.635Z",
+    "medier:f98bc4ca0daeea03": "2026-12-16T09:00:58.635Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21258,42 +21276,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:b06e8b37d38f064d": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T09:02:35.034Z",
-      "k": "karar"
-    },
-    "medier:3b2417423deb246d": {
-      "p": 89,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T09:02:35.034Z",
-      "k": "karar"
-    },
-    "medier:a022884180642e08": {
-      "p": 38,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T09:02:35.034Z",
-      "k": "karar"
-    },
-    "medier:9ff9f37e2092f38a": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T09:02:35.034Z",
-      "k": "karar"
-    },
-    "medier:efe73efb10768eb5": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T09:02:35.034Z",
-      "k": "karar"
-    },
-    "regjeringen:3196996": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-13T09:02:35.034Z",
-      "k": "karar"
-    },
     "medier:d207a8b1dbee4c61": {
       "p": 67,
       "v": "d4603fe2f6aa",
@@ -23068,6 +23050,84 @@
       "p": 81,
       "v": "d4603fe2f6aa",
       "t": "2026-12-16T07:02:12.698Z",
+      "k": "karar"
+    },
+    "medier:7e7ffb73bff5553c": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "medier:028e8018fdfff15b": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "medier:23ade419ef78b317": {
+      "p": 75,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "medier:1bf24229f7defac7": {
+      "p": 44,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "medier:e731ab6ab0e33b56": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "regjeringen:3197425": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "regjeringen:3197488": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "regjeringen:3197437": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "nkom:f4ca1adc-f9ea-4ef4-9ac1-32cd9e0a6b1d": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/full-fart-mot-jul--men-ikke-pa-veien/": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "norfund:https://www.norfund.no/?p=29072": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
+      "k": "karar"
+    },
+    "helsedirektoratet:https://www.helsedirektoratet.no/nyheter/onsker-innspill-til-revidert-retningslinje-om-overvekt-og-fedme-hos-barn-og-unge": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-16T09:03:17.860Z",
       "k": "karar"
     }
   }
