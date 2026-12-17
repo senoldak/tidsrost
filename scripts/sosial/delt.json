@@ -1,27 +1,5 @@
 {
   "_sinir": {},
-  "kraftmagasiner-tommes-og-aasland-advarer-om-svaert-hoye-strompriser-i-vinter": {
-    "tarih": "2026-12-09T23:10:11.255Z",
-    "ig_story": "18118684781608206",
-    "fb_post": "1343803192154866_122123924097509504",
-    "fb_story": "1132305109616478"
-  },
-  "unge-utenfor-arbeid-og-utdanning-fylker-2025": {
-    "tarih": "2026-12-10T07:06:38.804Z",
-    "ig_story": "18116175452217911",
-    "fb_post": "1343803192154866_122123985033509504",
-    "fb_story": "29558347507109431",
-    "ig_reels": "18118698953035741",
-    "fb_reels": "1158128369953649",
-    "reels": {
-      "gun": "2026-12-10",
-      "dilim": "kveld"
-    },
-    "ig_post": "18197187184409500",
-    "zaman": {
-      "ig_post": "2026-12-10T23:06:46.127Z"
-    }
-  },
   "eier-slukket-brann-i-enebolig-i-levanger": {
     "tarih": "2026-12-10T19:12:41.276Z",
     "ig_story": "17910976992605480",
@@ -429,13 +407,21 @@
     "tarih": "2026-12-16T15:10:25.664Z",
     "ig_story": "18656238460021346",
     "fb_post": "1343803192154866_122125363575509504",
-    "fb_story": "1585203809996543"
+    "fb_story": "1585203809996543",
+    "ig_post": "18187103200439242",
+    "zaman": {
+      "ig_post": "2026-12-17T09:10:56.539Z"
+    }
   },
   "en-person-alvorlig-skadet-etter-fjernvarmelekkasje-i-oslo-sentrum": {
     "tarih": "2026-12-16T15:11:02.880Z",
     "ig_story": "18121196581824804",
     "fb_post": "1343803192154866_122125363941509504",
-    "fb_story": "1007907111978383"
+    "fb_story": "1007907111978383",
+    "ig_post": "18007194870043980",
+    "zaman": {
+      "ig_post": "2026-12-17T09:11:24.692Z"
+    }
   },
   "gadi-eisenkot-fire-fn-soldater-drept-i-israelsk-granatangrep": {
     "tarih": "2026-12-16T21:09:56.584Z",
@@ -454,5 +440,29 @@
     "ig_story": "18113184965120381",
     "fb_post": "1343803192154866_122125440195509504",
     "fb_story": "1750804276619723"
+  },
+  "zelenskyj-anklager-trump-for-a-ta-russlands-parti": {
+    "tarih": "2026-12-17T09:11:39.891Z",
+    "ig_story": "18185549800447370",
+    "fb_post": "1343803192154866_122125546047509504",
+    "fb_story": "1201690979217511"
+  },
+  "nesten-fire-millioner-mennesker-fordrevet-pa-ett-ar": {
+    "tarih": "2026-12-17T09:12:12.856Z",
+    "ig_story": "18078711527784614",
+    "fb_post": "1343803192154866_122125546383509504",
+    "fb_story": "995555876683432"
+  },
+  "boligformue-beregnes-med-revidert-modell-fra-statistisk-sentralbyra": {
+    "tarih": "2026-12-17T09:12:45.550Z",
+    "ig_story": "18125210098999201",
+    "fb_post": "1343803192154866_122125546695509504",
+    "fb_story": "4373044929506079"
+  },
+  "lonnsforskjeller-mellom-kvinner-og-menn-i-norge": {
+    "tarih": "2026-12-17T09:13:20.162Z",
+    "ig_story": "17882705643633677",
+    "fb_post": "1343803192154866_122125547091509504",
+    "fb_story": "3223598411341880"
   }
 }
