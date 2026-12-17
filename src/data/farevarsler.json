@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-17T11:06:50.494Z",
+  "hentet": "2026-12-17T12:04:19.858Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-17T11:04:41+00:00",
+  "sistEndretHosMet": "2026-12-17T12:03:30+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261217073810.002",
@@ -123,6 +123,19 @@
       "slutt": "2026-12-18T09:00:00+00:00",
       "beskrivelse": "Fra torsdag kveld sørlig stiv kuling 15 m/s, natt til fredag økende til sterk kuling 20.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261217110402.040",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Nordkapp - Vardø",
+      "domene": "hav",
+      "start": "2026-12-17T21:00:00+00:00",
+      "slutt": "2026-12-18T14:00:00+00:00",
+      "beskrivelse": "Fra torsdag kveld sørlig periodevis stiv kuling 15 m/s. Fredag ettermiddag økende til periodevis sterk kuling 20.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
@@ -348,5 +361,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-17T11:06:50.494Z"
+  "endret": "2026-12-17T12:04:19.858Z"
 }

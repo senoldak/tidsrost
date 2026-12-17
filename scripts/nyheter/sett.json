@@ -21636,7 +21636,37 @@
     "medier:d762b2f1a150f8d5": "2026-12-17T11:00:58.198Z",
     "medier:6beff9cacc377192": "2026-12-17T11:00:58.198Z",
     "medier:8b3ccb7f65658586": "2026-12-17T11:00:58.198Z",
-    "regjeringen:3197686": "2026-12-17T11:00:58.198Z"
+    "regjeringen:3197686": "2026-12-17T11:00:58.198Z",
+    "medier:8d59bbfb5ef6ee6d": "2026-12-17T11:58:59.183Z",
+    "medier:1ddca4ea6dfb2425": "2026-12-17T11:58:59.183Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/gang--og-sykkelbru-over-e6-i-verdal-skadet-etter-pakjorsel-demonteres-natt-til-fredag/": "2026-12-17T11:58:59.183Z",
+    "fhi:https://www.fhi.no/nyheter/2026/fhi-skal-leie-nytt-nordisk-samarbeid-om-antibiotikaresistens/": "2026-12-17T11:58:59.183Z",
+    "handball:https://www.handball.no/nyheter/2026/12/syv-norske-spillere-nominert-til-all-star-team/": "2026-12-17T11:58:59.183Z",
+    "svomming:https://svomming.no/?post_type=nyheter&p=45184": "2026-12-17T11:58:59.183Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860": "2026-12-17T11:58:59.183Z",
+    "medier:5cd628455e0c652f": "2026-12-17T11:58:59.183Z",
+    "medier:feb8d4461fdef51a": "2026-12-17T11:58:59.183Z",
+    "medier:4b8d9a87f54fe1bd": "2026-12-17T11:58:59.183Z",
+    "medier:709d633a7a7be933": "2026-12-17T11:58:59.183Z",
+    "medier:86232fa228115e82": "2026-12-17T11:58:59.183Z",
+    "medier:7fdad9e3444d08f1": "2026-12-17T11:58:59.183Z",
+    "medier:54c3da6c0aea09b8": "2026-12-17T11:58:59.183Z",
+    "norgesbank-presse:775df062-11a8-4ba0-bbd4-3fc04a67ba78": "2026-12-17T11:58:59.183Z",
+    "medier:55643a40e6efc758": "2026-12-17T11:58:59.183Z",
+    "medier:49ea7a82e09998cd": "2026-12-17T11:58:59.183Z",
+    "medier:bf74cf1240d39b0c": "2026-12-17T11:58:59.183Z",
+    "medier:ce5a5cb53cbe97fa": "2026-12-17T11:58:59.183Z",
+    "medier:1828e183faacf1dd": "2026-12-17T11:58:59.183Z",
+    "medier:bdaf5c9833b1e757": "2026-12-17T11:58:59.183Z",
+    "medier:5e2324b4c90b8ec3": "2026-12-17T11:58:59.183Z",
+    "medier:4b96ea1378fa8270": "2026-12-17T11:58:59.183Z",
+    "medier:6e71985a64b26ec7": "2026-12-17T11:58:59.183Z",
+    "medier:23f9c14f9c85ff23": "2026-12-17T11:58:59.183Z",
+    "medier:0adfe4d0679e8b0f": "2026-12-17T11:58:59.183Z",
+    "medier:cb1f8d85b3cf9378": "2026-12-17T11:58:59.183Z",
+    "medier:10658f94c64d2dd5": "2026-12-17T11:58:59.183Z",
+    "medier:d500c0a2e285bf31": "2026-12-17T11:58:59.183Z",
+    "medier:91961305dd257f4b": "2026-12-17T11:58:59.183Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23945,6 +23975,72 @@
       "p": 59,
       "v": "d4603fe2f6aa",
       "t": "2026-12-17T11:03:25.110Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "medier:5cd628455e0c652f": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "medier:6e71985a64b26ec7": {
+      "p": 86,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "medier:0afb7a2d8cc3afc9": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "medier:4b8d9a87f54fe1bd": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "medier:55643a40e6efc758": {
+      "p": 87,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "medier:7fdad9e3444d08f1": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/gang--og-sykkelbru-over-e6-i-verdal-skadet-etter-pakjorsel-demonteres-natt-til-fredag/": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "fhi:https://www.fhi.no/nyheter/2026/fhi-skal-leie-nytt-nordisk-samarbeid-om-antibiotikaresistens/": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/syv-norske-spillere-nominert-til-all-star-team/": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
+      "k": "karar"
+    },
+    "svomming:https://svomming.no/?post_type=nyheter&p=45184": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T12:01:13.151Z",
       "k": "karar"
     }
   }
