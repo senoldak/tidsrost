@@ -21543,7 +21543,36 @@
     "medier:ec2cb84decab1ab0": "2026-12-17T07:01:00.857Z",
     "medier:3df91e8fad8fff8b": "2026-12-17T07:01:00.857Z",
     "medier:7141d12cbe33d9d4": "2026-12-17T07:01:00.857Z",
-    "medier:ec7f8d8a5e6ce06c": "2026-12-17T07:01:00.857Z"
+    "medier:ec7f8d8a5e6ce06c": "2026-12-17T07:01:00.857Z",
+    "medier:068f309273974aa6": "2026-12-17T09:01:04.089Z",
+    "medier:52cc995a42cc7414": "2026-12-17T09:01:04.089Z",
+    "medier:75ed8c21e6e45017": "2026-12-17T09:01:04.089Z",
+    "medier:c059740a59157241": "2026-12-17T09:01:04.089Z",
+    "medier:db5be2e706076f4d": "2026-12-17T09:01:04.089Z",
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/det-er-noko-rart-i-store-lungegardsvann": "2026-12-17T09:01:04.089Z",
+    "eurlex:E2026C0146": "2026-12-17T09:01:04.089Z",
+    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/slik-finner-du-godkjent-vaskehjelp-for-jul/": "2026-12-17T09:01:04.089Z",
+    "medier:c1c3aa89fbd25ba1": "2026-12-17T09:01:04.089Z",
+    "medier:0171508dca3a40af": "2026-12-17T09:01:04.089Z",
+    "medier:3b74c4ef8ea40d0a": "2026-12-17T09:01:04.089Z",
+    "medier:1c0d38c0a3763217": "2026-12-17T09:01:04.089Z",
+    "medier:7290f3563bf336f5": "2026-12-17T09:01:04.089Z",
+    "medier:60d5ba747c361595": "2026-12-17T09:01:04.089Z",
+    "medier:4525ee974380eee8": "2026-12-17T09:01:04.089Z",
+    "medier:9215050291470f11": "2026-12-17T09:01:04.089Z",
+    "medier:b20991e5df37348d": "2026-12-17T09:01:04.089Z",
+    "medier:fb3099f36d6f57e6": "2026-12-17T09:01:04.089Z",
+    "medier:a3b2823ee76f677f": "2026-12-17T09:01:04.089Z",
+    "medier:c7f506205a19dd03": "2026-12-17T09:01:04.089Z",
+    "medier:5c9f9d4d5844962b": "2026-12-17T09:01:04.089Z",
+    "medier:117f18180a920657": "2026-12-17T09:01:04.089Z",
+    "medier:fc78af9de77827cd": "2026-12-17T09:01:04.089Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169012": "2026-12-17T09:01:04.089Z",
+    "ssb:bf4b3132-d448-46de-8971-9e609c21990d": "2026-12-17T09:01:04.089Z",
+    "ssb:557f222b-dc11-496b-8a2c-35cd124cdba8": "2026-12-17T09:01:04.089Z",
+    "skatteetaten:/presse/nyhetsrommet/julebordkontroller-over-hele-landet-fant-feil-hos-to-av-tre-serveringssteder/": "2026-12-17T09:01:04.089Z",
+    "medier:eaaa95ed2a4c712b": "2026-12-17T09:01:04.089Z",
+    "medier:2315a00ddbc9c314": "2026-12-17T09:01:04.089Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21664,78 +21693,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:8f0700eaf529386b": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "medier:22025ed3913632b7": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "medier:1cf7389fbad59008": {
-      "p": 88,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "regjeringen:3197036": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "regjeringen:3197023": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "regjeringen:3197021": {
-      "p": 76,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "regjeringen:3197015": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "regjeringen:3197012": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/tilbakekallinger/thorbjornrud-brilliant-brie-250-gr-tilbakekalles-pa-grunn-av-e.coli": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/lang-lange-tung-torsk-og-darleg-ver": {
-      "p": 36,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "skiskyting:https://skiskyting.no/?p=53841": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
-    "skiforbundet:https://www.skiforbundet.no/troms/nyhetsarkiv/2026/12/nordnorsk-fartssamling-2027/": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T09:03:11.809Z",
-      "k": "karar"
-    },
     "medier:b73e0e04f4885a3c": {
       "p": 76,
       "v": "d4603fe2f6aa",
@@ -23810,6 +23767,66 @@
       "p": 49,
       "v": "d4603fe2f6aa",
       "t": "2026-12-17T07:02:15.888Z",
+      "k": "karar"
+    },
+    "medier:fb3099f36d6f57e6": {
+      "p": 83,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "medier:c1c3aa89fbd25ba1": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "medier:1c0d38c0a3763217": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "medier:9215050291470f11": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "medier:9e63fb8f3fb0b076": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "norgesbank-presse:775df062-11a8-4ba0-bbd4-3fc04a67ba78": {
+      "p": 88,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "skatteetaten:/presse/nyhetsrommet/julebordkontroller-over-hele-landet-fant-feil-hos-to-av-tre-serveringssteder/": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/det-er-noko-rart-i-store-lungegardsvann": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "eurlex:E2026C0146": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
+      "k": "karar"
+    },
+    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/slik-finner-du-godkjent-vaskehjelp-for-jul/": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T09:03:27.612Z",
       "k": "karar"
     }
   }
