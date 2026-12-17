@@ -101,7 +101,22 @@ jobs:
         env:
           MOTOR_URL: ${{ vars.MOTOR_URL }}
           MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
-        run: node scripts/data/hent-data.mjs
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: bash scripts/veri-calistir.sh hent-data node scripts/data/hent-data.mjs
+
+      # Veri kaynaklarının sonucu Redaksjon alarm grubuna (mecmua-saat POST /motor/tidsrost/veri); düzelince "Düzeldi".
+      # hent-data.mjs her kaynağı ayrı adım olarak yazar; betiğin kendisi çökerse "hent-data" adımı alarm verir. İşi düşürmez.
+      - name: Veri durumunu saate bildir
+        if: ${{ !cancelled() && steps.data.outcome != 'skipped' }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          MOTOR_URL: ${{ vars.MOTOR_URL }}
+          MOTOR_ANAHTARI: ${{ secrets.MOTOR_ANAHTARI }}
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
+        run: node scripts/veri-durumu-bildir.mjs tidsrost
 
       # Bot adımı hatayla bitse de (motor modu) yazılan haberler ve sett.json commit edilir: defter ile repo ayrışmasın.
       # Bot adımı zaten kırmızı olduğundan iş kırmızı kalır; hiçbir şey yazılmadıysa "Ingen endringer." ile temiz çıkar.

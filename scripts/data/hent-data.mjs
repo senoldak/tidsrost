@@ -8,6 +8,9 @@
 // Bir kaynak başarısız olursa o dosyaya dokunulmaz: sayfa son bilinen değeri ve alındığı zamanı göstermeye devam eder.
 // Faiz ya da turuncu/kırmızı uyarı değiştiyse GITHUB_OUTPUT'a "endret=1" yazar; iş akışı siteyi yeniden derletir.
 // Yalnız sarı uyarılar değiştiyse dosya yine yazılır, siteye bir sonraki gerçek yayınla çıkar (hasterPublisering).
+// Her kaynak veri alarmına ayrı adım olarak yazılır (VERI_BETIKLER ve VERI_HATALAR verilmişse; scripts/veri-calistir.sh ve
+// scripts/veri-durumu-bildir.mjs): hata veren kaynak Redaksjon'a alarm açar, sonraki başarılı turda "Düzeldi" gider.
+// Aralık nedeniyle atlanan kaynak yazılmaz, açık alarmı da etkilenmez.
 // Kullanım: node scripts/data/hent-data.mjs
 import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -245,6 +248,18 @@ const JOBBER = [
   },
 ];
 
+// Veri alarmı: kaynak adı ve hatası (yalnız iş akışında; yerelde ortam değişkenleri yoktur).
+const { VERI_BETIKLER, VERI_HATALAR } = process.env;
+const alarmAdi = (fil) => fil.replace(/\.json$/, '');
+async function alarmKaydet(fil, hata) {
+  if (!VERI_BETIKLER || !VERI_HATALAR) return;
+  await appendFile(VERI_BETIKLER, `${alarmAdi(fil)}\n`);
+  if (!hata) return;
+  await mkdir(VERI_HATALAR, { recursive: true });
+  const neden = hata.cause?.message ? ` — ${hata.cause.message}` : '';
+  await writeFile(path.join(VERI_HATALAR, `${alarmAdi(fil)}.err`), `${hata.message}${neden}\n`);
+}
+
 await mkdir(DIR, { recursive: true });
 let endret = false;
 for (const jobb of JOBBER) {
@@ -257,6 +272,7 @@ for (const jobb of JOBBER) {
       continue;
     }
     const lagret = await jobb.lag(gammel);
+    await alarmKaydet(jobb.fil);
     let ny;
     let ulik;
     if (jobb.fil === 'varselarkiv.json') {
@@ -282,6 +298,7 @@ for (const jobb of JOBBER) {
   } catch (e) {
     // Eski dosya kalır; veri uydurulmaz.
     console.error(`${jobb.fil}: FEIL ${e.message}. Beholder siste kjente data.`);
+    await alarmKaydet(jobb.fil, e);
   }
 }
 if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `endret=${endret ? 1 : 0}\n`);
