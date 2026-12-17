@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-17T12:04:19.858Z",
+  "hentet": "2026-12-17T13:07:14.247Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-17T12:03:30+00:00",
+  "sistEndretHosMet": "2026-12-17T13:06:57+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261217073810.002",
@@ -36,14 +36,14 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261216114039.034",
+      "id": "2.49.0.1.578.0.20261217113920.076",
       "niva": "gult",
       "hendelse": "Is",
       "omrade": "Indre deler av Nordland og Troms",
       "domene": "land",
       "start": "2026-12-16T18:00:00+00:00",
-      "slutt": "2026-12-18T09:00:00+00:00",
-      "beskrivelse": "Fra onsdag kveld til fredag formiddag ventes det underkjølt regn i indre deler av Nordland og Troms i forbindelse med regnbyger, først i sør. Regnet fryser til is på bakken, og kan gi lokalt vanskelige kjøreforhold.",
+      "slutt": "2026-12-18T12:00:00+00:00",
+      "beskrivelse": "Fra onsdag kveld til fredag formiddag ventes det underkjølt regn i indre deler av Nordland og Troms i forbindelse med regnbyger, først i sør. Regnet fryser til is på bakken, og kan gi lokalt vanskelige kjøreforhold. Fredag ventes regn på snødekket bakke, som kan gi glatt veibane.",
       "konsekvenser": "Lokalt vanskelige kjøreforhold: Det kan være lokalt vanskelige kjøreforhold. Transporttjenester kan også bli påvirket. Vurder bruk av brodder eller piggsko: Fare for hålkeføre.",
       "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Vurder bruk av brodder eller piggsko: Vær oppmerksom på at isen kan være vanskelig å se. Følg utviklingen: Følg med på oppdaterte farevarsler. Sjekk veimeldinger på vegvesen.no/trafikk.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
@@ -176,6 +176,19 @@
       "beskrivelse": "Fra torsdag kveld sørlig periodevis stiv kuling 15 m/s. Forbigående minking natt til fredag, fredag formiddag økende til periodevis sterk kuling 20. Vinden avtar fredag ettermiddag.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261217115953.003",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Åna-Sira - Karmøy",
+      "domene": "hav",
+      "start": "2026-12-17T22:00:00+00:00",
+      "slutt": "2026-12-18T13:00:00+00:00",
+      "beskrivelse": "Fra seint torsdag kveld søraust stiv kuling 15 m/s, først i nordlige del, fra fredag morgen sterk kuling 20.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
@@ -361,5 +374,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-17T12:04:19.858Z"
+  "endret": "2026-12-17T13:07:14.247Z"
 }
