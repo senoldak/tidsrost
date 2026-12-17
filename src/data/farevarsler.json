@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-16T23:04:55.956Z",
+  "hentet": "2026-12-17T01:04:32.784Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-16T23:03:33+00:00",
+  "sistEndretHosMet": "2026-12-17T01:04:31+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261216085223.042",
@@ -60,19 +60,6 @@
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261216091443.015",
-      "niva": "gult",
-      "hendelse": "Is observert",
-      "omrade": "Indre deler av Nordland",
-      "domene": "land",
-      "start": "2026-12-16T09:35:00+00:00",
-      "slutt": "2026-12-17T00:00:00+00:00",
-      "beskrivelse": "Onsdag formiddag er det observert underkjølt regn i indre deler av Nordland. Regnet fryser til is på bakken, og kan gi lokalt vanskelige kjøreforhold. Det forventes fortsatt mulighet for underkjølt regn utover dagen i dette området i forbindelse med regnbyger.",
-      "konsekvenser": "Lokalt vanskelige kjøreforhold: Det kan være lokalt vanskelige kjøreforhold. Transporttjenester kan også bli påvirket. Vurder bruk av brodder eller piggsko: Fare for hålkeføre.",
-      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Vurder bruk av brodder eller piggsko: Vær oppmerksom på at isen kan være vanskelig å se. Følg utviklingen: Følg med på oppdaterte farevarsler. Sjekk veimeldinger på vegvesen.no/trafikk.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
     },
     {
       "id": "2.49.0.1.578.0.20261216114039.034",
@@ -244,5 +231,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-16T23:04:55.956Z"
+  "endret": "2026-12-17T01:04:32.784Z"
 }

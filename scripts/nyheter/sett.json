@@ -21502,7 +21502,17 @@
     "medier:d21790ae9c2a047d": "2026-12-16T23:01:02.028Z",
     "medier:caa302d4cdaff380": "2026-12-16T23:01:02.028Z",
     "medier:86a9b23b32af6789": "2026-12-16T23:01:02.028Z",
-    "medier:a774262fe0383d8d": "2026-12-16T23:01:02.028Z"
+    "medier:a774262fe0383d8d": "2026-12-16T23:01:02.028Z",
+    "medier:96de105e2a2c6e37": "2026-12-17T01:01:08.142Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865": "2026-12-17T01:01:08.142Z",
+    "medier:e162879f3643e919": "2026-12-17T01:01:08.142Z",
+    "medier:4142dcd1d8d6614d": "2026-12-17T01:01:08.142Z",
+    "medier:8306054f39e119a8": "2026-12-17T01:01:08.142Z",
+    "medier:70c1dfe2f181cced": "2026-12-17T01:01:08.142Z",
+    "medier:c416d151cc2150b4": "2026-12-17T01:01:08.142Z",
+    "medier:473367d83ff7ae07": "2026-12-17T01:01:08.142Z",
+    "medier:2a0d77679cd7458d": "2026-12-17T01:01:08.142Z",
+    "medier:4b43214a24ff85e4": "2026-12-17T01:01:08.142Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21623,36 +21633,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:4d177991c0bf1a6a": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T01:02:25.142Z",
-      "k": "karar"
-    },
-    "medier:2b3dc12446b0e97c": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T01:02:25.142Z",
-      "k": "karar"
-    },
-    "medier:3b160e44a4c677a8": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T01:02:25.142Z",
-      "k": "karar"
-    },
-    "medier:f4baa808259ff5aa": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T01:02:25.142Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T01:02:25.142Z",
-      "k": "karar"
-    },
     "medier:41cb8e36993589b3": {
       "p": 76,
       "v": "d4603fe2f6aa",
@@ -23757,6 +23737,30 @@
       "p": 49,
       "v": "d4603fe2f6aa",
       "t": "2026-12-16T23:02:25.910Z",
+      "k": "karar"
+    },
+    "medier:8306054f39e119a8": {
+      "p": 79,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T01:02:20.184Z",
+      "k": "karar"
+    },
+    "medier:e162879f3643e919": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T01:02:20.184Z",
+      "k": "karar"
+    },
+    "medier:2a0d77679cd7458d": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T01:02:20.184Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T01:02:20.184Z",
       "k": "karar"
     }
   }
