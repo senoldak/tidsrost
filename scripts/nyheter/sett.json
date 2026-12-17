@@ -21809,7 +21809,31 @@
     "medier:549baddc5e70cc10": "2026-12-17T17:00:59.546Z",
     "medier:07834d03150a2d44": "2026-12-17T17:00:59.546Z",
     "medier:b10a68da241743d2": "2026-12-17T17:00:59.546Z",
-    "medier:eb3174395503befb": "2026-12-17T17:00:59.546Z"
+    "medier:eb3174395503befb": "2026-12-17T17:00:59.546Z",
+    "medier:be58fa729e2d28f7": "2026-12-17T19:01:15.300Z",
+    "medier:2634fd2f83f475e2": "2026-12-17T19:01:15.300Z",
+    "medier:fcbc7d0146317a03": "2026-12-17T19:01:15.300Z",
+    "medier:5d3a0516b8dd9c3d": "2026-12-17T19:01:15.300Z",
+    "medier:62ac9d97cd89458a": "2026-12-17T19:01:15.300Z",
+    "medier:ceccce9679fddfb9": "2026-12-17T19:01:15.300Z",
+    "medier:b22eb4ae3127c258": "2026-12-17T19:01:15.300Z",
+    "medier:2ac6dfef5364b340": "2026-12-17T19:01:15.300Z",
+    "medier:09eeb5f7359cd08a": "2026-12-17T19:01:15.300Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169019": "2026-12-17T19:01:15.300Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169020": "2026-12-17T19:01:15.300Z",
+    "medier:b3dab22f647d9f0e": "2026-12-17T19:01:15.300Z",
+    "medier:12ffb319031a7028": "2026-12-17T19:01:15.300Z",
+    "medier:aa5cb9fe94d0430c": "2026-12-17T19:01:15.300Z",
+    "medier:491ac02bfbb113e8": "2026-12-17T19:01:15.300Z",
+    "medier:c65d081b3526776e": "2026-12-17T19:01:15.300Z",
+    "medier:31a4eeeff074d930": "2026-12-17T19:01:15.300Z",
+    "medier:cc28f33106569704": "2026-12-17T19:01:15.300Z",
+    "medier:1a2ae94a20c74d30": "2026-12-17T19:01:15.300Z",
+    "medier:64e0fb9267095327": "2026-12-17T19:01:15.300Z",
+    "medier:294330efd3243c37": "2026-12-17T19:01:15.300Z",
+    "medier:b8acdacbb4e401cf": "2026-12-17T19:01:15.300Z",
+    "medier:3b84bca520228fd9": "2026-12-17T19:01:15.300Z",
+    "medier:2ef9d69c33b98108": "2026-12-17T19:01:15.300Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -21930,78 +21954,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:cbf9d16c93ebde87": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "medier:e9a5142f67238451": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "medier:ab999fa82ccc6e91": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "medier:4589cc5c206e86a8": {
-      "p": 84,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "medier:896b896802f5b474": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "medier:dbb4de2c68c11257": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "medier:1f466cc82d58829f": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "regjeringen:3197167": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "regjeringen:3197201": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/handballgutta-dette-er-anderssons-forste-vm-tropp/": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-er-klare-for-semifinale-i-em/": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2830": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-14T19:02:38.336Z",
-      "k": "karar"
-    },
     "medier:af38e721291c6b32": {
       "p": 71,
       "v": "d4603fe2f6aa",
@@ -24232,6 +24184,60 @@
       "p": 43,
       "v": "d4603fe2f6aa",
       "t": "2026-12-17T17:04:06.913Z",
+      "k": "karar"
+    },
+    "medier:b22eb4ae3127c258": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "medier:b8acdacbb4e401cf": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "medier:b3dab22f647d9f0e": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "medier:aa5cb9fe94d0430c": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "medier:c65d081b3526776e": {
+      "p": 63,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "medier:cc28f33106569704": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "medier:64e0fb9267095327": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169019": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169020": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-17T19:04:12.322Z",
       "k": "karar"
     }
   }
