@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-17",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-17T17:50:56.822Z",
+  "saker": [
+    {
+      "slug": "sanksjonspakke-vedtatt-av-medlemslandene-i-eu",
+      "tittel": "Sanksjonspakke vedtatt av medlemslandene i EU",
+      "ingress": "EU-medlemslandene har vedtatt den 22. sanksjonspakken mot landet i øst for å øke presset."
+    },
+    {
+      "slug": "oslo-universitetssykehus-planlegger-kutt-pa-600-arsverk",
+      "tittel": "Oslo universitetssykehus planlegger kutt på 600 årsverk",
+      "ingress": "Ledelsen ved Oslo universitetssykehus foreslår å redusere bemanningen med 600 årsverk neste år for å finansiere investeringer i bygg og utstyr. Tillitsvalgte frykter for pasientsikkerheten."
+    },
+    {
+      "slug": "den-europeiske-sentralbanken-hever-renten-til-2-75-prosent",
+      "tittel": "Den europeiske sentralbanken hever renten til 2,75 prosent",
+      "ingress": "Den europeiske sentralbanken (ESB) skrur opp styringsrenten med et kvart prosentpoeng. Dette er den tredje rentehevingen i år."
+    },
+    {
+      "slug": "representantenes-hus-overstyrer-trumps-veto-i-epstein-saken",
+      "tittel": "Representantenes hus overstyrer Trumps veto i Epstein-saken",
+      "ingress": "Et flertall i Representantenes hus har stemt for å trosse president Donald Trumps veto mot å offentliggjøre flere Epstein-dokumenter."
+    },
+    {
+      "slug": "tiktok-ilagt-milliardbot-av-eu-for-avhengighetsskapende-design",
+      "tittel": "TikTok ilagt milliardbot av EU for avhengighetsskapende design",
+      "ingress": "EU-kommisjonen har ilagt videoplattformen TikTok en kjempebot på 1,9 milliarder euro på grunn av brudd på forordningen om digitale tjenester."
+    }
+  ]
+}
