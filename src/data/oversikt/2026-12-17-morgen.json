@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-17",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-17T09:50:57.122Z",
+  "saker": [
+    {
+      "slug": "gadi-eisenkot-fire-fn-soldater-drept-i-israelsk-granatangrep",
+      "tittel": "Gadi Eisenkot: Fire FN-soldater drept i israelsk granatangrep",
+      "ingress": "Fire nepalesiske FN-soldater mistet livet da israelsk artilleri ved en feiltakelse traff en observatørpost i Syria onsdag."
+    },
+    {
+      "slug": "norges-bank-ventes-a-beholde-styringsrenten-pa-4-5-prosent-torsdag",
+      "tittel": "Norges Bank ventes å beholde styringsrenten på 4,5 prosent torsdag",
+      "ingress": "Økonomer forventer at renten holdes uendret når Norges Bank legger frem sin siste beslutning for året 17. desember. Samtidig er det knyttet usikkerhet til fremtidig renteutvikling."
+    },
+    {
+      "slug": "zelenskyj-anklager-trump-for-a-ta-russlands-parti",
+      "tittel": "Zelenskyj anklager Trump for å ta Russlands parti",
+      "ingress": "Ukrainas president Volodymyr Zelenskyj reagerer sterkt på Donald Trumps uttalelser etter G20-toppmøtet, mens EU-lederne lover fortsatt støtte til Ukraina."
+    },
+    {
+      "slug": "nesten-fire-millioner-mennesker-fordrevet-pa-ett-ar",
+      "tittel": "Nesten fire millioner mennesker fordrevet på ett år",
+      "ingress": "Ifølge FNs nyhetstjeneste (UN News) ble nesten fire millioner mennesker tvunget fra sine hjem det siste året som følge av krig, kulde og strømbrudd."
+    },
+    {
+      "slug": "boligformue-beregnes-med-revidert-modell-fra-statistisk-sentralbyra",
+      "tittel": "Boligformue beregnes med revidert modell fra Statistisk sentralbyrå",
+      "ingress": "Statistisk sentralbyrå har lagt frem en oppdatert modell for beregning av markedsverdier for boliger som benytter data fra årgangene 2017 til 2026."
+    },
+    {
+      "slug": "lonnsforskjeller-mellom-kvinner-og-menn-i-norge",
+      "tittel": "Lønnsforskjeller mellom kvinner og menn i Norge",
+      "ingress": "En ny analyse fra Statistisk sentralbyrå kartlegger hvordan lønnsgapet mellom kjønnene har endret seg, og viser at en større andel av forskjellene nå forblir uforklarte."
+    }
+  ]
+}
