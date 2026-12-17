@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-17",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-17T13:51:05.556Z",
+  "saker": [
+    {
+      "slug": "kort-fortalt-17-desember-2026",
+      "tittel": "Kort fortalt 17. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 17. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "eu-vedtar-22-sanksjonspakke-mot-russland-med-tre-ars-varighet",
+      "tittel": "EU vedtar 22. sanksjonspakke mot Russland med tre års varighet",
+      "ingress": "Unionen har iverksatt nye straffetiltak som for første gang gjelder i tre år. Pakken rammer blant annet energi, finanssektoren og russiske soldater."
+    },
+    {
+      "slug": "importerte-fryste-tyttebaer-knyttes-til-norovirusutbrudd",
+      "tittel": "Importerte fryste tyttebær knyttes til norovirusutbrudd",
+      "ingress": "Mattilsynet har registrert 200 tilfeller av sykdom etter utbrudd knyttet til importerte fryste tyttebær. Bama har trukket tilbake partiet, og utbruddet anses nå som over."
+    }
+  ]
+}
