@@ -1,7 +1,8 @@
 // Kalenderarkiv: artiklene gruppert per dag (Oslo-tid), én side per dag og en månedskalender.
 import { osloDag } from './apenhet.mjs';
 
-// Dagssider med færre artikler enn dette er stengt for søkemotorer (noindex, follow) og står ikke i nettstedskartet.
+// Dagssider med færre artikler enn dette er stengt for søkemotorer (noindex, follow). Ingen dagsside står i
+// nettstedskartet (src/lib/harita-liste.mjs).
 export const ARKIV_TERSKEL = 3;
 
 const MANEDER = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];

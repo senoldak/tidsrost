@@ -7,8 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { apenForSok } from './src/lib/sok-synlighet.mjs';
 import { googleTestIder } from './src/lib/google-test.mjs';
-import { osloDag } from './src/lib/apenhet.mjs';
-import { ARKIV_TERSKEL } from './src/lib/arkiv.mjs';
+import { haritadanCikanListe } from './src/lib/harita-liste.mjs';
 import { veriTarihi } from './src/lib/veri-tarihi.mjs';
 import ordbok from './src/data/ordbok.json' with { type: 'json' };
 import { satteri } from '@astrojs/markdown-satteri';
@@ -90,8 +89,6 @@ const haberDizini = fileURLToPath(new URL('./src/content/haberler/', import.meta
 const haberTarihleri = new Map();
 const doluKategoriler = new Set();
 const kisaHaberler = new Set();
-// Arkivdag (Oslo) → antall artikler; dagssider under ARKIV_TERSKEL er noindex og står ikke i kartet.
-const arkivDager = new Map();
 // Forklart og Analyse (signerte saker) får eget kart, se `chunks` nedenfor.
 const forklartSaker = new Set();
 for (const f of await readdir(haberDizini, { recursive: true })) {
@@ -112,11 +109,6 @@ for (const f of await readdir(haberDizini, { recursive: true })) {
   if (['forklart', 'analyse'].includes(alan('sjanger') ?? '')) forklartSaker.add(`/artikkel/${id}/`);
   const kategori = alan('category');
   if (kategori) doluKategoriler.add(kategori);
-  if (!Number.isNaN(tarih.getTime())) {
-    const dag = osloDag(tarih);
-    const a = arkivDager.get(dag) ?? { antall: 0, sist: tarih };
-    arkivDager.set(dag, { antall: a.antall + 1, sist: a.sist > tarih ? a.sist : tarih });
-  }
 }
 
 // Veri sayfalarının lastmod'u: ilgili JSON'un alındığı zaman (scripts/data/hent-data.mjs). /tall/ en yenisini alır.
@@ -169,20 +161,17 @@ const siteHaritasi = sitemap({
     if (yol.startsWith('/404') || kisaHaberler.has(yol)) return false;
     // Utrulling: KOMMUNE_SIDER_INDEKS=0 holder /kommune/<kommune>/ utenfor kartet (sidene får googlebot noindex); /kommune/ selv står.
     if (process.env.KOMMUNE_SIDER_INDEKS === '0' && /^\/kommune\/[^/]+\/$/.test(yol)) return false;
-    const arkiv = yol.match(/^\/arkiv\/(\d{4}-\d{2}-\d{2})\/$/)?.[1];
-    if (arkiv && (arkivDager.get(arkiv)?.antall ?? 0) < ARKIV_TERSKEL) return false;
-    // Kategorinin 2. ve sonraki sayfaları (/kategori/<slug>/2/) yalnız haber varsa üretilir; haritaya girer.
+    // Kategori ve tema sayfalaması ile arşiv günleri haritaya girmez (src/lib/harita-liste.mjs).
+    if (haritadanCikanListe(yol)) return false;
     const kategori = yol.match(/^\/kategori\/([^/]+)\/$/)?.[1];
     return !kategori || doluKategoriler.has(kategori);
   },
   serialize: (oge) => {
     const yol = new URL(oge.url).pathname;
-    const arkiv = yol.match(/^\/arkiv\/(\d{4}-\d{2}-\d{2})\/$/)?.[1];
     // /navn/ola/, /lonn/<yrke>/, /kommune/<slug>/: alt sayfa merkez sayfanın veri tarihini alır.
     const merkez = yol.match(/^\/(navn|lonn|kommune)\/[^/]+\/$/)?.[1];
-    const tarih = arkiv
-      ? arkivDager.get(arkiv)?.sist
-      : (haberTarihleri.get(yol) ?? veriTarihleri.get(yol) ?? rehberTarihleri.get(yol) ?? (merkez ? veriTarihleri.get(`/${merkez}/`) : undefined));
+    const tarih =
+      haberTarihleri.get(yol) ?? veriTarihleri.get(yol) ?? rehberTarihleri.get(yol) ?? (merkez ? veriTarihleri.get(`/${merkez}/`) : undefined);
     return tarih ? { ...oge, lastmod: tarih.toISOString() } : oge;
   },
   // Site haritası türe göre bölünür (sitemap-<tür>-0.xml; geri kalan sitemap-pages-0.xml). Search Console'da her
