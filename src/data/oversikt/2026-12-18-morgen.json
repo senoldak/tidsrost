@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-18",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-18T09:51:11.187Z",
+  "saker": [
+    {
+      "slug": "norges-bank-holder-styringsrenten-uendret-pa-4-5-prosent",
+      "tittel": "Norges Bank holder styringsrenten uendret på 4,5 prosent",
+      "ingress": "Sentralbanken opprettholder rentenivået, men varsler at en ny heving kan bli nødvendig i løpet av første halvår 2027."
+    },
+    {
+      "slug": "kertsjbroen-rammet-av-nytt-angrep",
+      "tittel": "Kertsjbroen rammet av nytt angrep",
+      "ingress": "Forbindelsen mellom den okkuperte Krym-halvøya og Russland ble utsatt for et nytt angrep natt til fredag, ifølge lokale myndigheter."
+    },
+    {
+      "slug": "norske-husholdninger-blant-de-med-hoyest-forbruk-i-europa",
+      "tittel": "Norske husholdninger blant de med høyest forbruk i Europa",
+      "ingress": "Nye tall fra Statistisk sentralbyrå plasserer Norge som nummer tre på listen over personlig konsum per innbygger i Europa for 2025."
+    },
+    {
+      "slug": "opphoping-av-fattigdomsproblemer-rammer-utvalgte-grupper-i-norge",
+      "tittel": "Opphoping av fattigdomsproblemer rammer utvalgte grupper i Norge",
+      "ingress": "Nye tall fra Statistisk sentralbyrå (SSB) viser at en betydelig andel av befolkningen opplever at flere fattigdomsproblemer inntreffer samtidig. Dette innebærer både utfordringer med betaling og manglende muligheter til å delta i sosiale og materielle goder."
+    },
+    {
+      "slug": "barn-med-barnevernstiltak-far-oftere-hjelp-fra-psykisk-helsevern-enn",
+      "tittel": "Barn med barnevernstiltak får oftere hjelp fra psykisk helsevern enn andre barn",
+      "ingress": "Nye tall fra Statistisk sentralbyrå viser at 30 prosent av barn og unge med tiltak fra barnevernet i 2025 også mottok hjelp fra psykisk helsevern."
+    },
+    {
+      "slug": "kommuner-bes-vente-med-innsynskrav-om-vannverk",
+      "tittel": "Kommuner bes vente med innsynskrav om vannverk",
+      "ingress": "Regjeringen frykter at informasjon om vannforsyningen kan bli misbrukt og ber nå om at behandlingen av innsynskrav stanses midlertidig."
+    }
+  ]
+}
