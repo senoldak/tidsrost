@@ -21923,7 +21923,30 @@
     "medier:3b1e7eb4bbe98496": "2026-12-18T07:01:09.373Z",
     "ssb:75c8d683-728d-4ad0-8d59-cd80d15e2ff7": "2026-12-18T07:01:09.373Z",
     "ssb:04b79268-459d-437f-b8d8-f1cf71562823": "2026-12-18T07:01:09.373Z",
-    "ssb:de40c66a-8d5d-4088-92e3-525dd40712b1": "2026-12-18T07:01:09.373Z"
+    "ssb:de40c66a-8d5d-4088-92e3-525dd40712b1": "2026-12-18T07:01:09.373Z",
+    "medier:d61e346d089ba389": "2026-12-18T09:01:06.849Z",
+    "medier:204d466102e727ad": "2026-12-18T09:01:06.849Z",
+    "medier:d66c0ff26b8fff8f": "2026-12-18T09:01:06.849Z",
+    "regjeringen:3197960": "2026-12-18T09:01:06.849Z",
+    "nkom:ddfa09c9-087b-4085-a30a-c4fd459004b7": "2026-12-18T09:01:06.849Z",
+    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/dette-er-det-nye-styret-i-fond-for-lyd-og-bilete": "2026-12-18T09:01:06.849Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/det-europeiske-systemrisikoradets-svar-pa-eu-kommisjonens-meddelelse-om-konkurransekraft-i/": "2026-12-18T09:01:06.849Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/anbefaler-to-forskjellige-alternativer-for-trinnvis-utbygging-av-e39-alesund-molde/": "2026-12-18T09:01:06.849Z",
+    "handball:https://www.handball.no/nyheter/2026/12/lm10-samles-for-forste-gang-i-januar/": "2026-12-18T09:01:06.849Z",
+    "eurlex:32026R2823": "2026-12-18T09:01:06.849Z",
+    "regjeringen:3197961": "2026-12-18T09:01:06.849Z",
+    "handball:https://www.handball.no/nyheter/2026/12/juniorgutta-starter-2027-i-skien/": "2026-12-18T09:01:06.849Z",
+    "regjeringen:3197946": "2026-12-18T09:01:06.849Z",
+    "handball:https://www.handball.no/nyheter/2026/12/u-gutta-samles-i-danmark/": "2026-12-18T09:01:06.849Z",
+    "medier:e01a0c93b030c526": "2026-12-18T09:01:06.849Z",
+    "medier:57e62c99e6dbbb1e": "2026-12-18T09:01:06.849Z",
+    "medier:da97fcadc82111b2": "2026-12-18T09:01:06.849Z",
+    "medier:a7da5a16bb6f772b": "2026-12-18T09:01:06.849Z",
+    "medier:81079291b8c4c70d": "2026-12-18T09:01:06.849Z",
+    "medier:7c8ab7ea8dafbb5e": "2026-12-18T09:01:06.849Z",
+    "medier:ac1fd767c022892b": "2026-12-18T09:01:06.849Z",
+    "medier:432f32a5f7ac9f5c": "2026-12-18T09:01:06.849Z",
+    "medier:23dec6c5ed73ff7d": "2026-12-18T09:01:06.849Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -22044,84 +22067,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:ab2b80ef613607d1": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "medier:4f7fe33fb8fd01bf": {
-      "p": 78,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "medier:fbd705c37adf812d": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "medier:997326bb04840c8f": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "medier:70dc31713191c762": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "medier:c12db0017633830f": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "medier:e28a0bfb737dd42b": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "medier:9a3811240fc87a4c": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "regjeringen:3197223": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "regjeringen:3197222": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "regjeringen:3197212": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "eurlex:32026R2790": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
-    "miljodirektoratet:https://www.miljodirektoratet.no/aktuelt/nyheter/2026/desember-2026/346-millionar-til-energieffektive-hurtigbatar/": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-15T09:03:24.279Z",
-      "k": "karar"
-    },
     "medier:b33e814393fa731d": {
       "p": 71,
       "v": "d4603fe2f6aa",
@@ -24340,6 +24285,96 @@
       "p": 27,
       "v": "d4603fe2f6aa",
       "t": "2026-12-18T07:02:23.519Z",
+      "k": "karar"
+    },
+    "medier:81079291b8c4c70d": {
+      "p": 88,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "medier:e01a0c93b030c526": {
+      "p": 63,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "medier:685395f85818e83d": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "medier:da97fcadc82111b2": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "regjeringen:3197960": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "regjeringen:3197961": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "regjeringen:3197946": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "nkom:ddfa09c9-087b-4085-a30a-c4fd459004b7": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/dette-er-det-nye-styret-i-fond-for-lyd-og-bilete": {
+      "p": 42,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/det-europeiske-systemrisikoradets-svar-pa-eu-kommisjonens-meddelelse-om-konkurransekraft-i/": {
+      "p": 39,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/anbefaler-to-forskjellige-alternativer-for-trinnvis-utbygging-av-e39-alesund-molde/": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/lm10-samles-for-forste-gang-i-januar/": {
+      "p": 42,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/juniorgutta-starter-2027-i-skien/": {
+      "p": 43,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/u-gutta-samles-i-danmark/": {
+      "p": 40,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
+      "k": "karar"
+    },
+    "eurlex:32026R2823": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-18T09:03:20.000Z",
       "k": "karar"
     }
   }

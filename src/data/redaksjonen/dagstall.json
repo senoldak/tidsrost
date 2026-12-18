@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-18T07:06:00.904Z",
+ "oppdatert": "2026-12-18T09:04:46.052Z",
  "dager": {
   "2026-11-02": {
    "turer": 9,
@@ -935,18 +935,18 @@
    "venter": 28
   },
   "2026-12-18": {
-   "turer": 3,
-   "funnet": 29,
-   "vurdert": 61,
+   "turer": 4,
+   "funnet": 46,
+   "vurdert": 81,
    "avvist": {
-    "lav-nyhetsverdi": 46,
-    "varsomhet": 7
+    "lav-nyhetsverdi": 61,
+    "varsomhet": 10
    },
-   "skrevet": 5,
+   "skrevet": 6,
    "utkast": 0,
-   "publisert": 5,
+   "publisert": 6,
    "kortfortalt": 0,
-   "venter": 2
+   "venter": 4
   }
  }
 }
