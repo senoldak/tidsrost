@@ -1,0 +1,28 @@
+{
+  "dato": "2026-12-18",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-18T17:51:01.965Z",
+  "saker": [
+    {
+      "slug": "kort-fortalt-18-desember-2026",
+      "tittel": "Kort fortalt 18. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 18. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "juleutfarten-preges-av-glatte-veier-og-farevarsler",
+      "tittel": "Juleutfarten preges av glatte veier og farevarsler",
+      "ingress": "Meteorologene har sendt ut gule farevarsler for snø og is samtidig som tusenvis legger ut på reise før julehøytiden."
+    },
+    {
+      "slug": "wisting-prosjektet-i-barentshavet-gar-videre-med-nye-planer",
+      "tittel": "Wisting-prosjektet i Barentshavet går videre med nye planer",
+      "ingress": "Equinor har valgt utbyggingsløsning for oljefeltet Wisting og ser nå på muligheten for å sende gass til land via eksisterende infrastruktur."
+    },
+    {
+      "slug": "kronen-styrket-seg-mot-euro-men-svekket-seg-mot-dollar",
+      "tittel": "Kronen styrket seg mot euro, men svekket seg mot dollar",
+      "ingress": "En euro kostet 10,70 kroner, 3 øre mindre enn en uke tidligere. En dollar kostet 10,00 kroner, 8 øre mer enn en uke tidligere."
+    }
+  ]
+}
