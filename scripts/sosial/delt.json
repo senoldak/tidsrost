@@ -1,31 +1,5 @@
 {
   "_sinir": {},
-  "trondheim-spektrum-rammet-av-storbrann": {
-    "tarih": "2026-12-10T23:07:28.841Z",
-    "ig_story": "18409815196203000",
-    "fb_post": "1343803192154866_122124149337509504",
-    "fb_story": "2981557322206521",
-    "ig_reels": "18085761824553169",
-    "fb_reels": "2362059894595503",
-    "reels": {
-      "gun": "2026-12-11",
-      "dilim": "morgen"
-    },
-    "ig_post": "18138894359498741",
-    "zaman": {
-      "ig_post": "2026-12-11T09:54:00.304Z"
-    }
-  },
-  "gadi-eisenkot-overtar-som-ny-statsminister-i-israel": {
-    "tarih": "2026-12-10T23:08:03.480Z",
-    "ig_story": "18042885833895353",
-    "fb_post": "1343803192154866_122124149589509504",
-    "fb_story": "1492930476140680",
-    "ig_post": "17949788238380680",
-    "zaman": {
-      "ig_post": "2026-12-11T19:53:40.896Z"
-    }
-  },
   "kort-fortalt-11-desember-2026": {
     "tarih": "2026-12-11T11:08:02.949Z",
     "ig_story": "18120866831113652",
@@ -510,5 +484,35 @@
     "ig_story": "18138300982865481",
     "fb_post": "1343803192154866_122125622877509504",
     "fb_story": "1227671063191368"
+  },
+  "norges-bank-holder-styringsrenten-uendret-pa-4-5-prosent": {
+    "tarih": "2026-12-18T07:09:43.619Z",
+    "ig_story": "18115662881288853",
+    "fb_post": "1343803192154866_122125726929509504",
+    "fb_story": "1007426202015051"
+  },
+  "kertsjbroen-rammet-av-nytt-angrep": {
+    "tarih": "2026-12-18T07:10:23.722Z",
+    "ig_story": "18185263501450641",
+    "fb_post": "1343803192154866_122125727133509504",
+    "fb_story": "1230236603292573"
+  },
+  "norske-husholdninger-blant-de-med-hoyest-forbruk-i-europa": {
+    "tarih": "2026-12-18T07:10:59.803Z",
+    "ig_story": "18022934435969814",
+    "fb_post": "1343803192154866_122125727367509504",
+    "fb_story": "1473525114412569"
+  },
+  "opphoping-av-fattigdomsproblemer-rammer-utvalgte-grupper-i-norge": {
+    "tarih": "2026-12-18T07:11:35.414Z",
+    "ig_story": "18145498027626342",
+    "fb_post": "1343803192154866_122125727691509504",
+    "fb_story": "2211573086097815"
+  },
+  "barn-med-barnevernstiltak-far-oftere-hjelp-fra-psykisk-helsevern-enn": {
+    "tarih": "2026-12-18T07:12:11.953Z",
+    "ig_story": "18021683570967161",
+    "fb_post": "1343803192154866_122125727931509504",
+    "fb_story": "1695743092038213"
   }
 }
