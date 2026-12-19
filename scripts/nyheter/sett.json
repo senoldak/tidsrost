@@ -22578,7 +22578,19 @@
     "medier:53bcccb67a4d0888": "2026-12-19T19:01:24.928Z",
     "medier:cd046ee0678e16eb": "2026-12-19T19:01:24.928Z",
     "medier:c8049cb86d4ca98a": "2026-12-19T19:01:24.928Z",
-    "medier:e70374bb120f39e1": "2026-12-19T19:01:24.928Z"
+    "medier:e70374bb120f39e1": "2026-12-19T19:01:24.928Z",
+    "handball:https://www.handball.no/nyheter/2026/12/katrine-lunde-innlemmet-i-ehf-hall-of-fame/": "2026-12-19T21:01:08.842Z",
+    "medier:d17094e3212bcac3": "2026-12-19T21:01:08.842Z",
+    "medier:7e62dfd00670d6f2": "2026-12-19T21:01:08.842Z",
+    "medier:6a5a8dc26981060d": "2026-12-19T21:01:08.842Z",
+    "medier:c96bb04f82399248": "2026-12-19T21:01:08.842Z",
+    "medier:82046912eb70ddee": "2026-12-19T21:01:08.842Z",
+    "medier:f9df007e1b3286f5": "2026-12-19T21:01:08.842Z",
+    "medier:dbf2a4141ba6b182": "2026-12-19T21:01:08.842Z",
+    "medier:1e3a8678cf87ee79": "2026-12-19T21:01:08.842Z",
+    "medier:8381c1dee7aa4311": "2026-12-19T21:01:08.842Z",
+    "medier:a2d6555c3c7abeee": "2026-12-19T21:01:08.842Z",
+    "medier:38d9baf92ffcfde1": "2026-12-19T21:01:08.842Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -22699,84 +22711,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "unnews:https://news.un.org/en/story/2026/12/1169017": {
-      "p": 76,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:93f2c47109c31639": {
-      "p": 66,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:8653a8c3cf5aec2a": {
-      "p": 85,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:7188daec3fe1a0cc": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:aa021fc79c84f8c1": {
-      "p": 86,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:b8b395b1a8867a76": {
-      "p": 82,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:ca91b3a8cc47a4da": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:f6454144d5f6860f": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:a20172a44da69d80": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:b3cd70c8380c8fb6": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:ecc65906f7e2e4ab": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "medier:96de105e2a2c6e37": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859": {
-      "p": 37,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T21:02:49.325Z",
-      "k": "karar"
-    },
     "medier:c4ed40d1f1cec971": {
       "p": 53,
       "v": "d4603fe2f6aa",
@@ -24971,6 +24905,36 @@
       "p": 69,
       "v": "d4603fe2f6aa",
       "t": "2026-12-19T19:03:16.431Z",
+      "k": "karar"
+    },
+    "medier:1e3a8678cf87ee79": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T21:03:00.510Z",
+      "k": "karar"
+    },
+    "medier:d17094e3212bcac3": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T21:03:00.510Z",
+      "k": "karar"
+    },
+    "medier:9424f558ebca23d0": {
+      "p": 79,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T21:03:00.510Z",
+      "k": "karar"
+    },
+    "medier:82046912eb70ddee": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T21:03:00.510Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/katrine-lunde-innlemmet-i-ehf-hall-of-fame/": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T21:03:00.510Z",
       "k": "karar"
     }
   }
