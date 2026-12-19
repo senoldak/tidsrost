@@ -22527,7 +22527,21 @@
     "medier:c725d99d8c63356c": "2026-12-19T13:01:19.264Z",
     "medier:f84f29189e812208": "2026-12-19T13:01:19.264Z",
     "medier:5d49555e37cf745c": "2026-12-19T13:01:19.264Z",
-    "medier:eeb61fac6ccc91a8": "2026-12-19T13:01:19.264Z"
+    "medier:eeb61fac6ccc91a8": "2026-12-19T13:01:19.264Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169022": "2026-12-19T15:01:01.216Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": "2026-12-19T15:01:01.216Z",
+    "medier:863d7862e7927e01": "2026-12-19T15:01:01.216Z",
+    "medier:b94526deb3dcbf23": "2026-12-19T15:01:01.216Z",
+    "medier:af8c4572c2650a11": "2026-12-19T15:01:01.216Z",
+    "medier:ebc05647ebb6e1bc": "2026-12-19T15:01:01.216Z",
+    "medier:dc3844d724906c69": "2026-12-19T15:01:01.216Z",
+    "medier:aa0fa4507a6f6823": "2026-12-19T15:01:01.216Z",
+    "medier:9ec2b71543e953db": "2026-12-19T15:01:01.216Z",
+    "medier:eda4d1e7d86e88db": "2026-12-19T15:01:01.216Z",
+    "medier:20800eeb275151ff": "2026-12-19T15:01:01.216Z",
+    "medier:53a48fc009d2b5d3": "2026-12-19T15:01:01.216Z",
+    "medier:590a9e541b091de2": "2026-12-19T15:01:01.216Z",
+    "medier:9012f95875b3e1f4": "2026-12-19T15:01:01.216Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -22648,198 +22662,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:3d5585751333b801": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:32c4ec30f5cbfe61": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:0e6788a99c50fb7f": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:5efc5f35ddde18fc": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:a4f3cf824c0b73ed": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:e1c9546f9be42f47": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:f7aa8841f3c01285": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:b4f54558b441abc2": {
-      "p": 83,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:3e4c358ddd6759de": {
-      "p": 82,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:4b384e58f8b7046a": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "medier:c5cccb743681acf5": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "regjeringen:3196634": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "regjeringen:3197559": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/finanstilsynet-advarer-mot-tjenester-fra-christiania-bank-og-kreditkasse-asa/": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/esma-advarer-mot-a-bruke-kryptotilbydere-uten-tillatelse/": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "skatteetaten:/presse/nyhetsrommet/slik-prover-svindlere-a-lure-deg-nar-skattekortet-sendes-ut/": {
-      "p": 76,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "fhi:https://www.fhi.no/nyheter/2026/store-forskjellar-i-reguleringa-av-nye-nikotinprodukt-i-europa/": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "idrettsforbundet:https://www.teamnor.no/idrettsgalla/idrettsgallaseminar-2027/": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "skiskyting:https://skiskyting.no/?p=53855": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "svomming:https://svomming.no/?post_type=nyheter&p=45173": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2691": {
-      "p": 30,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690": {
-      "p": 31,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T13:03:45.485Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169013": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169012": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169011": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "medier:0b76db65860ec968": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "medier:06acaa06b1631d58": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "medier:e88eb41eb8d00259": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "medier:9cf27973861c0462": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "medier:420ec3a67c007b7c": {
-      "p": 66,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "regjeringen:3197569": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-lindesnes-kommune-i-agder": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T15:03:25.835Z",
-      "k": "karar"
-    },
     "unnews:https://news.un.org/en/story/2026/12/1169015": {
       "p": 53,
       "v": "d4603fe2f6aa",
@@ -25106,6 +24928,54 @@
       "p": 60,
       "v": "d4603fe2f6aa",
       "t": "2026-12-19T13:03:07.917Z",
+      "k": "karar"
+    },
+    "medier:ca8306ed8e30b4c1": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
+      "k": "karar"
+    },
+    "medier:53a48fc009d2b5d3": {
+      "p": 76,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
+      "k": "karar"
+    },
+    "medier:863d7862e7927e01": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
+      "k": "karar"
+    },
+    "medier:af8c4572c2650a11": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
+      "k": "karar"
+    },
+    "medier:dc3844d724906c69": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
+      "k": "karar"
+    },
+    "medier:9ec2b71543e953db": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169022": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T15:02:40.766Z",
       "k": "karar"
     }
   }

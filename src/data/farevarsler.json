@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-19T13:03:10.457Z",
+  "hentet": "2026-12-19T15:03:57.970Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-19T13:02:24+00:00",
+  "sistEndretHosMet": "2026-12-19T15:01:49+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261219100000.0834_7_0",
@@ -60,32 +60,6 @@
       "konsekvenser": "Stor fare for at småbåter kan synke: Det ventes sterk isvekst på fronten/styrhuset til båten. Det er stor fare for at båten mister stabilitet, velter og synker. Sterk isvekst kan gjøre det vanskelig å få fjernet isen raskt nok før uhellet er ute. Kraftig isvekst på overflater: Det er stor risiko for en betydelig mengde is på overflater på båter som ferdes i området. Isen vil føre til glatte dekk, gelender og stiger, og operasjoner utendørs blir utfordrende. Redningsutstyr kan bli påvirket: Nedising av redningsteknisk utstyr kan forekomme, og isingen kan ødelegge samband- og kommunikasjonsutstyr.",
       "rad": "Kraftig isvekst på overflater: Fjern is raskt fra båten.",
       "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.20261219120757.069",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Loppa - Nordkapp",
-      "domene": "hav",
-      "start": "2026-12-16T07:30:00+00:00",
-      "slutt": "2026-12-19T15:00:00+00:00",
-      "beskrivelse": "Lørdag søraust eller sørlig stiv 15 m/s i utsatte fjordstrøk. Minkende lørdag ettermiddag.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261218193006.028",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Åna-Sira - Karmøy",
-      "domene": "hav",
-      "start": "2026-12-17T22:00:00+00:00",
-      "slutt": "2026-12-19T15:00:00+00:00",
-      "beskrivelse": "Sørøst periodevis sterk kuling 20 m/s, natt til lørdag minkende til periodevis stiv kuling.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.20261219082912.083",
@@ -244,5 +218,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-19T13:03:10.457Z"
+  "endret": "2026-12-19T15:03:57.970Z"
 }
