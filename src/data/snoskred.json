@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-19T15:04:14.678Z",
+  "hentet": "2026-12-19T17:03:23.759Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -241,7 +241,7 @@
         },
         {
           "dato": "2026-12-20",
-          "nivaa": 1,
+          "nivaa": 2,
           "tekst": "Vær forsiktig i leområder som har samlet fokksnø. Enkelte steder i høyfjellet kan det være lett å løse ut skred."
         }
       ]
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-19T15:04:14.678Z"
+  "endret": "2026-12-19T17:03:23.759Z"
 }
