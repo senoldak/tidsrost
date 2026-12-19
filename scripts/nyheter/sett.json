@@ -22443,7 +22443,11 @@
     "medier:047c305883202cce": "2026-12-19T01:01:12.171Z",
     "medier:d02ae86fe5b52aee": "2026-12-19T01:01:12.171Z",
     "medier:4bca50a3dcb6d044": "2026-12-19T01:01:12.171Z",
-    "medier:458f16f1ecd1829b": "2026-12-19T01:01:12.171Z"
+    "medier:458f16f1ecd1829b": "2026-12-19T01:01:12.171Z",
+    "medier:4509ae042f00d220": "2026-12-19T07:31:07.896Z",
+    "medier:5b0a4e4f54fe6db3": "2026-12-19T07:31:07.896Z",
+    "medier:3c161595377130d7": "2026-12-19T07:31:07.896Z",
+    "medier:b5a7d06b0b87d4fa": "2026-12-19T07:31:07.896Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -22564,90 +22568,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:54832b79d5177861": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "medier:bf577b6434d273d1": {
-      "p": 36,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "medier:7d4c976aa3dc04c2": {
-      "p": 78,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "medier:758076c78c364855": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "medier:b607a87f3288af2d": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "regjeringen:3197484": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "regjeringen:3196592": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "ssb:7499e404-686d-4010-8b3d-c7058aee16ca": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "ssb:e282e071-a985-4c8e-ba93-d7c2d85f3c87": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "ssb:43ba760f-cf5c-40d8-b2c2-78408a9354c0": {
-      "p": 21,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "ssb:a7979c0e-517c-4ac9-a70b-087612cbcfc9": {
-      "p": 40,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "ssb:2a5ce6f3-cdac-4eea-a60d-be02bb8b2c05": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "skatteetaten:/presse/nyhetsrommet/alt-du-ma-vite-om-bolig-i-skattekortet/": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
-    "skatteetaten:/presse/nyhetsrommet/na-kommer-skattekortet-for-2027-dette-bestemmer-hvor-mye-skatt-du-trekkes-neste-ar/": {
-      "p": 81,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-16T07:02:12.698Z",
-      "k": "karar"
-    },
     "medier:7e7ffb73bff5553c": {
       "p": 57,
       "v": "d4603fe2f6aa",
@@ -25142,6 +25062,18 @@
       "p": 58,
       "v": "d4603fe2f6aa",
       "t": "2026-12-19T01:02:23.231Z",
+      "k": "karar"
+    },
+    "medier:4509ae042f00d220": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T07:32:22.605Z",
+      "k": "karar"
+    },
+    "medier:3c161595377130d7": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-19T07:32:22.605Z",
       "k": "karar"
     }
   }
