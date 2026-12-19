@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-19T07:32:48.463Z",
+ "oppdatert": "2026-12-19T09:04:08.147Z",
  "dager": {
   "2026-11-02": {
    "turer": 9,
@@ -955,12 +955,12 @@
    "venter": 21
   },
   "2026-12-19": {
-   "turer": 3,
-   "funnet": 30,
-   "vurdert": 55,
+   "turer": 4,
+   "funnet": 41,
+   "vurdert": 77,
    "avvist": {
-    "borte-fra-kilden": 3,
-    "lav-nyhetsverdi": 46,
+    "borte-fra-kilden": 4,
+    "lav-nyhetsverdi": 67,
     "dekket-av-farevarsler": 3,
     "standard:cocuk": 1,
     "varsomhet": 2
