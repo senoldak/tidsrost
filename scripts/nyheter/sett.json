@@ -22887,7 +22887,15 @@
     "medier:a4c7ec5f8034fcf3": "2026-12-20T09:01:01.775Z",
     "medier:732fc409c14e0263": "2026-12-20T09:01:01.775Z",
     "medier:c2f5362cd50e6b6b": "2026-12-20T09:01:01.775Z",
-    "medier:2d5fa2098527b3c7": "2026-12-20T09:01:01.775Z"
+    "medier:2d5fa2098527b3c7": "2026-12-20T09:01:01.775Z",
+    "medier:739f093dc5a8d595": "2026-12-20T11:01:03.169Z",
+    "medier:8444328ed0150726": "2026-12-20T11:01:03.169Z",
+    "medier:fc359964b99798e8": "2026-12-20T11:01:03.169Z",
+    "medier:e0e094ab8ec57c64": "2026-12-20T11:01:03.169Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889": "2026-12-20T11:01:03.169Z",
+    "medier:e0c2aa0902c7a2d6": "2026-12-20T11:01:03.169Z",
+    "medier:3034f6d2b40f81a7": "2026-12-20T11:01:03.169Z",
+    "met:icing:bns:2026-12-21": "2026-12-20T11:01:03.169Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23008,66 +23016,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:fb3099f36d6f57e6": {
-      "p": 83,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "medier:c1c3aa89fbd25ba1": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "medier:1c0d38c0a3763217": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "medier:9215050291470f11": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "medier:9e63fb8f3fb0b076": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "norgesbank-presse:775df062-11a8-4ba0-bbd4-3fc04a67ba78": {
-      "p": 88,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "skatteetaten:/presse/nyhetsrommet/julebordkontroller-over-hele-landet-fant-feil-hos-to-av-tre-serveringssteder/": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/det-er-noko-rart-i-store-lungegardsvann": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "eurlex:E2026C0146": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
-    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/slik-finner-du-godkjent-vaskehjelp-for-jul/": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T09:03:27.612Z",
-      "k": "karar"
-    },
     "medier:10658f94c64d2dd5": {
       "p": 72,
       "v": "d4603fe2f6aa",
@@ -25190,6 +25138,24 @@
       "p": 64,
       "v": "d4603fe2f6aa",
       "t": "2026-12-20T09:02:39.365Z",
+      "k": "karar"
+    },
+    "medier:8444328ed0150726": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T11:02:43.288Z",
+      "k": "karar"
+    },
+    "medier:e0c2aa0902c7a2d6": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T11:02:43.288Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T11:02:43.288Z",
       "k": "karar"
     }
   }
