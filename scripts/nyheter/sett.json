@@ -22907,7 +22907,22 @@
     "medier:f807ebb4e3ce219e": "2026-12-20T13:01:15.099Z",
     "medier:5c30d0236ee1c524": "2026-12-20T13:01:15.099Z",
     "medier:aabd83074f418f15": "2026-12-20T13:01:15.099Z",
-    "medier:ba94acd0892db2dd": "2026-12-20T13:01:15.099Z"
+    "medier:ba94acd0892db2dd": "2026-12-20T13:01:15.099Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169026": "2026-12-20T15:01:18.748Z",
+    "medier:8c43f45965578033": "2026-12-20T15:01:18.748Z",
+    "medier:4fbb250ed49a2eb2": "2026-12-20T15:01:18.748Z",
+    "medier:84fae1a50cbbab4b": "2026-12-20T15:01:18.748Z",
+    "medier:d759222f4c84a095": "2026-12-20T15:01:18.748Z",
+    "medier:6c3c62b78e715018": "2026-12-20T15:01:18.748Z",
+    "medier:10d7d829b3bbb5ba": "2026-12-20T15:01:18.748Z",
+    "medier:bcbd271017054236": "2026-12-20T15:01:18.748Z",
+    "medier:9be52fa1ff319a23": "2026-12-20T15:01:18.748Z",
+    "medier:453ee328693d9046": "2026-12-20T15:01:18.748Z",
+    "medier:0cafe021296d054a": "2026-12-20T15:01:18.748Z",
+    "medier:faec80a35b89f794": "2026-12-20T15:01:18.748Z",
+    "medier:ddd16d0fd62b2602": "2026-12-20T15:01:18.748Z",
+    "medier:ebebdcaf7ebdd96c": "2026-12-20T15:01:18.748Z",
+    "medier:b01ba263f18a58e6": "2026-12-20T15:01:18.748Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23028,78 +23043,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:65c81d6e4b3e312b": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "medier:2b18d5c1e0d9275e": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "medier:d2c1f2af6a6de957": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "medier:c687559b91bbbe3f": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "medier:311f1f1d1615c259": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "medier:aaf3bc291591472d": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "medier:3a740b09e9ab6029": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "regjeringen:3197864": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "regjeringen:3197867": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "regjeringen:3197799": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-arsregnskapsforskrifter-for-finansforetak--tilpasning-til-ifrs-18-med-videre/": {
-      "p": 40,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/handballjentene-moter-frankrike-i-semifinalen/": {
-      "p": 80,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T15:03:35.272Z",
-      "k": "karar"
-    },
     "medier:f52f2d07fd075228": {
       "p": 73,
       "v": "d4603fe2f6aa",
@@ -24904,6 +24847,30 @@
       "p": 61,
       "v": "d4603fe2f6aa",
       "t": "2026-12-20T13:03:02.200Z",
+      "k": "karar"
+    },
+    "medier:0cafe021296d054a": {
+      "p": 74,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T15:03:08.604Z",
+      "k": "karar"
+    },
+    "medier:8c43f45965578033": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T15:03:08.604Z",
+      "k": "karar"
+    },
+    "medier:6c3c62b78e715018": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T15:03:08.604Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169026": {
+      "p": 29,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T15:03:08.604Z",
       "k": "karar"
     }
   }
