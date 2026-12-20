@@ -22895,7 +22895,19 @@
     "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889": "2026-12-20T11:01:03.169Z",
     "medier:e0c2aa0902c7a2d6": "2026-12-20T11:01:03.169Z",
     "medier:3034f6d2b40f81a7": "2026-12-20T11:01:03.169Z",
-    "met:icing:bns:2026-12-21": "2026-12-20T11:01:03.169Z"
+    "met:icing:bns:2026-12-21": "2026-12-20T11:01:03.169Z",
+    "medier:2cba031e7d7d5573": "2026-12-20T13:01:15.099Z",
+    "medier:345f0fedcd650011": "2026-12-20T13:01:15.099Z",
+    "handball:https://www.handball.no/nyheter/2026/12/henny-reistad-og-kari-brattset-dale-pa-ems-all-star-team/": "2026-12-20T13:01:15.099Z",
+    "medier:90f625da7b0e75d1": "2026-12-20T13:01:15.099Z",
+    "medier:bf34b05cd2f433e1": "2026-12-20T13:01:15.099Z",
+    "medier:ec802e1a5ae64eab": "2026-12-20T13:01:15.099Z",
+    "medier:d3f8b37d07fa05bf": "2026-12-20T13:01:15.099Z",
+    "medier:cce86304b249c527": "2026-12-20T13:01:15.099Z",
+    "medier:f807ebb4e3ce219e": "2026-12-20T13:01:15.099Z",
+    "medier:5c30d0236ee1c524": "2026-12-20T13:01:15.099Z",
+    "medier:aabd83074f418f15": "2026-12-20T13:01:15.099Z",
+    "medier:ba94acd0892db2dd": "2026-12-20T13:01:15.099Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23016,300 +23028,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:10658f94c64d2dd5": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:108bbeec3d23492b": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:8d59bbfb5ef6ee6d": {
-      "p": 78,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:2a42c8a6586ffeef": {
-      "p": 38,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:94ae5d8fd6fae5ec": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:d762b2f1a150f8d5": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:23c0da5a209f9dad": {
-      "p": 34,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:758926b203495052": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:25e818219723f6fb": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:d97aa02d5849efab": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:e8b91c42b7201a86": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:1ddca4ea6dfb2425": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:c454b3ce85b5bb9a": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "medier:6cc8e731580b7b7f": {
-      "p": 69,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "regjeringen:3197786": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "regjeringen:3197686": {
-      "p": 70,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "regjeringen:3197719": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "regjeringen:3197715": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/drikkevannsforsyning/oppdatert-veiledning-til-drikkevannsforskriften": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/arbeid-pa-e16-i-arnastartar-rett-over-nyttar/": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2866": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/hoyere-minstelonn-i-jordbruk-og-gartneri-fra-22.-desember": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T11:03:25.110Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "medier:5cd628455e0c652f": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "medier:6e71985a64b26ec7": {
-      "p": 86,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "medier:0afb7a2d8cc3afc9": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "medier:4b8d9a87f54fe1bd": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "medier:55643a40e6efc758": {
-      "p": 87,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "medier:7fdad9e3444d08f1": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/gang--og-sykkelbru-over-e6-i-verdal-skadet-etter-pakjorsel-demonteres-natt-til-fredag/": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "fhi:https://www.fhi.no/nyheter/2026/fhi-skal-leie-nytt-nordisk-samarbeid-om-antibiotikaresistens/": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/syv-norske-spillere-nominert-til-all-star-team/": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "svomming:https://svomming.no/?post_type=nyheter&p=45184": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T12:01:13.151Z",
-      "k": "karar"
-    },
-    "medier:5af36c1cfb48b550": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "medier:d3b09e87ffe02a47": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "medier:081232b1f18a0005": {
-      "p": 80,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "medier:e8adb708e3f01472": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "medier:b4941908418a9d68": {
-      "p": 89,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "medier:31b274efc9bf41d5": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "medier:06a403d1da7fbbd4": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "regjeringen:3197808": {
-      "p": 42,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "regjeringen:3197811": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/mat-og-drikke/smitte-fra-mat-og-drikke/mattilsynet-mistenker-at-importerte-fryste-tyttebaer-er-arsaken-til-flere-utbrudd-av-norovirus": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/nye-regler-om-oppgjorsdisiplin-i-verdipapirmarkedet/": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "konkurransetilsynet:https://konkurransetilsynet.no/?p=56454": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "sivilombudet:https://www.sivilombudet.no/?p=64204": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
-    "sykling:https://sykling.no/?p=28562": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-17T13:02:36.715Z",
-      "k": "karar"
-    },
     "medier:65c81d6e4b3e312b": {
       "p": 57,
       "v": "d4603fe2f6aa",
@@ -25156,6 +24874,36 @@
       "p": 45,
       "v": "d4603fe2f6aa",
       "t": "2026-12-20T11:02:43.288Z",
+      "k": "karar"
+    },
+    "medier:2cba031e7d7d5573": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T13:03:02.200Z",
+      "k": "karar"
+    },
+    "medier:90f625da7b0e75d1": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T13:03:02.200Z",
+      "k": "karar"
+    },
+    "medier:aabd83074f418f15": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T13:03:02.200Z",
+      "k": "karar"
+    },
+    "medier:d3f8b37d07fa05bf": {
+      "p": 65,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T13:03:02.200Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/henny-reistad-og-kari-brattset-dale-pa-ems-all-star-team/": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-20T13:03:02.200Z",
       "k": "karar"
     }
   }
