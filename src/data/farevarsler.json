@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-20T01:02:07.370Z",
+  "hentet": "2026-12-20T07:02:56.157Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-20T01:01:00+00:00",
+  "sistEndretHosMet": "2026-12-20T07:02:12+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261219220000.0833_7_0",
@@ -123,19 +123,6 @@
       "slutt": "2026-12-20T12:00:00+00:00",
       "beskrivelse": "Fra lørdag ettermiddag økende til sørlig periodevis stiv kuling 15 m/s, først i sør. Minkende søndag ettermiddag.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Sjøen bygger seg opp: Det er farlig å være ute i småbåt.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261219113718.031",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Åna-Sira - Obrestad",
-      "domene": "hav",
-      "start": "2026-12-19T15:01:00+00:00",
-      "slutt": "2026-12-20T08:00:00+00:00",
-      "beskrivelse": "Fra lørdag ettermiddag sørøst stiv kuling 15 m/s, minkende søndag morgen.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
@@ -322,5 +309,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-20T01:02:07.370Z"
+  "endret": "2026-12-20T07:02:56.157Z"
 }
