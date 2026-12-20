@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "nettleien-kan-oke-med-70-prosent-frem-mot-2034": {
-    "tarih": "2026-12-13T11:06:36.247Z",
-    "ig_post": "18026458811930653",
-    "zaman": {
-      "ig_post": "2026-12-13T11:06:50.433Z"
-    },
-    "ig_story": "18122798642088455",
-    "fb_post": "1343803192154866_122124707403509504",
-    "fb_story": "1222723520698782",
-    "ig_reels": "18131426044860445",
-    "fb_reels": "1500424788709299",
-    "reels": {
-      "gun": "2026-12-13",
-      "dilim": "kveld"
-    }
-  },
   "bergen-lufthavn-flesland-stengt-etter-roykutvikling-i-wideroe-fly": {
     "tarih": "2026-12-13T23:06:58.891Z",
     "ig_post": "17919778716561601",
@@ -486,5 +470,15 @@
       "gun": "2026-12-20",
       "dilim": "morgen"
     }
+  },
+  "cor-dekker-klar-for-tredje-runde-i-dart-vm-etter-ny-seier": {
+    "tarih": "2026-12-20T15:07:16.566Z",
+    "ig_post": "17985347526140198",
+    "zaman": {
+      "ig_post": "2026-12-20T15:07:28.312Z"
+    },
+    "ig_story": "18480575620142992",
+    "fb_post": "1343803192154866_122126202057509504",
+    "fb_story": "1755347102601462"
   }
 }
