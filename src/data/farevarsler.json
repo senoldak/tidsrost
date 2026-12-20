@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-20T15:04:00.797Z",
+  "hentet": "2026-12-20T17:02:44.421Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-20T15:03:52+00:00",
+  "sistEndretHosMet": "2026-12-20T17:02:37+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261220100000.0833_7_0",
@@ -166,30 +166,17 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261220081433.029",
+      "id": "2.49.0.1.578.0.20261220162203.002",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Slettnes fyr - Vardø",
       "domene": "hav",
       "start": "2026-12-20T12:00:00+00:00",
-      "slutt": "2026-12-21T09:00:00+00:00",
-      "beskrivelse": "Fra søndag ettermidag sørvestlig periodevis stiv kuling 15 m/s.",
+      "slutt": "2026-12-21T18:00:00+00:00",
+      "beskrivelse": "Fra søndag ettermiddag sørvestlig periodevis stiv kuling 15 m/s, minkende mandag kveld.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.261220100000.7010_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Fladen",
-      "domene": "hav",
-      "start": "2026-12-20T13:00:00+00:00",
-      "slutt": "2026-12-20T16:00:00+00:00",
-      "beskrivelse": "Nordvest sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
     },
     {
       "id": "2.49.0.1.578.0.261220100000.4035_1_0",
@@ -296,6 +283,19 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
+      "id": "2.49.0.1.578.0.20261220162941.064",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Torsvåg - Fruholmen",
+      "domene": "hav",
+      "start": "2026-12-21T03:00:00+00:00",
+      "slutt": "2026-12-21T07:00:00+00:00",
+      "beskrivelse": "Tidlig mandag morgen sørlig stiv kuling 15 m/s i utsatte fjordstrøk.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.20261220114300.065",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -309,14 +309,14 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261220132139.023",
+      "id": "2.49.0.1.578.0.20261220162348.075",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Nordkapp - Slettnes fyr",
       "domene": "hav",
       "start": "2026-12-21T05:00:00+00:00",
       "slutt": "2026-12-21T16:00:00+00:00",
-      "beskrivelse": "Fra mandag morgen sørlig stiv kuling 15 m/s, dreiende sørvest mandag formiddag.",
+      "beskrivelse": "Fra mandag morgen sørlig stiv kuling 15 m/s, dreiende sørvest mandag formiddag. Minkende sent mandag ettermiddag.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
@@ -359,6 +359,19 @@
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.20261220163448.041",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Andenes - Torsvåg",
+      "domene": "hav",
+      "start": "2026-12-21T10:00:00+00:00",
+      "slutt": "2026-12-21T19:00:00+00:00",
+      "beskrivelse": "Fra mandag formiddag sørvestlig stiv kuling 15 m/s, minkende mandag kveld.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.261220100000.7079_1_0",
@@ -452,5 +465,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-20T15:04:00.797Z"
+  "endret": "2026-12-20T17:02:44.421Z"
 }
