@@ -1,0 +1,13 @@
+---
+title: "Kort fortalt 21. desember 2026"
+description: "Korte meldinger fra departementer, etater og Stortinget 21. desember 2026, med lenke til hele saken hos avsenderen."
+date: 2026-12-21T10:04:57+01:00
+oppdatert: 2026-12-21T10:04:57+01:00
+category: innenriks
+produksjon: automatisk
+---
+
+Korte meldinger fra offentlige kilder i dag. Hver linje er avsenderens egen tittel og ingress; følg lenken for hele saken.
+
+- **Statsministeren varsler endringer i regjeringen.** I et statsråd på Slottet i dag kl. 11.00 vil det bli gjort endringer i regjeringen. *([Statsministerens kontor / regjeringen.no](https://www.regjeringen.no/no/aktuelt/pressekonferanse2/id3198230/))*
+- **AP-regjeringen vil la utlendingsmyndighetene undersøke valutatransaksjoner.** Justis- og beredskapsdepartementet har sendt på høring forslag til endringer i valutaregisterloven. Forslaget vil gi utlendingsmyndighetene adgang til å søke i valutaregisteret i saker etter utlendingsloven og statsborgerloven. *([Justis- og beredskapsdepartementet / regjeringen.no](https://www.regjeringen.no/no/aktuelt/ap-regjeringen-vil-la-utlendingsmyndighetene-undersoke-valutatransaksjoner/id3198251/))*
