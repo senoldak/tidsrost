@@ -1,66 +1,5 @@
 {
   "_sinir": {},
-  "15-pasienter-har-fatt-pavist-antibiotikaresistent-bakterie": {
-    "tarih": "2026-12-14T13:18:02.833Z",
-    "ig_post": "18135981911481306",
-    "zaman": {
-      "ig_post": "2026-12-14T13:18:14.572Z"
-    },
-    "ig_story": "18112568807317136",
-    "fb_post": "1343803192154866_122124919527509504",
-    "fb_story": "996370119897008"
-  },
-  "barth-eide-ser-muligheter-for-bedre-dialog-med-israels-nye-regjering": {
-    "tarih": "2026-12-14T13:18:51.770Z",
-    "ig_story": "18179431216490793",
-    "fb_post": "1343803192154866_122124919827509504",
-    "fb_story": "1545539187386795",
-    "ig_post": "18081202685453166",
-    "zaman": {
-      "ig_post": "2026-12-15T07:07:42.346Z"
-    }
-  },
-  "jonas-gahr-store-vil-presse-usa-til-a-kreve-varig-vapenhvile": {
-    "tarih": "2026-12-14T17:11:56.370Z",
-    "ig_story": "18122962262005163",
-    "son_hata": "Graph 400: Missing or invalid image file (#324/2069019) [Görsel Gerekiyor: Sayfa gönderinin reklamda kullanılabilecek bir görsel içerdiğinden emin ol.]",
-    "deneme": {
-      "fb_post": 1,
-      "fb_story": 1
-    },
-    "fb_post": "1343803192154866_122124971409509504",
-    "fb_story": "1829698608320587",
-    "ig_reels": "18018097586763195",
-    "fb_reels": "2614429585699309",
-    "reels": {
-      "gun": "2026-12-14",
-      "dilim": "kveld"
-    },
-    "ig_post": "18143808871631237",
-    "zaman": {
-      "ig_post": "2026-12-15T07:08:08.320Z"
-    }
-  },
-  "minst-14-mennesker-mistet-livet-i-eksplosjon-i-serbia": {
-    "tarih": "2026-12-14T17:12:24.658Z",
-    "ig_story": "18115133663216431",
-    "fb_post": "1343803192154866_122124964947509504",
-    "fb_story": "2253685052208027",
-    "ig_post": "17909842419355950",
-    "zaman": {
-      "ig_post": "2026-12-15T09:13:45.616Z"
-    }
-  },
-  "thorbjornrud-brilliant-brie-trekkes-tilbake-fra-butikkhyllene": {
-    "tarih": "2026-12-14T17:12:59.724Z",
-    "ig_story": "17921946648544558",
-    "fb_post": "1343803192154866_122124965187509504",
-    "fb_story": "1115600848175742",
-    "ig_post": "18149426041514888",
-    "zaman": {
-      "ig_post": "2026-12-15T09:14:12.879Z"
-    }
-  },
   "vladimir-putin-hevder-krigen-i-ukraina-ikke-er-en-invasjon": {
     "tarih": "2026-12-14T19:08:42.679Z",
     "ig_story": "18657646450001765",
@@ -460,5 +399,25 @@
     "ig_story": "18139281895673000",
     "fb_post": "1343803192154866_122126366757509504",
     "fb_story": "1507647118133460"
+  },
+  "losavgifter-og-sikkerhetsavgifter-endres-fra-2027": {
+    "tarih": "2026-12-21T17:13:06.645Z",
+    "ig_post": "18092715188651205",
+    "zaman": {
+      "ig_post": "2026-12-21T17:13:19.363Z"
+    },
+    "ig_story": "18457271734127931",
+    "fb_post": "1343803192154866_122126413857509504",
+    "fb_story": "1899524581388383"
+  },
+  "hoyesterett-gir-petter-stordalen-fullt-medhold-i-skattetvist": {
+    "tarih": "2026-12-21T17:13:59.607Z",
+    "ig_post": "18134217769846134",
+    "zaman": {
+      "ig_post": "2026-12-21T17:14:12.409Z"
+    },
+    "ig_story": "18019548755995537",
+    "fb_post": "1343803192154866_122126414289509504",
+    "fb_story": "1234355509254706"
   }
 }
