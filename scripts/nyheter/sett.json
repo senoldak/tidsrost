@@ -23625,7 +23625,23 @@
     "medier:d44c087f79595fd5": "2026-12-21T21:01:01.400Z",
     "medier:1c1994e42d25b115": "2026-12-21T21:01:01.400Z",
     "medier:2735981606bbefb0": "2026-12-21T21:01:01.400Z",
-    "medier:51f497ec735f5366": "2026-12-21T21:01:01.400Z"
+    "medier:51f497ec735f5366": "2026-12-21T21:01:01.400Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169043": "2026-12-21T23:01:04.425Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902": "2026-12-21T23:01:04.425Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169042": "2026-12-21T23:01:04.425Z",
+    "medier:359549911d805a93": "2026-12-21T23:01:04.425Z",
+    "medier:4d34a8b4187a819c": "2026-12-21T23:01:04.425Z",
+    "medier:6e7e85a525dffff6": "2026-12-21T23:01:04.425Z",
+    "medier:c3353c9b331f9d16": "2026-12-21T23:01:04.425Z",
+    "medier:96ec4d2f9a9844a3": "2026-12-21T23:01:04.425Z",
+    "medier:1f62ec0a70213074": "2026-12-21T23:01:04.425Z",
+    "medier:b90de69423621e2f": "2026-12-21T23:01:04.425Z",
+    "medier:f213be0ef22381c4": "2026-12-21T23:01:04.425Z",
+    "medier:5091b36f48f638c5": "2026-12-21T23:01:04.425Z",
+    "medier:9ad1b466a6d5acbc": "2026-12-21T23:01:04.425Z",
+    "met:icing:a2:2026-12-22": "2026-12-21T23:01:04.425Z",
+    "met:icing:a3:2026-12-22": "2026-12-21T23:01:04.425Z",
+    "met:icing:b2:2026-12-22": "2026-12-21T23:01:04.425Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23746,96 +23762,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:d12b6691a6c032fd": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:e6555984c958ef5a": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:4415f14699e03606": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:4bca50a3dcb6d044": {
-      "p": 80,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:a1368a33cfd11d7f": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:e82723b844de1db9": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:6bf86bdd33c731c2": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:8c383be25c4fc009": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:410008425b49c6ab": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "medier:a45f874c5625a502": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/semifinale-kvinner-ehf-euro-2026-norge-frankrike/": {
-      "p": 73,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169035": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169034": {
-      "p": 60,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169032": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169031": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T23:02:11.383Z",
-      "k": "karar"
-    },
     "medier:281d2cada41733fa": {
       "p": 58,
       "v": "d4603fe2f6aa",
@@ -25046,6 +24972,48 @@
       "p": 52,
       "v": "d4603fe2f6aa",
       "t": "2026-12-21T21:02:51.440Z",
+      "k": "karar"
+    },
+    "medier:359549911d805a93": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T23:02:52.612Z",
+      "k": "karar"
+    },
+    "medier:6e7e85a525dffff6": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T23:02:52.612Z",
+      "k": "karar"
+    },
+    "medier:1f62ec0a70213074": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T23:02:52.612Z",
+      "k": "karar"
+    },
+    "medier:f213be0ef22381c4": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T23:02:52.612Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169043": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T23:02:52.612Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169042": {
+      "p": 63,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T23:02:52.612Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902": {
+      "p": 36,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T23:02:52.612Z",
       "k": "karar"
     }
   }
