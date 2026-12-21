@@ -23545,7 +23545,35 @@
     "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/sornestunnelen-pa-e136-stenges-om-natta-i-januar/": "2026-12-21T15:01:06.061Z",
     "handball:https://www.handball.no/nyheter/2026/12/Aker-og-Halden-topper-1.divisjon-ved-aarsslutt": "2026-12-21T15:01:06.061Z",
     "regjeringen:3198346": "2026-12-21T15:01:06.061Z",
-    "regjeringen:3198394": "2026-12-21T15:01:06.061Z"
+    "regjeringen:3198394": "2026-12-21T15:01:06.061Z",
+    "medier:5603748ff609d7d8": "2026-12-21T17:01:14.140Z",
+    "medier:9383382fe0cad9e0": "2026-12-21T17:01:14.140Z",
+    "medier:3ff0c3107126b31b": "2026-12-21T17:01:14.140Z",
+    "medier:217ffe0845548217": "2026-12-21T17:01:14.140Z",
+    "regjeringen:3198407": "2026-12-21T17:01:14.140Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884": "2026-12-21T17:01:14.140Z",
+    "medier:60fa18feb4f13d7a": "2026-12-21T17:01:14.140Z",
+    "medier:93b8d5c612d5dc3d": "2026-12-21T17:01:14.140Z",
+    "regjeringen:3198340": "2026-12-21T17:01:14.140Z",
+    "medier:9b7050cb703d5c61": "2026-12-21T17:01:14.140Z",
+    "medier:9b15a86a0b9b9328": "2026-12-21T17:01:14.140Z",
+    "medier:eed752061c34ee5b": "2026-12-21T17:01:14.140Z",
+    "medier:ea2a2fc112c202be": "2026-12-21T17:01:14.140Z",
+    "medier:1df4c5bd66730314": "2026-12-21T17:01:14.140Z",
+    "medier:5ff4d9cdd02afb5b": "2026-12-21T17:01:14.140Z",
+    "medier:bb80828f8cd7900d": "2026-12-21T17:01:14.140Z",
+    "medier:86e525f3e60d6187": "2026-12-21T17:01:14.140Z",
+    "medier:78d7b16a01143fee": "2026-12-21T17:01:14.140Z",
+    "medier:85aab13363a5bb63": "2026-12-21T17:01:14.140Z",
+    "medier:d8f94bf146f11bd1": "2026-12-21T17:01:14.140Z",
+    "kystverket:https://www.kystverket.no/nyheter/avgifter-i-2027/": "2026-12-21T17:01:14.140Z",
+    "medier:7ecc301656466cea": "2026-12-21T17:01:14.140Z",
+    "medier:cf7133f074160a3e": "2026-12-21T17:01:14.140Z",
+    "medier:bc48cc5d3e81c35e": "2026-12-21T17:01:14.140Z",
+    "medier:ab16b305dcc35394": "2026-12-21T17:01:14.140Z",
+    "medier:e1788c130cc48390": "2026-12-21T17:01:14.140Z",
+    "medier:e645a74d60bb1b65": "2026-12-21T17:01:14.140Z",
+    "medier:9823886fa8f3cdbf": "2026-12-21T17:01:14.140Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23666,90 +23694,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:53f1e5d2d6bccdba": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:55aa6e24fe6ac9bd": {
-      "p": 44,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:897f86dd364a36c6": {
-      "p": 76,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:2c8ce458453dc3e2": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:ea6f6386eba61f5c": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:961b5d6414229e63": {
-      "p": 83,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:c2d7b1fc2f3e5256": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:a728f24f82f4290d": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:6340f228b683146a": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "medier:e14b45890b2b6d0e": {
-      "p": 73,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "regjeringen:3198120": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "regjeringen:3198160": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/tematilsyn--kvalitetsstyring/": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169027": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T17:03:33.579Z",
-      "k": "karar"
-    },
     "medier:0e9ac559cab4df46": {
       "p": 62,
       "v": "d4603fe2f6aa",
@@ -25008,6 +24952,66 @@
       "p": 47,
       "v": "d4603fe2f6aa",
       "t": "2026-12-21T15:03:26.391Z",
+      "k": "karar"
+    },
+    "medier:5603748ff609d7d8": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "medier:60fa18feb4f13d7a": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "medier:9b7050cb703d5c61": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "medier:7ecc301656466cea": {
+      "p": 77,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "medier:eed752061c34ee5b": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "medier:86e525f3e60d6187": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "medier:85aab13363a5bb63": {
+      "p": 45,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "regjeringen:3198407": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "regjeringen:3198340": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884": {
+      "p": 41,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T17:03:03.666Z",
       "k": "karar"
     }
   }

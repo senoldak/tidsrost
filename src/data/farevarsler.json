@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-21T15:10:22.801Z",
+  "hentet": "2026-12-21T17:09:08.963Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-21T15:09:01+00:00",
+  "sistEndretHosMet": "2026-12-21T17:09:06+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261221100000.0833_7_0",
@@ -148,19 +148,6 @@
       "start": "2026-12-20T12:00:00+00:00",
       "slutt": "2026-12-21T18:00:00+00:00",
       "beskrivelse": "Fra søndag ettermiddag sørvestlig periodevis stiv kuling 15 m/s, minkende mandag kveld.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261220162348.075",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Nordkapp - Slettnes fyr",
-      "domene": "hav",
-      "start": "2026-12-21T05:00:00+00:00",
-      "slutt": "2026-12-21T16:00:00+00:00",
-      "beskrivelse": "Fra mandag morgen sørlig stiv kuling 15 m/s, dreiende sørvest mandag formiddag. Minkende sent mandag ettermiddag.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
@@ -387,5 +374,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-21T15:10:22.801Z"
+  "endret": "2026-12-21T17:09:08.963Z"
 }
