@@ -23207,7 +23207,39 @@
     "regjeringen:3198280": "2026-12-21T11:01:06.509Z",
     "met:icing:b5:2026-12-22": "2026-12-21T11:01:06.509Z",
     "met:icing:a2:2026-12-21": "2026-12-21T11:01:06.509Z",
-    "met:icing:a3:2026-12-21": "2026-12-21T11:01:06.509Z"
+    "met:icing:a3:2026-12-21": "2026-12-21T11:01:06.509Z",
+    "regjeringen:3198119": "2026-12-21T13:01:02.189Z",
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-rogaland": "2026-12-21T13:01:02.189Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/temarapport--esma-har-publisert-resultatene-fra-en-kartlegging-av-noterte-foretaks-rapportering-om/": "2026-12-21T13:01:02.189Z",
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/mykje-lakselus-pa-villfisk-i-2026": "2026-12-21T13:01:02.189Z",
+    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/11-milliarder-i-momskompensasjon-til-idretten/": "2026-12-21T13:01:02.189Z",
+    "medier:bf5669b6d53ce39b": "2026-12-21T13:01:02.189Z",
+    "medier:e0b62936271737bf": "2026-12-21T13:01:02.189Z",
+    "regjeringen:3197899": "2026-12-21T13:01:02.189Z",
+    "mattilsynet:https://www.mattilsynet.no/dyr/kjaeledyr/reise-med-kjaeledyr/nye-eos-regler-for-innreise-med-kjaeledyr-til-norge-gjelder-fra-17.desember-2026": "2026-12-21T13:01:02.189Z",
+    "medier:1a497c30d874c882": "2026-12-21T13:01:02.189Z",
+    "medier:8d8d55350351cca8": "2026-12-21T13:01:02.189Z",
+    "medier:6a2886bc16e47a16": "2026-12-21T13:01:02.189Z",
+    "medier:3758489d9f75f834": "2026-12-21T13:01:02.189Z",
+    "medier:8e8777b891df1377": "2026-12-21T13:01:02.189Z",
+    "medier:3d473d08f0058423": "2026-12-21T13:01:02.189Z",
+    "medier:cf969137719d5de7": "2026-12-21T13:01:02.189Z",
+    "medier:edf7f46cad035700": "2026-12-21T13:01:02.189Z",
+    "medier:a39432b82a352486": "2026-12-21T13:01:02.189Z",
+    "medier:f0d1a94d27e2f772": "2026-12-21T13:01:02.189Z",
+    "medier:9fd325541883620b": "2026-12-21T13:01:02.189Z",
+    "medier:22195dad8ad66db6": "2026-12-21T13:01:02.189Z",
+    "met:icing:b2:2026-12-21": "2026-12-21T13:01:02.189Z",
+    "met:icing:yp:2026-12-21": "2026-12-21T13:01:02.189Z",
+    "met:icing:c2:2026-12-21": "2026-12-21T13:01:02.189Z",
+    "regjeringen:3198336": "2026-12-21T13:01:02.189Z",
+    "medier:866a22346d0a63b5": "2026-12-21T13:01:02.189Z",
+    "medier:459b174868c718d7": "2026-12-21T13:01:02.189Z",
+    "medier:0a333ca89937be76": "2026-12-21T13:01:02.189Z",
+    "medier:5deb82c1788ea068": "2026-12-21T13:01:02.189Z",
+    "medier:11997f0f9fd1d6f1": "2026-12-21T13:01:02.189Z",
+    "medier:59509c563db331d2": "2026-12-21T13:01:02.189Z",
+    "medier:ffe5b4ba003c06f0": "2026-12-21T13:01:02.189Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23328,258 +23360,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:46fe28e9531b683e": {
-      "p": 85,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:830c6d2cf302e548": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:4cc9bd31a30186d3": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:ad6e5dcbea58ffa7": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:ad24bf051a3f7be6": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:85cde4c9edcb68e2": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:e7c1c58b581cbdbd": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:0f430841af4f829f": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "medier:d70f45478f78bebf": {
-      "p": 82,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3198098": {
-      "p": 42,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3198071": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197704": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3198052": {
-      "p": 80,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197616": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197913": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197649": {
-      "p": 63,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197592": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197601": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197321": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197271": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197981": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197979": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197444": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197762": {
-      "p": 81,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197597": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197466": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3198023": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197598": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197756": {
-      "p": 76,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197467": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197599": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197836": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197852": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3197953": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3198022": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "regjeringen:3198043": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "datatilsynet:https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/horingssvar-om-forslag-til-kvalitetsregister-for-selvmord/": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/endringer-i-engasjementsrapporteringen-krt-1115/": {
-      "p": 29,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "konkurransetilsynet:https://konkurransetilsynet.no/?p=56469": {
-      "p": 78,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/da-mali-fikk-mer-tillit-startet-hun-oppturen/": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "sykling:https://sykling.no/?p=28570": {
-      "p": 45,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
-    "arbeidstilsynet:https://www.arbeidstilsynet.no/nyheter/ny-maskinforordning-i-eu-fra-20.-januar-2027": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-18T13:03:19.291Z",
-      "k": "karar"
-    },
     "medier:dedab266b5828c21": {
       "p": 85,
       "v": "d4603fe2f6aa",
@@ -24898,6 +24678,96 @@
       "p": 49,
       "v": "d4603fe2f6aa",
       "t": "2026-12-21T11:03:33.516Z",
+      "k": "karar"
+    },
+    "medier:866a22346d0a63b5": {
+      "p": 78,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "medier:bf5669b6d53ce39b": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "medier:1a497c30d874c882": {
+      "p": 59,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "medier:a39432b82a352486": {
+      "p": 89,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "medier:9fd325541883620b": {
+      "p": 83,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "medier:8e8777b891df1377": {
+      "p": 62,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "medier:cf969137719d5de7": {
+      "p": 69,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "regjeringen:3198119": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "regjeringen:3197899": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "regjeringen:3198336": {
+      "p": 80,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-en-vernesone-i-rogaland": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/dyr/kjaeledyr/reise-med-kjaeledyr/nye-eos-regler-for-innreise-med-kjaeledyr-til-norge-gjelder-fra-17.desember-2026": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/temarapport--esma-har-publisert-resultatene-fra-en-kartlegging-av-noterte-foretaks-rapportering-om/": {
+      "p": 39,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/mykje-lakselus-pa-villfisk-i-2026": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
+      "k": "karar"
+    },
+    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/11-milliarder-i-momskompensasjon-til-idretten/": {
+      "p": 63,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-21T13:03:44.071Z",
       "k": "karar"
     }
   }
