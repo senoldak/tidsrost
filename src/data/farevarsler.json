@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-21T17:09:08.963Z",
+  "hentet": "2026-12-21T19:04:48.991Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-21T17:09:06+00:00",
+  "sistEndretHosMet": "2026-12-21T19:03:41+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261221100000.0833_7_0",
@@ -140,19 +140,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261220162203.002",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Slettnes fyr - Vardø",
-      "domene": "hav",
-      "start": "2026-12-20T12:00:00+00:00",
-      "slutt": "2026-12-21T18:00:00+00:00",
-      "beskrivelse": "Fra søndag ettermiddag sørvestlig periodevis stiv kuling 15 m/s, minkende mandag kveld.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.261221100000.0833_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -201,32 +188,6 @@
       "slutt": "2026-12-22T16:00:00+00:00",
       "beskrivelse": "Nordlig liten storm 22 m/s.",
       "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.20261220163448.041",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Andenes - Torsvåg",
-      "domene": "hav",
-      "start": "2026-12-21T10:00:00+00:00",
-      "slutt": "2026-12-21T19:00:00+00:00",
-      "beskrivelse": "Fra mandag formiddag sørvestlig stiv kuling 15 m/s, minkende mandag kveld.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.261221100000.0839_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "B2",
-      "domene": "hav",
-      "start": "2026-12-21T10:00:00+00:00",
-      "slutt": "2026-12-21T19:00:00+00:00",
-      "beskrivelse": "Nordlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
     },
@@ -335,6 +296,45 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261221183417.050",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Åna-Sira - Karmøy",
+      "domene": "hav",
+      "start": "2026-12-22T08:00:00+00:00",
+      "slutt": "2026-12-22T16:00:00+00:00",
+      "beskrivelse": "Tirsdag formiddag sørøst stiv kuling 15 m/s. Om ettermiddagen minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261221184211.061",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Fedje - Måløy",
+      "domene": "hav",
+      "start": "2026-12-22T09:00:00+00:00",
+      "slutt": "2026-12-22T17:00:00+00:00",
+      "beskrivelse": "Tirsdag formiddag sørøst stiv kuling 15 m/s. Om ettermiddagen sørlig sterk kuling 20 m/s.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261221183818.060",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Karmøy - Fedje",
+      "domene": "hav",
+      "start": "2026-12-22T12:00:00+00:00",
+      "slutt": "2026-12-22T18:00:00+00:00",
+      "beskrivelse": "Tirsdag ettermiddag sørlig stiv kuling 15 m/s. Periodevis sterk kuling 20 m/s. Om kvelden minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.261221100000.7007_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -374,5 +374,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-21T17:09:08.963Z"
+  "endret": "2026-12-21T19:04:48.991Z"
 }
