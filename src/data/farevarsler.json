@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-22T07:05:35.079Z",
+  "hentet": "2026-12-22T09:04:42.756Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-22T07:04:22+00:00",
+  "sistEndretHosMet": "2026-12-22T09:04:07+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261221220000.0833_7_0",
@@ -166,19 +166,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261221220000.0835_1_0",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "A4",
-      "domene": "hav",
-      "start": "2026-12-21T22:00:00+00:00",
-      "slutt": "2026-12-22T09:00:00+00:00",
-      "beskrivelse": "Nordlig liten storm 22 m/s.",
-      "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
       "id": "2.49.0.1.578.0.261221220000.0836_1_0",
       "niva": "gult",
       "hendelse": "Storm",
@@ -186,19 +173,6 @@
       "domene": "hav",
       "start": "2026-12-21T22:00:00+00:00",
       "slutt": "2026-12-22T18:00:00+00:00",
-      "beskrivelse": "Nordlig liten storm 22 m/s.",
-      "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261221220000.0841_1_0",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "B4",
-      "domene": "hav",
-      "start": "2026-12-21T22:00:00+00:00",
-      "slutt": "2026-12-22T08:00:00+00:00",
       "beskrivelse": "Nordlig liten storm 22 m/s.",
       "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
@@ -227,19 +201,6 @@
       "slutt": "2026-12-22T15:00:00+00:00",
       "beskrivelse": "Nordlig liten storm 22 m/s.",
       "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261221220000.7080_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Tromsøflaket",
-      "domene": "hav",
-      "start": "2026-12-22T06:00:00+00:00",
-      "slutt": "2026-12-22T08:00:00+00:00",
-      "beskrivelse": "Vestlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
     },
@@ -309,14 +270,14 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261222065935.087",
+      "id": "2.49.0.1.578.0.20261222070506.016",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Måløy - Stad",
       "domene": "hav",
       "start": "2026-12-22T12:00:00+00:00",
-      "slutt": "2026-12-23T06:00:00+00:00",
-      "beskrivelse": "Fra tirsdag ettermiddag sørlig sterk kuling 20 m/s. Natt til onsdag minkende til stiv kuling 15.",
+      "slutt": "2026-12-23T12:00:00+00:00",
+      "beskrivelse": "Fra tirsdag ettermiddag sørlig sterk kuling 20 m/s. Natt til onsdag minkende til stiv kuling 15. Fra onsdag morgen periodevis stiv kuling 15.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
@@ -372,6 +333,19 @@
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.20261222070246.017",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Stad - Svinøy",
+      "domene": "hav",
+      "start": "2026-12-22T23:00:00+00:00",
+      "slutt": "2026-12-23T06:00:00+00:00",
+      "beskrivelse": "Fra tirsdag kveld sørlig opp i sterk kuling 20 m/s, minkende til stiv kuling 15 onsdag morgen.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.261221220000.0852_1_0",
@@ -439,5 +413,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-22T07:05:35.079Z"
+  "endret": "2026-12-22T09:04:42.756Z"
 }

@@ -23686,7 +23686,42 @@
     "medier:57aac6aee1eb5a44": "2026-12-22T07:01:04.327Z",
     "ssb:b1b6df14-a128-42f2-8d47-db30a1025427": "2026-12-22T07:01:04.327Z",
     "ssb:179266da-9c29-4b1b-9273-e8f356f1e68c": "2026-12-22T07:01:04.327Z",
-    "met:icing:bns:2026-12-22": "2026-12-22T07:01:04.327Z"
+    "met:icing:bns:2026-12-22": "2026-12-22T07:01:04.327Z",
+    "medier:a392b1a9a62dcff0": "2026-12-22T09:01:02.901Z",
+    "medier:c1095964141f3d1b": "2026-12-22T09:01:02.901Z",
+    "medier:3228d4f4b30b1377": "2026-12-22T09:01:02.901Z",
+    "medier:f1e8b785912668fe": "2026-12-22T09:01:02.901Z",
+    "medier:b6ce546cb8160699": "2026-12-22T09:01:02.901Z",
+    "medier:c553d2b4200092dc": "2026-12-22T09:01:02.901Z",
+    "medier:f99a1e8bc6f73a81": "2026-12-22T09:01:02.901Z",
+    "medier:6cab4a701e325ebb": "2026-12-22T09:01:02.901Z",
+    "medier:51ff89fd7bc88db7": "2026-12-22T09:01:02.901Z",
+    "regjeringen:3198421": "2026-12-22T09:01:02.901Z",
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/fastsettelse-av-krav-til-ansvarlig-kapital-og-konvertibel-gjeld-mrel/": "2026-12-22T09:01:02.901Z",
+    "medier:76fb989dafe06d48": "2026-12-22T09:01:02.901Z",
+    "medier:f0980e488ac5accf": "2026-12-22T09:01:02.901Z",
+    "medier:ab0be0f37f312d45": "2026-12-22T09:01:02.901Z",
+    "medier:41517feee202bdbb": "2026-12-22T09:01:02.901Z",
+    "medier:94d20aadf6d3b6be": "2026-12-22T09:01:02.901Z",
+    "medier:7acc0b99cee70d8a": "2026-12-22T09:01:02.901Z",
+    "medier:bb01eec094973378": "2026-12-22T09:01:02.901Z",
+    "medier:be1fa7701ccde464": "2026-12-22T09:01:02.901Z",
+    "medier:a8bef5af16a442fc": "2026-12-22T09:01:02.901Z",
+    "medier:ac228590ce55dad1": "2026-12-22T09:01:02.901Z",
+    "medier:2bb97ef3c038acd7": "2026-12-22T09:01:02.901Z",
+    "medier:07c5a582b79ad659": "2026-12-22T09:01:02.901Z",
+    "medier:617449cad98ff28a": "2026-12-22T09:01:02.901Z",
+    "medier:8b226829c37eafab": "2026-12-22T09:01:02.901Z",
+    "medier:4afba243a38979e7": "2026-12-22T09:01:02.901Z",
+    "medier:e6ef55f5726b7042": "2026-12-22T09:01:02.901Z",
+    "medier:54705e0b34781b03": "2026-12-22T09:01:02.901Z",
+    "medier:90d7dc8ceddf6ac6": "2026-12-22T09:01:02.901Z",
+    "medier:080e4c38afa0b19b": "2026-12-22T09:01:02.901Z",
+    "medier:6e4bfc692560c712": "2026-12-22T09:01:02.901Z",
+    "medier:b6d8717a540d0163": "2026-12-22T09:01:02.901Z",
+    "medier:ea95027b895dde9c": "2026-12-22T09:01:02.901Z",
+    "medier:4ed80cbcf9704fdf": "2026-12-22T09:01:02.901Z",
+    "ted:kontrakt:892591-2026": "2026-12-22T09:01:02.901Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23807,72 +23842,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:4509ae042f00d220": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T07:32:22.605Z",
-      "k": "karar"
-    },
-    "medier:3c161595377130d7": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T07:32:22.605Z",
-      "k": "karar"
-    },
-    "medier:7b7df7a26ae14708": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:b2a1e6d6b89f30a4": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:18f95b60476ab878": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:aa4b26e2b49b36d9": {
-      "p": 35,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:fc92fa7e2af8db3f": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:0971a76a10d42c96": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:75e1a930dc620727": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:84b7cf340ea113af": {
-      "p": 33,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
-    "medier:85b0d37c23ea811b": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T09:04:07.138Z",
-      "k": "karar"
-    },
     "medier:b161aadff03b7dce": {
       "p": 67,
       "v": "d4603fe2f6aa",
@@ -25155,6 +25124,90 @@
       "p": 69,
       "v": "d4603fe2f6aa",
       "t": "2026-12-22T07:03:22.759Z",
+      "k": "karar"
+    },
+    "medier:b6ce546cb8160699": {
+      "p": 37,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:76fb989dafe06d48": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:ab0be0f37f312d45": {
+      "p": 61,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:94d20aadf6d3b6be": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:be1fa7701ccde464": {
+      "p": 41,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:2bb97ef3c038acd7": {
+      "p": 67,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:617449cad98ff28a": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:4afba243a38979e7": {
+      "p": 25,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:6e4bfc692560c712": {
+      "p": 43,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:6f89cd7b9dd8238c": {
+      "p": 72,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:528c633eebd20f88": {
+      "p": 75,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:ea95027b895dde9c": {
+      "p": 42,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "regjeringen:3198421": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/fastsettelse-av-krav-til-ansvarlig-kapital-og-konvertibel-gjeld-mrel/": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T09:02:49.962Z",
       "k": "karar"
     }
   }
