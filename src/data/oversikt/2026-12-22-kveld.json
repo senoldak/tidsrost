@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-22",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-22T17:51:22.550Z",
+  "saker": [
+    {
+      "slug": "statens-vegvesen-tildeler-kontrakt-pa-1-29-milliarder-kroner",
+      "tittel": "Statens vegvesen tildeler kontrakt på 1,29 milliarder kroner",
+      "ingress": "Statens vegvesen har tildelt Hæhre Entreprenør AS en kontrakt med oppgitt verdi 1,29 milliarder kroner, viser EUs kunngjøringsdatabase TED."
+    },
+    {
+      "slug": "finnmarkssykehuset-oker-beredskapen-etter-opphopning-av-pasienter",
+      "tittel": "Finnmarkssykehuset øker beredskapen etter opphopning av pasienter",
+      "ingress": "Finnmarkssykehuset har valgt å heve beredskapsnivået sitt til gult etter at det har oppstått et kraftig overbelegg på helseforetakets sykehus."
+    }
+  ]
+}
