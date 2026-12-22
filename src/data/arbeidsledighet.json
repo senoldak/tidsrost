@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-22T01:03:17.682Z",
+  "hentet": "2026-12-22T07:05:42.328Z",
   "kilde": {
     "navn": "Statistisk sentralbyrå (SSB)",
     "url": "https://www.ssb.no/",
@@ -8,39 +8,35 @@
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
   "tabell": "13760",
-  "oppdatert": "2026-11-25T07:00:00Z",
-  "sisteMaaned": "2026-10",
-  "prosent": 4.6,
+  "oppdatert": "2026-12-22T07:00:00Z",
+  "sisteMaaned": "2026-11",
+  "prosent": 4.3,
   "grupper": [
     {
       "kode": "kvinner",
       "navn": "Kvinner",
-      "prosent": 4.5
+      "prosent": 4.2
     },
     {
       "kode": "menn",
       "navn": "Menn",
-      "prosent": 4.8
+      "prosent": 4.5
     },
     {
       "kode": "15-24",
       "navn": "15–24 år",
-      "prosent": 13.9
+      "prosent": 14
     },
     {
       "kode": "25-74",
       "navn": "25–74 år",
-      "prosent": 3
+      "prosent": 2.7
     }
   ],
   "serie": [
     {
-      "maaned": "2024-11",
-      "prosent": 3.9
-    },
-    {
       "maaned": "2024-12",
-      "prosent": 4.3
+      "prosent": 4.2
     },
     {
       "maaned": "2025-01",
@@ -64,7 +60,7 @@
     },
     {
       "maaned": "2025-06",
-      "prosent": 5.4
+      "prosent": 5.3
     },
     {
       "maaned": "2025-07",
@@ -80,11 +76,11 @@
     },
     {
       "maaned": "2025-10",
-      "prosent": 4.5
+      "prosent": 4.4
     },
     {
       "maaned": "2025-11",
-      "prosent": 4.7
+      "prosent": 4.8
     },
     {
       "maaned": "2025-12",
@@ -96,7 +92,7 @@
     },
     {
       "maaned": "2026-02",
-      "prosent": 4.8
+      "prosent": 4.9
     },
     {
       "maaned": "2026-03",
@@ -129,7 +125,11 @@
     {
       "maaned": "2026-10",
       "prosent": 4.6
+    },
+    {
+      "maaned": "2026-11",
+      "prosent": 4.3
     }
   ],
-  "endret": "2026-12-05T21:04:09.099Z"
+  "endret": "2026-12-22T07:05:42.328Z"
 }
