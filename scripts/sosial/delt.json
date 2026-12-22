@@ -1,77 +1,5 @@
 {
   "_sinir": {},
-  "vladimir-putin-hevder-krigen-i-ukraina-ikke-er-en-invasjon": {
-    "tarih": "2026-12-14T19:08:42.679Z",
-    "ig_story": "18657646450001765",
-    "fb_post": "1343803192154866_122124983475509504",
-    "fb_story": "2651304978648254",
-    "ig_reels": "18656996659041659",
-    "fb_reels": "1708866897495350",
-    "reels": {
-      "gun": "2026-12-15",
-      "dilim": "morgen"
-    },
-    "ig_post": "17997802086082483",
-    "zaman": {
-      "ig_post": "2026-12-15T13:53:58.586Z"
-    }
-  },
-  "handballjentene-sikret-semifinaleplass-i-em-etter-seier-mot-spania": {
-    "tarih": "2026-12-14T21:12:13.033Z",
-    "ig_story": "17894789436688271",
-    "fb_post": "1343803192154866_122124998169509504",
-    "fb_story": "1478502201153354"
-  },
-  "648-ansatte-i-52-private-barnehager-er-na-i-streik": {
-    "tarih": "2026-12-15T07:08:23.607Z",
-    "ig_story": "18050651033829571",
-    "fb_post": "1343803192154866_122125066455509504",
-    "fb_story": "1012552448593145"
-  },
-  "andelen-energifattige-storst-i-laveste-inntektsdesil": {
-    "tarih": "2026-12-15T07:08:58.922Z",
-    "ig_story": "18144175297652042",
-    "fb_post": "1343803192154866_122125066683509504",
-    "fb_story": "4376226876004273"
-  },
-  "datatilsynet-registrerer-rekordmange-dataangrep-mot-norske-bedrifter": {
-    "tarih": "2026-12-15T07:09:34.475Z",
-    "ig_story": "18038579660674124",
-    "fb_post": "1343803192154866_122125066899509504",
-    "fb_story": "1949178856069453"
-  },
-  "regjeringen-strammer-inn-reglene-for-solarium": {
-    "tarih": "2026-12-15T07:10:08.400Z",
-    "ig_story": "18004100265020949",
-    "fb_post": "1343803192154866_122125067133509504",
-    "fb_story": "1209068898614549"
-  },
-  "skatteetaten-har-gjort-skattekortet-for-2027-tilgjengelig": {
-    "tarih": "2026-12-15T13:08:55.790Z",
-    "ig_story": "18084505811397267",
-    "fb_post": "1343803192154866_122125126893509504",
-    "fb_story": "1675576590888770",
-    "ig_reels": "18065834402577096",
-    "fb_reels": "1885798322554381",
-    "reels": {
-      "gun": "2026-12-15",
-      "dilim": "kveld"
-    },
-    "ig_post": "17923996143524579",
-    "zaman": {
-      "ig_post": "2026-12-16T07:09:55.078Z"
-    }
-  },
-  "nye-veier-advarer-bilister-mot-a-snu-pa-ny-e6-strekning": {
-    "tarih": "2026-12-15T13:09:33.345Z",
-    "ig_story": "18140335280496679",
-    "fb_post": "1343803192154866_122125127193509504",
-    "fb_story": "1161611156464571",
-    "ig_post": "18396562597231842",
-    "zaman": {
-      "ig_post": "2026-12-16T07:10:22.244Z"
-    }
-  },
   "norske-gassgeneratorer-til-ukraina-lar-vente-pa-seg": {
     "tarih": "2026-12-15T17:09:47.589Z",
     "ig_story": "18121963922131670",
@@ -425,5 +353,15 @@
       "gun": "2026-12-22",
       "dilim": "morgen"
     }
+  },
+  "finnmarkssykehuset-oker-beredskapen-etter-opphopning-av-pasienter": {
+    "tarih": "2026-12-22T15:12:19.123Z",
+    "ig_post": "18393066613238172",
+    "zaman": {
+      "ig_post": "2026-12-22T15:12:30.188Z"
+    },
+    "ig_story": "18007749872809003",
+    "fb_post": "1343803192154866_122126606439509504",
+    "fb_story": "1864595794878681"
   }
 }
