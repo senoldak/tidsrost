@@ -23805,7 +23805,32 @@
     "medier:ba5f0a4987e1ad0c": "2026-12-22T13:01:07.516Z",
     "medier:8769e7a786d76930": "2026-12-22T13:01:07.516Z",
     "medier:4265d98cb0fc487e": "2026-12-22T13:01:07.516Z",
-    "medier:11bf49f5b853ff73": "2026-12-22T13:01:07.516Z"
+    "medier:11bf49f5b853ff73": "2026-12-22T13:01:07.516Z",
+    "medier:2e9f809e4ee56098": "2026-12-22T15:01:05.362Z",
+    "regjeringen:3198491": "2026-12-22T15:01:05.362Z",
+    "handball:https://www.handball.no/nyheter/2026/12/disse-far-aren-av-a-domme-nm-finalene-i-oslo-spektrum/": "2026-12-22T15:01:05.362Z",
+    "sykling:https://sykling.no/?p=28588": "2026-12-22T15:01:05.362Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169046": "2026-12-22T15:01:05.362Z",
+    "medier:3a19658920b8ed00": "2026-12-22T15:01:05.362Z",
+    "medier:5136696497da0167": "2026-12-22T15:01:05.362Z",
+    "regjeringen:3198488": "2026-12-22T15:01:05.362Z",
+    "medier:e93a7587c45646a5": "2026-12-22T15:01:05.362Z",
+    "medier:db5178ddf0f756d9": "2026-12-22T15:01:05.362Z",
+    "medier:ee239a145d54062a": "2026-12-22T15:01:05.362Z",
+    "medier:f378a15167136733": "2026-12-22T15:01:05.362Z",
+    "regjeringen:3198490": "2026-12-22T15:01:05.362Z",
+    "regjeringen:3198489": "2026-12-22T15:01:05.362Z",
+    "medier:2d61a79a3276e6de": "2026-12-22T15:01:05.362Z",
+    "medier:7076c8f35af415e7": "2026-12-22T15:01:05.362Z",
+    "medier:2b820c0062a54398": "2026-12-22T15:01:05.362Z",
+    "medier:0adf88668671f6db": "2026-12-22T15:01:05.362Z",
+    "medier:50317e34c223ca68": "2026-12-22T15:01:05.362Z",
+    "medier:cb8f142e237f7e06": "2026-12-22T15:01:05.362Z",
+    "medier:90c0c953386cd9a2": "2026-12-22T15:01:05.362Z",
+    "medier:a939aa3f12a84b8d": "2026-12-22T15:01:05.362Z",
+    "medier:8355302b1ec99dec": "2026-12-22T15:01:05.362Z",
+    "medier:dc74851bbbbc11a5": "2026-12-22T15:01:05.362Z",
+    "medier:4aba8d4892b219da": "2026-12-22T15:01:05.362Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23926,54 +23951,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:ca8306ed8e30b4c1": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
-    "medier:53a48fc009d2b5d3": {
-      "p": 76,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
-    "medier:863d7862e7927e01": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
-    "medier:af8c4572c2650a11": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
-    "medier:dc3844d724906c69": {
-      "p": 55,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
-    "medier:9ec2b71543e953db": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169022": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T15:02:40.766Z",
-      "k": "karar"
-    },
     "medier:222b0ad792ee5844": {
       "p": 43,
       "v": "d4603fe2f6aa",
@@ -25418,6 +25395,84 @@
       "p": 58,
       "v": "d4603fe2f6aa",
       "t": "2026-12-22T13:03:43.645Z",
+      "k": "karar"
+    },
+    "medier:90c0c953386cd9a2": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "medier:3a19658920b8ed00": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "medier:e93a7587c45646a5": {
+      "p": 57,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "medier:0adf88668671f6db": {
+      "p": 87,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "medier:2d61a79a3276e6de": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "medier:dc74851bbbbc11a5": {
+      "p": 77,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "regjeringen:3198491": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "regjeringen:3198488": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "regjeringen:3198490": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "regjeringen:3198489": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/disse-far-aren-av-a-domme-nm-finalene-i-oslo-spektrum/": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "sykling:https://sykling.no/?p=28588": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169046": {
+      "p": 64,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T15:03:00.633Z",
       "k": "karar"
     }
   }

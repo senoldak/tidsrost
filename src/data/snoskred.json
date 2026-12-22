@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-22T13:04:18.796Z",
+  "hentet": "2026-12-22T15:09:07.200Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -21,7 +21,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 3,
-          "tekst": "Krevende forhold, det krever mye kunnskap om skred å bevege seg trygt i bratt terreng.  Fjærnutløsning mulig. Gjør svært konservative vegvalg."
+          "tekst": "Vedvarende svake lag og fersk fokksnø gjør forholdene krevende etter siste snøfall og kraftige vind. Fjærnutløsning er mulig! Gjør svært konservative vegvalg til man får oversikt over tilstanden til snødekket igjen."
         }
       ]
     },
@@ -38,7 +38,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Vind kan gi noen små, ferske fokksnøflak. Ellers liten skredfare og lite snø i regionen."
+          "tekst": "Generelt stabile forhold. Lite snø i terrenget."
         }
       ]
     },
@@ -55,7 +55,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Det er mulig å løse ut små skred i enkelte leheng med fersk fokksnø. Ellers lite snø og generelt stabile forhold."
+          "tekst": "Det kan være mulig å løse ut små skred i enkelte leheng med fersk fokksnø. Ellers lite snø og generelt stabile forhold."
         }
       ]
     },
@@ -89,7 +89,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Vær forsiktig i leområder som har samlet fokksnø. Svake lag i snødekket kan gjøre at skred løsner. Husk at også små skred kan få store konsekvensar pga oppstikkende stein."
+          "tekst": "Det finnes lommer med ustabile fokksnøflak i høyden. Ellers stort sett stabile forhold."
         }
       ]
     },
@@ -106,7 +106,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Vær forsiktig i leområder som har samlet fokksnø. Svake lag i snødekket kan gjøre at skred løsner. Husk at også små skred kan få store konsekvensar pga oppstikkende stein."
+          "tekst": "Det finnes lommer med ustabile fokksnøflak i høyden. Ellers stort sett stabile forhold."
         }
       ]
     },
@@ -123,7 +123,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Lite snø og stabile forhold. Terrenget kan være glatt og isete."
+          "tekst": "Litt nysnø kan danne små ustabile fokksnøflak enkelte steder. Små våte skred kan forekomme sør i regionen på kvelden."
         }
       ]
     },
@@ -157,7 +157,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 2,
-          "tekst": "Områder som får mest snø kan ha ustabil fokksnø. Unngå bratte områder som samler snø i høyden."
+          "tekst": "Små våte skred kan løsne av seg selv på enkelte steder. I høyfjellet kan det være ustabile områder med fokksnø."
         }
       ]
     },
@@ -174,7 +174,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Svake lag dypere i snødekket kan trolig fortsatt påvirkes. Unngå bratte områder der faretegn (drønn) er til stede. Fokksnøen er trolig stabilisert."
+          "tekst": "Enkelte steder er det ustabil fokksnø i bratte leområder i høyfjellet."
         }
       ]
     },
@@ -208,7 +208,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Generelt stabile forhold. Enkelte steder i høyfjellet kan det være ustabil fokksnø."
+          "tekst": "Enkelte steder kan det være ustabil fokksnø i høyden."
         }
       ]
     },
@@ -225,7 +225,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 1,
-          "tekst": "Generelt stabile forhold. Enkelte steder i høyfjellet kan det være ustabil fokksnø."
+          "tekst": "Enkelte steder kan det være ustabil fokksnø i høyden."
         }
       ]
     },
@@ -241,7 +241,7 @@
         },
         {
           "dato": "2026-12-23",
-          "nivaa": 2,
+          "nivaa": 1,
           "tekst": "Vær forsiktig i leområder som har samlet fokksnø. Enkelte steder i høyfjellet kan det være lett å løse ut skred."
         }
       ]
@@ -293,7 +293,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 2,
-          "tekst": "Sterk vind gir ferske fokksnøflak i leheng som kan være lette å løse ut!"
+          "tekst": "Kraftig vind gir ferske fokksnøflak i leheng som kan være lette å løse ut!"
         }
       ]
     },
@@ -310,7 +310,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 2,
-          "tekst": "Det finnes vedvarende svake lag av kantkorn i snødekket. Vær spesielt forsiktig i områder hvor det dannes ferske nysnø-/ fokksnøflak. Her kan du lett løse ut noen middels store skred."
+          "tekst": "Det finnes vedvarende svake lag av kantkorn i snødekket. Vær spesielt forsiktig i områder hvor det dannes ferske nysnø-/ fokksnøflak. Her kan du lett løse ut middels store skred."
         }
       ]
     },
@@ -327,7 +327,7 @@
         {
           "dato": "2026-12-23",
           "nivaa": 2,
-          "tekst": "Det finnes vedvarende svake lag av kantkorn i snødekket. Vær spesielt forsiktig i områder hvor det dannes ferske nysnøflak. Her kan du lett løse ut middels store skred."
+          "tekst": "Det finnes vedvarende svake lag av kantkorn i snødekket. Vær forsiktig i områder hvor det dannes ferske nysnøflak. Her kan du lett løse ut  skred."
         }
       ]
     },
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-21T23:03:54.384Z"
+  "endret": "2026-12-22T15:09:07.200Z"
 }

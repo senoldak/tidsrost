@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-22T13:04:13.612Z",
+  "hentet": "2026-12-22T15:09:02.579Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-22T13:03:02+00:00",
+  "sistEndretHosMet": "2026-12-22T15:06:56+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261222100000.0833_7_0",
@@ -140,19 +140,6 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261221190258.064",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Loppa - Fruholmen",
-      "domene": "hav",
-      "start": "2026-12-21T19:30:00+00:00",
-      "slutt": "2026-12-22T14:00:00+00:00",
-      "beskrivelse": "I kveld, mandag, fortsatt vestlig stiv kuling 15 m/s. Tirsdag ettermiddag minkende",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.20261221183417.050",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -186,19 +173,6 @@
       "domene": "hav",
       "start": "2026-12-22T10:00:00+00:00",
       "slutt": "2026-12-22T19:00:00+00:00",
-      "beskrivelse": "Nordlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261222100000.0842_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "B5",
-      "domene": "hav",
-      "start": "2026-12-22T10:00:00+00:00",
-      "slutt": "2026-12-22T15:00:00+00:00",
       "beskrivelse": "Nordlig sterk kuling 20 m/s.",
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
@@ -400,5 +374,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-22T13:04:13.612Z"
+  "endret": "2026-12-22T15:09:02.579Z"
 }
