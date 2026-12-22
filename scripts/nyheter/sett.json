@@ -23721,7 +23721,49 @@
     "medier:b6d8717a540d0163": "2026-12-22T09:01:02.901Z",
     "medier:ea95027b895dde9c": "2026-12-22T09:01:02.901Z",
     "medier:4ed80cbcf9704fdf": "2026-12-22T09:01:02.901Z",
-    "ted:kontrakt:892591-2026": "2026-12-22T09:01:02.901Z"
+    "ted:kontrakt:892591-2026": "2026-12-22T09:01:02.901Z",
+    "medier:6f89cd7b9dd8238c": "2026-12-22T11:01:24.270Z",
+    "regjeringen:3198019": "2026-12-22T11:01:24.270Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905": "2026-12-22T11:01:24.270Z",
+    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/soker-konsesjon-for-honefoss-transformatorstasjon/": "2026-12-22T11:01:24.270Z",
+    "regjeringen:3198417": "2026-12-22T11:01:24.270Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891": "2026-12-22T11:01:24.270Z",
+    "regjeringen:3198458": "2026-12-22T11:01:24.270Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2886": "2026-12-22T11:01:24.270Z",
+    "regjeringen:3197962": "2026-12-22T11:01:24.270Z",
+    "medier:7b81fe3723a3c21a": "2026-12-22T11:01:24.270Z",
+    "medier:a1babffb02a3f9fa": "2026-12-22T11:01:24.270Z",
+    "regjeringen:3198455": "2026-12-22T11:01:24.270Z",
+    "medier:81f64f6ae5187194": "2026-12-22T11:01:24.270Z",
+    "medier:72bda2f53866fc08": "2026-12-22T11:01:24.270Z",
+    "medier:5e51d8527e0ac058": "2026-12-22T11:01:24.270Z",
+    "medier:efd65cf0f5f6b58b": "2026-12-22T11:01:24.270Z",
+    "medier:b0456da54fed4607": "2026-12-22T11:01:24.270Z",
+    "medier:53493df8d510437b": "2026-12-22T11:01:24.270Z",
+    "medier:690442d8787b4c7d": "2026-12-22T11:01:24.270Z",
+    "medier:364f5c669fb68435": "2026-12-22T11:01:24.270Z",
+    "medier:6a49cd0b78b58c6d": "2026-12-22T11:01:24.270Z",
+    "medier:b5d9606584d2172b": "2026-12-22T11:01:24.270Z",
+    "medier:e7ba20915cd93af0": "2026-12-22T11:01:24.270Z",
+    "medier:174c7643d52bc20e": "2026-12-22T11:01:24.270Z",
+    "medier:111eeacbf3a67014": "2026-12-22T11:01:24.270Z",
+    "medier:c3ea7c1d7f77254c": "2026-12-22T11:01:24.270Z",
+    "medier:52d1918b26a48b29": "2026-12-22T11:01:24.270Z",
+    "medier:580324f723d52c2f": "2026-12-22T11:01:24.270Z",
+    "medier:2bec960b146a9bbe": "2026-12-22T11:01:24.270Z",
+    "medier:528c633eebd20f88": "2026-12-22T11:01:24.270Z",
+    "medier:48cc59b85543ac0a": "2026-12-22T11:01:24.270Z",
+    "medier:840c35107a242b13": "2026-12-22T11:01:24.270Z",
+    "medier:fd40e4fe3256786d": "2026-12-22T11:01:24.270Z",
+    "medier:1e47071dabfe395c": "2026-12-22T11:01:24.270Z",
+    "medier:0ceb382eecc3eda0": "2026-12-22T11:01:24.270Z",
+    "medier:d2684628b53928d9": "2026-12-22T11:01:24.270Z",
+    "medier:df22f1267bf5cdad": "2026-12-22T11:01:24.270Z",
+    "medier:31e36b2bbd4797cd": "2026-12-22T11:01:24.270Z",
+    "medier:b6f7e8dd48c25dc1": "2026-12-22T11:01:24.270Z",
+    "medier:4e6172de5718d5fb": "2026-12-22T11:01:24.270Z",
+    "medier:c593a3127a539a6b": "2026-12-22T11:01:24.270Z",
+    "medier:1620cdd0e9e24b12": "2026-12-22T11:01:24.270Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -23842,42 +23884,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:b161aadff03b7dce": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T11:03:35.184Z",
-      "k": "karar"
-    },
-    "medier:d3db7969dcc00bcb": {
-      "p": 67,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T11:03:35.184Z",
-      "k": "karar"
-    },
-    "medier:4c6714435a857afc": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T11:03:35.184Z",
-      "k": "karar"
-    },
-    "medier:88a88ac4e2d11f43": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T11:03:35.184Z",
-      "k": "karar"
-    },
-    "medier:9d2a32ebe56ee94e": {
-      "p": 73,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T11:03:35.184Z",
-      "k": "karar"
-    },
-    "regjeringen:3198210": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-19T11:03:35.184Z",
-      "k": "karar"
-    },
     "medier:4f9fa95df5413ec8": {
       "p": 53,
       "v": "d4603fe2f6aa",
@@ -25208,6 +25214,102 @@
       "p": 48,
       "v": "d4603fe2f6aa",
       "t": "2026-12-22T09:02:49.962Z",
+      "k": "karar"
+    },
+    "medier:fd40e4fe3256786d": {
+      "p": 71,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "medier:6a49cd0b78b58c6d": {
+      "p": 78,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "medier:5e51d8527e0ac058": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "medier:7b81fe3723a3c21a": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "medier:d2684628b53928d9": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "medier:c593a3127a539a6b": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "medier:81f64f6ae5187194": {
+      "p": 49,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "regjeringen:3198019": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "regjeringen:3198417": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "regjeringen:3198458": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "regjeringen:3197962": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "regjeringen:3198455": {
+      "p": 51,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905": {
+      "p": 31,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891": {
+      "p": 38,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2886": {
+      "p": 39,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
+      "k": "karar"
+    },
+    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/soker-konsesjon-for-honefoss-transformatorstasjon/": {
+      "p": 55,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-22T11:03:27.856Z",
       "k": "karar"
     }
   }
