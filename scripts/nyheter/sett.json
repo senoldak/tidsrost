@@ -24014,7 +24014,25 @@
     "medier:940a6ac818232903": "2026-12-23T11:01:09.452Z",
     "medier:7d5338a6cb2cf90f": "2026-12-23T11:01:09.452Z",
     "medier:aab4c8cb7ccd2870": "2026-12-23T11:01:09.452Z",
-    "medier:b7c2bdae583c43eb": "2026-12-23T11:01:09.452Z"
+    "medier:b7c2bdae583c43eb": "2026-12-23T11:01:09.452Z",
+    "regjeringen:3198512": "2026-12-23T13:01:04.916Z",
+    "nkom:ce8bd626-7a14-4095-b8c5-3ef26c9ef125": "2026-12-23T13:01:04.916Z",
+    "skiforbundet:https://www.skiforbundet.no/om/nyheter/2026/12/julehilsen2026/": "2026-12-23T13:01:04.916Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169062": "2026-12-23T13:01:04.916Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169061": "2026-12-23T13:01:04.916Z",
+    "medier:43d901268c0bea1b": "2026-12-23T13:01:04.916Z",
+    "medier:2d641409ec5aabeb": "2026-12-23T13:01:04.916Z",
+    "medier:0cba9956795a0c3b": "2026-12-23T13:01:04.916Z",
+    "medier:1c0b2e840993842a": "2026-12-23T13:01:04.916Z",
+    "medier:1f6ce2c8f61092f1": "2026-12-23T13:01:04.916Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169060": "2026-12-23T13:01:04.916Z",
+    "medier:be9cd06a2756abef": "2026-12-23T13:01:04.916Z",
+    "medier:d8efdf5c59ff7321": "2026-12-23T13:01:04.916Z",
+    "medier:b8a69a8ffa302a00": "2026-12-23T13:01:04.916Z",
+    "medier:0e3de4de005c1ddf": "2026-12-23T13:01:04.916Z",
+    "medier:b0e101f59b83e321": "2026-12-23T13:01:04.916Z",
+    "medier:e37e6b2508e4e955": "2026-12-23T13:01:04.916Z",
+    "medier:4e68986d2d5b9cfa": "2026-12-23T13:01:04.916Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -24135,36 +24153,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:2cba031e7d7d5573": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T13:03:02.200Z",
-      "k": "karar"
-    },
-    "medier:90f625da7b0e75d1": {
-      "p": 66,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T13:03:02.200Z",
-      "k": "karar"
-    },
-    "medier:aabd83074f418f15": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T13:03:02.200Z",
-      "k": "karar"
-    },
-    "medier:d3f8b37d07fa05bf": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T13:03:02.200Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/henny-reistad-og-kari-brattset-dale-pa-ems-all-star-team/": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T13:03:02.200Z",
-      "k": "karar"
-    },
     "medier:0cafe021296d054a": {
       "p": 74,
       "v": "d4603fe2f6aa",
@@ -25897,6 +25885,66 @@
       "p": 40,
       "v": "d4603fe2f6aa",
       "t": "2026-12-23T11:03:39.860Z",
+      "k": "karar"
+    },
+    "medier:db8c931bd69ed416": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "medier:43d901268c0bea1b": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "medier:be9cd06a2756abef": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "medier:b0e101f59b83e321": {
+      "p": 54,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "regjeringen:3198512": {
+      "p": 42,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "nkom:ce8bd626-7a14-4095-b8c5-3ef26c9ef125": {
+      "p": 66,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "skiforbundet:https://www.skiforbundet.no/om/nyheter/2026/12/julehilsen2026/": {
+      "p": 33,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169062": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169061": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169060": {
+      "p": 47,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T13:03:16.245Z",
       "k": "karar"
     }
   }
