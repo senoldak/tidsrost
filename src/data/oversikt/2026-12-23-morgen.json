@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-23",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-23T09:51:07.091Z",
+  "saker": [
+    {
+      "slug": "nho-inviterer-til-nye-samtaler-i-barnehagestreiken",
+      "tittel": "NHO inviterer til nye samtaler i barnehagestreiken",
+      "ingress": "Etter et nytt forslag fra fagforeningene, har NHO Geneo invitert til forhandlingsmøte 29. desember for å forsøke å løse barnehagestreiken."
+    },
+    {
+      "slug": "bybanen-as-tildeler-kontrakt-pa-1-5-milliarder-kroner",
+      "tittel": "Bybanen AS tildeler kontrakt på 1,5 milliarder kroner",
+      "ingress": "Bybanen AS har tildelt en kontrakt med oppgitt verdi 1,5 milliarder kroner, viser EUs kunngjøringsdatabase TED."
+    }
+  ]
+}
