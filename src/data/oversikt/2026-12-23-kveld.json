@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-23",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-23T17:51:07.265Z",
+  "saker": [
+    {
+      "slug": "nkom-skjerper-cyberberedskapen-etter-okning-i-angrep",
+      "tittel": "Nkom skjerper cyberberedskapen etter økning i angrep",
+      "ingress": "Nasjonal kommunikasjonsmyndighet hever beredskapen og ber norske bedrifter være ekstra årvåkne etter en vesentlig økning i dataangrep den siste uken."
+    },
+    {
+      "slug": "ryanair-kutter-alle-flygninger-fra-oslo-lufthavn",
+      "tittel": "Ryanair kutter alle flygninger fra Oslo lufthavn",
+      "ingress": "Lavprisflyselskapet Ryanair legger ned samtlige ruter fra Oslo lufthavn Gardermoen fra mars 2027 og skylder på økte flyplassavgifter."
+    }
+  ]
+}
