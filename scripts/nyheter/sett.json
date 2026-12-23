@@ -24032,7 +24032,40 @@
     "medier:0e3de4de005c1ddf": "2026-12-23T13:01:04.916Z",
     "medier:b0e101f59b83e321": "2026-12-23T13:01:04.916Z",
     "medier:e37e6b2508e4e955": "2026-12-23T13:01:04.916Z",
-    "medier:4e68986d2d5b9cfa": "2026-12-23T13:01:04.916Z"
+    "medier:4e68986d2d5b9cfa": "2026-12-23T13:01:04.916Z",
+    "medier:bf1197a72dbb6245": "2026-12-23T15:01:08.694Z",
+    "mattilsynet:https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/infeksios-lakseanemi-ila/mistanke-om-infeksios-lakseanemi-ila-ved-oppdrettsanlegg-i-froya-kommune-i-trondelag-fylke": "2026-12-23T15:01:08.694Z",
+    "medier:720b7b5339e4f5a4": "2026-12-23T15:01:08.694Z",
+    "medier:2980cddf845d07ee": "2026-12-23T15:01:08.694Z",
+    "medier:36224cbb1e260b05": "2026-12-23T15:01:08.694Z",
+    "medier:ea9306920a1bf49a": "2026-12-23T15:01:08.694Z",
+    "medier:fe89c8530958c18e": "2026-12-23T15:01:08.694Z",
+    "medier:fe154dbd5ee48d71": "2026-12-23T15:01:08.694Z",
+    "medier:0fe48d6567f80afc": "2026-12-23T15:01:08.694Z",
+    "medier:1743f68570347946": "2026-12-23T15:01:08.694Z",
+    "medier:384a86be524cccf1": "2026-12-23T15:01:08.694Z",
+    "medier:9567887671a91eb4": "2026-12-23T15:01:08.694Z",
+    "medier:a21bf483830d393d": "2026-12-23T15:01:08.694Z",
+    "medier:023c1f1fc666293e": "2026-12-23T15:01:08.694Z",
+    "medier:c398d34b075c6759": "2026-12-23T15:01:08.694Z",
+    "medier:9ffdca7379764d29": "2026-12-23T15:01:08.694Z",
+    "medier:17ac8b27822b4744": "2026-12-23T15:01:08.694Z",
+    "medier:d17f53753d8e059a": "2026-12-23T15:01:08.694Z",
+    "medier:1555f486b372470e": "2026-12-23T15:01:08.694Z",
+    "medier:0acfcd1bb216d984": "2026-12-23T15:01:08.694Z",
+    "medier:df081f8d8a3b7e91": "2026-12-23T15:01:08.694Z",
+    "medier:b40f838ed0144a5d": "2026-12-23T15:01:08.694Z",
+    "medier:cffefaec5179c394": "2026-12-23T15:01:08.694Z",
+    "medier:1e4d3dccd299a231": "2026-12-23T15:01:08.694Z",
+    "medier:b57de9440d152e67": "2026-12-23T15:01:08.694Z",
+    "medier:09cd17fbf4811c79": "2026-12-23T15:01:08.694Z",
+    "medier:87d546aa36daffe3": "2026-12-23T15:01:08.694Z",
+    "medier:db8c931bd69ed416": "2026-12-23T15:01:08.694Z",
+    "medier:e2720f5eddda1cc9": "2026-12-23T15:01:08.694Z",
+    "medier:d413f78148c97396": "2026-12-23T15:01:08.694Z",
+    "medier:f6721948763b6a56": "2026-12-23T15:01:08.694Z",
+    "medier:a1080128bd3d6474": "2026-12-23T15:01:08.694Z",
+    "medier:1888cbd823e95d42": "2026-12-23T15:01:08.694Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -24153,30 +24186,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:0cafe021296d054a": {
-      "p": 74,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T15:03:08.604Z",
-      "k": "karar"
-    },
-    "medier:8c43f45965578033": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T15:03:08.604Z",
-      "k": "karar"
-    },
-    "medier:6c3c62b78e715018": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T15:03:08.604Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169026": {
-      "p": 29,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-20T15:03:08.604Z",
-      "k": "karar"
-    },
     "medier:70ee6b367a1bea74": {
       "p": 62,
       "v": "d4603fe2f6aa",
@@ -25945,6 +25954,120 @@
       "p": 47,
       "v": "d4603fe2f6aa",
       "t": "2026-12-23T13:03:16.245Z",
+      "k": "karar"
+    },
+    "medier:1bbc1651f46d27d0": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:720b7b5339e4f5a4": {
+      "p": 56,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:36224cbb1e260b05": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:c4c1ffcfd407c43d": {
+      "p": 80,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:fe89c8530958c18e": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:384a86be524cccf1": {
+      "p": 37,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:f87104f45acf728a": {
+      "p": 82,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:173ebe96d8d2e764": {
+      "p": 80,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:0a6f506831a894e2": {
+      "p": 90,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:be7eb3f2f0bf7e39": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:b57de9440d152e67": {
+      "p": 87,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:a21bf483830d393d": {
+      "p": 67,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:a1080128bd3d6474": {
+      "p": 70,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:c398d34b075c6759": {
+      "p": 46,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:17ac8b27822b4744": {
+      "p": 48,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:1555f486b372470e": {
+      "p": 58,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:df081f8d8a3b7e91": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "medier:cffefaec5179c394": {
+      "p": 39,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/fisk-og-akvakultur/fiskesykdommer/infeksios-lakseanemi-ila/mistanke-om-infeksios-lakseanemi-ila-ved-oppdrettsanlegg-i-froya-kommune-i-trondelag-fylke": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-23T15:03:00.136Z",
       "k": "karar"
     }
   }
