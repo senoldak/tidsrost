@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-23T17:12:50.593Z",
+ "oppdatert": "2026-12-23T19:10:20.937Z",
  "dager": {
   "2026-11-02": {
    "turer": 9,
@@ -1029,11 +1029,11 @@
    "venter": 9
   },
   "2026-12-23": {
-   "turer": 8,
-   "funnet": 118,
-   "vurdert": 215,
+   "turer": 9,
+   "funnet": 133,
+   "vurdert": 258,
    "avvist": {
-    "lav-nyhetsverdi": 136,
+    "lav-nyhetsverdi": 169,
     "dekket-av-farevarsler": 9,
     "varsomhet": 8,
     "standard:teror": 7,
@@ -1042,11 +1042,11 @@
     "standard:cocuk": 9,
     "standard:suc": 15
    },
-   "skrevet": 3,
+   "skrevet": 5,
    "utkast": 0,
-   "publisert": 3,
+   "publisert": 5,
    "kortfortalt": 0,
-   "venter": 26
+   "venter": 28
   }
  }
 }
