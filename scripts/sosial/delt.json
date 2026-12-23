@@ -1,69 +1,5 @@
 {
   "_sinir": {},
-  "nettleie-stortinget-sa-nei-til-hasteforslag-om-prisfrys": {
-    "tarih": "2026-12-15T21:09:52.120Z",
-    "ig_story": "18086579462356392",
-    "fb_post": "1343803192154866_122125217223509504",
-    "fb_story": "3165685946972213",
-    "ig_reels": "17885561253549102",
-    "fb_reels": "1920587289304075",
-    "reels": {
-      "gun": "2026-12-16",
-      "dilim": "morgen"
-    },
-    "ig_post": "18006195192019570",
-    "zaman": {
-      "ig_post": "2026-12-16T09:54:28.590Z"
-    }
-  },
-  "skattekortet-for-2027-er-klart-slik-unngar-du-feil-skattetrekk": {
-    "tarih": "2026-12-16T07:10:37.482Z",
-    "ig_story": "18139693096781820",
-    "fb_post": "1343803192154866_122125293411509504",
-    "fb_story": "1055569450913706",
-    "ig_post": "18120657551121756",
-    "zaman": {
-      "ig_post": "2026-12-16T15:10:10.382Z"
-    },
-    "ig_reels": "18123800366113760",
-    "fb_reels": "1177675091579875",
-    "reels": {
-      "gun": "2026-12-16",
-      "dilim": "kveld"
-    }
-  },
-  "glatte-veier-skaper-utfordringer-pa-ostlandet": {
-    "tarih": "2026-12-16T07:11:12.474Z",
-    "ig_story": "17928100026225031",
-    "fb_post": "1343803192154866_122125293633509504",
-    "fb_story": "30837049199228061"
-  },
-  "65-prosent-av-ukrainske-flyktninger-er-i-jobb": {
-    "tarih": "2026-12-16T07:11:46.918Z",
-    "ig_story": "18060738389807742",
-    "fb_post": "1343803192154866_122125293915509504",
-    "fb_story": "28688473697492726"
-  },
-  "g20-toppmotet-i-miami-utelater-ukraina-i-sin-felles-slutterklaering": {
-    "tarih": "2026-12-16T15:10:25.664Z",
-    "ig_story": "18656238460021346",
-    "fb_post": "1343803192154866_122125363575509504",
-    "fb_story": "1585203809996543",
-    "ig_post": "18187103200439242",
-    "zaman": {
-      "ig_post": "2026-12-17T09:10:56.539Z"
-    }
-  },
-  "en-person-alvorlig-skadet-etter-fjernvarmelekkasje-i-oslo-sentrum": {
-    "tarih": "2026-12-16T15:11:02.880Z",
-    "ig_story": "18121196581824804",
-    "fb_post": "1343803192154866_122125363941509504",
-    "fb_story": "1007907111978383",
-    "ig_post": "18007194870043980",
-    "zaman": {
-      "ig_post": "2026-12-17T09:11:24.692Z"
-    }
-  },
   "gadi-eisenkot-fire-fn-soldater-drept-i-israelsk-granatangrep": {
     "tarih": "2026-12-16T21:09:56.584Z",
     "ig_story": "18037051820884150",
@@ -369,5 +305,25 @@
     "ig_story": "18662940043050309",
     "fb_post": "1343803192154866_122126659011509504",
     "fb_story": "933058129833145"
+  },
+  "nkom-skjerper-cyberberedskapen-etter-okning-i-angrep": {
+    "tarih": "2026-12-23T17:16:25.516Z",
+    "ig_post": "18132022996918300",
+    "zaman": {
+      "ig_post": "2026-12-23T17:16:38.212Z"
+    },
+    "ig_story": "17988679899129922",
+    "fb_post": "1343803192154866_122126838003509504",
+    "fb_story": "1583184273832711"
+  },
+  "ryanair-kutter-alle-flygninger-fra-oslo-lufthavn": {
+    "tarih": "2026-12-23T17:17:13.604Z",
+    "ig_post": "18124862674752086",
+    "zaman": {
+      "ig_post": "2026-12-23T17:17:24.988Z"
+    },
+    "ig_story": "17877120795648258",
+    "fb_post": "1343803192154866_122126838651509504",
+    "fb_story": "1026067253426795"
   }
 }
