@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-24",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-24T13:51:26.207Z",
+  "saker": [
+    {
+      "slug": "stiftelsen-tinius-har-vunnet-fram-i-hoyesterett-om-e-tjenestens",
+      "tittel": "Stiftelsen Tinius har vunnet fram i Høyesterett om E-tjenestens overvåking",
+      "ingress": "Høyesterett har forkastet statens anke i saken om E-tjenestens masseovervåking. Dermed åpnes det for at flere metoder kan prøves rettslig."
+    },
+    {
+      "slug": "starlink-terminaler-i-ukraina-fikk-fartsgrense-av-spacex",
+      "tittel": "Starlink-terminaler i Ukraina fikk fartsgrense av SpaceX",
+      "ingress": "Selskapet bekrefter at de la begrensninger på utstyrets bevegelseshastighet for å stoppe det de kaller uautorisert dronekrigføring."
+    },
+    {
+      "slug": "erik-soler-er-dod",
+      "tittel": "Erik Solér er død",
+      "ingress": "Den tidligere landslagsspilleren og fotballprofilen Erik Solér har gått bort, 66 år gammel. Han døde natt til 24. desember etter lang tids sykdom."
+    }
+  ]
+}
