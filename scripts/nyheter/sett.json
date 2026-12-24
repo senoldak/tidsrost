@@ -24260,7 +24260,19 @@
     "medier:7e031bf7a1d21a5b": "2026-12-24T09:01:05.825Z",
     "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925": "2026-12-24T09:01:05.825Z",
     "medier:5a308a33e6dc286c": "2026-12-24T09:01:05.825Z",
-    "medier:bae2ddbdacc1edff": "2026-12-24T09:01:05.825Z"
+    "medier:bae2ddbdacc1edff": "2026-12-24T09:01:05.825Z",
+    "medier:d69b100d281ad1b1": "2026-12-24T11:01:01.538Z",
+    "medier:9980230064d49f6d": "2026-12-24T11:01:01.538Z",
+    "medier:712255fce9812434": "2026-12-24T11:01:01.538Z",
+    "medier:ad66569c199e7e8a": "2026-12-24T11:01:01.538Z",
+    "medier:48666e57f667f1a1": "2026-12-24T11:01:01.538Z",
+    "medier:e319cf19cd2a39cf": "2026-12-24T11:01:01.538Z",
+    "medier:0653bdec97b67ba6": "2026-12-24T11:01:01.538Z",
+    "medier:200945ace21cee8f": "2026-12-24T11:01:01.538Z",
+    "medier:6c801b47916edc54": "2026-12-24T11:01:01.538Z",
+    "medier:073491ac18321a37": "2026-12-24T11:01:01.538Z",
+    "medier:c5f97228e5053fa6": "2026-12-24T11:01:01.538Z",
+    "medier:7272ce2e96a8fd24": "2026-12-24T11:01:01.538Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -24381,108 +24393,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "regjeringen:3198300": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "regjeringen:3198085": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "regjeringen:3198316": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "regjeringen:3198287": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "regjeringen:3198293": {
-      "p": 24,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "regjeringen:3198282": {
-      "p": 48,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "regjeringen:3198280": {
-      "p": 89,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/temarapport---esma-har-publisert-resultatene-fra-en-kartlegging-av-noterte-foretaks-rapportering-om/": {
-      "p": 43,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/beslutning-om-makrotilsynstiltak-i-danmark/": {
-      "p": 39,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/dekkskannere/": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "skiskyting:https://skiskyting.no/?p=53889": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "skiforbundet:https://www.skiforbundet.no/hopp/nyhetsarkiv/2026/12/klart-for-historisk-hoppuke--gundersrud-fikk-kvoteplassen/": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881": {
-      "p": 28,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "statnett:https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/fem-av-statnetts-larlinger-har-fatt-fast-jobb-i-2026/": {
-      "p": 41,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "kystverket:https://www.kystverket.no/nyheter/ny-konkurranse-om-tilskudd-til-kommunale-fiskerihavner/": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "kystverket:https://www.kystverket.no/nyheter/avgifter-i-2027/": {
-      "p": 77,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
-    "kystverket:https://www.kystverket.no/nyheter/endringar-i-tryggingsforskrifta-og-i-forskrift-om-sikring-av-hamneanlegg/": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T11:03:33.516Z",
-      "k": "karar"
-    },
     "medier:866a22346d0a63b5": {
       "p": 78,
       "v": "d4603fe2f6aa",
@@ -26239,6 +26149,24 @@
       "p": 68,
       "v": "d4603fe2f6aa",
       "t": "2026-12-24T09:03:31.469Z",
+      "k": "karar"
+    },
+    "medier:ad66569c199e7e8a": {
+      "p": 53,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T11:02:45.126Z",
+      "k": "karar"
+    },
+    "medier:a6f8385001bea209": {
+      "p": 73,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T11:02:45.126Z",
+      "k": "karar"
+    },
+    "medier:e319cf19cd2a39cf": {
+      "p": 50,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T11:02:45.126Z",
       "k": "karar"
     }
   }
