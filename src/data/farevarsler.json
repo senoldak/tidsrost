@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-24T11:10:51.942Z",
+  "hentet": "2026-12-24T13:11:54.283Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,21 +7,8 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-24T11:10:00+00:00",
+  "sistEndretHosMet": "2026-12-24T13:09:27+00:00",
   "varsler": [
-    {
-      "id": "2.49.0.1.578.0.261224100000.0836_7_0",
-      "niva": "oransje",
-      "hendelse": "Sterk ising på skip",
-      "omrade": "A5",
-      "domene": "hav",
-      "start": "2026-12-24T10:00:00+00:00",
-      "slutt": "2026-12-24T12:00:00+00:00",
-      "beskrivelse": "Utrygt for sterk ising.",
-      "konsekvenser": "Stor fare for at småbåter kan synke: Det ventes sterk isvekst på fronten/styrhuset til båten. Det er stor fare for at båten mister stabilitet, velter og synker. Sterk isvekst kan gjøre det vanskelig å få fjernet isen raskt nok før uhellet er ute. Kraftig isvekst på overflater: Det er stor risiko for en betydelig mengde is på overflater på båter som ferdes i området. Isen vil føre til glatte dekk, gelender og stiger, og operasjoner utendørs blir utfordrende. Redningsutstyr kan bli påvirket: Nedising av redningsteknisk utstyr kan forekomme, og isingen kan ødelegge samband- og kommunikasjonsutstyr.",
-      "rad": "Kraftig isvekst på overflater: Fjern is raskt fra båten.",
-      "web": null
-    },
     {
       "id": "2.49.0.1.578.0.261224100000.52077_7_0",
       "niva": "oransje",
@@ -33,19 +20,6 @@
       "beskrivelse": "Utrygt for sterk ising.",
       "konsekvenser": "Stor fare for at småbåter kan synke: Det ventes sterk isvekst på fronten/styrhuset til båten. Det er stor fare for at båten mister stabilitet, velter og synker. Sterk isvekst kan gjøre det vanskelig å få fjernet isen raskt nok før uhellet er ute. Kraftig isvekst på overflater: Det er stor risiko for en betydelig mengde is på overflater på båter som ferdes i området. Isen vil føre til glatte dekk, gelender og stiger, og operasjoner utendørs blir utfordrende. Redningsutstyr kan bli påvirket: Nedising av redningsteknisk utstyr kan forekomme, og isingen kan ødelegge samband- og kommunikasjonsutstyr.",
       "rad": "Kraftig isvekst på overflater: Fjern is raskt fra båten.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261224100000.52077_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "BnS",
-      "domene": "hav",
-      "start": "2026-12-24T10:00:00+00:00",
-      "slutt": "2026-12-24T12:00:00+00:00",
-      "beskrivelse": "Nordvest sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
     },
     {
@@ -112,6 +86,19 @@
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.20261224124933.036",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Loppa - Fruholmen",
+      "domene": "hav",
+      "start": "2026-12-24T13:00:00+00:00",
+      "slutt": "2026-12-25T15:00:00+00:00",
+      "beskrivelse": "Fra torsdag ettermiddag periodevis sørlig stiv kuling 15 m/s. Fredag ettermiddag minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.261224100000.0845_1_0",
@@ -348,6 +335,45 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261224114821.072",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Rørvik - Støtt",
+      "domene": "hav",
+      "start": "2026-12-25T04:00:00+00:00",
+      "slutt": "2026-12-25T12:00:00+00:00",
+      "beskrivelse": "Fra fredag morgen sørøstlig stiv kuling 15 m/s. Fredag formiddag minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261224120345.033",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Skomvær - Melbu",
+      "domene": "hav",
+      "start": "2026-12-25T05:00:00+00:00",
+      "slutt": "2026-12-25T14:00:00+00:00",
+      "beskrivelse": "Fra fredag morgen sørlig stiv kuling 15 m/s. Fredag ettermiddag minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261224104629.033",
+      "niva": "gult",
+      "hendelse": "Is",
+      "omrade": "Deler av indre Helgeland",
+      "domene": "land",
+      "start": "2026-12-25T06:00:00+00:00",
+      "slutt": "2026-12-25T14:00:00+00:00",
+      "beskrivelse": "Det er lokal fare for is på grunn av regn som fryser på kald bakke og underkjølt regn. Regn vil fryse til is på vegbanen, på kjøretøy og på andre gjenstander.",
+      "konsekvenser": "Lokalt vanskelige kjøreforhold: Det kan være lokalt vanskelige kjøreforhold. Transporttjenester kan også bli påvirket. Vurder bruk av brodder eller piggsko: Fare for hålkeføre.",
+      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Vurder bruk av brodder eller piggsko: Vær oppmerksom på at isen kan være vanskelig å se. Følg utviklingen: Følg med på oppdaterte farevarsler. Sjekk veimeldinger på vegvesen.no/trafikk.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/is"
+    },
+    {
       "id": "2.49.0.1.578.0.261224100000.0839_1_0",
       "niva": "gult",
       "hendelse": "Storm",
@@ -387,5 +413,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-24T11:10:51.942Z"
+  "endret": "2026-12-24T13:11:54.283Z"
 }
