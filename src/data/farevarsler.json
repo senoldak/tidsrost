@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-24T17:02:52.042Z",
+  "hentet": "2026-12-24T19:02:57.750Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-24T17:01:07+00:00",
+  "sistEndretHosMet": "2026-12-24T19:01:22+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261224100000.52077_7_0",
@@ -179,13 +179,13 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261224084215.007",
+      "id": "2.49.0.1.578.0.20261224174019.091",
       "niva": "gult",
       "hendelse": "Storm",
       "omrade": "Stad - Svinøy",
       "domene": "hav",
       "start": "2026-12-24T22:00:00+00:00",
-      "slutt": "2026-12-25T09:00:00+00:00",
+      "slutt": "2026-12-25T12:00:00+00:00",
       "beskrivelse": "Sent torsdag kveld økning til sør sterk kuling 20 m/s, natt til fredag forbigående sørvest liten storm 22, fredag morgen minkende til sørvest periodevis stiv kuling 15.",
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
@@ -335,6 +335,19 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
+      "id": "2.49.0.1.578.0.20261224175941.012",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Halten - Rørvik",
+      "domene": "hav",
+      "start": "2026-12-25T05:00:00+00:00",
+      "slutt": "2026-12-25T18:00:00+00:00",
+      "beskrivelse": "Fredag morgen sørvest stiv kuling 15 m/s, forbigående minkende fredag formiddag.  Fredag kveld minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.20261224120345.033",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -374,6 +387,32 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261224174741.027",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Ona - Frøya",
+      "domene": "hav",
+      "start": "2026-12-25T07:00:00+00:00",
+      "slutt": "2026-12-25T18:00:00+00:00",
+      "beskrivelse": "Fredag morgen sørvest stiv kuling 15 m/s. Fredag kveld minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261224175112.074",
+      "niva": "gult",
+      "hendelse": "Kuling",
+      "omrade": "Frøya - Halten",
+      "domene": "hav",
+      "start": "2026-12-25T11:00:00+00:00",
+      "slutt": "2026-12-25T18:00:00+00:00",
+      "beskrivelse": "Fredag formiddag sørvest stiv kuling 15 m/s. Fredag kveld minkende.",
+      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
+      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.261224100000.0833_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -400,5 +439,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-24T17:02:52.042Z"
+  "endret": "2026-12-24T19:02:57.750Z"
 }
