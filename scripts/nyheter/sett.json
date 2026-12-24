@@ -24252,7 +24252,15 @@
     "medier:98bea663d1c0ed75": "2026-12-24T07:01:02.249Z",
     "medier:dc0583bffd34edf2": "2026-12-24T07:01:02.249Z",
     "medier:0e22fd88ace56cfc": "2026-12-24T07:01:02.249Z",
-    "medier:1470591992e99289": "2026-12-24T07:01:02.249Z"
+    "medier:1470591992e99289": "2026-12-24T07:01:02.249Z",
+    "medier:f58bd5756f628c55": "2026-12-24T09:01:05.825Z",
+    "medier:3e1b5a6ca7fba8c5": "2026-12-24T09:01:05.825Z",
+    "medier:e8ec6223f335c6f9": "2026-12-24T09:01:05.825Z",
+    "medier:a4ec4aa5a2effdb9": "2026-12-24T09:01:05.825Z",
+    "medier:7e031bf7a1d21a5b": "2026-12-24T09:01:05.825Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925": "2026-12-24T09:01:05.825Z",
+    "medier:5a308a33e6dc286c": "2026-12-24T09:01:05.825Z",
+    "medier:bae2ddbdacc1edff": "2026-12-24T09:01:05.825Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -24373,156 +24381,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:883ec9309a776631": {
-      "p": 50,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:d1688153ab1a8dc1": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:94973c31f209ff26": {
-      "p": 58,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:1bded4f8d7d08695": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:206b60e623d366a1": {
-      "p": 64,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:951b468e424375a9": {
-      "p": 46,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:2ce4b6767dc1b5e9": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:d9699328fe1985bf": {
-      "p": 62,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "regjeringen:3198149": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "ssb:6cbf729f-3212-480f-8674-1a1242833f0a": {
-      "p": 53,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "ssb:0ad7896d-2711-4fcd-b85f-05784d7581e0": {
-      "p": 71,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "ssb:b10294fc-b2d2-4ea2-abbc-a64ff010c0b1": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169036": {
-      "p": 35,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169037": {
-      "p": 51,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T07:03:18.740Z",
-      "k": "karar"
-    },
-    "medier:9ce2d74a495cb830": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "medier:107c4646ee94a21b": {
-      "p": 79,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "medier:e4fe758f59ce6384": {
-      "p": 72,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "medier:2c755034e9d5b7e8": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "medier:746813ce0dfd6689": {
-      "p": 68,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "regjeringen:3198288": {
-      "p": 59,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "regjeringen:3198230": {
-      "p": 89,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "regjeringen:3198251": {
-      "p": 73,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/ki-er-ikke-gratis": {
-      "p": 56,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/dette-er-delfinene-i-norge": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
-    "idrettsforbundet:https://www.idrettsforbundet.no/nyheter/2026/nye-krav-til-ehf-fakturering-fra-2027/": {
-      "p": 54,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T09:04:05.087Z",
-      "k": "karar"
-    },
     "regjeringen:3198300": {
       "p": 64,
       "v": "d4603fe2f6aa",
@@ -26357,6 +26215,30 @@
       "p": 84,
       "v": "d4603fe2f6aa",
       "t": "2026-12-24T07:02:39.825Z",
+      "k": "karar"
+    },
+    "medier:7d98833fbc8824d2": {
+      "p": 76,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T09:03:31.469Z",
+      "k": "karar"
+    },
+    "medier:073491ac18321a37": {
+      "p": 76,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T09:03:31.469Z",
+      "k": "karar"
+    },
+    "medier:5a308a33e6dc286c": {
+      "p": 60,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T09:03:31.469Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925": {
+      "p": 68,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T09:03:31.469Z",
       "k": "karar"
     }
   }
