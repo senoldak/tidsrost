@@ -7,6 +7,7 @@ import { puanla, kararAcik, soruMetni } from './karar.mjs';
 
 // 2026-10-17 site sahibinin kararıyla ölçek 1–5'ten 1–100'e geçti, eşik 3/5'ten 3,5/5'e, yani 70/100'e çıktı
 // (tam sayılı 1–5'te 3,5 pratikte 4 olurdu).
+// 24 Aralık 2026: gemini-decision-2 ile de 70; aynı 905 soruda geçen haber sayısı neredeyse değişmedi (221 → 215).
 export const MIN_VIKTIGHET = 70;
 export const UTEN_VURDERING = new Set(['met', 'nve', 'norgesbank', 'udi', 'ted']);
 // Puanlanmayan veri kaynakları (resmî uyarılar vb.) sıralamada sıradan bir haberin önünde durur.
@@ -45,7 +46,7 @@ Høye nivåer bare for saker leserne virkelig bør få med seg; velg lavere niv�
 Vurder bare nyhetsverdien, ikke kilden.`;
 export const PUAN_SORUSU = (tittel) => `Sak: ${soruMetni(tittel)}\nHvor stor nyhetsverdi har saken for et bredt norsk publikum?`;
 
-export const PUAN_VERSJON = createHash('sha256').update(`${PUAN_ISTEM}|${MIN_VIKTIGHET}|karar1`).digest('hex').slice(0, 12);
+export const PUAN_VERSJON = createHash('sha256').update(`${PUAN_ISTEM}|${MIN_VIKTIGHET}|karar2`).digest('hex').slice(0, 12);
 export const PUAN_GECERLI_MS = 3 * 864e5;
 
 const SKJEMA = {

@@ -1,7 +1,7 @@
 // Kaynak: mecmua/site-ortak/gemini/karar.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
-// Gemini Decisions API istemcisi (gemini-decision-1): önem puanı ve aynı-olay eşleştirmesi için sınıflandırma soruları.
+// Gemini Decisions API istemcisi (gemini-decision-2; 24 Aralık 2026'ya dek gemini-decision-1): önem puanı ve aynı-olay eşleştirmesi için sınıflandırma soruları.
 // `model` seçeneği yalnız ölçüm içindir (aynı soruyu ikinci bir modele sormak); verilmezse KARAR_MODELI.
-// Gölge ölçüm (Decision 2 geçişi, 16 Aralık 2026): GEMINI_KARAR_GOLGE=<model> ise puanla ve esle aynı soruları o modele
+// Gölge ölçüm (model geçişi için, 16 Aralık 2026): GEMINI_KARAR_GOLGE=<KARAR_MODELI dışında bir model> ise puanla ve esle aynı soruları o modele
 // de sorar ve soru başına bir "karar-gölge {...}" log satırı yazar (iki modelin puanı ya da noul'u, sorunun 8 haneli özeti;
 // içerik yok). Dönüş değeri ana modelindir. Gölge çağrısı tek denemedir, beklemez, devre kesiciye ve hata sayaçlarına
 // girmez (kullanımı kendi model satırına yazılır). Satırları mecmua/site-ortak/gemini/karar-golge-olcum.mjs toplar.
@@ -11,7 +11,7 @@
 import { createHash } from 'node:crypto';
 import { kullanimEkle, hataEkle } from './kullanim.mjs';
 
-export const KARAR_MODELI = 'gemini-decision-1';
+export const KARAR_MODELI = 'gemini-decision-2';
 export const KARAR_URL = 'https://generativelanguage.googleapis.com/v1beta/decisions';
 export const KARAR_TPM = 45_000;
 const AZAMI_SORU = 1_000;

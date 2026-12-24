@@ -41,7 +41,7 @@ test('kararSor: gövde model/input/questions taşır, başlıkta anahtar', async
   const { fetchFn, istekler } = ag([(k) => cevapla(k)]);
   const { cevaplar, basarisiz } = await kararSor({ girdi: 'G', sorular: { q0: soru }, amac: 'x/y', env, fetchFn, bekle: async () => {} });
   assert.equal(istekler.length, 1);
-  assert.deepEqual(istekler[0].govde, { model: 'gemini-decision-1', input: 'G', questions: { q0: soru } });
+  assert.deepEqual(istekler[0].govde, { model: 'gemini-decision-2', input: 'G', questions: { q0: soru } });
   assert.equal(istekler[0].init.headers['x-goog-api-key'], 'K');
   assert.equal(cevaplar.q0.noul, 'x');
   assert.equal(basarisiz.size, 0);
@@ -49,9 +49,9 @@ test('kararSor: gövde model/input/questions taşır, başlıkta anahtar', async
 
 test('kararSor: model seçeneği gövdeye ve kullanım kaydına geçer (ölçüm için ikinci model)', async () => {
   const { fetchFn, istekler } = ag([(k) => cevapla(k)]);
-  await kararSor({ girdi: 'G', sorular: { q0: soru }, amac: 'x/y', model: 'gemini-decision-2', env, fetchFn, bekle: async () => {} });
-  assert.equal(istekler[0].govde.model, 'gemini-decision-2');
-  assert.deepEqual(ayrintiKayitlari().map((s) => s.model), ['gemini-decision-2']);
+  await kararSor({ girdi: 'G', sorular: { q0: soru }, amac: 'x/y', model: 'gemini-decision-1', env, fetchFn, bekle: async () => {} });
+  assert.equal(istekler[0].govde.model, 'gemini-decision-1');
+  assert.deepEqual(ayrintiKayitlari().map((s) => s.model), ['gemini-decision-1']);
 });
 
 test('esle ve puanla: model seçeneğini kararSor a iletir', async () => {
@@ -59,10 +59,10 @@ test('esle ve puanla: model seçeneğini kararSor a iletir', async () => {
     () => new Response(JSON.stringify({ answers: { q0: { type: 'noul', noul: 0.9 } }, usage: {} })),
     () => new Response(JSON.stringify({ answers: { q0: { type: 'score', probabilities: { 0: 1 } } }, usage: {} })),
   ]);
-  const o = { yonerge: 'Y', amac: 'x/y', model: 'gemini-decision-2', env, fetchFn, bekle: async () => {}, log: sus };
+  const o = { yonerge: 'Y', amac: 'x/y', model: 'gemini-decision-1', env, fetchFn, bekle: async () => {}, log: sus };
   await esle({ ...o, ciftler: [{ a: 'a', b: 'b' }], soru: (a, b) => `${a}${b}` });
   await puanla({ ...o, metinler: ['m'], bantlar: [{ etiket: 'e', temsil: 10 }, { etiket: 'f', temsil: 90 }], soru: (m) => m });
-  assert.deepEqual(istekler.map((i) => i.govde.model), ['gemini-decision-2', 'gemini-decision-2']);
+  assert.deepEqual(istekler.map((i) => i.govde.model), ['gemini-decision-1', 'gemini-decision-1']);
 });
 
 test('kararSor: 1.200 soru iki isteğe bölünür', async () => {
@@ -162,7 +162,7 @@ test('kararSor: 200 ama answers boş → basarisiz', async () => {
 test('kararSor: kullanım kaydı', async () => {
   const { fetchFn } = ag([(k) => cevapla(k, { total_input_tokens: 123 })]);
   await kararSor({ girdi: 'G', sorular: sorular(1), amac: 'x/y', env, fetchFn, bekle: async () => {} });
-  const satir = ayrintiKayitlari().find((s) => s.model === 'gemini-decision-1' && s.amac === 'x/y');
+  const satir = ayrintiKayitlari().find((s) => s.model === 'gemini-decision-2' && s.amac === 'x/y');
   assert.equal(satir.giris, 123);
   assert.equal(satir.cagri, 1);
 });
@@ -341,14 +341,14 @@ test('devre kesici: ağ hatası, 401 ve düz 400 keser; güvenlik reddi ve tek p
 
 // Gölge ölçüm (Decision 2 geçişi, 16 Aralık 2026): GEMINI_KARAR_GOLGE=<model> ise puanla ve esle aynı soruları o modele de
 // sorar, yalnız "karar-gölge" log satırı yazar; dönüş değeri, devre kesici ve hata sayaçları ana modelinkidir.
-const golgeEnv = { ...env, GEMINI_KARAR_GOLGE: 'gemini-decision-2' };
+const golgeEnv = { ...env, GEMINI_KARAR_GOLGE: 'gemini-decision-1' };
 const golgeSatirlari = (satirlar) => satirlar.filter((l) => l.startsWith('karar-gölge ')).map((l) => JSON.parse(l.slice('karar-gölge '.length)));
 
 test('golgeModeli: boş, ana modelle aynı ya da tanımsızsa null', () => {
   assert.equal(golgeModeli({}), null);
   assert.equal(golgeModeli({ GEMINI_KARAR_GOLGE: ' ' }), null);
-  assert.equal(golgeModeli({ GEMINI_KARAR_GOLGE: 'gemini-decision-1' }), null);
-  assert.equal(golgeModeli({ GEMINI_KARAR_GOLGE: ' gemini-decision-2 ' }), 'gemini-decision-2');
+  assert.equal(golgeModeli({ GEMINI_KARAR_GOLGE: 'gemini-decision-2' }), null);
+  assert.equal(golgeModeli({ GEMINI_KARAR_GOLGE: ' gemini-decision-1 ' }), 'gemini-decision-1');
 });
 
 test('puanla gölge: sonuç ana modelden; yalnız ana puanı olan sorular gölgeye gider; satırda içerik yok', async () => {
@@ -359,7 +359,7 @@ test('puanla gölge: sonuç ana modelden; yalnız ana puanı olan sorular gölge
   const satirlar = [];
   const sonuc = await puanla({ yonerge: 'Y', metinler: ['gizli başlık a', 'b', 'c'], bantlar, soru: (m) => m, amac: 'x/puan', env: golgeEnv, fetchFn, bekle: async () => {}, log: (l) => satirlar.push(l) });
   assert.deepEqual(sonuc, [80, undefined, 0]);
-  assert.deepEqual(istekler.map((i) => i.govde.model), ['gemini-decision-1', 'gemini-decision-2']);
+  assert.deepEqual(istekler.map((i) => i.govde.model), ['gemini-decision-2', 'gemini-decision-1']);
   assert.deepEqual(Object.keys(istekler[1].govde.questions), ['q0', 'q2']);
   const g = golgeSatirlari(satirlar);
   assert.deepEqual(g.map(({ amac, t, a, g: gp }) => [amac, t, a, gp]), [['x/puan', 'puan', 80, 40], ['x/puan', 'puan', 0, 20]]);
@@ -385,7 +385,7 @@ test('gölge hatası: tek deneme, beklemez, devreyi açmaz, hata sayacına girme
   assert.deepEqual([...ilk.ayni], [0]);
   assert.equal(istekler.length, 2); // gölge 503: yeniden denenmez
   assert.deepEqual(b.liste, []);
-  assert.ok(!ayrintiKayitlari().some((s) => s.model === 'gemini-decision-2' && s.h503));
+  assert.ok(!ayrintiKayitlari().some((s) => s.model === 'gemini-decision-1' && s.h503));
   const ikinci = await esle({ ...o, env }); // devre açılmadı: ana model yine sorulur
   assert.deepEqual([...ikinci.ayni], [0]);
   assert.equal(istekler.length, 3);
