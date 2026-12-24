@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-24",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-24T09:51:04.646Z",
+  "saker": [
+    {
+      "slug": "russland-fortsetter-angrep-mot-ukraina-timer-for-julevapenhvilen",
+      "tittel": "Russland fortsetter angrep mot Ukraina timer før julevåpenhvilen",
+      "ingress": "Russland har gjennomført omfattende angrep mot ukrainske byer kort tid før en avtalt julevåpenhvile trer i kraft. Flere er drept og hundretusener står uten strøm."
+    },
+    {
+      "slug": "arbeidstilsynet-gir-stavanger-kommune-sju-palegg-etter-vold-i-skolen",
+      "tittel": "Arbeidstilsynet gir Stavanger kommune sju pålegg etter vold i skolen",
+      "ingress": "En ny rapport avdekker alvorlig svikt i HMS-arbeidet ved en skole i Stavanger etter episoder med vold og trusler mot lærere."
+    },
+    {
+      "slug": "finland-skjot-ned-uidentifisert-flygende-objekt",
+      "tittel": "Finland skjøt ned uidentifisert flygende objekt",
+      "ingress": "Et finsk jagerfly skjøt onsdag ned et objekt som hadde krysset landets østgrense. Dette er første gang Finland åpner ild mot et fiendtlig mål siden andre verdenskrig."
+    },
+    {
+      "slug": "norwegian-fly-avbrot-avgang-etter-motorsvikt-pa-oslo-lufthavn",
+      "tittel": "Norwegian-fly avbrøt avgang etter motorsvikt på Oslo lufthavn",
+      "ingress": "Et fly med over 180 passasjerer måtte bråbremse på rullebanen etter problemer med den ene motoren. Ingen personer kom til skade under hendelsen."
+    },
+    {
+      "slug": "russland-og-ukraina-innleder-midlertidig-julevapenhvile",
+      "tittel": "Russland og Ukraina innleder midlertidig julevåpenhvile",
+      "ingress": "Etter intense kamper og rakettangrep mot ukrainske byer startet en midlertidig våpenhvile mellom Russland og Ukraina lille julaften."
+    }
+  ]
+}
