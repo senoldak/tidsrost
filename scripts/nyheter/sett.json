@@ -24310,7 +24310,14 @@
     "medier:cde1c6dae08f8270": "2026-12-24T13:01:00.875Z",
     "medier:ab22603493220be6": "2026-12-24T13:01:00.875Z",
     "medier:8de2bacc46683453": "2026-12-24T13:01:00.875Z",
-    "medier:4ea903116cb16fb0": "2026-12-24T13:01:00.875Z"
+    "medier:4ea903116cb16fb0": "2026-12-24T13:01:00.875Z",
+    "medier:93e98ab19d43ec2b": "2026-12-24T15:01:04.856Z",
+    "medier:5feaae9924a0721b": "2026-12-24T15:01:04.856Z",
+    "medier:c3f7f13dd6504bdb": "2026-12-24T15:01:04.856Z",
+    "medier:0f3b859f4df390b6": "2026-12-24T15:01:04.856Z",
+    "medier:68eece7f4938fc9d": "2026-12-24T15:01:04.856Z",
+    "medier:2741190ccca7cf77": "2026-12-24T15:01:04.856Z",
+    "medier:7e967da07078cd03": "2026-12-24T15:01:04.856Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -24431,66 +24438,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "regjeringen:3198329": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "regjeringen:3198333": {
-      "p": 57,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "regjeringen:3198346": {
-      "p": 65,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "regjeringen:3198394": {
-      "p": 75,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "finanstilsynet:https://www.finanstilsynet.no/nyhetsarkiv/nyheter/2026/forsinkelsesrente-og-standardkompensasjon-for-inndrivelseskostnader-fra-1.-januar-2027": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/ny-krysslosning-ved-nesbyen-ut-pa-horing/": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/sornestunnelen-pa-e136-stenges-om-natta-i-januar/": {
-      "p": 61,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/status-for-avdelingene-i-2.-divisjon-ved-arsskiftet": {
-      "p": 52,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/Aker-og-Halden-topper-1.divisjon-ved-aarsslutt": {
-      "p": 49,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169038": {
-      "p": 47,
-      "v": "d4603fe2f6aa",
-      "t": "2026-12-21T15:03:26.391Z",
-      "k": "karar"
-    },
     "medier:5603748ff609d7d8": {
       "p": 58,
       "v": "d4603fe2f6aa",
@@ -26187,6 +26134,18 @@
       "p": 54,
       "v": "d4603fe2f6aa",
       "t": "2026-12-24T13:02:40.245Z",
+      "k": "karar"
+    },
+    "medier:0f3b859f4df390b6": {
+      "p": 38,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T15:02:46.113Z",
+      "k": "karar"
+    },
+    "medier:2741190ccca7cf77": {
+      "p": 52,
+      "v": "d4603fe2f6aa",
+      "t": "2026-12-24T15:02:46.113Z",
       "k": "karar"
     }
   }
