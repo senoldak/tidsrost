@@ -1,57 +1,5 @@
 {
   "_sinir": {},
-  "norges-bank-holder-styringsrenten-uendret-pa-4-5-prosent": {
-    "tarih": "2026-12-18T07:09:43.619Z",
-    "ig_story": "18115662881288853",
-    "fb_post": "1343803192154866_122125726929509504",
-    "fb_story": "1007426202015051"
-  },
-  "kertsjbroen-rammet-av-nytt-angrep": {
-    "tarih": "2026-12-18T07:10:23.722Z",
-    "ig_story": "18185263501450641",
-    "fb_post": "1343803192154866_122125727133509504",
-    "fb_story": "1230236603292573",
-    "ig_reels": "18243985936318310",
-    "fb_reels": "2232013961023141",
-    "reels": {
-      "gun": "2026-12-19",
-      "dilim": "morgen"
-    }
-  },
-  "norske-husholdninger-blant-de-med-hoyest-forbruk-i-europa": {
-    "tarih": "2026-12-18T07:10:59.803Z",
-    "ig_story": "18022934435969814",
-    "fb_post": "1343803192154866_122125727367509504",
-    "fb_story": "1473525114412569"
-  },
-  "opphoping-av-fattigdomsproblemer-rammer-utvalgte-grupper-i-norge": {
-    "tarih": "2026-12-18T07:11:35.414Z",
-    "ig_story": "18145498027626342",
-    "fb_post": "1343803192154866_122125727691509504",
-    "fb_story": "2211573086097815"
-  },
-  "barn-med-barnevernstiltak-far-oftere-hjelp-fra-psykisk-helsevern-enn": {
-    "tarih": "2026-12-18T07:12:11.953Z",
-    "ig_story": "18021683570967161",
-    "fb_post": "1343803192154866_122125727931509504",
-    "fb_story": "1695743092038213"
-  },
-  "kommuner-bes-vente-med-innsynskrav-om-vannverk": {
-    "tarih": "2026-12-18T09:07:51.250Z",
-    "ig_story": "18116913911177798",
-    "fb_post": "1343803192154866_122125748781509504",
-    "fb_story": "1126196090246098"
-  },
-  "kort-fortalt-18-desember-2026": {
-    "tarih": "2026-12-18T13:10:01.622Z",
-    "ig_story": "17913633783325786",
-    "fb_post": "1343803192154866_122125785441509504",
-    "fb_story": "1548905277292736",
-    "ig_post": "18106471046544887",
-    "zaman": {
-      "ig_post": "2026-12-19T11:07:36.782Z"
-    }
-  },
   "juleutfarten-preges-av-glatte-veier-og-farevarsler": {
     "tarih": "2026-12-18T15:18:44.599Z",
     "ig_story": "18109587785154310",
@@ -301,5 +249,11 @@
     "zaman": {
       "ig_post": "2026-12-24T23:06:52.038Z"
     }
+  },
+  "kong-haakon-reflekterer-over-et-krevende-ar-for-kongefamilien": {
+    "tarih": "2026-12-25T15:07:34.161Z",
+    "ig_story": "18124137268995513",
+    "fb_post": "1343803192154866_122127198735509504",
+    "fb_story": "1152696944236915"
   }
 }
