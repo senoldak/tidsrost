@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-25T07:03:31.035Z",
+  "hentet": "2026-12-25T09:03:10.086Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -168,8 +168,8 @@
       "dager": [
         {
           "dato": "2026-12-25",
-          "nivaa": 1,
-          "tekst": "Vær forsiktig på steder der vinden binder nysnøen til flak. Husk at også små skred kan få store konsekvenser nært terrengfeller."
+          "nivaa": 2,
+          "tekst": "Vind og nysnø i høyden vil danne ferske fokksnøflak. Vær forsiktig i terreng som samler snø."
         },
         {
           "dato": "2026-12-26",
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-24T23:03:18.401Z"
+  "endret": "2026-12-25T09:03:10.086Z"
 }
