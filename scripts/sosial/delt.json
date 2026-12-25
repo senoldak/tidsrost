@@ -1,27 +1,5 @@
 {
   "_sinir": {},
-  "juleutfarten-preges-av-glatte-veier-og-farevarsler": {
-    "tarih": "2026-12-18T15:18:44.599Z",
-    "ig_story": "18109587785154310",
-    "fb_post": "1343803192154866_122125807761509504",
-    "fb_story": "1825951395329550",
-    "ig_reels": "18011439605790812",
-    "fb_reels": "1855284435563496",
-    "reels": {
-      "gun": "2026-12-18",
-      "dilim": "kveld"
-    },
-    "ig_post": "17961064146332093",
-    "zaman": {
-      "ig_post": "2026-12-19T11:08:05.106Z"
-    }
-  },
-  "wisting-prosjektet-i-barentshavet-gar-videre-med-nye-planer": {
-    "tarih": "2026-12-18T15:19:20.515Z",
-    "ig_story": "18152379355588508",
-    "fb_post": "1343803192154866_122125808103509504",
-    "fb_story": "1851220942783242"
-  },
   "okt-russisk-aktivitet-i-kaliningrad-skaper-bekymring-hos-nato-naboer": {
     "tarih": "2026-12-19T17:06:17.458Z",
     "ig_post": "18487627381114514",
@@ -261,5 +239,11 @@
       "gun": "2026-12-25",
       "dilim": "kveld"
     }
+  },
+  "sveve-dataangrep-kan-ha-eksponert-pasientinformasjon-ved-flere-sykehus": {
+    "tarih": "2026-12-25T19:08:26.761Z",
+    "ig_story": "17924781933522452",
+    "fb_post": "1343803192154866_122127228993509504",
+    "fb_story": "1709323147388803"
   }
 }
