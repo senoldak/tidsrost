@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-26T21:04:35.065Z",
+  "hentet": "2026-12-26T23:06:44.085Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -7,8 +7,8 @@
     "lisens": "NLOD",
     "lisensUrl": "https://data.norge.no/nlod/no/2.0"
   },
-  "dato": "2026-12-26",
+  "dato": "2026-12-27",
   "flom": {},
   "jordskred": {},
-  "endret": "2026-12-25T23:02:53.612Z"
+  "endret": "2026-12-26T23:06:44.085Z"
 }
