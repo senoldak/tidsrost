@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-26",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-26T09:51:01.842Z",
+  "saker": [
+    {
+      "slug": "kong-haakon-reflekterer-over-et-krevende-ar-for-kongefamilien",
+      "tittel": "Kong Haakon reflekterer over et krevende år for kongefamilien",
+      "ingress": "Kong Haakon forteller om året som har preget kongefamilien, fra tapet av kong Harald til utfordringer knyttet til helse og offentlig tillit."
+    },
+    {
+      "slug": "sveve-dataangrep-kan-ha-eksponert-pasientinformasjon-ved-flere-sykehus",
+      "tittel": "Sveve-dataangrep kan ha eksponert pasientinformasjon ved flere sykehus",
+      "ingress": "Et datainnbrudd hos SMS-leverandøren Sveve har ført til at pasientopplysninger kan være på avveie. Helseforetakene advarer nå om risiko for falske tekstmeldinger."
+    },
+    {
+      "slug": "kyiv-rammet-av-nye-angrep-etter-at-julevapenhvilen-tok-slutt",
+      "tittel": "Kyiv rammet av nye angrep etter at julevåpenhvilen tok slutt",
+      "ingress": "Rundt én time etter at den første av tre avtalte julevåpenhviler mellom Russland og Ukraina utløp fredag kveld, ble den ukrainske hovedstaden utsatt for nye angrep."
+    }
+  ]
+}
