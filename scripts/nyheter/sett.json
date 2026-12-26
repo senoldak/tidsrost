@@ -24834,7 +24834,14 @@
     "medier:2b4aac0dc431dbe2": "2026-12-26T07:01:20.761Z",
     "medier:4485358b5a924a93": "2026-12-26T07:01:20.761Z",
     "medier:7317e5be9659bfc0": "2026-12-26T07:01:20.761Z",
-    "medier:69408a090d8a6e78": "2026-12-26T07:01:20.761Z"
+    "medier:69408a090d8a6e78": "2026-12-26T07:01:20.761Z",
+    "medier:d3191245d5345349": "2026-12-26T09:01:02.478Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/juletrafikken-kvinner-senker-farten-oftere-enn-menn-pa-vinterfore/": "2026-12-26T09:01:02.478Z",
+    "medier:01999c20502148dc": "2026-12-26T09:01:02.478Z",
+    "medier:b93fae5223c8b62d": "2026-12-26T09:01:02.478Z",
+    "medier:7d640480ca6b0b28": "2026-12-26T09:01:02.478Z",
+    "medier:9cb991058b4671ff": "2026-12-26T09:01:02.478Z",
+    "medier:21c5a5987c15cac4": "2026-12-26T09:01:02.478Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -25259,6 +25266,24 @@
       "p": 82,
       "v": "ac46d0f9d66c",
       "t": "2026-12-26T07:03:02.645Z",
+      "k": "karar"
+    },
+    "medier:01999c20502148dc": {
+      "p": 59,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-26T09:02:40.477Z",
+      "k": "karar"
+    },
+    "medier:7d640480ca6b0b28": {
+      "p": 41,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-26T09:02:40.477Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/juletrafikken-kvinner-senker-farten-oftere-enn-menn-pa-vinterfore/": {
+      "p": 56,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-26T09:02:40.477Z",
       "k": "karar"
     }
   }
