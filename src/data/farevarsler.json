@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-27T07:03:22.082Z",
+  "hentet": "2026-12-27T09:03:41.665Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,21 +7,8 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-27T07:01:15+00:00",
+  "sistEndretHosMet": "2026-12-27T09:02:35+00:00",
   "varsler": [
-    {
-      "id": "2.49.0.1.578.0.20261226191203.047",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "Ona - Frøya",
-      "domene": "hav",
-      "start": "2026-12-26T21:00:00+00:00",
-      "slutt": "2026-12-27T08:00:00+00:00",
-      "beskrivelse": "Fra lørdag kveld økende til sterk kuling, natt til søndag periodevis liten storm i nord. Minkende fra søndag morgen, først i sør.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
     {
       "id": "2.49.0.1.578.0.20261226191629.091",
       "niva": "gult",
@@ -114,6 +101,19 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261227082730.043",
+      "niva": "gult",
+      "hendelse": "Storm",
+      "omrade": "Støtt - Bodø",
+      "domene": "hav",
+      "start": "2026-12-27T07:32:00+00:00",
+      "slutt": "2026-12-28T06:00:00+00:00",
+      "beskrivelse": "Fra søndag formiddag søraustlig sterk kuling 20 m/s, søndag ettermiddag dreiende til sørvestlig liten storm 22. Fra sent søndag kveld sørvestlig stiv kuling 15 m/s. Mandag morgen minkende.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
+    },
+    {
       "id": "2.49.0.1.578.0.261226220000.7077_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -127,19 +127,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261226165708.070",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Støtt - Lødingen, Bodø - Melbu",
-      "domene": "hav",
-      "start": "2026-12-27T08:00:00+00:00",
-      "slutt": "2026-12-27T16:00:00+00:00",
-      "beskrivelse": "Søndag morgen økning til sørøstlig stiv kuling. Fra søndag ettermiddag sørvestlig stiv og periodevis sterk kuling.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.261226220000.7016_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -151,6 +138,32 @@
       "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
+    },
+    {
+      "id": "2.49.0.1.578.0.20261227070632.070",
+      "niva": "gult",
+      "hendelse": "Høy vannstand",
+      "omrade": "Vestfjorden og sørligste deler av kyst- og fjordstrøk i Troms",
+      "domene": "land",
+      "start": "2026-12-27T11:00:00+00:00",
+      "slutt": "2026-12-27T16:00:00+00:00",
+      "beskrivelse": "Det er ventet høy vannstand. Mer informasjon om tidspunkt for høy vannstand og verdier for steder langs kysten finnes på sehavniva.no. Usikkerheten i varslet vannstand er 5-10 cm.",
+      "konsekvenser": "Fare for skader i strandsonen: Oversvømmelser kan gi skader på infrastruktur og bygninger enkelte steder i strandsonen. Vis forsiktighet i strandsonen: Sterk vind og høye bølger i kombinasjon med høy vannstand kan øke skadeomfanget i strandsonen.",
+      "rad": "Fare for skader i strandsonen: Sjekk fortøyningen til båten og sikre løse gjenstander i strandsonen.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/vannstand"
+    },
+    {
+      "id": "2.49.0.1.578.0.20261227083242.002",
+      "niva": "gult",
+      "hendelse": "Storm",
+      "omrade": "Bodø - Lødingen",
+      "domene": "hav",
+      "start": "2026-12-27T12:00:00+00:00",
+      "slutt": "2026-12-28T09:00:00+00:00",
+      "beskrivelse": "Søndag ettermiddag økning til søraustlig stiv kuling 15 m/s, sent søndag ettermiddag og kveld dreiende til sørvest og vestlig sterk kuling 20, fra mandag morgen sørvestlig periodevis liten storm 22 m/s inn Vestfjorden.",
+      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
+      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.261226220000.0858_1_0",
@@ -361,5 +374,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-27T07:03:22.082Z"
+  "endret": "2026-12-27T09:03:41.665Z"
 }
