@@ -1,0 +1,28 @@
+{
+  "dato": "2026-12-27",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-27T17:51:02.650Z",
+  "saker": [
+    {
+      "slug": "russiske-luftfartoyer-har-krenket-polsk-og-finsk-luftrom",
+      "tittel": "Russiske luftfartøyer har krenket polsk og finsk luftrom",
+      "ingress": "Både i Polen og Finland har det blitt meldt om russiske luftfartøyer som har krenket luftrommet."
+    },
+    {
+      "slug": "russland-advarer-armenia-mot-vestlig-tilnaerming",
+      "tittel": "Russland advarer Armenia mot vestlig tilnærming",
+      "ingress": "Russlands utenlandsetterretning advarer Armenia om at landet kan risikere samme skjebne som Ukraina dersom de fortsetter å vende seg mot Vesten. Armenske myndigheter reagerer sterkt på utspillet."
+    },
+    {
+      "slug": "tusenvis-pa-flukt-etter-okt-vold-i-sudan",
+      "tittel": "Tusenvis på flukt etter økt vold i Sudan",
+      "ingress": "En opptrapping av konflikten mellom rivaliserende militære styrker i delstaten Gedaref truer sivilbefolkningen, ifølge FNs nyhetstjeneste."
+    },
+    {
+      "slug": "sykehjem-pa-tiller-i-trondheim-opplevde-roykutvikling-sondag",
+      "tittel": "Sykehjem på Tiller i Trondheim opplevde røykutvikling søndag",
+      "ingress": "Seks beboere og to ansatte ble flyttet ut av et sykehjem på Tiller søndag ettermiddag. Ingen personer kom til skade i hendelsen, som startet med røykutvikling i andre etasje."
+    }
+  ]
+}
