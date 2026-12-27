@@ -25017,7 +25017,21 @@
     "medier:e439ad828600c95b": "2026-12-27T09:01:05.311Z",
     "medier:c397387c29ce7901": "2026-12-27T09:01:05.311Z",
     "medier:bad6013d18a75267": "2026-12-27T09:01:05.311Z",
-    "met:stormSurge:vestfjorden-og-sorligste-deler-av-kyst-og-fjordstrok-i-troms:2026-12-27": "2026-12-27T09:01:05.311Z"
+    "met:stormSurge:vestfjorden-og-sorligste-deler-av-kyst-og-fjordstrok-i-troms:2026-12-27": "2026-12-27T09:01:05.311Z",
+    "medier:13e687e41e070bca": "2026-12-27T11:00:59.708Z",
+    "medier:169b5eaa7e995802": "2026-12-27T11:00:59.708Z",
+    "medier:c77d11e28258c8d8": "2026-12-27T11:00:59.708Z",
+    "medier:d58de045abdf30d3": "2026-12-27T11:00:59.708Z",
+    "medier:e335505cfcdac721": "2026-12-27T11:00:59.708Z",
+    "medier:021706ca0c53be30": "2026-12-27T11:00:59.708Z",
+    "medier:11425e1fb634e64b": "2026-12-27T11:00:59.708Z",
+    "medier:20e145e415c93363": "2026-12-27T11:00:59.708Z",
+    "medier:3e4601985b869784": "2026-12-27T11:00:59.708Z",
+    "medier:5c39400c024ab5ea": "2026-12-27T11:00:59.708Z",
+    "medier:f3ae8b7a1212a3b8": "2026-12-27T11:00:59.708Z",
+    "medier:1f75948ab8c1e9c5": "2026-12-27T11:00:59.708Z",
+    "medier:9ee5ddeb995b4e37": "2026-12-27T11:00:59.708Z",
+    "medier:32802bd8b5782489": "2026-12-27T11:00:59.708Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -25814,6 +25828,48 @@
       "p": 57,
       "v": "ac46d0f9d66c",
       "t": "2026-12-27T09:02:53.330Z",
+      "k": "karar"
+    },
+    "medier:13e687e41e070bca": {
+      "p": 64,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-27T11:02:41.145Z",
+      "k": "karar"
+    },
+    "medier:d58de045abdf30d3": {
+      "p": 47,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-27T11:02:41.145Z",
+      "k": "karar"
+    },
+    "medier:021706ca0c53be30": {
+      "p": 46,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-27T11:02:41.145Z",
+      "k": "karar"
+    },
+    "medier:9ee5ddeb995b4e37": {
+      "p": 71,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-27T11:02:41.145Z",
+      "k": "karar"
+    },
+    "medier:20e145e415c93363": {
+      "p": 60,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-27T11:02:41.145Z",
+      "k": "karar"
+    },
+    "medier:ba9085ca5a4601a7": {
+      "p": 79,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-27T11:02:41.145Z",
+      "k": "karar"
+    },
+    "dsb:https://www.dsb.no/aktuelt/fyrverkeriuhell-ingen-av-de-oyeskadde-brukte-beskyttelsesbriller/": {
+      "p": 74,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-27T11:02:41.145Z",
       "k": "karar"
     }
   }
