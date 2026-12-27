@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-27T11:04:23.733Z",
+  "hentet": "2026-12-27T13:06:12.237Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-27T11:03:42+00:00",
+  "sistEndretHosMet": "2026-12-27T13:04:31+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.20261226191324.061",
@@ -122,19 +122,6 @@
       "start": "2026-12-27T10:00:00+00:00",
       "slutt": "2026-12-28T00:00:00+00:00",
       "beskrivelse": "Sørlig sterk kuling 20 m/s fra 27 desember 10:00 UTC til 12:00 UTC, vestlig liten storm 22 m/s fra 27 desember 12:00 UTC til 28 desember 00:00 UTC.",
-      "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261227100000.7063_1_0",
-      "niva": "gult",
-      "hendelse": "Storm",
-      "omrade": "Sklinnabanken",
-      "domene": "hav",
-      "start": "2026-12-27T10:00:00+00:00",
-      "slutt": "2026-12-27T13:00:00+00:00",
-      "beskrivelse": "Vestlig liten storm 22 m/s.",
       "konsekvenser": "Høye bølger: Sjøen begynner å rulle. Sjørokket kan minske synsvidden.",
       "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
       "web": null
@@ -348,14 +335,14 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261226102659.093",
+      "id": "2.49.0.1.578.0.20261227114131.018",
       "niva": "gult",
       "hendelse": "Kraftig snøfokk",
       "omrade": "Deler av fjellet i Sør-Norge",
       "domene": "land",
       "start": "2026-12-28T00:00:00+00:00",
-      "slutt": "2026-12-28T22:59:00+00:00",
-      "beskrivelse": "Det ventes lokal snøfokk på fjellovergangene over 600-800 m på grunn av kraftig vind fra vest og lokalt mye snø. Det blir synkende snøgrense fra mandag ettermiddag.",
+      "slutt": "2026-12-29T18:00:00+00:00",
+      "beskrivelse": "Det ventes lokal snøfokk på fjellovergangene over 600-800 m på grunn av kraftig vind fra vest og lokalt mye snø. Det blir synkende snøgrense fra mandag ettermiddag. Fra tirsdag kveld minker vinden og det blir gradvis stigende snøgrense, først i sør.",
       "konsekvenser": "Lokalt vanskelig kjøreforhold: Snøfokk gir stedvis redusert sikt og snø som pakker seg i veibanen. Veier kan bli stengt og kolonnekjøring kan bli innført på kort varsel. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme. Kle deg etter forholdene: Snø og vind kan gjøre det vanskelig å bevege seg utendørs.",
       "rad": "Lokalt vanskelig kjøreforhold: Bruk riktige dekk og kjør etter forholdene. Beregn ekstra tid til transport og kjøring. Følg råd og sjekk status fra transportaktører. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører. Kle deg etter forholdene: Unngå unødvendig ferdsel på utsatte steder, og kle deg etter forholdene.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/snofokk"
@@ -504,6 +491,19 @@
       "web": null
     },
     {
+      "id": "2.49.0.1.578.0.20261227111523.097",
+      "niva": "gult",
+      "hendelse": "Mye regn",
+      "omrade": "Deler av Vesterålen og Troms",
+      "domene": "land",
+      "start": "2026-12-28T06:00:00+00:00",
+      "slutt": "2026-12-29T06:00:00+00:00",
+      "beskrivelse": "Fra mandag morgen til tirsdag morgen ventes det mye regn i deler av Vesterålen og Troms, lokalt 30-50 mm i løpet av 12 til 24 timer. Størst intensitet ventes mandag ettermiddag.",
+      "konsekvenser": "Overvann kan forekomme: Det kan bli overvann i tettbygde områder. Våt is i veibanen: Veibanen kan lokalt bli dekket av våt is.",
+      "rad": "Overvann kan forekomme: Vurder å rense stikkrenner og avløp slik at vannet kan renne unna. Våt is i veibanen: Tilpass farten og kjør etter forholdene.",
+      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/farevarsel-for-nedbor"
+    },
+    {
       "id": "2.49.0.1.578.0.261227100000.7009_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -608,5 +608,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-27T11:04:23.733Z"
+  "endret": "2026-12-27T13:06:12.237Z"
 }
