@@ -1,0 +1,42 @@
+{
+ "tittel": "Private har størst overvekt i tiltak rettet mot utviklingshemming",
+ "under": "Privat minus kommunal andel av virksomhetene, prosentpoeng, 2024",
+ "enhet": "Privat minus kommunal andel av virksomhetene, prosentpoeng, 2024",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Privat minus kommunal",
+   "punkter": [
+    {
+     "x": "Utviklingshemming",
+     "y": 13.2
+    },
+    {
+     "x": "Psykisk helse og rus",
+     "y": 6.3
+    },
+    {
+     "x": "Bevegelseshemming",
+     "y": 1.8
+    },
+    {
+     "x": "Eldre og demens",
+     "y": -9
+    },
+    {
+     "x": "Utenfor gruppene",
+     "y": -12.3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Utviklingshemming"
+  ]
+ }
+}

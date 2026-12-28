@@ -1,0 +1,39 @@
+{
+ "tittel": "Psykisk helse og rus preger private boligbaser mer enn kommunale",
+ "under": "Andel av virksomheter med kun boligbase, prosent, 2024",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Utviklingshemming",
+   "punkter": [
+    {
+     "x": "Kommune",
+     "y": 63.4
+    },
+    {
+     "x": "Privat",
+     "y": 52.8
+    }
+   ]
+  },
+  {
+   "navn": "Psykisk og rus",
+   "punkter": [
+    {
+     "x": "Kommune",
+     "y": 13.3
+    },
+    {
+     "x": "Privat",
+     "y": 35.2
+    }
+   ]
+  }
+ ],
+ "bred": true
+}

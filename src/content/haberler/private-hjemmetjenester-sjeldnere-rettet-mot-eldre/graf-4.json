@@ -1,0 +1,43 @@
+{
+ "tittel": "Private har høyest snitt, men lavest median i bevegelseshemming",
+ "under": "Årsverk per virksomhet rettet mot bevegelseshemming, 2024",
+ "enhet": "Årsverk per virksomhet rettet mot bevegelseshemming, 2024",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Gjennomsnitt",
+   "punkter": [
+    {
+     "x": "Kommunale",
+     "y": 23.1
+    },
+    {
+     "x": "Private",
+     "y": 108.4
+    }
+   ]
+  },
+  {
+   "navn": "Median",
+   "punkter": [
+    {
+     "x": "Kommunale",
+     "y": 16.8
+    },
+    {
+     "x": "Private",
+     "y": 8.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Private"
+  ]
+ }
+}

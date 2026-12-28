@@ -1,0 +1,54 @@
+{
+ "tittel": "Bevegelseshemming skiller seg ut når private måles i årsverk",
+ "under": "Privat andel av virksomheter og av årsverk per målgruppe, prosent, 2024",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Virksomheter",
+   "Årsverk"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Bevegelseshemming skiller seg ut når private måles i årsverk",
+   "punkter": [
+    {
+     "x": "Bevegelseshemming",
+     "y": 13.7,
+     "y2": 47
+    },
+    {
+     "x": "Utviklingshemming",
+     "y": 11.7,
+     "y2": 16
+    },
+    {
+     "x": "Psykisk helse og rus",
+     "y": 13.5,
+     "y2": 13.8
+    },
+    {
+     "x": "Utenfor gruppene",
+     "y": 5.4,
+     "y2": 6.3
+    },
+    {
+     "x": "Eldre og demens",
+     "y": 3.3,
+     "y2": 1.2
+    },
+    {
+     "x": "Alle",
+     "y": 9.2,
+     "y2": 11.7
+    }
+   ]
+  }
+ ]
+}
