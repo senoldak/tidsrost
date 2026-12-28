@@ -1,0 +1,38 @@
+{
+ "tittel": "Utbruddstallene må leses sammen med endret registrering",
+ "under": "Antall varslede CPO-utbrudd i helseinstitusjoner; ny rutine fra 2023, strengere krav fra 2025",
+ "enhet": "Antall varslede CPO-utbrudd i helseinstitusjoner; ny rutine fra 2023, strengere krav fra 2025",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "CPO-utbrudd",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 2
+    },
+    {
+     "x": "2023",
+     "y": 8
+    },
+    {
+     "x": "2024",
+     "y": 12
+    },
+    {
+     "x": "2025",
+     "y": 7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2024"
+  ]
+ }
+}

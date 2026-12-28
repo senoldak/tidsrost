@@ -1,0 +1,46 @@
+{
+ "tittel": "Norge og Danmark har byttet plass i anslagene",
+ "under": "Blodbaneinfeksjoner med karbapenemresistent Klebsiella pneumoniae, per hundre tusen innbyggere",
+ "enhet": "Blodbaneinfeksjoner med karbapenemresistent Klebsiella pneumoniae, per hundre tusen innbyggere",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "ECDC"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Norge",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 0.04
+    },
+    {
+     "x": "2024",
+     "y": 0.13
+    },
+    {
+     "x": "2025",
+     "y": 0.02
+    }
+   ]
+  },
+  {
+   "navn": "Danmark",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 0.07
+    },
+    {
+     "x": "2024",
+     "y": 0.1
+    },
+    {
+     "x": "2025",
+     "y": 0.1
+    }
+   ]
+  }
+ ]
+}

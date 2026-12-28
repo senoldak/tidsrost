@@ -1,0 +1,22 @@
+{
+ "tittel": "En mindre del av de meldte ble rapportert smittet i Norge",
+ "under": "Andel av personer meldt med CPO i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Rapportert smittet i Norge",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 13.7
+    }
+   ]
+  }
+ ]
+}

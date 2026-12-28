@@ -1,0 +1,42 @@
+{
+ "tittel": "Stadig flere personer er blitt meldt med CPO",
+ "under": "Antall personer meldt med CPO i Norge",
+ "enhet": "Antall personer meldt med CPO i Norge",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Meldte personer",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 70
+    },
+    {
+     "x": "2022",
+     "y": 181
+    },
+    {
+     "x": "2023",
+     "y": 251
+    },
+    {
+     "x": "2024",
+     "y": 292
+    },
+    {
+     "x": "2025",
+     "y": 312
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

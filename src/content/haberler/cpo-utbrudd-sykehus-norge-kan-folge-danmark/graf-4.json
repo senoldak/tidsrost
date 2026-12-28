@@ -1,0 +1,31 @@
+{
+ "tittel": "ESBL-produserende E. coli er blitt vanligere i urinprøver",
+ "under": "Andel av E. coli i norske urinprøver, prosent; den nyeste verdien er avrundet",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel ESBL-produserende",
+   "punkter": [
+    {
+     "x": "2003",
+     "y": 0.7
+    },
+    {
+     "x": "2025",
+     "y": 4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2025"
+  ]
+ }
+}
