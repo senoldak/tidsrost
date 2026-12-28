@@ -1,0 +1,22 @@
+{
+ "tittel": "To mål gir svært ulike andeler for de samme blokkhusholdningene",
+ "under": "Avstanden mellom inntektsmålet og forbruksmålet, prosentpoeng",
+ "enhet": "Avstanden mellom inntektsmålet og forbruksmålet, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Avstand",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 37.2
+    }
+   ]
+  }
+ ]
+}

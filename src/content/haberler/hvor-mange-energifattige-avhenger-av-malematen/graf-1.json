@@ -1,0 +1,32 @@
+{
+ "tittel": "Blokk ligger som regel lavere med kostnadsmål og høyere med forbruksmål",
+ "under": "Relativ forskjell i andel energifattige mot befolkningen samlet, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "spenn",
+ "serier": [
+  {
+   "navn": "Blokk ligger som regel lavere med kostnadsmål og høyere med forbruksmål",
+   "punkter": [
+    {
+     "x": "Kostnad: lavere",
+     "y": 5,
+     "y2": 50
+    },
+    {
+     "x": "Forbruk: høyere",
+     "y": 41,
+     "y2": 160
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Forbruk: høyere"
+  ]
+ }
+}

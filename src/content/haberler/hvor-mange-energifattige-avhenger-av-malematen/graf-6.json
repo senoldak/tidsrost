@@ -1,0 +1,42 @@
+{
+ "tittel": "Andelen med svært lave boutgifter falt og har bare tatt seg delvis opp",
+ "under": "Andel med boutgifter under en tidel av inntekten, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Lave boutgifter",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 15.7
+    },
+    {
+     "x": "2022",
+     "y": 10.9
+    },
+    {
+     "x": "2023",
+     "y": 12.4
+    },
+    {
+     "x": "2024",
+     "y": 12.5
+    },
+    {
+     "x": "2025",
+     "y": 14
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2022"
+  ]
+ }
+}

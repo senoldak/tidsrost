@@ -1,0 +1,34 @@
+{
+ "tittel": "Færre hadde lave energiutgifter og flere høye i EU-SILC 2022 enn i EU-SILC 2021",
+ "under": "Andel husholdninger etter energiutgifter som del av inntekten, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "EU-SILC 2021",
+   "EU-SILC 2022"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Færre hadde lave energiutgifter og flere høye i EU-SILC 2022 enn i EU-SILC 2021",
+   "punkter": [
+    {
+     "x": "Under 5 prosent",
+     "y": 81,
+     "y2": 54
+    },
+    {
+     "x": "10 prosent eller mer",
+     "y": 4,
+     "y2": 16
+    }
+   ]
+  }
+ ]
+}

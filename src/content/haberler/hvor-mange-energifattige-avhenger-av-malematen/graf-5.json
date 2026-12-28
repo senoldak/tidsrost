@@ -1,0 +1,90 @@
+{
+ "tittel": "Oslo er alene om å ligge over landet i andel som bor i blokk",
+ "under": "Andel husholdninger i boligblokk etter fylke, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Boligblokk",
+   "punkter": [
+    {
+     "x": "Oslo",
+     "y": 70.1
+    },
+    {
+     "x": "Østfold",
+     "y": 17
+    },
+    {
+     "x": "Akershus",
+     "y": 23.6
+    },
+    {
+     "x": "Buskerud",
+     "y": 18.2
+    },
+    {
+     "x": "Innlandet",
+     "y": 9.6
+    },
+    {
+     "x": "Vestfold",
+     "y": 15.6
+    },
+    {
+     "x": "Telemark",
+     "y": 12.3
+    },
+    {
+     "x": "Agder",
+     "y": 14.3
+    },
+    {
+     "x": "Rogaland",
+     "y": 17
+    },
+    {
+     "x": "Vestland",
+     "y": 24.2
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 10.2
+    },
+    {
+     "x": "Trøndelag",
+     "y": 24
+    },
+    {
+     "x": "Nordland",
+     "y": 11.7
+    },
+    {
+     "x": "Troms",
+     "y": 15.1
+    },
+    {
+     "x": "Finnmark",
+     "y": 6.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Oslo"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 25,
+   "tekst": "Hele landet: 25,0 %"
+  }
+ ]
+}
