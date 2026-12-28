@@ -1,0 +1,47 @@
+{
+ "tittel": "Relasjonen og kompetansen får mer ros enn kritikk",
+ "under": "Andel av kommentarene innenfor hvert tema, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Relasjonen",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 70.9
+    },
+    {
+     "x": "Negative",
+     "y": 23
+    },
+    {
+     "x": "Blandede",
+     "y": 6.1
+    }
+   ]
+  },
+  {
+   "navn": "Kompetansen",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 63.2
+    },
+    {
+     "x": "Negative",
+     "y": 32.9
+    },
+    {
+     "x": "Blandede",
+     "y": 3.9
+    }
+   ]
+  }
+ ],
+ "bred": true
+}

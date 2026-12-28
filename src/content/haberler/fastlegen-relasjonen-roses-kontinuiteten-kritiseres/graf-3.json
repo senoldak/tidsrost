@@ -1,0 +1,43 @@
+{
+ "tittel": "Kontinuitet samler flest negative kommentarer",
+ "under": "Antall negative kommentarer etter tema",
+ "enhet": "Antall negative kommentarer etter tema",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Negative kommentarer",
+   "punkter": [
+    {
+     "x": "Kontinuitet",
+     "y": 3192
+    },
+    {
+     "x": "Generell vurdering",
+     "y": 2247
+    },
+    {
+     "x": "Telefon og digital kontakt",
+     "y": 1221
+    },
+    {
+     "x": "Relasjonen",
+     "y": 1218
+    },
+    {
+     "x": "Ventetid for å få time",
+     "y": 1196
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Kontinuitet"
+  ]
+ }
+}

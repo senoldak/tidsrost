@@ -1,0 +1,39 @@
+{
+ "tittel": "De som skrev kommentar, er eldre og møter sjeldnere egen fastlege",
+ "under": "Alle som svarte sammenlignet med dem som skrev kommentar, prosent, uvektet",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Alle som svarte",
+   "Skrev kommentar"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "De som skrev kommentar, er eldre og møter sjeldnere egen fastlege",
+   "punkter": [
+    {
+     "x": "I de to eldste aldersgruppene",
+     "y": 30.5,
+     "y2": 37.6
+    },
+    {
+     "x": "Har langvarig helsetilstand",
+     "y": 70.4,
+     "y2": 75.3
+    },
+    {
+     "x": "Møter vanligvis egen fastlege",
+     "y": 78.9,
+     "y2": 73.7
+    }
+   ]
+  }
+ ]
+}

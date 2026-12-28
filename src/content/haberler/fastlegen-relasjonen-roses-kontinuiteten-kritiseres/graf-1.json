@@ -1,0 +1,59 @@
+{
+ "tittel": "Relasjonen er det konkrete temaet pasientene oftest tar opp",
+ "under": "Andel av kommentarene med minst ett tema, prosent. En kommentar kan ha flere temaer",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Generell vurdering",
+     "y": 62.3
+    },
+    {
+     "x": "Relasjonen",
+     "y": 31.9
+    },
+    {
+     "x": "Kontinuitet",
+     "y": 27.1
+    },
+    {
+     "x": "Kompetansen",
+     "y": 16.5
+    },
+    {
+     "x": "Telefon og digital kontakt",
+     "y": 10
+    },
+    {
+     "x": "Ventetid for å få time",
+     "y": 8.7
+    },
+    {
+     "x": "Organisering og kapasitet",
+     "y": 5
+    },
+    {
+     "x": "Tid og konsultasjonslengde",
+     "y": 4.9
+    },
+    {
+     "x": "Samarbeid med andre tjenester",
+     "y": 4.7
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Relasjonen"
+  ]
+ }
+}

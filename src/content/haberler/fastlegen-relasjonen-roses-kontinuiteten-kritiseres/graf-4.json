@@ -1,0 +1,33 @@
+{
+ "tittel": "Positive kommentarer er vanligst, men utgjør ikke et flertall",
+ "under": "Kommentarene etter tone, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Kommentarene",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 46.4
+    },
+    {
+     "x": "Negative",
+     "y": 27.2
+    },
+    {
+     "x": "Blandede",
+     "y": 22.3
+    },
+    {
+     "x": "Nøytrale",
+     "y": 4
+    }
+   ]
+  }
+ ]
+}
