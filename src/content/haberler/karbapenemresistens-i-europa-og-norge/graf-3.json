@@ -1,0 +1,50 @@
+{
+ "tittel": "Antallet meldt med CPO har økt hvert år siden 2021",
+ "under": "Personer meldt til MSIS i Norge, både syke og bærere",
+ "enhet": "Personer meldt til MSIS i Norge, både syke og bærere",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Meldte personer",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 99
+    },
+    {
+     "x": "2020",
+     "y": 66
+    },
+    {
+     "x": "2021",
+     "y": 70
+    },
+    {
+     "x": "2022",
+     "y": 181
+    },
+    {
+     "x": "2023",
+     "y": 251
+    },
+    {
+     "x": "2024",
+     "y": 292
+    },
+    {
+     "x": "2025",
+     "y": 312
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

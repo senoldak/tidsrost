@@ -1,0 +1,52 @@
+{
+ "tittel": "Sammensetningen av resistensgener har skiftet i de undersøkte isolatene",
+ "under": "Prosent av isolatene, ulikt grunnlag i hvert panel. NDM: foreløpige tall fra juni 2026. OXA: tall fra november 2026",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "ECDC"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "NDM, av K. pneumoniae-isolatene",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 20
+    },
+    {
+     "x": "2025",
+     "y": 50
+    }
+   ]
+  },
+  {
+   "navn": "OXA-gener alene, av E. coli-isolatene",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 32.3
+    },
+    {
+     "x": "2025",
+     "y": 43.7
+    }
+   ]
+  },
+  {
+   "navn": "Én variant, av E. coli med OXA-gener",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 13.7
+    },
+    {
+     "x": "2025",
+     "y": 53.6
+    }
+   ]
+  }
+ ],
+ "bred": true
+}

@@ -1,0 +1,44 @@
+{
+ "tittel": "Sverige har økt mest av fire nordiske land, men fra et lavt nivå",
+ "under": "Blodbaneinfeksjoner med karbapenemresistente Klebsiella pneumoniae, per hundre tusen innbyggere",
+ "enhet": "Blodbaneinfeksjoner med karbapenemresistente Klebsiella pneumoniae, per hundre tusen innbyggere",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "ECDC"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2019",
+   "2025"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Sverige har økt mest av fire nordiske land, men fra et lavt nivå",
+   "punkter": [
+    {
+     "x": "Sverige",
+     "y": 0.03,
+     "y2": 0.08
+    },
+    {
+     "x": "Danmark",
+     "y": 0.07,
+     "y2": 0.1
+    },
+    {
+     "x": "Finland",
+     "y": 0.06,
+     "y2": 0.06
+    },
+    {
+     "x": "Norge",
+     "y": 0.04,
+     "y2": 0.02
+    }
+   ]
+  }
+ ]
+}
