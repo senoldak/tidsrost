@@ -1,0 +1,90 @@
+{
+ "tittel": "Andelen har gått ned i alle fylker, klart mest i Finnmark",
+ "under": "Justert endring i andelen som møter egen fastlege, prosentpoeng; ikke alle er signifikante",
+ "enhet": "Justert endring i andelen som møter egen fastlege, prosentpoeng; ikke alle er signifikante",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Agder",
+     "y": -6.3
+    },
+    {
+     "x": "Akershus",
+     "y": -4.4
+    },
+    {
+     "x": "Buskerud",
+     "y": -3.2
+    },
+    {
+     "x": "Finnmark",
+     "y": -13.2
+    },
+    {
+     "x": "Innlandet",
+     "y": -3.3
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": -4
+    },
+    {
+     "x": "Nordland",
+     "y": -3.5
+    },
+    {
+     "x": "Oslo",
+     "y": -7.1
+    },
+    {
+     "x": "Rogaland",
+     "y": -5.7
+    },
+    {
+     "x": "Telemark",
+     "y": -3.1
+    },
+    {
+     "x": "Troms",
+     "y": -4.3
+    },
+    {
+     "x": "Trøndelag",
+     "y": -1.6
+    },
+    {
+     "x": "Vestfold",
+     "y": -2.3
+    },
+    {
+     "x": "Vestland",
+     "y": -3.2
+    },
+    {
+     "x": "Østfold",
+     "y": -3.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Finnmark"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": -4.3,
+   "tekst": "Hele landet: −4,3"
+  }
+ ]
+}

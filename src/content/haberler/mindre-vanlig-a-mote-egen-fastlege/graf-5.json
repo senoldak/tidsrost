@@ -1,0 +1,22 @@
+{
+ "tittel": "Nedgangen var klart større i Finnmark enn i landet samlet",
+ "under": "Forskjell i justert endring, prosentpoeng, egen utregning",
+ "enhet": "Forskjell i justert endring, prosentpoeng, egen utregning",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Forskjell",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Finnmark mot landet",
+     "y": -8.9
+    }
+   ]
+  }
+ ]
+}

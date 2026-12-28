@@ -1,0 +1,46 @@
+{
+ "tittel": "Bare intervallet for tilgjengelighet krysser null",
+ "under": "Justert endring mellom undersøkelsene, poeng, med konfidensintervall",
+ "enhet": "Justert endring mellom undersøkelsene, poeng, med konfidensintervall",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "spenn",
+ "serier": [
+  {
+   "navn": "Bare intervallet for tilgjengelighet krysser null",
+   "punkter": [
+    {
+     "x": "Fastlegen",
+     "y": -2.2,
+     "y2": -1.3,
+     "mal": -1.8
+    },
+    {
+     "x": "Organisering og øvrige ansatte",
+     "y": -1.4,
+     "y2": -0.5,
+     "mal": -0.9
+    },
+    {
+     "x": "Mestring",
+     "y": -2.5,
+     "y2": -1.3,
+     "mal": -1.9
+    },
+    {
+     "x": "Tilgjengelighet",
+     "y": -1.1,
+     "y2": 0.2,
+     "mal": -0.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Tilgjengelighet"
+  ]
+ }
+}

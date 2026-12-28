@@ -1,0 +1,138 @@
+{
+ "tittel": "Skåren for fastlegen falt mest i Finnmark",
+ "under": "Justert endring i poeng der fastlegeskåren falt signifikant. Tilgang er tilgjengelighet, kontoret er organisering og øvrige ansatte",
+ "enhet": "Justert endring i poeng der fastlegeskåren falt signifikant. Tilgang er tilgjengelighet, kontoret er organisering og øvrige ansatte",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Finnmark",
+   "punkter": [
+    {
+     "x": "Legen",
+     "y": -6.1
+    },
+    {
+     "x": "Tilgang",
+     "y": -2.6
+    },
+    {
+     "x": "Kontoret",
+     "y": -3.9
+    },
+    {
+     "x": "Mestring",
+     "y": -4.5
+    }
+   ]
+  },
+  {
+   "navn": "Agder",
+   "punkter": [
+    {
+     "x": "Legen",
+     "y": -3.1
+    },
+    {
+     "x": "Tilgang",
+     "y": -2
+    },
+    {
+     "x": "Kontoret",
+     "y": -3
+    },
+    {
+     "x": "Mestring",
+     "y": -3.6
+    }
+   ]
+  },
+  {
+   "navn": "Møre og Romsdal",
+   "punkter": [
+    {
+     "x": "Legen",
+     "y": -2.2
+    },
+    {
+     "x": "Tilgang",
+     "y": -0.1
+    },
+    {
+     "x": "Kontoret",
+     "y": -0.3
+    },
+    {
+     "x": "Mestring",
+     "y": -1.9
+    }
+   ]
+  },
+  {
+   "navn": "Innlandet",
+   "punkter": [
+    {
+     "x": "Legen",
+     "y": -2.1
+    },
+    {
+     "x": "Tilgang",
+     "y": -0.7
+    },
+    {
+     "x": "Kontoret",
+     "y": -1.5
+    },
+    {
+     "x": "Mestring",
+     "y": -2.1
+    }
+   ]
+  },
+  {
+   "navn": "Oslo",
+   "punkter": [
+    {
+     "x": "Legen",
+     "y": -1.8
+    },
+    {
+     "x": "Tilgang",
+     "y": -0.8
+    },
+    {
+     "x": "Kontoret",
+     "y": -1.3
+    },
+    {
+     "x": "Mestring",
+     "y": -1.6
+    }
+   ]
+  },
+  {
+   "navn": "Akershus",
+   "punkter": [
+    {
+     "x": "Legen",
+     "y": -1.8
+    },
+    {
+     "x": "Tilgang",
+     "y": -0.6
+    },
+    {
+     "x": "Kontoret",
+     "y": -0.6
+    },
+    {
+     "x": "Mestring",
+     "y": -2
+    }
+   ]
+  }
+ ]
+}

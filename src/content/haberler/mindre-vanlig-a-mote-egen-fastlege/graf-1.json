@@ -1,0 +1,30 @@
+{
+ "tittel": "Det er blitt mindre vanlig å møte sin egen fastlege",
+ "under": "Pasienter med registrert fastlege som vanligvis møter egen lege, vektet, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Møter egen fastlege",
+   "punkter": [
+    {
+     "x": "2023",
+     "y": 91.6
+    },
+    {
+     "x": "2025",
+     "y": 87.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

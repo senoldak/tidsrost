@@ -1,0 +1,44 @@
+{
+ "tittel": "Det skiller lite mellom de to undersøkelsene i alle fire skårer",
+ "under": "Vektet skår i poeng, høyere er bedre, ikke justert for pasientsammensetning",
+ "enhet": "Vektet skår i poeng, høyere er bedre, ikke justert for pasientsammensetning",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2023",
+   "2025"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Det skiller lite mellom de to undersøkelsene i alle fire skårer",
+   "punkter": [
+    {
+     "x": "Fastlegen",
+     "y": 79.9,
+     "y2": 78.2
+    },
+    {
+     "x": "Organisering og øvrige ansatte",
+     "y": 79,
+     "y2": 78
+    },
+    {
+     "x": "Mestring",
+     "y": 71.4,
+     "y2": 69.6
+    },
+    {
+     "x": "Tilgjengelighet",
+     "y": 64.5,
+     "y2": 64.2
+    }
+   ]
+  }
+ ]
+}
