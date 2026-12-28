@@ -1,0 +1,75 @@
+{
+ "tittel": "Leietakerne er sterkere representert blant dem som slår ut på egne svar",
+ "under": "Andel av husholdningene i hver indikatorgruppe, prosent, EU-SILC 2021–2024 samlet",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Leier boligen",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 27
+    },
+    {
+     "x": "Kun objektive",
+     "y": 25
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 47
+    },
+    {
+     "x": "Begge typer",
+     "y": 43
+    }
+   ]
+  },
+  {
+   "navn": "Lavinntekt",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 13
+    },
+    {
+     "x": "Kun objektive",
+     "y": 34
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 23
+    },
+    {
+     "x": "Begge typer",
+     "y": 43
+    }
+   ]
+  },
+  {
+   "navn": "Sosialhjelp",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 3
+    },
+    {
+     "x": "Kun objektive",
+     "y": 4
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 16
+    },
+    {
+     "x": "Begge typer",
+     "y": 21
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "tittel": "Langt flere husholdninger har fått bostøtte etter bunnåret",
+ "under": "Husholdninger med bostøtte, hele landet",
+ "enhet": "Husholdninger med bostøtte, hele landet",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Med bostøtte",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 134632
+    },
+    {
+     "x": "2016",
+     "y": 131999
+    },
+    {
+     "x": "2017",
+     "y": 130028
+    },
+    {
+     "x": "2018",
+     "y": 132235
+    },
+    {
+     "x": "2019",
+     "y": 121784
+    },
+    {
+     "x": "2020",
+     "y": 118247
+    },
+    {
+     "x": "2021",
+     "y": 119395
+    },
+    {
+     "x": "2022",
+     "y": 112561
+    },
+    {
+     "x": "2023",
+     "y": 132242
+    },
+    {
+     "x": "2024",
+     "y": 145166
+    },
+    {
+     "x": "2025",
+     "y": 146655
+    }
+   ]
+  }
+ ]
+}

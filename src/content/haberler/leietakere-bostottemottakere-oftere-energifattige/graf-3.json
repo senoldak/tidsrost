@@ -1,0 +1,35 @@
+{
+ "tittel": "Bostøttemottakere hadde under halvparten av gjennomsnittsinntekten",
+ "under": "Husholdningsinntekt etter skatt i 2021, prosent av gjennomsnittet for alle husholdninger med kobling til strømmåler",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel av gjennomsnittet",
+   "punkter": [
+    {
+     "x": "Leietakere",
+     "y": 59.8
+    },
+    {
+     "x": "Bostøttemottakere",
+     "y": 49.4
+    },
+    {
+     "x": "Under fattigdomsgrensen",
+     "y": 43.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Bostøttemottakere"
+  ]
+ }
+}

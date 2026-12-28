@@ -1,0 +1,32 @@
+{
+ "tittel": "Avstanden til befolkningen avhenger sterkt av målet",
+ "under": "Prosentpoeng høyere andel energifattige enn i befolkningen samlet, laveste og høyeste indikator, 2020–2022",
+ "enhet": "Prosentpoeng høyere andel energifattige enn i befolkningen samlet, laveste og høyeste indikator, 2020–2022",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "spenn",
+ "serier": [
+  {
+   "navn": "Avstanden til befolkningen avhenger sterkt av målet",
+   "punkter": [
+    {
+     "x": "Leietakere",
+     "y": 1,
+     "y2": 28
+    },
+    {
+     "x": "Bostøttemottakere",
+     "y": 1,
+     "y2": 42
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Bostøttemottakere"
+  ]
+ }
+}
