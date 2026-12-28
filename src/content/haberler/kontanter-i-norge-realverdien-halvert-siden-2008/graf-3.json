@@ -1,0 +1,32 @@
+{
+ "tittel": "Bare en liten del av betalingene gjøres med kontanter",
+ "under": "Kontanter i Norges Banks undersøkelse, prosent av betalingene",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Norges Bank"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Antall betalinger",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Våren 2026",
+     "y": 3
+    }
+   ]
+  },
+  {
+   "navn": "Verdi",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Andel av samlet verdi",
+     "y": 2
+    }
+   ]
+  }
+ ]
+}

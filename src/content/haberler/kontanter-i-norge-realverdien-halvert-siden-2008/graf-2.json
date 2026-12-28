@@ -1,0 +1,42 @@
+{
+ "tittel": "Kontantene utgjør en stadig mindre del av pengemengden",
+ "under": "Sedler og mynt i november, prosent av pengemengden M1",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Andel av M1",
+   "punkter": [
+    {
+     "x": "2018",
+     "y": 1.87
+    },
+    {
+     "x": "2020",
+     "y": 1.51
+    },
+    {
+     "x": "2022",
+     "y": 1.3
+    },
+    {
+     "x": "2024",
+     "y": 1.27
+    },
+    {
+     "x": "2026",
+     "y": 1.11
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2026"
+  ]
+ }
+}
