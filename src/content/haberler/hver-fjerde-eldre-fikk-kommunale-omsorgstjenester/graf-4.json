@@ -1,0 +1,34 @@
+{
+ "tittel": "Andelen falt klart mest blant dem i åttiårene",
+ "under": "Endring i andelen med tjenester fra 2014 til 2024 etter aldersgruppe, prosentpoeng",
+ "enhet": "Endring i andelen med tjenester fra 2014 til 2024 etter aldersgruppe, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": -0.1
+    },
+    {
+     "x": "80–89 år",
+     "y": -8.9
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": -3.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "80–89 år"
+  ]
+ }
+}

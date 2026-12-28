@@ -1,0 +1,79 @@
+{
+ "tittel": "Både hjemmetjenester og institusjoner når en mindre andel av de eldste",
+ "under": "Andel av innbyggerne på åtti år og over, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Hjemmetjenester",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 30
+    },
+    {
+     "x": "2020",
+     "y": 28.9
+    },
+    {
+     "x": "2021",
+     "y": 28.6
+    },
+    {
+     "x": "2022",
+     "y": 27.7
+    },
+    {
+     "x": "2023",
+     "y": 26.9
+    },
+    {
+     "x": "2024",
+     "y": 25.9
+    },
+    {
+     "x": "2025",
+     "y": 24.8
+    }
+   ]
+  },
+  {
+   "navn": "Institusjonsopphold",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 12.1
+    },
+    {
+     "x": "2020",
+     "y": 11.4
+    },
+    {
+     "x": "2021",
+     "y": 11
+    },
+    {
+     "x": "2022",
+     "y": 10.6
+    },
+    {
+     "x": "2023",
+     "y": 10.1
+    },
+    {
+     "x": "2024",
+     "y": 9.4
+    },
+    {
+     "x": "2025",
+     "y": 9
+    }
+   ]
+  }
+ ],
+ "bred": true
+}

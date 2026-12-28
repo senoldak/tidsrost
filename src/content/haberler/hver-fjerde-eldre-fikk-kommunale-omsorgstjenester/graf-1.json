@@ -1,0 +1,39 @@
+{
+ "tittel": "Andelen som får hjelp, er klart høyest blant de aller eldste",
+ "under": "Andel av befolkningen i hver aldersgruppe med kommunale helse- og omsorgstjenester i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel med tjenester",
+   "punkter": [
+    {
+     "x": "67–69 år",
+     "y": 7
+    },
+    {
+     "x": "70–79 år",
+     "y": 14
+    },
+    {
+     "x": "80–89 år",
+     "y": 42
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 86
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Nitti år og eldre"
+  ]
+ }
+}

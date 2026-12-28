@@ -1,0 +1,199 @@
+{
+ "tittel": "Andelen har falt år for år blant dem i åttiårene",
+ "under": "Andel av befolkningen i hver aldersgruppe med kommunale helse- og omsorgstjenester, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "2014",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 51.6
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 90.5
+    }
+   ]
+  },
+  {
+   "navn": "2015",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 51.3
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 90.5
+    }
+   ]
+  },
+  {
+   "navn": "2016",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 50.6
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 90
+    }
+   ]
+  },
+  {
+   "navn": "2017",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 49.9
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 89.5
+    }
+   ]
+  },
+  {
+   "navn": "2018",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.9
+    },
+    {
+     "x": "80–89 år",
+     "y": 49.6
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 89.7
+    }
+   ]
+  },
+  {
+   "navn": "2019",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 47.8
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 88.1
+    }
+   ]
+  },
+  {
+   "navn": "2020",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.5
+    },
+    {
+     "x": "80–89 år",
+     "y": 46.8
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 89.1
+    }
+   ]
+  },
+  {
+   "navn": "2021",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.3
+    },
+    {
+     "x": "80–89 år",
+     "y": 45.2
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 87.5
+    }
+   ]
+  },
+  {
+   "navn": "2022",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 44.7
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 88
+    }
+   ]
+  },
+  {
+   "navn": "2023",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 43.9
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 87.5
+    }
+   ]
+  },
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 12.5
+    },
+    {
+     "x": "80–89 år",
+     "y": 42.7
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 87.1
+    }
+   ]
+  }
+ ]
+}

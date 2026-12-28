@@ -1,0 +1,38 @@
+{
+ "tittel": "Flest eldre mottakere er i åttiårene",
+ "under": "Mottakere av kommunale helse- og omsorgstjenester i 2025 etter aldersgruppe, personer",
+ "enhet": "Mottakere av kommunale helse- og omsorgstjenester i 2025 etter aldersgruppe, personer",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Mottakere",
+   "punkter": [
+    {
+     "x": "67–69 år",
+     "y": 12623
+    },
+    {
+     "x": "70–79 år",
+     "y": 71476
+    },
+    {
+     "x": "80–89 år",
+     "y": 105892
+    },
+    {
+     "x": "Nitti år og eldre",
+     "y": 48505
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "80–89 år"
+  ]
+ }
+}
