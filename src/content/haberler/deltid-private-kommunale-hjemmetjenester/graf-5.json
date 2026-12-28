@@ -1,0 +1,34 @@
+{
+ "tittel": "Ansatte i begge sektorer har oftest heltid",
+ "under": "Andel med heltid i hjemmetjenesten etter hvor de ansatte arbeider, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Heltidsandel",
+   "punkter": [
+    {
+     "x": "Bare kommunal",
+     "y": 33.9
+    },
+    {
+     "x": "Bare privat",
+     "y": 21.5
+    },
+    {
+     "x": "Begge sektorer",
+     "y": 51.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Begge sektorer"
+  ]
+ }
+}

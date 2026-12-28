@@ -1,0 +1,51 @@
+{
+ "tittel": "Avstanden i heltid er størst i de ambulerende tjenestene",
+ "under": "Forskjell i heltidsandel mellom sektorene, prosentpoeng. Parentesen viser hvem som har høyest andel",
+ "enhet": "Forskjell i heltidsandel mellom sektorene, prosentpoeng. Parentesen viser hvem som har høyest andel",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Forskjell",
+   "punkter": [
+    {
+     "x": "Ambulerende (kommunal)",
+     "y": 31.3
+    },
+    {
+     "x": "Enetiltak (privat)",
+     "y": 16.4
+    },
+    {
+     "x": "Boligbase (privat)",
+     "y": 15.6
+    },
+    {
+     "x": "Flere kategorier (privat)",
+     "y": 5.4
+    },
+    {
+     "x": "Flere typer (kommunal)",
+     "y": 2
+    },
+    {
+     "x": "BPA (kommunal)",
+     "y": 1
+    },
+    {
+     "x": "Med annen tjeneste (kommunal)",
+     "y": 0.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Ambulerende (kommunal)"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "tittel": "Assistanse og ambulerende arbeid dominerer blant de privatansatte",
+ "under": "Privatansatte i hjemmetjenesten etter virksomhetstype, antall sysselsatte",
+ "enhet": "Privatansatte i hjemmetjenesten etter virksomhetstype, antall sysselsatte",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Privatansatte",
+   "punkter": [
+    {
+     "x": "BPA",
+     "y": 7384
+    },
+    {
+     "x": "Ambulerende",
+     "y": 4155
+    },
+    {
+     "x": "Boligbase",
+     "y": 2756
+    },
+    {
+     "x": "Flere typer hjemmetjeneste",
+     "y": 2017
+    },
+    {
+     "x": "Med annen tjenestetype",
+     "y": 1154
+    },
+    {
+     "x": "Enetiltak",
+     "y": 823
+    },
+    {
+     "x": "Flere kategorier",
+     "y": 405
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "BPA"
+  ]
+ }
+}

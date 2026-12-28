@@ -1,0 +1,77 @@
+{
+ "tittel": "Over halvparten av de privatansatte har under halv stilling",
+ "under": "Ansatte i hjemmetjenesten etter avtalt stillingsstørrelse, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Heltid",
+   "punkter": [
+    {
+     "x": "Kommunal",
+     "y": 33.9
+    },
+    {
+     "x": "Privat",
+     "y": 21.5
+    }
+   ]
+  },
+  {
+   "navn": "Fra tre firedeler, under full",
+   "punkter": [
+    {
+     "x": "Kommunal",
+     "y": 16.2
+    },
+    {
+     "x": "Privat",
+     "y": 10.7
+    }
+   ]
+  },
+  {
+   "navn": "Fra halv, under tre firedeler",
+   "punkter": [
+    {
+     "x": "Kommunal",
+     "y": 14.2
+    },
+    {
+     "x": "Privat",
+     "y": 14.1
+    }
+   ]
+  },
+  {
+   "navn": "Fra en firedel, under halv",
+   "punkter": [
+    {
+     "x": "Kommunal",
+     "y": 12.7
+    },
+    {
+     "x": "Privat",
+     "y": 19
+    }
+   ]
+  },
+  {
+   "navn": "Under en firedel",
+   "punkter": [
+    {
+     "x": "Kommunal",
+     "y": 23
+    },
+    {
+     "x": "Privat",
+     "y": 34.7
+    }
+   ]
+  }
+ ]
+}

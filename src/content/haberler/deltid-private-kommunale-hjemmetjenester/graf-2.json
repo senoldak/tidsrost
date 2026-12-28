@@ -1,0 +1,44 @@
+{
+ "tittel": "Private har høyest heltidsandel i boligbaser og enetiltak",
+ "under": "Andel ansatte med heltid etter virksomhetstype, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Kommunal",
+   "Privat"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Private har høyest heltidsandel i boligbaser og enetiltak",
+   "punkter": [
+    {
+     "x": "Boligbase",
+     "y": 31.1,
+     "y2": 46.7
+    },
+    {
+     "x": "Ambulerende",
+     "y": 39.4,
+     "y2": 8.1
+    },
+    {
+     "x": "BPA",
+     "y": 10.9,
+     "y2": 9.9
+    },
+    {
+     "x": "Enetiltak",
+     "y": 43.6,
+     "y2": 60
+    }
+   ]
+  }
+ ]
+}
