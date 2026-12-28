@@ -1,0 +1,42 @@
+{
+ "tittel": "Over en femdel venter vanligvis mer enn to uker på time",
+ "under": "Vanlig ventetid når det ikke haster, prosent av svarene",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Null til én dag",
+     "y": 7.9
+    },
+    {
+     "x": "To til tre dager",
+     "y": 15.7
+    },
+    {
+     "x": "Fire til sju dager",
+     "y": 26.4
+    },
+    {
+     "x": "Åtte til fjorten dager",
+     "y": 27.7
+    },
+    {
+     "x": "Mer enn to uker",
+     "y": 22.3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Mer enn to uker"
+  ]
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "tittel": "Ventetiden godtas oftere når timen haster",
+ "under": "I hvilken grad ventetiden er akseptabel, prosent av svarene",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Hastetime",
+   "Vanlig time"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Ventetiden godtas oftere når timen haster",
+   "punkter": [
+    {
+     "x": "Liten eller ingen grad",
+     "y": 14.1,
+     "y2": 25.1
+    },
+    {
+     "x": "Noen grad",
+     "y": 16.8,
+     "y2": 30.3
+    },
+    {
+     "x": "Stor eller svært stor grad",
+     "y": 69.2,
+     "y2": 44.6
+    }
+   ]
+  }
+ ]
+}

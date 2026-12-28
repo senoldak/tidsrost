@@ -1,0 +1,35 @@
+{
+ "tittel": "Forsinkelser på venterommet merkes av flere enn vansker med kontakten",
+ "under": "Svar i noen, stor eller svært stor grad, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Venterommet",
+     "y": 63.6
+    },
+    {
+     "x": "Telefon",
+     "y": 31.6
+    },
+    {
+     "x": "Digital kontakt",
+     "y": 20.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Venterommet"
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "tittel": "Sist det hastet, var samme dag det vanligste svaret",
+ "under": "Når pasientene fikk time, prosent av svarene",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Samme dag",
+     "y": 45.3
+    },
+    {
+     "x": "Neste dag",
+     "y": 21
+    },
+    {
+     "x": "Etter to dager",
+     "y": 11
+    },
+    {
+     "x": "Senere",
+     "y": 22.8
+    }
+   ]
+  }
+ ]
+}

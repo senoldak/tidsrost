@@ -1,0 +1,29 @@
+{
+ "tittel": "De fleste har små eller ingen vansker med å nå fram på telefon",
+ "under": "Vansker med å få kontakt med legekontoret, prosent av svarene",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Liten eller ingen grad",
+     "y": 68.4
+    },
+    {
+     "x": "Noen grad",
+     "y": 22.7
+    },
+    {
+     "x": "Stor eller svært stor grad",
+     "y": 8.9
+    }
+   ]
+  }
+ ]
+}
