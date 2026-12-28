@@ -1,0 +1,53 @@
+{
+  "dato": "2026-12-28",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-28T09:50:59.934Z",
+  "saker": [
+    {
+      "slug": "norske-kampfly-med-kraftig-okning-i-utrykninger-i-2026",
+      "tittel": "Norske kampfly med kraftig økning i utrykninger i 2026",
+      "ingress": "Norske kampfly har rykket ut på 91 QRA og identifisert 122 fly så langt i 2026. Det er en markant økning fra året før."
+    },
+    {
+      "slug": "155-offentlige-anbud-lyst-ut-i-uke-52",
+      "tittel": "155 offentlige anbud lyst ut i uke 52",
+      "ingress": "155 anbud ble lyst ut og 43 tildelinger kunngjort i uke 52, viser EUs kunngjøringsdatabase TED."
+    },
+    {
+      "slug": "formuesskatt-forklart-rabatter-senker-verdien",
+      "tittel": "Formuesskatt forklart: rabatter senker verdien som skattlegges",
+      "ingress": "I 2025 betalte 16,1 prosent av de bosatte i SSBs skattestatistikk formuesskatt, og 43,1 prosent av betalerne havnet i det laveste intervallet for betalt skatt. En primærbolig teller med langt mindre enn markedsverdien."
+    },
+    {
+      "slug": "kontanter-i-norge-realverdien-halvert-siden-2008",
+      "tittel": "Kontanter i Norge: Realverdien er mer enn halvert siden 2008",
+      "ingress": "Beholdningen av sedler og mynt var 35,1 milliarder kroner i november 2026, 22,6 prosent mindre enn i november 2008. Våren 2026 ble 3 prosent av betalingene i Norges Banks undersøkelse gjort med kontanter."
+    },
+    {
+      "slug": "kpi-jae-over-inflasjonsmalet-siden-2022",
+      "tittel": "Inflasjonsmålet til Norges Bank har KPI-JAE vært over siden 2022",
+      "ingress": "Tolvmånedersveksten i KPI-JAE var 3,0 prosent i november 2026, 1,0 prosentpoeng over målet på 2 prosent. Norges Bank anslår at prisveksten kommer ned til 2 prosent i 2029."
+    },
+    {
+      "slug": "kpi-november-2026-avgifter-stotte-prisvekst",
+      "tittel": "KPI i november 2026: avgifter og støtte trakk prisveksten ned",
+      "ingress": "Konsumprisindeksen steg 3,3 prosent fra november 2025 til november 2026. Med endringer i avgifter og strømstøtte holdt utenfor var veksten 5,3 prosent."
+    },
+    {
+      "slug": "leiepriser-2026-stavanger-storst-realvekst",
+      "tittel": "Leiepriser 2026: Stavanger har hatt størst realvekst siden 2020",
+      "ingress": "En ny leiekontrakt på en toroms i Stavanger koster 16 prosent mer enn i 2020 når prisveksten er trukket fra. For alle leieforhold samlet har husleiene steget mindre enn konsumprisene i samme periode."
+    },
+    {
+      "slug": "skattekort-2027-lavere-skatt-med-uendret-lonn",
+      "tittel": "Skattekort 2027: lavere skatt med uendret lønn",
+      "ingress": "Med en lønn på 650 000 kroner begge år blir den samlede inntektsskatten 3 399 kroner lavere i 2027 enn i 2026. Høyere fradrag står for den største delen av lettelsen."
+    },
+    {
+      "slug": "donald-trump-apner-for-a-frigjore-cuba-og-advarer-mot-missiler",
+      "tittel": "Donald Trump åpner for å frigjøre Cuba og advarer mot missiler",
+      "ingress": "USAs president Donald Trump hevder Cuba bygger missiler og droner, og sier USA har en sjanse til å frigjøre øystaten. Dette møter motstand både internasjonalt og i Kongressen."
+    }
+  ]
+}
