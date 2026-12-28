@@ -1,0 +1,38 @@
+{
+ "tittel": "Høyere fradrag står for den største delen av skattelettelsen",
+ "under": "Endring i inntektsskatt for lønnen i regneeksempelet, kroner",
+ "enhet": "Endring i inntektsskatt for lønnen i regneeksempelet, kroner",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Finansdepartementet"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Alminnelig inntekt",
+     "y": -2302
+    },
+    {
+     "x": "Trygdeavgift",
+     "y": -650
+    },
+    {
+     "x": "Trinnskatt",
+     "y": -447
+    }
+   ]
+  },
+  {
+   "navn": "Samlet",
+   "punkter": [
+    {
+     "x": "Samlet",
+     "y": -3399
+    }
+   ]
+  }
+ ]
+}

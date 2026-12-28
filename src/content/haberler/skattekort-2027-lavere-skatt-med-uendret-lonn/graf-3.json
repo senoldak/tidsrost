@@ -1,0 +1,44 @@
+{
+ "tittel": "Skatten tar en mindre andel av lønnen på alle fire nivåene",
+ "under": "Samlet inntektsskatt i prosent av lønnen, etter årslønn",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Finansdepartementet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2026",
+   "2027"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Skatten tar en mindre andel av lønnen på alle fire nivåene",
+   "punkter": [
+    {
+     "x": "350 000 kr",
+     "y": 17.2,
+     "y2": 16.3
+    },
+    {
+     "x": "650 000 kr",
+     "y": 24.8,
+     "y2": 24.2
+    },
+    {
+     "x": "1 000 000 kr",
+     "y": 30.6,
+     "y2": 29.9
+    },
+    {
+     "x": "1 525 900 kr",
+     "y": 36.1,
+     "y2": 35.5
+    }
+   ]
+  }
+ ]
+}

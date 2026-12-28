@@ -1,0 +1,76 @@
+{
+ "tittel": "Trinnskatten skiller mest mellom lønnsnivåene",
+ "under": "Endring i skatt med samme lønn begge år, etter årslønn, kroner",
+ "enhet": "Endring i skatt med samme lønn begge år, etter årslønn, kroner",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Finansdepartementet"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Alminnelig inntekt",
+   "punkter": [
+    {
+     "x": "350 000 kr",
+     "y": -2302
+    },
+    {
+     "x": "650 000 kr",
+     "y": -2302
+    },
+    {
+     "x": "1 000 000 kr",
+     "y": -2302
+    },
+    {
+     "x": "1 525 900 kr",
+     "y": -2302
+    }
+   ]
+  },
+  {
+   "navn": "Trygdeavgift",
+   "punkter": [
+    {
+     "x": "350 000 kr",
+     "y": -350
+    },
+    {
+     "x": "650 000 kr",
+     "y": -650
+    },
+    {
+     "x": "1 000 000 kr",
+     "y": -1000
+    },
+    {
+     "x": "1 525 900 kr",
+     "y": -1526
+    }
+   ]
+  },
+  {
+   "navn": "Trinnskatt",
+   "punkter": [
+    {
+     "x": "350 000 kr",
+     "y": -447
+    },
+    {
+     "x": "650 000 kr",
+     "y": -447
+    },
+    {
+     "x": "1 000 000 kr",
+     "y": -3877
+    },
+    {
+     "x": "1 525 900 kr",
+     "y": -4556
+    }
+   ]
+  }
+ ],
+ "bred": true
+}
