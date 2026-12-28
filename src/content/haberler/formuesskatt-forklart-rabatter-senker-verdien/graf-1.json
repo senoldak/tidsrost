@@ -1,0 +1,47 @@
+{
+ "tittel": "Flest betalere havnet i det laveste beløpsintervallet",
+ "under": "Andel av betalerne etter SSBs intervaller for betalt skatt, fra lavest, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Laveste intervall",
+     "y": 43.1
+    },
+    {
+     "x": "Andre intervall",
+     "y": 25.5
+    },
+    {
+     "x": "Tredje intervall",
+     "y": 15.7
+    },
+    {
+     "x": "Fjerde intervall",
+     "y": 5.9
+    },
+    {
+     "x": "Femte intervall",
+     "y": 2.9
+    },
+    {
+     "x": "Sekssifret og mer",
+     "y": 6.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Laveste intervall"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "tittel": "Formuesskatt er langt vanligere blant eldre enn blant unge",
+ "under": "Andel av skattepliktige som betalte, voksne aldersgrupper, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "25–34 år",
+     "y": 2.3
+    },
+    {
+     "x": "35–44 år",
+     "y": 5.2
+    },
+    {
+     "x": "45–54 år",
+     "y": 11.9
+    },
+    {
+     "x": "55–66 år",
+     "y": 24.4
+    },
+    {
+     "x": "67–79 år",
+     "y": 32.5
+    },
+    {
+     "x": "Eldste gruppe",
+     "y": 30.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "67–79 år"
+  ]
+ }
+}
