@@ -1,0 +1,25 @@
+{
+ "tittel": "Kommunene står for det meste av årsverkene i hjemmetjenesten",
+ "under": "Andel av årsverkene etter eierforhold i 2024, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Årsverk",
+   "punkter": [
+    {
+     "x": "Kommunale",
+     "y": 88.3
+    },
+    {
+     "x": "Private",
+     "y": 11.7
+    }
+   ]
+  }
+ ]
+}

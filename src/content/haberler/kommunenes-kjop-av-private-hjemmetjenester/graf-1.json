@@ -1,0 +1,110 @@
+{
+ "tittel": "Kjøpene fra private har vokst raskere enn de samlede utgiftene",
+ "under": "Hjemmetjenester i kommunene, indeks i løpende priser, 2015 er satt til 100",
+ "enhet": "Hjemmetjenester i kommunene, indeks i løpende priser, 2015 er satt til 100",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Samlede utgifter",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 100
+    },
+    {
+     "x": "2016",
+     "y": 106.4
+    },
+    {
+     "x": "2017",
+     "y": 113.2
+    },
+    {
+     "x": "2018",
+     "y": 123.4
+    },
+    {
+     "x": "2019",
+     "y": 132.5
+    },
+    {
+     "x": "2020",
+     "y": 134.2
+    },
+    {
+     "x": "2021",
+     "y": 149.8
+    },
+    {
+     "x": "2022",
+     "y": 162.6
+    },
+    {
+     "x": "2023",
+     "y": 182.6
+    },
+    {
+     "x": "2024",
+     "y": 186.2
+    },
+    {
+     "x": "2025",
+     "y": 197.5
+    }
+   ]
+  },
+  {
+   "navn": "Kjøp fra private",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 100
+    },
+    {
+     "x": "2016",
+     "y": 114.9
+    },
+    {
+     "x": "2017",
+     "y": 132
+    },
+    {
+     "x": "2018",
+     "y": 153.4
+    },
+    {
+     "x": "2019",
+     "y": 170.9
+    },
+    {
+     "x": "2020",
+     "y": 195.4
+    },
+    {
+     "x": "2021",
+     "y": 217.2
+    },
+    {
+     "x": "2022",
+     "y": 247.5
+    },
+    {
+     "x": "2023",
+     "y": 285.2
+    },
+    {
+     "x": "2024",
+     "y": 320.3
+    },
+    {
+     "x": "2025",
+     "y": 339.7
+    }
+   ]
+  }
+ ]
+}

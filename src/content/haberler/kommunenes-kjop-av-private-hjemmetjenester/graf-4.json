@@ -1,0 +1,87 @@
+{
+ "tittel": "Oslo har klart høyest andel kjøp fra private",
+ "under": "Andel av utgiftene til hjemmetjenester etter fylke i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel kjøp fra private",
+   "punkter": [
+    {
+     "x": "Oslo",
+     "y": 32.7
+    },
+    {
+     "x": "Akershus",
+     "y": 16.6
+    },
+    {
+     "x": "Troms",
+     "y": 15.6
+    },
+    {
+     "x": "Buskerud",
+     "y": 13.8
+    },
+    {
+     "x": "Finnmark",
+     "y": 12.5
+    },
+    {
+     "x": "Rogaland",
+     "y": 12.4
+    },
+    {
+     "x": "Trøndelag",
+     "y": 11.4
+    },
+    {
+     "x": "Vestland",
+     "y": 11.3
+    },
+    {
+     "x": "Østfold",
+     "y": 10.7
+    },
+    {
+     "x": "Nordland",
+     "y": 9.3
+    },
+    {
+     "x": "Innlandet",
+     "y": 8.5
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 8.2
+    },
+    {
+     "x": "Agder",
+     "y": 8
+    },
+    {
+     "x": "Telemark",
+     "y": 7.9
+    },
+    {
+     "x": "Vestfold",
+     "y": 7.7
+    },
+    {
+     "x": "Hele landet",
+     "y": 13.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Oslo"
+  ]
+ }
+}

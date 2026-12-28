@@ -1,0 +1,66 @@
+{
+ "tittel": "Kjøpene fra private har vokst også når prisveksten trekkes fra",
+ "under": "Kjøp av hjemmetjenester, faste priser justert med konsumprisindeksen, milliarder kroner",
+ "enhet": "milliarder kroner",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Kjøp fra private",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 5.397353
+    },
+    {
+     "x": "2016",
+     "y": 5.986574
+    },
+    {
+     "x": "2017",
+     "y": 6.751441
+    },
+    {
+     "x": "2018",
+     "y": 7.637104
+    },
+    {
+     "x": "2019",
+     "y": 8.327235
+    },
+    {
+     "x": "2020",
+     "y": 9.393497
+    },
+    {
+     "x": "2021",
+     "y": 10.09535
+    },
+    {
+     "x": "2022",
+     "y": 10.87345
+    },
+    {
+     "x": "2023",
+     "y": 11.877912
+    },
+    {
+     "x": "2024",
+     "y": 12.925087
+    },
+    {
+     "x": "2025",
+     "y": 13.310073
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}
