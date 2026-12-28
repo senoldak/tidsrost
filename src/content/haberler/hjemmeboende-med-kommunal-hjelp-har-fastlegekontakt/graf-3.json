@@ -1,0 +1,80 @@
+{
+ "tittel": "I de eldre aldersgruppene er hyppige besøk hos fastlegen vanligst",
+ "under": "Andel av befolkningen i aldersgruppen etter antall konsultasjoner hos fastlegen, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Alle aldre",
+   "punkter": [
+    {
+     "x": "En–to",
+     "y": 32.2
+    },
+    {
+     "x": "Tre–fire",
+     "y": 17.5
+    },
+    {
+     "x": "Fem+",
+     "y": 22.6
+    }
+   ]
+  },
+  {
+   "navn": "67–79 år",
+   "punkter": [
+    {
+     "x": "En–to",
+     "y": 29.2
+    },
+    {
+     "x": "Tre–fire",
+     "y": 23.6
+    },
+    {
+     "x": "Fem+",
+     "y": 31.9
+    }
+   ]
+  },
+  {
+   "navn": "80–89 år",
+   "punkter": [
+    {
+     "x": "En–to",
+     "y": 22.2
+    },
+    {
+     "x": "Tre–fire",
+     "y": 22.3
+    },
+    {
+     "x": "Fem+",
+     "y": 41.6
+    }
+   ]
+  },
+  {
+   "navn": "Nitti og over",
+   "punkter": [
+    {
+     "x": "En–to",
+     "y": 20.6
+    },
+    {
+     "x": "Tre–fire",
+     "y": 16.6
+    },
+    {
+     "x": "Fem+",
+     "y": 30.8
+    }
+   ]
+  }
+ ]
+}

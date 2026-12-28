@@ -1,0 +1,42 @@
+{
+ "tittel": "Finnmark ligger klart over de andre på legevakt",
+ "under": "Andel tjenestemottakere med legevaktskontakt, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Legevaktskontakt",
+   "punkter": [
+    {
+     "x": "Finnmark",
+     "y": 58.7
+    },
+    {
+     "x": "Nordland",
+     "y": 49.8
+    },
+    {
+     "x": "Trøndelag",
+     "y": 39
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Finnmark"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 44.5,
+   "tekst": "Hele landet: 44,5 %"
+  }
+ ]
+}

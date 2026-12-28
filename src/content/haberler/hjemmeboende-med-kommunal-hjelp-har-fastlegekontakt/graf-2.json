@@ -1,0 +1,47 @@
+{
+ "tittel": "Blant de aller eldste er andelen lavere hos fastlegen, men høyere på legevakt",
+ "under": "Andel av befolkningen i aldersgruppen med minst én konsultasjon, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Fastlege",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 84.7
+    },
+    {
+     "x": "80–89 år",
+     "y": 86.1
+    },
+    {
+     "x": "Nitti og over",
+     "y": 68
+    }
+   ]
+  },
+  {
+   "navn": "Legevakt",
+   "punkter": [
+    {
+     "x": "67–79 år",
+     "y": 15.6
+    },
+    {
+     "x": "80–89 år",
+     "y": 22.5
+    },
+    {
+     "x": "Nitti og over",
+     "y": 25.7
+    }
+   ]
+  }
+ ],
+ "bred": true
+}
