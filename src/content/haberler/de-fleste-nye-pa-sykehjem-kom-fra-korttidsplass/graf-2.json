@@ -1,0 +1,49 @@
+{
+ "tittel": "Kognitive behov er vanligere enn fysiske hos hjemmeboende uten teknologi og hos dem uten tjenester",
+ "under": "Andel med omfattende behov etter tjenesten rett før sykehjem, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Fysiske behov",
+   "Kognitive behov"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Kognitive behov er vanligere enn fysiske hos hjemmeboende uten teknologi og hos dem uten tjenester",
+   "punkter": [
+    {
+     "x": "Korttidsplass",
+     "y": 76,
+     "y2": 58
+    },
+    {
+     "x": "Hjemme med teknologi",
+     "y": 71,
+     "y2": 64
+    },
+    {
+     "x": "Bolig med tjenester",
+     "y": 82,
+     "y2": 76
+    },
+    {
+     "x": "Hjemme uten teknologi",
+     "y": 64,
+     "y2": 74
+    },
+    {
+     "x": "Ingen tjenester",
+     "y": 36,
+     "y2": 49
+    }
+   ]
+  }
+ ]
+}

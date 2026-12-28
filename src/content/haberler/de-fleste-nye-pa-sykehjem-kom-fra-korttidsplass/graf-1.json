@@ -1,0 +1,46 @@
+{
+ "tittel": "De fleste nye sykehjemsbeboere kom fra korttidsplass",
+ "under": "Tjenesten rett før innflytting, prosent av nye beboere",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Andel av nye beboere",
+   "punkter": [
+    {
+     "x": "Korttidsplass",
+     "y": 71.1
+    },
+    {
+     "x": "Hjemme med tjenester og teknologi",
+     "y": 13
+    },
+    {
+     "x": "Bolig med tjenester",
+     "y": 7.7
+    },
+    {
+     "x": "Hjemme med tjenester uten teknologi",
+     "y": 7.4
+    },
+    {
+     "x": "Bare velferdsteknologi",
+     "y": 0.5
+    },
+    {
+     "x": "Ingen tjenester",
+     "y": 0.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Korttidsplass"
+  ]
+ }
+}

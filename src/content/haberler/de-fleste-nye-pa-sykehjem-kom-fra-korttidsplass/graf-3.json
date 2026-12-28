@@ -1,0 +1,47 @@
+{
+ "tittel": "Én sentralitetsklasse skiller seg ut med høyere andel fra korttidsplass",
+ "under": "Andel av nye beboere fra korttidsplass etter kommunens sentralitet, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Fra korttidsplass",
+   "punkter": [
+    {
+     "x": "Mest sentral",
+     "y": 68
+    },
+    {
+     "x": "Nest mest sentral",
+     "y": 78
+    },
+    {
+     "x": "Klasse tre",
+     "y": 69
+    },
+    {
+     "x": "Klasse fire",
+     "y": 69
+    },
+    {
+     "x": "Klasse fem",
+     "y": 68
+    },
+    {
+     "x": "Minst sentral",
+     "y": 70
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Nest mest sentral"
+  ]
+ }
+}

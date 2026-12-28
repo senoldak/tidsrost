@@ -1,0 +1,111 @@
+{
+ "tittel": "Langtidsopphold har gått ned, mens tidsbegrenset opphold har økt",
+ "under": "Personer med opphold i institusjon ved utgangen av året",
+ "enhet": "Personer med opphold i institusjon ved utgangen av året",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Tidsbegrenset opphold",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 9303
+    },
+    {
+     "x": "2016",
+     "y": 9550
+    },
+    {
+     "x": "2017",
+     "y": 9359
+    },
+    {
+     "x": "2018",
+     "y": 9056
+    },
+    {
+     "x": "2019",
+     "y": 9784
+    },
+    {
+     "x": "2020",
+     "y": 9090
+    },
+    {
+     "x": "2021",
+     "y": 9581
+    },
+    {
+     "x": "2022",
+     "y": 10061
+    },
+    {
+     "x": "2023",
+     "y": 10014
+    },
+    {
+     "x": "2024",
+     "y": 10030
+    },
+    {
+     "x": "2025",
+     "y": 10288
+    }
+   ]
+  },
+  {
+   "navn": "Langtidsopphold",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 33547
+    },
+    {
+     "x": "2016",
+     "y": 33094
+    },
+    {
+     "x": "2017",
+     "y": 32733
+    },
+    {
+     "x": "2018",
+     "y": 32234
+    },
+    {
+     "x": "2019",
+     "y": 32105
+    },
+    {
+     "x": "2020",
+     "y": 31981
+    },
+    {
+     "x": "2021",
+     "y": 31607
+    },
+    {
+     "x": "2022",
+     "y": 31198
+    },
+    {
+     "x": "2023",
+     "y": 31405
+    },
+    {
+     "x": "2024",
+     "y": 31129
+    },
+    {
+     "x": "2025",
+     "y": 30641
+    }
+   ]
+  }
+ ],
+ "bred": true
+}
