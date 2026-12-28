@@ -25155,7 +25155,25 @@
     "medier:1dcafbe4700aa8e7": "2026-12-28T01:01:02.222Z",
     "medier:b8d4b7eb34771889": "2026-12-28T01:01:02.222Z",
     "medier:5161b3a328fa2451": "2026-12-28T01:01:02.222Z",
-    "medier:1ea60c90b877b5f5": "2026-12-28T01:01:02.222Z"
+    "medier:1ea60c90b877b5f5": "2026-12-28T01:01:02.222Z",
+    "medier:99135a5b79e9b31c": "2026-12-28T07:01:18.384Z",
+    "regjeringen:3198548": "2026-12-28T07:01:18.384Z",
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/her-er-hotspotene-for-makrellstorje-i-norge": "2026-12-28T07:01:18.384Z",
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57802": "2026-12-28T07:01:18.384Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169075": "2026-12-28T07:01:18.384Z",
+    "medier:c5795cfd9e473298": "2026-12-28T07:01:18.384Z",
+    "medier:f4447a0cc9f6ba9d": "2026-12-28T07:01:18.384Z",
+    "medier:b5a0e1c5b0b61aaa": "2026-12-28T07:01:18.384Z",
+    "medier:8e0be67be08fb113": "2026-12-28T07:01:18.384Z",
+    "medier:9e2cf481098d7aee": "2026-12-28T07:01:18.384Z",
+    "medier:6d51ed76c39f3914": "2026-12-28T07:01:18.384Z",
+    "medier:56277c5917bc3fc3": "2026-12-28T07:01:18.384Z",
+    "medier:b5e1dad9b6aa46ad": "2026-12-28T07:01:18.384Z",
+    "medier:fc742874f476afdd": "2026-12-28T07:01:18.384Z",
+    "medier:5407e1171989d751": "2026-12-28T07:01:18.384Z",
+    "medier:9d97514116e37b84": "2026-12-28T07:01:18.384Z",
+    "medier:cb33e3270b6e9181": "2026-12-28T07:01:18.384Z",
+    "medier:163553190e83cf44": "2026-12-28T07:01:18.384Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -25276,42 +25294,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:c0d927502f587dd4": {
-      "p": 58,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T07:02:56.717Z",
-      "k": "karar"
-    },
-    "medier:2c854e18bc43a282": {
-      "p": 82,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T07:02:56.717Z",
-      "k": "karar"
-    },
-    "medier:e92d3c722706a0ff": {
-      "p": 49,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T07:02:56.717Z",
-      "k": "karar"
-    },
-    "medier:d603781e25ce0a81": {
-      "p": 60,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T07:02:56.717Z",
-      "k": "karar"
-    },
-    "medier:5ad2164d9f8488cc": {
-      "p": 59,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T07:02:56.717Z",
-      "k": "karar"
-    },
-    "medier:f6c3aad5ff0f9a25": {
-      "p": 56,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T07:02:56.717Z",
-      "k": "karar"
-    },
     "medier:5fb9b70b36cf608c": {
       "p": 60,
       "v": "ac46d0f9d66c",
@@ -26186,6 +26168,72 @@
       "p": 59,
       "v": "ac46d0f9d66c",
       "t": "2026-12-28T01:02:02.661Z",
+      "k": "karar"
+    },
+    "medier:66c1796a6b199910": {
+      "p": 73,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "medier:fc742874f476afdd": {
+      "p": 72,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "medier:c5795cfd9e473298": {
+      "p": 50,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "medier:acce85fef1b66537": {
+      "p": 77,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "medier:9d97514116e37b84": {
+      "p": 70,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "medier:9e2cf481098d7aee": {
+      "p": 60,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "medier:56277c5917bc3fc3": {
+      "p": 68,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "regjeringen:3198548": {
+      "p": 56,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "havforskning:https://www.hi.no/hi/nyheter/2026/desember/her-er-hotspotene-for-makrellstorje-i-norge": {
+      "p": 56,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "forbrukerradet:https://www.forbrukerradet.no/?p=57802": {
+      "p": 67,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169075": {
+      "p": 52,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T07:03:48.397Z",
       "k": "karar"
     }
   }
