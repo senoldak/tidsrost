@@ -1,5 +1,5 @@
 ---
-date: 2027-05-17T08:00:00+02:00
+date: 2027-01-21T08:00:00+01:00
 sjanger: analyse
 kjede: {"runder":{"grafik":1,"redaksiyon":2,"yazim":3},"kontrollert":173,"hentet":0}
 cover: ./cover.png

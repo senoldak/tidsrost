@@ -1,5 +1,5 @@
 ---
-date: 2027-01-12T08:00:00+01:00
+date: 2026-12-31T08:00:00+01:00
 sjanger: analyse
 kjede: {"runder":{},"kontrollert":238,"hentet":30}
 cover: ./cover.png
