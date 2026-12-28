@@ -1,0 +1,87 @@
+{
+ "tittel": "Finnmark får lavere skår enn Vestfold på alle fem indikatorene",
+ "under": "Tilgjengelighet, fastlegen, organisering og øvrige ansatte, mestring og erfart kvalitet, justerte tall i poeng",
+ "enhet": "Tilgjengelighet, fastlegen, organisering og øvrige ansatte, mestring og erfart kvalitet, justerte tall i poeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Finnmark",
+   "punkter": [
+    {
+     "x": "Tilgang",
+     "y": 58
+    },
+    {
+     "x": "Fastlege",
+     "y": 74.9
+    },
+    {
+     "x": "Kontor",
+     "y": 74.8
+    },
+    {
+     "x": "Mestring",
+     "y": 67.6
+    },
+    {
+     "x": "Kvalitet",
+     "y": 68
+    }
+   ]
+  },
+  {
+   "navn": "Oslo",
+   "punkter": [
+    {
+     "x": "Tilgang",
+     "y": 62
+    },
+    {
+     "x": "Fastlege",
+     "y": 77.1
+    },
+    {
+     "x": "Kontor",
+     "y": 74.1
+    },
+    {
+     "x": "Mestring",
+     "y": 68.3
+    },
+    {
+     "x": "Kvalitet",
+     "y": 71.3
+    }
+   ]
+  },
+  {
+   "navn": "Vestfold",
+   "punkter": [
+    {
+     "x": "Tilgang",
+     "y": 69.7
+    },
+    {
+     "x": "Fastlege",
+     "y": 79.5
+    },
+    {
+     "x": "Kontor",
+     "y": 80.4
+    },
+    {
+     "x": "Mestring",
+     "y": 70.4
+    },
+    {
+     "x": "Kvalitet",
+     "y": 74.4
+    }
+   ]
+  }
+ ]
+}

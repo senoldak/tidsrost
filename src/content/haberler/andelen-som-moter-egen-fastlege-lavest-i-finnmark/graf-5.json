@@ -1,0 +1,36 @@
+{
+ "tittel": "Tilgjengelighet skiller fylkene mest av disse poengmålene",
+ "under": "Avstand mellom høyeste og laveste fylke før justering, poeng",
+ "enhet": "Avstand mellom høyeste og laveste fylke før justering, poeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Tilgjengelighet",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Tilgjengelighet",
+     "y": 11.4
+    }
+   ]
+  },
+  {
+   "navn": "Til sammenligning",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Organisering",
+     "y": 7.7
+    },
+    {
+     "x": "Erfart kvalitet",
+     "y": 7.4
+    }
+   ]
+  }
+ ]
+}

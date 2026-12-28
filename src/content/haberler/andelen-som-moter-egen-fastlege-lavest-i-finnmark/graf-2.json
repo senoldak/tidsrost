@@ -1,0 +1,46 @@
+{
+ "tittel": "Usikkerhetsintervallet for Finnmark ligger klart under de andre",
+ "under": "Andel som vanligvis møter egen fastlege, justerte tall med intervall, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "spenn",
+ "serier": [
+  {
+   "navn": "Usikkerhetsintervallet for Finnmark ligger klart under de andre",
+   "punkter": [
+    {
+     "x": "Finnmark",
+     "y": 59.9,
+     "y2": 65.8,
+     "mal": 62.9
+    },
+    {
+     "x": "Nordland",
+     "y": 77.2,
+     "y2": 80.2,
+     "mal": 78.7
+    },
+    {
+     "x": "Oslo",
+     "y": 81,
+     "y2": 84.3,
+     "mal": 82.7
+    },
+    {
+     "x": "Vestfold",
+     "y": 90.6,
+     "y2": 93.9,
+     "mal": 92.3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Finnmark"
+  ]
+ }
+}

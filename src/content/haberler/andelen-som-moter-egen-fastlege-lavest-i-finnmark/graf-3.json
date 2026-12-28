@@ -1,0 +1,83 @@
+{
+ "tittel": "Finnmark har den laveste skåren for tilgjengelighet",
+ "under": "Tilgjengelighet hos fastlegen, justerte tall i poeng",
+ "enhet": "Tilgjengelighet hos fastlegen, justerte tall i poeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Tilgjengelighet",
+   "punkter": [
+    {
+     "x": "Oslo",
+     "y": 62
+    },
+    {
+     "x": "Rogaland",
+     "y": 65.8
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 62.6
+    },
+    {
+     "x": "Nordland",
+     "y": 60.9
+    },
+    {
+     "x": "Østfold",
+     "y": 66.3
+    },
+    {
+     "x": "Akershus",
+     "y": 64.1
+    },
+    {
+     "x": "Buskerud",
+     "y": 66.5
+    },
+    {
+     "x": "Innlandet",
+     "y": 65.5
+    },
+    {
+     "x": "Vestfold",
+     "y": 69.7
+    },
+    {
+     "x": "Telemark",
+     "y": 61.2
+    },
+    {
+     "x": "Agder",
+     "y": 64.2
+    },
+    {
+     "x": "Vestland",
+     "y": 62
+    },
+    {
+     "x": "Trøndelag",
+     "y": 65.7
+    },
+    {
+     "x": "Troms",
+     "y": 64.2
+    },
+    {
+     "x": "Finnmark",
+     "y": 58
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Finnmark"
+  ]
+ }
+}

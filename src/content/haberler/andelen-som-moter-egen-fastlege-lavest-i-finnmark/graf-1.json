@@ -1,0 +1,59 @@
+{
+ "tittel": "Finnmark har klart lavest andel som møter egen fastlege",
+ "under": "Fylker som skiller seg signifikant fra landsgjennomsnittet, justerte tall, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Møter egen fastlege",
+   "punkter": [
+    {
+     "x": "Vestfold",
+     "y": 92.3
+    },
+    {
+     "x": "Buskerud",
+     "y": 90.6
+    },
+    {
+     "x": "Østfold",
+     "y": 90.4
+    },
+    {
+     "x": "Akershus",
+     "y": 88.8
+    },
+    {
+     "x": "Telemark",
+     "y": 83.1
+    },
+    {
+     "x": "Oslo",
+     "y": 82.7
+    },
+    {
+     "x": "Troms",
+     "y": 82.2
+    },
+    {
+     "x": "Nordland",
+     "y": 78.7
+    },
+    {
+     "x": "Finnmark",
+     "y": 62.9
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Finnmark"
+  ]
+ }
+}
