@@ -1,0 +1,25 @@
+{
+ "tittel": "Bare en liten del av virksomhetene med boligbase er private",
+ "under": "Virksomheter med boligbase i hjemmetjenesten, fordelt etter eierforhold, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Andel av virksomhetene",
+   "punkter": [
+    {
+     "x": "Private",
+     "y": 5.7
+    },
+    {
+     "x": "Kommunale",
+     "y": 94.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "tittel": "Private boligbaser har flere årsverk per boenhet enn kommunale",
+ "under": "Årsverk per boenhet på virksomhetsnivå, gjennomsnitt og median",
+ "enhet": "Årsverk per boenhet på virksomhetsnivå, gjennomsnitt og median",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Årsverk per boenhet",
+   "punkter": [
+    {
+     "x": "Private snitt",
+     "y": 5.1
+    },
+    {
+     "x": "Kom. snitt",
+     "y": 2.6
+    },
+    {
+     "x": "Private median",
+     "y": 4.5
+    },
+    {
+     "x": "Kom. median",
+     "y": 2.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Private snitt"
+  ]
+ }
+}

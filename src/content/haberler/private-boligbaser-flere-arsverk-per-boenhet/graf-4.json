@@ -1,0 +1,64 @@
+{
+ "tittel": "Psykisk helse og rus utgjør en større del av boenhetene hos private enn i kommunene",
+ "under": "Målgruppenes andel av sektorens boenheter i virksomheter med registrerte årsverk, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Utv.hemming",
+   "punkter": [
+    {
+     "x": "Private",
+     "y": 36.4
+    },
+    {
+     "x": "Kommunale",
+     "y": 39.1
+    }
+   ]
+  },
+  {
+   "navn": "Eldre og demens",
+   "punkter": [
+    {
+     "x": "Private",
+     "y": 24.4
+    },
+    {
+     "x": "Kommunale",
+     "y": 21.2
+    }
+   ]
+  },
+  {
+   "navn": "Psykisk helse og rus",
+   "punkter": [
+    {
+     "x": "Private",
+     "y": 27.1
+    },
+    {
+     "x": "Kommunale",
+     "y": 11.7
+    }
+   ]
+  },
+  {
+   "navn": "Utenfor gruppene",
+   "punkter": [
+    {
+     "x": "Private",
+     "y": 12.1
+    },
+    {
+     "x": "Kommunale",
+     "y": 24.7
+    }
+   ]
+  }
+ ]
+}

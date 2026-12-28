@@ -1,0 +1,38 @@
+{
+ "tittel": "Private har høyere median for årsverk per boenhet, unntatt for eldre og demens",
+ "under": "Median årsverk per boenhet, private minus kommunale; over null betyr flest hos de private",
+ "enhet": "Median årsverk per boenhet, private minus kommunale; over null betyr flest hos de private",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Forskjell i median",
+   "punkter": [
+    {
+     "x": "Utviklingshemming",
+     "y": 2.2
+    },
+    {
+     "x": "Eldre og demens",
+     "y": -0.2
+    },
+    {
+     "x": "Psykisk helse og rus",
+     "y": 2.7
+    },
+    {
+     "x": "Utenfor gruppene",
+     "y": 1.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Eldre og demens"
+  ]
+ }
+}

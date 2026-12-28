@@ -1,0 +1,44 @@
+{
+ "tittel": "Målt med medianen er private boligbaser størst bare for eldre og personer med demens",
+ "under": "Boenheter per virksomhet etter målgruppe, median",
+ "enhet": "Boenheter per virksomhet etter målgruppe, median",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Kommunale",
+   "Private"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Målt med medianen er private boligbaser størst bare for eldre og personer med demens",
+   "punkter": [
+    {
+     "x": "Utviklingshemming",
+     "y": 7,
+     "y2": 4
+    },
+    {
+     "x": "Eldre og demens",
+     "y": 20,
+     "y2": 41
+    },
+    {
+     "x": "Psykisk helse og rus",
+     "y": 9,
+     "y2": 6
+    },
+    {
+     "x": "Utenfor gruppene",
+     "y": 16,
+     "y2": 7.5
+    }
+   ]
+  }
+ ]
+}
