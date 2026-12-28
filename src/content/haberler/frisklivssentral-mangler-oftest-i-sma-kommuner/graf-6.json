@@ -1,0 +1,58 @@
+{
+ "tittel": "Befolkningsandelen falt i 2025, kommuneandelen endret seg lite",
+ "under": "Andel av befolkningen og av kommunene med tilgang, Oslo regnet som én kommune, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "baand",
+ "serier": [
+  {
+   "navn": "Befolkningen – Kommunene",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 86,
+     "y2": 62
+    },
+    {
+     "x": "2023",
+     "y": 87,
+     "y2": 65
+    },
+    {
+     "x": "2024",
+     "y": 88,
+     "y2": 68
+    },
+    {
+     "x": "2025",
+     "y": 83,
+     "y2": 67
+    }
+   ]
+  },
+  {
+   "navn": "Befolkningen",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 86
+    },
+    {
+     "x": "2023",
+     "y": 87
+    },
+    {
+     "x": "2024",
+     "y": 88
+    },
+    {
+     "x": "2025",
+     "y": 83
+    }
+   ]
+  }
+ ]
+}

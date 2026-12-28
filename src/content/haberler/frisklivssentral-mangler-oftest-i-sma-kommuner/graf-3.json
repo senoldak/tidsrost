@@ -1,0 +1,52 @@
+{
+ "tittel": "Tilbud i andre kommuner betyr mest i de minst sentrale",
+ "under": "Fra andel med egen sentral til andel med tilgang i egen eller annen kommune, etter sentralitet, 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "spenn",
+ "serier": [
+  {
+   "navn": "Tilbud i andre kommuner betyr mest i de minst sentrale",
+   "punkter": [
+    {
+     "x": "Mest sentrale",
+     "y": 100,
+     "y2": 100
+    },
+    {
+     "x": "Nest mest sentrale",
+     "y": 81,
+     "y2": 81
+    },
+    {
+     "x": "Mellomsentrale, øvre",
+     "y": 81,
+     "y2": 83
+    },
+    {
+     "x": "Mellomsentrale, nedre",
+     "y": 71,
+     "y2": 74
+    },
+    {
+     "x": "Nest minst sentrale",
+     "y": 62,
+     "y2": 64
+    },
+    {
+     "x": "Minst sentrale",
+     "y": 47,
+     "y2": 54
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Minst sentrale"
+  ]
+ }
+}

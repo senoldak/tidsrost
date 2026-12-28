@@ -1,0 +1,38 @@
+{
+ "tittel": "De fleste har egen frisklivssentral, men mange står uten",
+ "under": "Kommuner og bydeler i Oslo etter type tilgang, 2025",
+ "enhet": "Kommuner og bydeler i Oslo etter type tilgang, 2025",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Type tilgang",
+   "punkter": [
+    {
+     "x": "Egen sentral",
+     "y": 241
+    },
+    {
+     "x": "Bare i annen kommune",
+     "y": 13
+    },
+    {
+     "x": "Ingen tilgang",
+     "y": 117
+    }
+   ]
+  },
+  {
+   "navn": "I alt",
+   "punkter": [
+    {
+     "x": "I alt",
+     "y": 371
+    }
+   ]
+  }
+ ]
+}

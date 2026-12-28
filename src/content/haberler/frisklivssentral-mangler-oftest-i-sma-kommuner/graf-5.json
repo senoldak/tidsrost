@@ -1,0 +1,32 @@
+{
+ "tittel": "Mange bor i en kommune uten tilgang til frisklivssentral",
+ "under": "Bosatte i kommuner uten tilgang, 2025",
+ "enhet": "Bosatte i kommuner uten tilgang, 2025",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Uten tilgang",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Uten tilgang i 2025",
+     "y": 983453
+    }
+   ]
+  },
+  {
+   "navn": "Befolkningen i alt",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Befolkningen i alt",
+     "y": 5625230
+    }
+   ]
+  }
+ ]
+}

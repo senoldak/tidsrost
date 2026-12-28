@@ -1,0 +1,83 @@
+{
+ "tittel": "Møre og Romsdal ligger nederst blant fylkene, med Østfold rett over",
+ "under": "Andel kommuner med tilgang i 2025, ifølge Statistikkbanken, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Med tilgang",
+   "punkter": [
+    {
+     "x": "Oslo",
+     "y": 100
+    },
+    {
+     "x": "Vestfold",
+     "y": 100
+    },
+    {
+     "x": "Buskerud",
+     "y": 94
+    },
+    {
+     "x": "Rogaland",
+     "y": 87
+    },
+    {
+     "x": "Akershus",
+     "y": 81
+    },
+    {
+     "x": "Agder",
+     "y": 80
+    },
+    {
+     "x": "Innlandet",
+     "y": 72
+    },
+    {
+     "x": "Telemark",
+     "y": 71
+    },
+    {
+     "x": "Troms",
+     "y": 67
+    },
+    {
+     "x": "Vestland",
+     "y": 63
+    },
+    {
+     "x": "Finnmark",
+     "y": 61
+    },
+    {
+     "x": "Trøndelag",
+     "y": 55
+    },
+    {
+     "x": "Nordland",
+     "y": 54
+    },
+    {
+     "x": "Østfold",
+     "y": 50
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 48
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Møre og Romsdal"
+  ]
+ }
+}
