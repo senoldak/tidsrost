@@ -1,0 +1,39 @@
+{
+ "tittel": "Alle tre scenarioene ender med langt flere CPO-tilfeller enn utgangspunktet",
+ "under": "Modellerte tilfeller per år; tilfeller knyttet til ett bestemt land er holdt utenfor",
+ "enhet": "Modellerte tilfeller per år; tilfeller knyttet til ett bestemt land er holdt utenfor",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Tilfeller",
+   "punkter": [
+    {
+     "x": "Modellen for 2026",
+     "y": 278
+    },
+    {
+     "x": "Kontrollscenario 2039",
+     "y": 779
+    },
+    {
+     "x": "Historisk fortsettelse 2039",
+     "y": 995
+    },
+    {
+     "x": "Ugunstig scenario 2039",
+     "y": 1989
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Historisk fortsettelse 2039"
+  ]
+ }
+}

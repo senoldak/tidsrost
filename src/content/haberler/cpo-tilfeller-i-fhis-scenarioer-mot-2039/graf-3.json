@@ -1,0 +1,38 @@
+{
+ "tittel": "Det ugunstige scenarioet ligger mye lenger fra referansebanen enn kontrollscenarioet",
+ "under": "Modellerte tilfeller i sluttåret, fra kontrollscenarioet via referansebanen til det ugunstige",
+ "enhet": "Modellerte tilfeller i sluttåret, fra kontrollscenarioet via referansebanen til det ugunstige",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Avstander",
+   "punkter": [
+    {
+     "x": "Kontrollscenario",
+     "y": 779
+    },
+    {
+     "x": "Opp til referansebanen",
+     "y": 216
+    },
+    {
+     "x": "Videre til ugunstig",
+     "y": 994
+    }
+   ]
+  },
+  {
+   "navn": "Ugunstig scenario",
+   "punkter": [
+    {
+     "x": "Ugunstig scenario",
+     "y": 1989
+    }
+   ]
+  }
+ ]
+}

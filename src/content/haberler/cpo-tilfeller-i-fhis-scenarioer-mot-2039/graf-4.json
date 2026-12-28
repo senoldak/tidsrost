@@ -1,0 +1,34 @@
+{
+ "tittel": "Prediksjonsintervallet for referansebanen er bredere enn spennet mellom scenarioene",
+ "under": "Modellerte tilfeller i sluttåret; intervallet gjelder bare historisk fortsettelse",
+ "enhet": "Modellerte tilfeller i sluttåret; intervallet gjelder bare historisk fortsettelse",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "spenn",
+ "serier": [
+  {
+   "navn": "Prediksjonsintervallet for referansebanen er bredere enn spennet mellom scenarioene",
+   "punkter": [
+    {
+     "x": "Prediksjonsintervall",
+     "y": 461,
+     "y2": 1725,
+     "mal": 995
+    },
+    {
+     "x": "Scenarioene",
+     "y": 779,
+     "y2": 1989,
+     "mal": 995
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Prediksjonsintervall"
+  ]
+ }
+}

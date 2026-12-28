@@ -1,0 +1,43 @@
+{
+ "tittel": "Importen gir det største bidraget til økningen i referansebanen",
+ "under": "Modellerte tilfeller per år ved historisk fortsettelse, etter smittested",
+ "enhet": "Modellerte tilfeller per år ved historisk fortsettelse, etter smittested",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "Importerte",
+     "y": 165
+    },
+    {
+     "x": "Norge eller ukjent",
+     "y": 113
+    }
+   ]
+  },
+  {
+   "navn": "2039",
+   "punkter": [
+    {
+     "x": "Importerte",
+     "y": 564
+    },
+    {
+     "x": "Norge eller ukjent",
+     "y": 431
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Importerte"
+  ]
+ }
+}
