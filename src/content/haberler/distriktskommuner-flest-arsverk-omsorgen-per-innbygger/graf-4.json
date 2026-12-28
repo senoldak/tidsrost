@@ -1,0 +1,43 @@
+{
+ "tittel": "Finnmark har omtrent samme andel eldre som landet samlet",
+ "under": "Andel av innbyggerne på 80 år eller eldre, ved utgangen av året",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Loppa",
+     "y": 9.6
+    },
+    {
+     "x": "Innlandet",
+     "y": 6.5
+    },
+    {
+     "x": "Hele landet",
+     "y": 5.1
+    },
+    {
+     "x": "Finnmark",
+     "y": 5
+    },
+    {
+     "x": "Oslo",
+     "y": 3.5
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Finnmark"
+  ]
+ }
+}

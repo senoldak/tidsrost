@@ -1,0 +1,46 @@
+{
+ "tittel": "Regnet per bruker stiger ikke bemanningen jevnt mot distriktene",
+ "under": "Brukerrettede årsverk per bruker, median for kommunene i hver sentralitetsgruppe",
+ "enhet": "Brukerrettede årsverk per bruker, median for kommunene i hver sentralitetsgruppe",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Mest sentral",
+     "y": 0.55
+    },
+    {
+     "x": "Nest mest",
+     "y": 0.62
+    },
+    {
+     "x": "Tredje",
+     "y": 0.54
+    },
+    {
+     "x": "Fjerde",
+     "y": 0.54
+    },
+    {
+     "x": "Nest minst",
+     "y": 0.56
+    },
+    {
+     "x": "Minst sentral",
+     "y": 0.52
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Minst sentral"
+  ]
+ }
+}

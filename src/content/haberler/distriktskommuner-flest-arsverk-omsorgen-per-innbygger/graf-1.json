@@ -1,0 +1,46 @@
+{
+ "tittel": "Bemanningen per innbygger stiger for hvert trinn bort fra de mest sentrale kommunene",
+ "under": "Avtalte årsverk per titusen innbyggere, median for kommunene i hver sentralitetsgruppe",
+ "enhet": "Avtalte årsverk per titusen innbyggere, median for kommunene i hver sentralitetsgruppe",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Mest sentral",
+     "y": 218
+    },
+    {
+     "x": "Nest mest",
+     "y": 256
+    },
+    {
+     "x": "Tredje",
+     "y": 288
+    },
+    {
+     "x": "Fjerde",
+     "y": 337
+    },
+    {
+     "x": "Nest minst",
+     "y": 381
+    },
+    {
+     "x": "Minst sentral",
+     "y": 457
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Minst sentral"
+  ]
+ }
+}

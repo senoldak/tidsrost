@@ -1,0 +1,83 @@
+{
+ "tittel": "Finnmark har flest omsorgsårsverk målt mot folketallet",
+ "under": "Avtalte årsverk per titusen innbyggere, fylkene og Oslo",
+ "enhet": "Avtalte årsverk per titusen innbyggere, fylkene og Oslo",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Finnmark",
+     "y": 430
+    },
+    {
+     "x": "Innlandet",
+     "y": 373.2
+    },
+    {
+     "x": "Nordland",
+     "y": 364.8
+    },
+    {
+     "x": "Troms",
+     "y": 363.3
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 349.2
+    },
+    {
+     "x": "Telemark",
+     "y": 344.5
+    },
+    {
+     "x": "Vestfold",
+     "y": 330.8
+    },
+    {
+     "x": "Vestland",
+     "y": 313.2
+    },
+    {
+     "x": "Agder",
+     "y": 302.4
+    },
+    {
+     "x": "Østfold",
+     "y": 290.6
+    },
+    {
+     "x": "Buskerud",
+     "y": 282.8
+    },
+    {
+     "x": "Trøndelag",
+     "y": 278.2
+    },
+    {
+     "x": "Rogaland",
+     "y": 262
+    },
+    {
+     "x": "Akershus",
+     "y": 225
+    },
+    {
+     "x": "Oslo",
+     "y": 218
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Finnmark"
+  ]
+ }
+}

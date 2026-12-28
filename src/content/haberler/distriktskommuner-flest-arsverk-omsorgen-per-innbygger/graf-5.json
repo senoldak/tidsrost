@@ -1,0 +1,52 @@
+{
+ "tittel": "Spennet mellom kommunene er langt større i den minst sentrale gruppen enn i den mest sentrale",
+ "under": "Laveste og høyeste kommune i hver sentralitetsgruppe, avtalte årsverk per titusen innbyggere",
+ "enhet": "Laveste og høyeste kommune i hver sentralitetsgruppe, avtalte årsverk per titusen innbyggere",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "spenn",
+ "serier": [
+  {
+   "navn": "Spennet mellom kommunene er langt større i den minst sentrale gruppen enn i den mest sentrale",
+   "punkter": [
+    {
+     "x": "Mest sentral",
+     "y": 170.4,
+     "y2": 244.8
+    },
+    {
+     "x": "Nest mest",
+     "y": 168,
+     "y2": 369
+    },
+    {
+     "x": "Tredje",
+     "y": 173.9,
+     "y2": 423
+    },
+    {
+     "x": "Fjerde",
+     "y": 204.3,
+     "y2": 516.6
+    },
+    {
+     "x": "Nest minst",
+     "y": 239.9,
+     "y2": 721.8
+    },
+    {
+     "x": "Minst sentral",
+     "y": 278.9,
+     "y2": 702.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Minst sentral"
+  ]
+ }
+}
