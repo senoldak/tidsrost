@@ -25320,7 +25320,53 @@
     "medier:c4be33462fa6d7e8": "2026-12-28T11:01:08.033Z",
     "medier:65c0859207e6a436": "2026-12-28T11:01:08.033Z",
     "medier:ce53f954aaec5b07": "2026-12-28T11:01:08.033Z",
-    "medier:0cc83091dcc51628": "2026-12-28T11:01:08.033Z"
+    "medier:0cc83091dcc51628": "2026-12-28T11:01:08.033Z",
+    "medier:fa0d65079c03fdd3": "2026-12-28T13:01:13.660Z",
+    "medier:9f3c22ba6664dbd4": "2026-12-28T13:01:13.660Z",
+    "medier:72853c08b4761914": "2026-12-28T13:01:13.660Z",
+    "medier:7c307ae4670da27a": "2026-12-28T13:01:13.660Z",
+    "medier:30133974b6e128cc": "2026-12-28T13:01:13.660Z",
+    "medier:7a765a3b0dfbe1a2": "2026-12-28T13:01:13.660Z",
+    "medier:e45847e05bfd52d1": "2026-12-28T13:01:13.660Z",
+    "medier:9da1591367c7e49a": "2026-12-28T13:01:13.660Z",
+    "medier:f9bfe9b635577003": "2026-12-28T13:01:13.660Z",
+    "medier:ddad27863a8f7e29": "2026-12-28T13:01:13.660Z",
+    "medier:d9ae27d65dc5a376": "2026-12-28T13:01:13.660Z",
+    "medier:a8f8e00356e3054e": "2026-12-28T13:01:13.660Z",
+    "medier:02971bdf20c84982": "2026-12-28T13:01:13.660Z",
+    "medier:e4e00e60b22a1aa7": "2026-12-28T13:01:13.660Z",
+    "medier:858fab9be018fb1f": "2026-12-28T13:01:13.660Z",
+    "medier:0ffaae93e1ea169d": "2026-12-28T13:01:13.660Z",
+    "medier:206ca4b738e447f1": "2026-12-28T13:01:13.660Z",
+    "medier:510b0f08e0a85c32": "2026-12-28T13:01:13.660Z",
+    "medier:8ee12cf06c2a8d90": "2026-12-28T13:01:13.660Z",
+    "medier:4306b967392ecc42": "2026-12-28T13:01:13.660Z",
+    "medier:d9e1913a8d5a3603": "2026-12-28T13:01:13.660Z",
+    "medier:add6b2113c98715d": "2026-12-28T13:01:13.660Z",
+    "medier:c4671140023a892e": "2026-12-28T13:01:13.660Z",
+    "medier:3d6962546da84785": "2026-12-28T13:01:13.660Z",
+    "medier:f0cdf369e734ffe0": "2026-12-28T13:01:13.660Z",
+    "medier:1b21ff4ed8f185bd": "2026-12-28T13:01:13.660Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927": "2026-12-28T13:01:13.660Z",
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-vernesone-i-rogaland": "2026-12-28T13:01:13.660Z",
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/unntak-broyteutstyr/": "2026-12-28T13:01:13.660Z",
+    "handball:https://www.handball.no/nyheter/2026/12/elverum-snudde-nm-finalen-og-tok-seieren/": "2026-12-28T13:01:13.660Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169080": "2026-12-28T13:01:13.660Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892": "2026-12-28T13:01:13.660Z",
+    "medier:0481fe1ff1efbd1b": "2026-12-28T13:01:13.660Z",
+    "medier:30e35a67bff82649": "2026-12-28T13:01:13.660Z",
+    "medier:92d2711639ed53d7": "2026-12-28T13:01:13.660Z",
+    "medier:dd6e6b266a493fdc": "2026-12-28T13:01:13.660Z",
+    "medier:6cae15ec933a5134": "2026-12-28T13:01:13.660Z",
+    "regjeringen:3198599": "2026-12-28T13:01:13.660Z",
+    "medier:f215ddafeab88e3f": "2026-12-28T13:01:13.660Z",
+    "medier:af187c916a621954": "2026-12-28T13:01:13.660Z",
+    "medier:a91fc2e4d8c41fd3": "2026-12-28T13:01:13.660Z",
+    "medier:2f5319aad4ce1ee6": "2026-12-28T13:01:13.660Z",
+    "medier:6c4e714d33a64c4f": "2026-12-28T13:01:13.660Z",
+    "met:icing:yp:2026-12-28": "2026-12-28T13:01:13.660Z",
+    "met:icing:c2:2026-12-29": "2026-12-28T13:01:13.660Z",
+    "met:icing:lid:2026-12-29": "2026-12-28T13:01:13.660Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -25441,36 +25487,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:b1ea021cfb2700fa": {
-      "p": 66,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T13:03:06.367Z",
-      "k": "karar"
-    },
-    "medier:146a6afe749a6cc8": {
-      "p": 82,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T13:03:06.367Z",
-      "k": "karar"
-    },
-    "medier:375fcca647cbf021": {
-      "p": 54,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T13:03:06.367Z",
-      "k": "karar"
-    },
-    "regjeringen:3198537": {
-      "p": 57,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T13:03:06.367Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927": {
-      "p": 70,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-25T13:03:06.367Z",
-      "k": "karar"
-    },
     "medier:c629399300bad923": {
       "p": 64,
       "v": "ac46d0f9d66c",
@@ -26447,6 +26463,60 @@
       "p": 49,
       "v": "ac46d0f9d66c",
       "t": "2026-12-28T11:03:39.257Z",
+      "k": "karar"
+    },
+    "medier:f215ddafeab88e3f": {
+      "p": 83,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "medier:0481fe1ff1efbd1b": {
+      "p": 55,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "medier:dd6e6b266a493fdc": {
+      "p": 51,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "regjeringen:3198599": {
+      "p": 84,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-vernesone-i-rogaland": {
+      "p": 56,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/unntak-broyteutstyr/": {
+      "p": 52,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/elverum-snudde-nm-finalen-og-tok-seieren/": {
+      "p": 60,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169080": {
+      "p": 55,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892": {
+      "p": 48,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-28T13:03:04.303Z",
       "k": "karar"
     }
   }
