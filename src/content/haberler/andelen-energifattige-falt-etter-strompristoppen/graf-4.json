@@ -1,0 +1,39 @@
+{
+ "tittel": "Andelen over grensen steg i begge kildene, men mest i undersøkelsen",
+ "under": "Husholdninger over den faste grensen, bare strømutgifter, prosent; periodene overlapper bare delvis",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel over grensen",
+   "punkter": [
+    {
+     "x": "EU-SILC 2021",
+     "y": 3
+    },
+    {
+     "x": "EU-SILC 2022",
+     "y": 14.9
+    },
+    {
+     "x": "Registerdata 2020",
+     "y": 1.2
+    },
+    {
+     "x": "Registerdata 2021",
+     "y": 5.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "EU-SILC 2022"
+  ]
+ }
+}

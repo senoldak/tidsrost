@@ -1,0 +1,46 @@
+{
+ "tittel": "Gruppene med høye boutgifter vokste, mens de med lavere krympet",
+ "under": "Endring i andelen husholdninger etter boutgifter i prosent av inntekten, prosentpoeng",
+ "enhet": "Endring i andelen husholdninger etter boutgifter i prosent av inntekten, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "2021–2024",
+   "punkter": [
+    {
+     "x": "Under 10 %",
+     "y": -3.2
+    },
+    {
+     "x": "10–19 %",
+     "y": -5.1
+    },
+    {
+     "x": "20 % til under 30 %",
+     "y": -2.1
+    },
+    {
+     "x": "30–39 %",
+     "y": 4.2
+    },
+    {
+     "x": "40–59 %",
+     "y": 4.8
+    },
+    {
+     "x": "60 % eller mer",
+     "y": 1.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "40–59 %"
+  ]
+ }
+}

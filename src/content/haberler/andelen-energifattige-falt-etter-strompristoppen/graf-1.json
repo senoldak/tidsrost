@@ -1,0 +1,37 @@
+{
+ "tittel": "Andelen energifattige steg brått og falt i to trinn",
+ "under": "Husholdninger med energiutgifter over en tidel av kjøpekraften, prosent; omtrentlige nivåer etter måleår i EU-SILC",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Over den faste grensen",
+   "punkter": [
+    {
+     "x": "2020",
+     "y": 4
+    },
+    {
+     "x": "2021",
+     "y": 4
+    },
+    {
+     "x": "2022",
+     "y": 15
+    },
+    {
+     "x": "2023",
+     "y": 10
+    },
+    {
+     "x": "2024",
+     "y": 6
+    }
+   ]
+  }
+ ]
+}

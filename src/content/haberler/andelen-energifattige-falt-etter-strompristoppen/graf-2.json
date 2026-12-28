@@ -1,0 +1,34 @@
+{
+ "tittel": "Langt færre husholdninger brukte bare en liten del av inntekten på energi",
+ "under": "Andel husholdninger etter energiutgiftenes andel av disponibel inntekt, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "EU-SILC 2021",
+   "EU-SILC 2022"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Langt færre husholdninger brukte bare en liten del av inntekten på energi",
+   "punkter": [
+    {
+     "x": "Under 5 %",
+     "y": 81,
+     "y2": 54
+    },
+    {
+     "x": "10 % eller mer",
+     "y": 4,
+     "y2": 16
+    }
+   ]
+  }
+ ]
+}
