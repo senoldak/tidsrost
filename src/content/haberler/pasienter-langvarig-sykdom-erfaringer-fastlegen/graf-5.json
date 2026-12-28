@@ -1,0 +1,30 @@
+{
+ "tittel": "Koordinering og personsentrerte tjenester er målt bare i denne gruppen",
+ "under": "Skår i poeng. De to indikatorene har ulike regneregler",
+ "enhet": "Skår i poeng. De to indikatorene har ulike regneregler",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet (FHI)"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Skår",
+   "punkter": [
+    {
+     "x": "Koordinering og samhandling",
+     "y": 72.6
+    },
+    {
+     "x": "Personsentrerte tjenester",
+     "y": 67.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Koordinering og samhandling"
+  ]
+ }
+}

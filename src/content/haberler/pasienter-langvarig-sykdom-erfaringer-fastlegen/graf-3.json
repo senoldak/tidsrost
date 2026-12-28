@@ -1,0 +1,29 @@
+{
+ "tittel": "Litt over halvparten i gruppen har flere enn én tilstand",
+ "under": "Antall oppgitte langvarige helsetilstander, andel i gruppen i prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet (FHI)"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Én",
+     "y": 48.3
+    },
+    {
+     "x": "To",
+     "y": 30.3
+    },
+    {
+     "x": "Tre eller flere",
+     "y": 21.4
+    }
+   ]
+  }
+ ]
+}

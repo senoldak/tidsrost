@@ -1,0 +1,55 @@
+{
+ "tittel": "Muskel- og skjelettplager er den vanligste spesifiserte tilstanden",
+ "under": "Andel i gruppen med langvarig helsetilstand, prosent. Flere svar var mulig",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet (FHI)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Muskel- og skjelettplager",
+     "y": 36.9
+    },
+    {
+     "x": "Høyt blodtrykk",
+     "y": 29.1
+    },
+    {
+     "x": "Psykiske helseproblemer",
+     "y": 20.2
+    },
+    {
+     "x": "Astma eller annen lungesykdom",
+     "y": 13.2
+    },
+    {
+     "x": "Nevrologisk sykdom",
+     "y": 11.4
+    },
+    {
+     "x": "Hjertesykdom",
+     "y": 11.2
+    },
+    {
+     "x": "Diabetes",
+     "y": 9.7
+    },
+    {
+     "x": "Kreft",
+     "y": 6.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Muskel- og skjelettplager"
+  ]
+ }
+}

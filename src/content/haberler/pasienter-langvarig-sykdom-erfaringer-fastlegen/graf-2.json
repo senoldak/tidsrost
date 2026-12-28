@@ -1,0 +1,34 @@
+{
+ "tittel": "Hjelpen til å holde seg frisk får lavest skår",
+ "under": "Spørsmålene i indikatoren Mestring, alle som svarte, skår i poeng",
+ "enhet": "Spørsmålene i indikatoren Mestring, alle som svarte, skår i poeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet (FHI)"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Skår",
+   "punkter": [
+    {
+     "x": "Forstå plagene",
+     "y": 71.5
+    },
+    {
+     "x": "Mestre plagene",
+     "y": 69.3
+    },
+    {
+     "x": "Holde seg frisk",
+     "y": 67.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Holde seg frisk"
+  ]
+ }
+}
