@@ -1,0 +1,53 @@
+{
+ "tittel": "Over halvparten av de private årsverkene var uten helseutdanning",
+ "under": "Årsverk i hjemmetjenesten etter utdanningsnivå, prosent, 2024",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Kommunale",
+   "punkter": [
+    {
+     "x": "Høyere helsefag",
+     "y": 35.4
+    },
+    {
+     "x": "Videreg. helsefag",
+     "y": 39
+    },
+    {
+     "x": "Uten helsefag",
+     "y": 25.6
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Private",
+   "punkter": [
+    {
+     "x": "Høyere helsefag",
+     "y": 19.6
+    },
+    {
+     "x": "Videreg. helsefag",
+     "y": 17.3
+    },
+    {
+     "x": "Uten helsefag",
+     "y": 63.1
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Uten helsefag"
+  ]
+ }
+}

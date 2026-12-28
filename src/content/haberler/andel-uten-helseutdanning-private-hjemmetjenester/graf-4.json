@@ -1,0 +1,65 @@
+{
+ "tittel": "Private ligger høyere i alle gruppene uten helseutdanning",
+ "under": "Andel av alle årsverk, prosent, 2024",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Annen høyere",
+   "punkter": [
+    {
+     "x": "Kommunale",
+     "y": 6.1
+    },
+    {
+     "x": "Private",
+     "y": 18.6
+    }
+   ]
+  },
+  {
+   "navn": "Annen videregående",
+   "punkter": [
+    {
+     "x": "Kommunale",
+     "y": 7.8
+    },
+    {
+     "x": "Private",
+     "y": 21
+    }
+   ]
+  },
+  {
+   "navn": "Grunnskole",
+   "punkter": [
+    {
+     "x": "Kommunale",
+     "y": 10.7
+    },
+    {
+     "x": "Private",
+     "y": 20.1
+    }
+   ]
+  },
+  {
+   "navn": "Uspesifisert",
+   "punkter": [
+    {
+     "x": "Kommunale",
+     "y": 1
+    },
+    {
+     "x": "Private",
+     "y": 3.5
+    }
+   ]
+  }
+ ],
+ "bred": true
+}

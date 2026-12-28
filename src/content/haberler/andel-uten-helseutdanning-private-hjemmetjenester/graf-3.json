@@ -1,0 +1,49 @@
+{
+ "tittel": "Størst gap i tjenester for personer med bevegelseshemming",
+ "under": "Andel årsverk uten helse- og omsorgsutdanning etter målgruppe, prosent, 2024",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Kommunale",
+   "Private"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Størst gap i tjenester for personer med bevegelseshemming",
+   "punkter": [
+    {
+     "x": "Bevegelseshemming",
+     "y": 24.1,
+     "y2": 76.9
+    },
+    {
+     "x": "Utviklingshemming",
+     "y": 31.7,
+     "y2": 64.3
+    },
+    {
+     "x": "Psykisk helse og rus",
+     "y": 21.7,
+     "y2": 52.8
+    },
+    {
+     "x": "Utenfor målgruppene",
+     "y": 21.6,
+     "y2": 52.8
+    },
+    {
+     "x": "Eldre og demens",
+     "y": 22.7,
+     "y2": 52.2
+    }
+   ]
+  }
+ ]
+}

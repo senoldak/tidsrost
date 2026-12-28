@@ -1,0 +1,51 @@
+{
+ "tittel": "Avstanden er størst i rene ambulerende tjenester",
+ "under": "Privat minus kommunal andel årsverk uten helse- og omsorgsutdanning, prosentpoeng, 2024",
+ "enhet": "Privat minus kommunal andel årsverk uten helse- og omsorgsutdanning, prosentpoeng, 2024",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Forskjell",
+   "punkter": [
+    {
+     "x": "Kun boligbase",
+     "y": 22.2
+    },
+    {
+     "x": "Kun ambulerende",
+     "y": 51.6
+    },
+    {
+     "x": "Brukerstyrt assistanse (BPA)",
+     "y": 18
+    },
+    {
+     "x": "Enetiltak",
+     "y": 27.7
+    },
+    {
+     "x": "Flere typer i hjemmetjenesten",
+     "y": 35.2
+    },
+    {
+     "x": "Ansatte i flere kategorier",
+     "y": 21.3
+    },
+    {
+     "x": "Hjemmetjeneste og annen type",
+     "y": 27.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Kun ambulerende"
+  ]
+ }
+}

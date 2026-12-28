@@ -1,0 +1,41 @@
+{
+ "tittel": "Fagandelen i omsorgstjenesten har falt år for år",
+ "under": "Brukerrettede årsverk med helsefaglig utdanning, også institusjoner, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Med helsefaglig utdanning",
+   "punkter": [
+    {
+     "x": "2020",
+     "y": 74.9
+    },
+    {
+     "x": "2021",
+     "y": 74.8
+    },
+    {
+     "x": "2022",
+     "y": 74.4
+    },
+    {
+     "x": "2023",
+     "y": 73.7
+    },
+    {
+     "x": "2024",
+     "y": 72.7
+    },
+    {
+     "x": "2025",
+     "y": 72.4
+    }
+   ]
+  }
+ ]
+}
