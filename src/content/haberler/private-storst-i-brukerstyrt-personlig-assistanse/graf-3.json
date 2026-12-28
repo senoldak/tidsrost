@@ -1,0 +1,46 @@
+{
+ "tittel": "BPA er den største delen av de private årsverkene",
+ "under": "Andel av alle private årsverk i hjemmetjenesten, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Private årsverk",
+   "punkter": [
+    {
+     "x": "Kun boligbase",
+     "y": 21.9
+    },
+    {
+     "x": "Kun ambulerende",
+     "y": 17.5
+    },
+    {
+     "x": "BPA",
+     "y": 31.6
+    },
+    {
+     "x": "Enetiltak",
+     "y": 7.2
+    },
+    {
+     "x": "Flere typer",
+     "y": 13.3
+    },
+    {
+     "x": "Med annen tjeneste",
+     "y": 8.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "BPA"
+  ]
+ }
+}

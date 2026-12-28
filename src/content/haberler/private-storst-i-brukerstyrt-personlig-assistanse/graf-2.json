@@ -1,0 +1,45 @@
+{
+ "tittel": "Veksten i antall BPA-brukere har nesten stanset opp",
+ "under": "Brukere i løpet av året, kommunale og private leverandører samlet",
+ "enhet": "Brukere i løpet av året, kommunale og private leverandører samlet",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "BPA-brukere",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 4082
+    },
+    {
+     "x": "2020",
+     "y": 4164
+    },
+    {
+     "x": "2021",
+     "y": 4344
+    },
+    {
+     "x": "2022",
+     "y": 4593
+    },
+    {
+     "x": "2023",
+     "y": 4815
+    },
+    {
+     "x": "2024",
+     "y": 4980
+    },
+    {
+     "x": "2025",
+     "y": 4997
+    }
+   ]
+  }
+ ]
+}

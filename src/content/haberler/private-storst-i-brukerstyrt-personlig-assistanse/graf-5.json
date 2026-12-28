@@ -1,0 +1,90 @@
+{
+ "tittel": "I BPA har private en større andel av årsverkene enn av virksomhetene",
+ "under": "Privat andel av virksomheter og av årsverk etter virksomhetstype, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Kun boligbase",
+   "punkter": [
+    {
+     "x": "Virksomheter",
+     "y": 7.1
+    },
+    {
+     "x": "Årsverk",
+     "y": 7.5
+    }
+   ]
+  },
+  {
+   "navn": "Kun ambulerende",
+   "punkter": [
+    {
+     "x": "Virksomheter",
+     "y": 3.8
+    },
+    {
+     "x": "Årsverk",
+     "y": 9
+    }
+   ]
+  },
+  {
+   "navn": "BPA",
+   "punkter": [
+    {
+     "x": "Virksomheter",
+     "y": 75.9
+    },
+    {
+     "x": "Årsverk",
+     "y": 93.6
+    }
+   ]
+  },
+  {
+   "navn": "Enetiltak",
+   "punkter": [
+    {
+     "x": "Virksomheter",
+     "y": 54.6
+    },
+    {
+     "x": "Årsverk",
+     "y": 56.1
+    }
+   ]
+  },
+  {
+   "navn": "Flere typer",
+   "punkter": [
+    {
+     "x": "Virksomheter",
+     "y": 5.4
+    },
+    {
+     "x": "Årsverk",
+     "y": 8.2
+    }
+   ]
+  },
+  {
+   "navn": "Med annen tjeneste",
+   "punkter": [
+    {
+     "x": "Virksomheter",
+     "y": 4.8
+    },
+    {
+     "x": "Årsverk",
+     "y": 5.4
+    }
+   ]
+  }
+ ]
+}

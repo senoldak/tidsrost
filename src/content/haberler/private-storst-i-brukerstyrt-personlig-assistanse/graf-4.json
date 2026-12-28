@@ -1,0 +1,54 @@
+{
+ "tittel": "BPA veier tyngst hos de private, boligbasene hos kommunene",
+ "under": "Andel av sektorens egne årsverk etter virksomhetstype, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Kommunale",
+   "Private"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "BPA veier tyngst hos de private, boligbasene hos kommunene",
+   "punkter": [
+    {
+     "x": "Kun boligbase",
+     "y": 35.6,
+     "y2": 21.9
+    },
+    {
+     "x": "Kun ambulerende",
+     "y": 23.6,
+     "y2": 17.5
+    },
+    {
+     "x": "BPA",
+     "y": 0.3,
+     "y2": 31.6
+    },
+    {
+     "x": "Enetiltak",
+     "y": 0.8,
+     "y2": 7.2
+    },
+    {
+     "x": "Flere typer",
+     "y": 19.9,
+     "y2": 13.3
+    },
+    {
+     "x": "Med annen tjeneste",
+     "y": 19.9,
+     "y2": 8.5
+    }
+   ]
+  }
+ ]
+}
