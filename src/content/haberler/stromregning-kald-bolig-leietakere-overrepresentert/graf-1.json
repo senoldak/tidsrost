@@ -1,0 +1,77 @@
+{
+ "tittel": "Leietakere skiller seg mest ut blant dem som bare selv melder om problemer",
+ "under": "Andel av husholdningene i hver gruppe, prosent, 2021–2024 samlet. Eldre: den som svarte, er over sytti år",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Leier boligen",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 27
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 47
+    }
+   ]
+  },
+  {
+   "navn": "Lav inntekt",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 13
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 23
+    }
+   ]
+  },
+  {
+   "navn": "Sosialhjelp",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 3
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 16
+    }
+   ]
+  },
+  {
+   "navn": "Enslig forsørger",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 5
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 13
+    }
+   ]
+  },
+  {
+   "navn": "Eldre",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 14
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 6
+    }
+   ]
+  }
+ ]
+}

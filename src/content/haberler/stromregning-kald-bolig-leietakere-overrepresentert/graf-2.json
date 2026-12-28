@@ -1,0 +1,97 @@
+{
+ "tittel": "Eldre, aleneboende og eneboliger preger gruppen med bare objektive utslag",
+ "under": "Andel av husholdningene i hver gruppe etter indikatortype, prosent, 2021–2024 samlet. Eldre: over sytti år",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Eldre",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 14
+    },
+    {
+     "x": "Kun objektive",
+     "y": 32
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 6
+    },
+    {
+     "x": "Begge",
+     "y": 9
+    }
+   ]
+  },
+  {
+   "navn": "Aleneboende",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 41
+    },
+    {
+     "x": "Kun objektive",
+     "y": 66
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 44
+    },
+    {
+     "x": "Begge",
+     "y": 57
+    }
+   ]
+  },
+  {
+   "navn": "Enebolig",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 45
+    },
+    {
+     "x": "Kun objektive",
+     "y": 66
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 37
+    },
+    {
+     "x": "Begge",
+     "y": 57
+    }
+   ]
+  },
+  {
+   "navn": "Leier boligen",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 27
+    },
+    {
+     "x": "Kun objektive",
+     "y": 25
+    },
+    {
+     "x": "Kun subjektive",
+     "y": 47
+    },
+    {
+     "x": "Begge",
+     "y": 43
+    }
+   ]
+  }
+ ],
+ "bred": true
+}

@@ -1,0 +1,59 @@
+{
+ "tittel": "Enslige midt i livet mangler oftest råd til å holde boligen varm",
+ "under": "Andel personer på seksten år og over etter familiegruppe, prosent, 2026",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Uten råd til varme",
+   "punkter": [
+    {
+     "x": "Enslige 45–66 år",
+     "y": 3.6
+    },
+    {
+     "x": "Enslige forsørgere",
+     "y": 2.8
+    },
+    {
+     "x": "Enslige 25–44 år",
+     "y": 2
+    },
+    {
+     "x": "Enslige i pensjonsalder",
+     "y": 1.5
+    },
+    {
+     "x": "Yngre par uten barn",
+     "y": 1.5
+    },
+    {
+     "x": "Par med barn 0–6 år",
+     "y": 1
+    },
+    {
+     "x": "Par 45–66 år uten barn",
+     "y": 0.7
+    },
+    {
+     "x": "Par med barn 7–19 år",
+     "y": 0.4
+    },
+    {
+     "x": "Par i pensjonsalder uten barn",
+     "y": 0.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Enslige 45–66 år"
+  ]
+ }
+}

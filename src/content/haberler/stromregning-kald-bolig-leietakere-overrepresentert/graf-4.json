@@ -1,0 +1,40 @@
+{
+ "tittel": "Andelen som melder om problemer, steg og flatet deretter ut",
+ "under": "Husholdninger med betalingsproblemer eller uten råd til varme, prosent, egen beregning",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "2024",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 5.2
+    }
+   ]
+  },
+  {
+   "navn": "Tidligere år",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 3.3
+    },
+    {
+     "x": "2022",
+     "y": 4.9
+    },
+    {
+     "x": "2023",
+     "y": 5.3
+    }
+   ]
+  }
+ ]
+}

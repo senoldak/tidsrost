@@ -1,0 +1,59 @@
+{
+ "tittel": "Nesten samme strømutgift, men lavere inntekt for dem som bare selv melder om problemer",
+ "under": "Gjennomsnitt per husholdning etter indikatortype, kroner i faste priser, 2021–2024 samlet",
+ "enhet": "Gjennomsnitt per husholdning etter indikatortype, kroner i faste priser, 2021–2024 samlet",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Inntekt",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 807020
+    },
+    {
+     "x": "Objektive",
+     "y": 453757
+    },
+    {
+     "x": "Subjektive",
+     "y": 614408
+    },
+    {
+     "x": "Begge",
+     "y": 429135
+    }
+   ]
+  },
+  {
+   "navn": "Strøm",
+   "punkter": [
+    {
+     "x": "Ingen",
+     "y": 23431
+    },
+    {
+     "x": "Objektive",
+     "y": 47969
+    },
+    {
+     "x": "Subjektive",
+     "y": 24330
+    },
+    {
+     "x": "Begge",
+     "y": 49734
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Subjektive"
+  ]
+ }
+}
