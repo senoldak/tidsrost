@@ -1,0 +1,22 @@
+{
+ "tittel": "Flere ble meldt med CPE enn året før",
+ "under": "Endring i antall personer meldt med CPE fra 2023 til 2024, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Endring i meldte med CPE",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 18.6
+    }
+   ]
+  }
+ ]
+}

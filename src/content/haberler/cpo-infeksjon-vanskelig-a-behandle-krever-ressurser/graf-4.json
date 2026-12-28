@@ -1,0 +1,30 @@
+{
+ "tittel": "Utbruddene omfattet langt færre enn alle som ble meldt",
+ "under": "Personer i 2025. Tallene kommer fra to ulike meldesystemer og kan ikke leses som en andel",
+ "enhet": "Personer i 2025. Tallene kommer fra to ulike meldesystemer og kan ikke leses som en andel",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Personer",
+   "punkter": [
+    {
+     "x": "Meldt med CPO",
+     "y": 313
+    },
+    {
+     "x": "I utbrudd",
+     "y": 15
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "I utbrudd"
+  ]
+ }
+}

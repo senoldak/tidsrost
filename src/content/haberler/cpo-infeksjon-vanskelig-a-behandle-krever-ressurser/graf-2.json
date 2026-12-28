@@ -1,0 +1,39 @@
+{
+ "tittel": "CPE sto for klart flest meldte og flest infeksjoner",
+ "under": "Personer meldt i 2024, i alt og med infeksjon, etter bakteriegruppe",
+ "enhet": "Personer meldt i 2024, i alt og med infeksjon, etter bakteriegruppe",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Med infeksjon",
+   "Meldt i alt"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "CPE sto for klart flest meldte og flest infeksjoner",
+   "punkter": [
+    {
+     "x": "CPE",
+     "y": 100,
+     "y2": 274
+    },
+    {
+     "x": "Acinetobacter",
+     "y": 19,
+     "y2": 39
+    },
+    {
+     "x": "Pseudomonas",
+     "y": 15,
+     "y2": 25
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "tittel": "De fleste som ble meldt med CPO, var bærere",
+ "under": "Andel av personer meldt med CPO i 2025, prosent. Resten hadde ukjent infeksjonsstatus",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel av meldte",
+   "punkter": [
+    {
+     "x": "Bærere",
+     "y": 70
+    },
+    {
+     "x": "Med infeksjon",
+     "y": 26
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Med infeksjon"
+  ]
+ }
+}
