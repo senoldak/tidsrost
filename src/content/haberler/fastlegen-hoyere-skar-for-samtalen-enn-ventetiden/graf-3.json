@@ -1,0 +1,29 @@
+{
+ "tittel": "Langt fra alle får nok informasjon om medisinene sine",
+ "under": "Svar fra dem som bruker legemidler, etter svargruppe, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Svar",
+   "punkter": [
+    {
+     "x": "Ikke eller liten grad",
+     "y": 17.1
+    },
+    {
+     "x": "Noen grad",
+     "y": 27.7
+    },
+    {
+     "x": "Stor grad",
+     "y": 55.2
+    }
+   ]
+  }
+ ]
+}

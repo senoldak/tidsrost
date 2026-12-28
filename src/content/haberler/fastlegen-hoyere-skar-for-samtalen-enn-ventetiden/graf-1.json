@@ -1,0 +1,43 @@
+{
+ "tittel": "Tilgjengelighet får lavest skår av indikatorene",
+ "under": "Gjennomsnittlig indikatorskår i poeng, høyere er bedre",
+ "enhet": "Gjennomsnittlig indikatorskår i poeng, høyere er bedre",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Skår",
+   "punkter": [
+    {
+     "x": "Fastlegen",
+     "y": 78.1
+    },
+    {
+     "x": "Organisering og ansatte",
+     "y": 78
+    },
+    {
+     "x": "Erfart kvalitet",
+     "y": 73
+    },
+    {
+     "x": "Mestring",
+     "y": 69.4
+    },
+    {
+     "x": "Tilgjengelighet",
+     "y": 64.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Tilgjengelighet"
+  ]
+ }
+}

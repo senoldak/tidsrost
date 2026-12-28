@@ -1,0 +1,148 @@
+{
+ "tittel": "Medisininformasjon får de svakeste svarene om fastlegen",
+ "under": "Andel i hver svargruppe, prosent. Liten grad omfatter ikke i det hele tatt, stor grad omfatter svært stor",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Forstår legen",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 2.3
+    },
+    {
+     "x": "Noen grad",
+     "y": 7
+    },
+    {
+     "x": "Stor grad",
+     "y": 90.7
+    }
+   ]
+  },
+  {
+   "navn": "Faglig dyktig",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 2.8
+    },
+    {
+     "x": "Noen grad",
+     "y": 10.5
+    },
+    {
+     "x": "Stor grad",
+     "y": 86.7
+    }
+   ]
+  },
+  {
+   "navn": "Tar på alvor",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 4.1
+    },
+    {
+     "x": "Noen grad",
+     "y": 10.1
+    },
+    {
+     "x": "Stor grad",
+     "y": 85.8
+    }
+   ]
+  },
+  {
+   "navn": "Tar deg med",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 4.7
+    },
+    {
+     "x": "Noen grad",
+     "y": 14.2
+    },
+    {
+     "x": "Stor grad",
+     "y": 81.2
+    }
+   ]
+  },
+  {
+   "navn": "Viser interesse",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 6
+    },
+    {
+     "x": "Noen grad",
+     "y": 13.6
+    },
+    {
+     "x": "Stor grad",
+     "y": 80.4
+    }
+   ]
+  },
+  {
+   "navn": "Informasjon om helse",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 5.6
+    },
+    {
+     "x": "Noen grad",
+     "y": 16.4
+    },
+    {
+     "x": "Stor grad",
+     "y": 78
+    }
+   ]
+  },
+  {
+   "navn": "Nok tid",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 8.9
+    },
+    {
+     "x": "Noen grad",
+     "y": 19.2
+    },
+    {
+     "x": "Stor grad",
+     "y": 71.9
+    }
+   ]
+  },
+  {
+   "navn": "Om medisiner",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 17.1
+    },
+    {
+     "x": "Noen grad",
+     "y": 27.7
+    },
+    {
+     "x": "Stor grad",
+     "y": 55.2
+    }
+   ]
+  }
+ ]
+}

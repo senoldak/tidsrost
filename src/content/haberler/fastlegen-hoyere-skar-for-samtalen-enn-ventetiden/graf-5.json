@@ -1,0 +1,34 @@
+{
+ "tittel": "Vanlig time ligger lengst bak svarene om forståelig språk",
+ "under": "Avstand til andelen som forstår legen i stor eller svært stor grad, prosentpoeng",
+ "enhet": "Avstand til andelen som forstår legen i stor eller svært stor grad, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Avstand",
+   "punkter": [
+    {
+     "x": "Vanlig time",
+     "y": 46.1
+    },
+    {
+     "x": "Medisiner",
+     "y": 35.5
+    },
+    {
+     "x": "Nok tid",
+     "y": 18.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Vanlig time"
+  ]
+ }
+}

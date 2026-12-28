@@ -1,0 +1,39 @@
+{
+ "tittel": "Ventetiden på vanlig time får svakere svar enn på rask time",
+ "under": "Om ventetiden var akseptabel, andel i hver svargruppe, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Rask time",
+   "Vanlig time"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Ventetiden på vanlig time får svakere svar enn på rask time",
+   "punkter": [
+    {
+     "x": "Liten grad",
+     "y": 14.1,
+     "y2": 25.1
+    },
+    {
+     "x": "Noen grad",
+     "y": 16.8,
+     "y2": 30.3
+    },
+    {
+     "x": "Stor grad",
+     "y": 69.2,
+     "y2": 44.6
+    }
+   ]
+  }
+ ]
+}
