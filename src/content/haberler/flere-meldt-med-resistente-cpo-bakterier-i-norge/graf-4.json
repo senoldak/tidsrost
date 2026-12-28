@@ -1,0 +1,31 @@
+{
+ "tittel": "En større andel av de meldte var rapportert smittet i Norge",
+ "under": "Rapportert smittet i Norge, prosent av alle meldte med CPO",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Smittet i Norge",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 9.1
+    },
+    {
+     "x": "2025",
+     "y": 13.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

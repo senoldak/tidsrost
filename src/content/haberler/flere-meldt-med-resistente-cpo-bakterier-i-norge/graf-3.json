@@ -1,0 +1,38 @@
+{
+ "tittel": "Den prosentvise veksten i antall meldte har avtatt år for år",
+ "under": "Endring fra året før i antall meldte med CPO, prosent, regnet ut fra FHIs nettabell",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Vekst",
+   "punkter": [
+    {
+     "x": "2022",
+     "y": 158.6
+    },
+    {
+     "x": "2023",
+     "y": 38.7
+    },
+    {
+     "x": "2024",
+     "y": 16.3
+    },
+    {
+     "x": "2025",
+     "y": 6.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "tittel": "De fleste meldte var bærere av bakterien",
+ "under": "Status for personer meldt med CPO, prosent, FHIs risikovurdering",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Bærere",
+     "y": 70
+    },
+    {
+     "x": "Infeksjon",
+     "y": 26
+    },
+    {
+     "x": "Ukjent",
+     "y": 4
+    }
+   ]
+  }
+ ]
+}

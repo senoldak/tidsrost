@@ -1,0 +1,32 @@
+{
+ "tittel": "Langt flere ble meldt med CPO enn ti år tidligere",
+ "under": "Personer meldt med CPO i Norge, FHIs risikovurdering",
+ "enhet": "Personer meldt med CPO i Norge, FHIs risikovurdering",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "2025",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 313
+    }
+   ]
+  },
+  {
+   "navn": "Til sammenligning",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 44
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "tittel": "Flere hadde ukjent smittested enn antatt smitte i Norge",
+ "under": "Antatt smittested for meldte med CPO, prosent, FHIs årsrapport",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Utlandet",
+     "y": 64
+    },
+    {
+     "x": "Norge",
+     "y": 15
+    },
+    {
+     "x": "Ukjent",
+     "y": 21
+    }
+   ]
+  }
+ ]
+}
