@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-28T07:14:17.604Z",
+  "hentet": "2026-12-28T09:03:36.590Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -168,8 +168,8 @@
       "dager": [
         {
           "dato": "2026-12-28",
-          "nivaa": 3,
-          "tekst": "Mykje snø og vind gir auka skredfare. Unngå områder der det samlar seg fersk fokksnø."
+          "nivaa": 2,
+          "tekst": "Unngå områder der det samlar seg fersk fokksnø."
         },
         {
           "dato": "2026-12-29",
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-27T23:04:39.563Z"
+  "endret": "2026-12-28T09:03:36.590Z"
 }
