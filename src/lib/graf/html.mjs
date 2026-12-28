@@ -15,7 +15,7 @@ export function grafHtml(d, o = {}) {
   const json = JSON.stringify({ modus: t.modus, punkter: t.punkter, bredde: t.bredde, ramme: t.ramme ?? null }).replace(/</g, '\\u003c');
   const h = `h${nivaa}`;
   const deler = [
-    `<figure class="g-kort${bred ? ' g-bred' : ''}" data-graf tabindex="0">`,
+    `<figure class="g-kort${bred ? ' g-bred' : ''}${d.valg?.mork ? ' g-mork' : ''}" data-graf tabindex="0">`,
     '<figcaption>',
     `<${h} class="g-tittel${visTittel ? '' : ' sr-only'}">${esc(d.tittel)}</${h}>`,
     d.under && !bildetekst ? `<p class="g-under">${esc(d.under)}</p>` : '',

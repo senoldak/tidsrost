@@ -115,3 +115,6 @@ export function xEtiketter(etiketter, xAv, H, antall = 4) {
 export function svgKabuk(bredde, H, beskrivelse, innhold) {
   return `<svg viewBox="0 0 ${bredde} ${H}" class="g-svg" role="img" aria-label="${esc(beskrivelse)}">${innhold}</svg>`;
 }
+
+/** Birimli değer, sitenin yazımıyla (ipucu ve açıklama metni). */
+export const verdiTekst = (v, desimaler, enh) => `${tall(v, desimaler)}${enh}`;

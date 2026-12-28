@@ -12,7 +12,7 @@ const { bilde, navn, fylke, fylkeUrl } = Astro.props;
 ---
 
 <figure class="na-stedkart">
-  <img src={bilde.src} width={bilde.width} height={bilde.height} loading="lazy" decoding="async" alt={`Kart over ${navn}`} />
+  <img src={bilde.src} width={bilde.width} height={bilde.height} loading="lazy" decoding="async" alt={`Kart over ${navn}`} data-ipucu={fylke && fylke !== navn ? `${navn}\n${fylke}` : navn} />
   <figcaption>
     <span><b>{navn}</b>{fylke && fylke !== navn ? ` · ${fylke}` : ''}</span>
     {fylke && fylkeUrl && <a href={fylkeUrl}>Flere saker fra {fylke} →</a>}

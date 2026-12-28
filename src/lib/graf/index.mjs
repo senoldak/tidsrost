@@ -29,9 +29,16 @@ import * as smaa from './former/smaa.mjs';
 import * as nokkeltall from './former/nokkeltall.mjs';
 import * as minitabell from './former/minitabell.mjs';
 import * as bidrag from './former/bidrag.mjs';
+import * as kuler from './former/kuler.mjs';
+import * as malsoyle from './former/malsoyle.mjs';
+import * as andelsstripe from './former/andelsstripe.mjs';
+import * as stigning from './former/stigning.mjs';
+import * as plassering from './former/plassering.mjs';
+import * as sesong from './former/sesong.mjs';
+import { NYE } from './former/nye.mjs';
 
 /** @type {Record<string, { tegn: (d: import('./sema.mjs').GrafData, o?: { id?: string, bred?: boolean }) => import('./sema.mjs').Tegning }>} */
-export const FORMER = { linje, flate, soyle, avvik, rangering, smultring, maler, rutenett, prikksoyle, helning, manual, baand, spenn, stablet, gruppert, stabletflate, fremdrift, fossefall, varmekart, stripe, flyt, tre, kombi, spredning, radial, smaa, nokkeltall, minitabell, bidrag };
+export const FORMER = { linje, flate, soyle, avvik, rangering, smultring, maler, rutenett, prikksoyle, helning, manual, baand, spenn, stablet, gruppert, stabletflate, fremdrift, fossefall, varmekart, stripe, flyt, tre, kombi, spredning, radial, smaa, nokkeltall, minitabell, bidrag, kuler, malsoyle, andelsstripe, stigning, plassering, sesong, ...NYE };
 
 /** @param {import('./sema.mjs').GrafData} d @param {{ id?: string, bred?: boolean }} [o] */
 export function tegnGraf(d, o = {}) {

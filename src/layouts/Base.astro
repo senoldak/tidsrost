@@ -8,6 +8,8 @@ import Symbol from '../components/Symbol.astro';
 import SosialIkon from '../components/SosialIkon.astro';
 import { aktiveTemaer } from '../lib/temaer';
 import '../styles/global.css';
+import '../styles/ipucu.css';
+import '../styles/tablo-sirala.css';
 
 interface Props {
   title?: string;
@@ -371,5 +373,9 @@ const [nameHead, nameTail] = SITE.name.split('ø');
         Illustrasjon: Gudvangen<span class="fot-kreditt-lang"> i Nærøyfjorden</span>, etter Thomas Fearnley<span class="fot-kreditt-lang">, litografi i <i>Norge fremstillet i Tegninger</i></span> (1848).<span class="fot-kreditt-lang"> Fri for opphavsrett.</span>
       </p>
     </footer>
+    <script>
+      import '../lib/ipucu.mjs';
+      import '../lib/tablo-sirala.mjs';
+    </script>
   </body>
 </html>

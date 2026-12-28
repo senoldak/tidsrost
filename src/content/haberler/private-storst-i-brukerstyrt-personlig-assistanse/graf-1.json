@@ -1,0 +1,54 @@
+{
+ "tittel": "Bare i BPA og enetiltak har de private flest årsverk",
+ "under": "Årsverk etter virksomhetstype og eierforhold",
+ "enhet": "årsverk",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Kommunale",
+   "Private"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Bare i BPA og enetiltak har de private flest årsverk",
+   "punkter": [
+    {
+     "x": "Kun boligbase",
+     "y": 28487,
+     "y2": 2325
+    },
+    {
+     "x": "Kun ambulerende",
+     "y": 18849,
+     "y2": 1865
+    },
+    {
+     "x": "BPA",
+     "y": 227,
+     "y2": 3358
+    },
+    {
+     "x": "Enetiltak",
+     "y": 602,
+     "y2": 770
+    },
+    {
+     "x": "Flere typer",
+     "y": 15927,
+     "y2": 1415
+    },
+    {
+     "x": "Med annen tjeneste",
+     "y": 15921,
+     "y2": 904
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { grafForAvsnitt, kildeAvsnitt, satteriGraf } from './forklart.mjs';
@@ -109,4 +109,9 @@ test('satteriGraf: ilk H2 öncesindeki grafik başlığı H2, sonrakiler H3', as
   } finally {
     if (once !== undefined) process.env.GRAF_KART = once;
   }
+});
+
+test('astro.config: grafik eklentisi sözlükten önce (açıklamadaki sözlük düğmesi kartı resme düşürüyordu)', () => {
+  const c = readFileSync(new URL('../../../astro.config.mjs', import.meta.url), 'utf8');
+  assert.match(c, /hastPlugins: \[satteriGraf\(\)/);
 });

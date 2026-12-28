@@ -1,0 +1,49 @@
+{
+ "tittel": "Utviklingshemming utgjør over halvparten av de private årsverkene",
+ "under": "Andel av årsverkene i hver sektor etter målgruppe, prosent, 2024",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå (SSB)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Kommunale",
+   "Private"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Utviklingshemming utgjør over halvparten av de private årsverkene",
+   "punkter": [
+    {
+     "x": "Utviklingshemming",
+     "y": 37.3,
+     "y2": 53.5
+    },
+    {
+     "x": "Eldre og demens",
+     "y": 15.4,
+     "y2": 1.4
+    },
+    {
+     "x": "Psykisk helse og rus",
+     "y": 7.4,
+     "y2": 9
+    },
+    {
+     "x": "Bevegelseshemming",
+     "y": 2.6,
+     "y2": 17.3
+    },
+    {
+     "x": "Utenfor gruppene",
+     "y": 37.2,
+     "y2": 18.8
+    }
+   ]
+  }
+ ]
+}

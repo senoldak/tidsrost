@@ -1,0 +1,14 @@
+/* Çizim ipucu kutusu (src/lib/ipucu.mjs) */
+.ip-kutu {
+  position: fixed;
+  z-index: 60;
+  max-width: min(280px, calc(100vw - 16px));
+  padding: 6px 9px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 500 0.82rem/1.35 var(--frame);
+  white-space: pre-line;
+  pointer-events: none;
+}
+.ip-kutu[hidden] { display: none; }
+main [data-ipucu]:hover { filter: brightness(0.92); }

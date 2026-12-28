@@ -201,5 +201,6 @@ export default defineConfig({
   // Ordforklaringer (Bokmålsordboka): første forekomst av høyst tre ord i hver sak blir en knapp (src/lib/rehype-ord.mjs).
   // Astro 7 bruker Sätteri; markdown.rehypePlugins krever @astrojs/markdown-remark, så pluginen settes inn som hast-plugin.
   // Forklart-grafer: ./graf-N.svg med graf-N.json ved siden av blir et interaktivt kort (src/lib/graf/forklart.mjs).
-  markdown: { processor: satteri({ hastPlugins: [satteriOrd(ordbok), satteriGraf()] }) },
+  // Grafen må stå først: en ordforklaring i bildeteksten ville ellers stoppe kortet.
+  markdown: { processor: satteri({ hastPlugins: [satteriGraf(), satteriOrd(ordbok)] }) },
 });

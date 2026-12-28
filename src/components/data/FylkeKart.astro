@@ -22,7 +22,7 @@ const skala = kartSkala(maks);
       FYLKER.map((f) => {
         const v = verdier[f.kode] ?? 0;
         return (
-          <li class:list={['fk', `fk-${f.kode}`, `fk-t${trinn(v)}`]}>
+          <li class:list={['fk', `fk-${f.kode}`, `fk-t${trinn(v)}`]} data-ipucu={`${f.navn}: ${v}`}>
             <span class="fk-navn">{KORT[f.kode] ?? f.navn}</span>
             <span class="fk-tall">{v}</span>
           </li>

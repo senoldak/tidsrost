@@ -1,0 +1,19 @@
+/* Tablo başlığında sıralama düğmesi (src/lib/tablo-sirala.mjs). Ok yer kaplamaz: tablo ölçüsü değişmez. */
+.ts-dugme {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+.ts-dugme:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ts-dugme:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.ts-dugme::after { position: absolute; left: 100%; bottom: 0; margin-left: 1px; font-size: 0.75em; content: '↕'; opacity: 0.45; }
+[aria-sort='ascending'] > .ts-dugme::after { content: '↑'; opacity: 1; }
+[aria-sort='descending'] > .ts-dugme::after { content: '↓'; opacity: 1; }
+@media print { .ts-dugme::after { content: none; } }

@@ -1,5 +1,6 @@
 // Çizgi: tek ya da çok seri (en çok 3), basamak (valg.trapp), log eksen (valg.logAkse), hedef çizgisi ve vurgulu dönem.
 import { esc, etikettIndekser, kortNavn, fineTikker, kortEnhet, r2, skala, sti, tall, tekst, trappSti, tikkDesimaler } from '../felles.mjs';
+import { hendelser, merker } from './linjepynt.mjs';
 
 const B = 400, B_BRED = 900, H = 220, V = 40, S = 46, U = 14, A = 26;
 
@@ -52,6 +53,7 @@ export function tegn(d, o = {}) {
       if (m.tekst) deler.push(tekst((x0 + x1) / 2, U + 11, m.tekst, `class="g-periode-t" text-anchor="${(x0 + x1) / 2 > bredde - 70 ? 'end' : 'middle'}"`));
     }
   }
+  deler.push(hendelser(d, etiketter, x, U, H - A, bredde - S + 6));
   for (const m of maler) {
     deler.push(`<line class="g-mal" x1="${V}" x2="${bredde - S + 6}" y1="${y(m.y)}" y2="${y(m.y)}"/>`);
     deler.push(tekst(V + 4, y(m.y) - 5, m.tekst, 'class="g-mal-t"'));
@@ -81,6 +83,7 @@ export function tegn(d, o = {}) {
       deler.push(`<g class="g-serie g-s${si}"><path d="${yol(p.map((q, i) => (i <= prognoseI ? q : { ...q, y: null })))}"/>`);
       deler.push(`<path class="g-prognose" d="${yol(p.map((q, i) => (i >= prognoseI ? q : { ...q, y: null })))}"/>`);
     } else deler.push(`<g class="g-serie ${s.stil === 'esik' ? 'g-esik' : `g-s${si}`}"><path d="${yol(p)}"/>`);
+    deler.push(merker(d, p));
     const siste = [...s.punkter].map((q, i) => ({ q, i })).reverse().find(({ q }) => q.y !== null && q.y !== undefined);
     // Eşik serisi (hedef, sınır): kesik çizgi, sonunda yalnız adı.
     if (siste && s.stil === 'esik') deler.push(tekst(x(siste.i) - 2, y(siste.q.y) - 6, s.navn, 'text-anchor="end" class="g-esik-t"'));

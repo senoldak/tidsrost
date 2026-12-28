@@ -35,7 +35,13 @@ test('minitabell: satır başına etiket, değer, çubuk, işaretli değişim; s
   assert.match(t.svg, />−1,1 %</);
   assert.match(t.punkter[0].tekst, /^Buss\nPassasjerer: 391,2\nEndring: \+2,4 %/);
 });
-test('minitabell: iki seri ve aynı etiketler zorunlu', () => assert.match(validerGraf({ ...T, form: 'minitabell', enhet: '', serier: [{ navn: 'A', punkter: p([['a', 1]]) }] }).join(), /minitabell/));
+test('minitabell: üç seri ya da farklı etiketli iki seri reddedilir (tek seri düz tablodur)', () => {
+  const s = (navn, x) => ({ navn, punkter: p([[x, 1]]) });
+  const v = (serier) => validerGraf({ ...T, form: 'minitabell', enhet: '', serier }).join();
+  assert.equal(v([s('A', 'a')]), '');
+  assert.match(v([s('A', 'a'), s('B', 'b')]), /minitabell/);
+  assert.match(v([s('A', 'a'), s('B', 'a'), s('C', 'a')]), /minitabell/);
+});
 
 test('bidrag: parçalar sıfırdan birikerek, toplam satırı kanıttaki toplamla; değişim kipinde işaret ve ok', () => {
   const t = tegnGraf({ ...T, form: 'bidrag', enhet: 'prosentpoeng', desimaler: 1, serier: [

@@ -434,3 +434,41 @@ circle.g-pa,
   font-weight: 700;
   color: var(--muted);
 }
+
+/* Boncuk, eğim, sıralama, yıllar üst üste, olay notu, kareli nokta, koyu pano */
+.g-kuletraad { stroke: var(--g-bar); stroke-width: 2; }
+.g-stigning path, .g-stigning line { fill: none; stroke: var(--g-bar); stroke-width: 2; stroke-linejoin: round; }
+.g-stigning circle { fill: var(--g-bar); }
+.g-stigning.g-ut path, .g-stigning.g-ut line { stroke: var(--water); stroke-width: 3; }
+.g-stigning.g-ut circle { fill: var(--water); }
+.g-svg .g-stigning.g-ut text { fill: var(--ink); font-weight: 700; }
+.g-stigning.g-pa path, .g-stigning.g-pa line { stroke: var(--ink); }
+.g-stigning.g-pa circle { fill: var(--ink); stroke: none; }
+.g-stigning .g-treff { stroke: transparent !important; stroke-width: 14 !important; pointer-events: stroke; }
+.g-hendelse { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.g-svg .g-hendelse-t { fill: var(--ink); font-weight: 600; font-size: 11px; }
+.g-s0 .g-merke { fill: var(--water); }
+.g-s1 .g-merke { fill: var(--contour); }
+.g-s2 .g-merke { fill: var(--red); }
+.g-kort.g-mork { --paper: #0d3357; --ink: #ffffff; --muted: #bdd0e2; --rule: #2f5679; --hair: #2f5679; --water: #ffffff; --contour: #8fb8dc; --red: #ff8f7d; --warn: #f3c95b; padding: 16px; background: var(--paper); color: var(--ink); }
+
+/* Yeni biçimler: prizma ve silindir gölgesi, bağ bandı, mum, nokta dokusu, etiketli sütun */
+.g-skygge { fill: var(--ink); opacity: 0.24; pointer-events: none; }
+.g-lys { fill: var(--paper); opacity: 0.38; pointer-events: none; }
+.g-pa > .g-skygge, .g-pa > .g-lys, .g-pa > .g-spor { stroke: none; }
+.g-bro { opacity: 0.2; }
+.g-stasjon { stroke: var(--ink); stroke-width: 1.5; }
+.g-pa > .g-stasjon { stroke-width: 3; }
+.g-lysstake line { stroke: var(--water); stroke-width: 1.5; }
+.g-lysstake rect:not(.g-luft) { fill: var(--water); stroke: var(--water); stroke-width: 1.5; }
+.g-lysstake.g-ned line { stroke: var(--ink); }
+.g-lysstake.g-ned rect:not(.g-luft) { fill: var(--paper); stroke: var(--ink); }
+.g-nokkel .g-n-hul::before { height: 10px; box-sizing: border-box; background: var(--paper); border: 1.5px solid var(--ink); }
+.g-raster { fill: none; stroke: var(--water); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 0.01 6; opacity: 0.55; }
+.g-etikettlinje { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.g-merkelapp { fill: var(--paper); pointer-events: none; }
+.g-merkelapp-t { pointer-events: none; }
+.g-gren:not(.g-ut) path { stroke: var(--muted); }
+.g-gren:not(.g-ut) circle { fill: var(--muted); }
+.g-f-rk4 { fill: var(--red); }
+.g-nokkel .g-n-rk4::before { height: 10px; background: var(--red); }

@@ -1,0 +1,38 @@
+{
+ "tittel": "E. coli har fått en større andel av de meldte isolatene",
+ "under": "Andel av CPO-isolater meldt til MSIS, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "2019",
+   "punkter": [
+    {
+     "x": "E. coli",
+     "y": 38.7
+    },
+    {
+     "x": "Klebsiella pneumoniae",
+     "y": 25.2
+    }
+   ]
+  },
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "E. coli",
+     "y": 51
+    },
+    {
+     "x": "Klebsiella pneumoniae",
+     "y": 23.1
+    }
+   ]
+  }
+ ]
+}
