@@ -1,0 +1,70 @@
+{
+ "tittel": "Veksten i KPI har ligget under KPI-JA i hver måned det siste året",
+ "under": "Tolvmånedersvekst i KPI minus KPI-JA, prosentpoeng",
+ "enhet": "Tolvmånedersvekst i KPI minus KPI-JA, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Avstand",
+   "punkter": [
+    {
+     "x": "des. 2025",
+     "y": -0.3
+    },
+    {
+     "x": "jan. 2026",
+     "y": -1
+    },
+    {
+     "x": "feb. 2026",
+     "y": -0.9
+    },
+    {
+     "x": "mars 2026",
+     "y": -1.2
+    },
+    {
+     "x": "april 2026",
+     "y": -1.4
+    },
+    {
+     "x": "mai 2026",
+     "y": -1.6
+    },
+    {
+     "x": "juni 2026",
+     "y": -1.4
+    },
+    {
+     "x": "juli 2026",
+     "y": -1.6
+    },
+    {
+     "x": "aug. 2026",
+     "y": -1.7
+    },
+    {
+     "x": "sep. 2026",
+     "y": -1.8
+    },
+    {
+     "x": "okt. 2026",
+     "y": -1.5
+    },
+    {
+     "x": "nov. 2026",
+     "y": -2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "nov. 2026"
+  ]
+ }
+}
