@@ -1,0 +1,23 @@
+{
+  "dato": "2026-12-28",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2026-12-28T13:51:05.582Z",
+  "saker": [
+    {
+      "slug": "usa-har-gjennomfort-militaert-angrep-mot-cuba",
+      "tittel": "USA har gjennomført militært angrep mot Cuba",
+      "ingress": "USA har angrepet et militæranlegg og et marineverft i Havanna. Cubanske myndigheter fordømmer angrepet som et brudd på folkeretten."
+    },
+    {
+      "slug": "asylintervjuer-kan-bli-brukt-til-a-trene-kunstig-intelligens",
+      "tittel": "Asylintervjuer kan bli brukt til å trene kunstig intelligens",
+      "ingress": "Fra 2027 får utlendingsmyndighetene lov til å benytte sensitive opplysninger fra asylsøkere for å utvikle nye IT-verktøy. Norges Kristne Råd frykter konsekvensene."
+    },
+    {
+      "slug": "kort-fortalt-28-desember-2026",
+      "tittel": "Kort fortalt 28. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 28. desember 2026, med lenke til hele saken hos avsenderen."
+    }
+  ]
+}
