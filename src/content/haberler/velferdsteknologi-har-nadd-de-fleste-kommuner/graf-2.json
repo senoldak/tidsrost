@@ -1,0 +1,32 @@
+{
+ "tittel": "Flere kommuner har tatt i bruk mer enn trygghetsalarm",
+ "under": "Andel kommuner med velferdsteknologi utover trygghetsalarm, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Helsedirektoratet"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "2024",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 78
+    }
+   ]
+  },
+  {
+   "navn": "Tidligere",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "2020",
+     "y": 54
+    }
+   ]
+  }
+ ]
+}

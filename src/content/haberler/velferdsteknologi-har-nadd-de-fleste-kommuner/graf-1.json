@@ -1,0 +1,25 @@
+{
+ "tittel": "De fleste kommunene hadde mottakere av nyere velferdsteknologi",
+ "under": "Andel av kommunene, prosent. Trygghetsalarm er holdt utenfor",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Helsedirektoratet, Regjeringen"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Kommuner",
+   "punkter": [
+    {
+     "x": "Med mottakere",
+     "y": 82.9
+    },
+    {
+     "x": "Uten mottakere",
+     "y": 17.1
+    }
+   ]
+  }
+ ]
+}

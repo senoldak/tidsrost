@@ -1,0 +1,90 @@
+{
+ "tittel": "Nordland ligger over landsgjennomsnittet, Troms og Finnmark under",
+ "under": "Brukere av digitalt tilsyn per tusen innbyggere, ved utgangen av året",
+ "enhet": "Brukere av digitalt tilsyn per tusen innbyggere, ved utgangen av året",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Digitalt tilsyn",
+   "punkter": [
+    {
+     "x": "Østfold",
+     "y": 0.5
+    },
+    {
+     "x": "Akershus",
+     "y": 1.1
+    },
+    {
+     "x": "Oslo",
+     "y": 3.8
+    },
+    {
+     "x": "Innlandet",
+     "y": 4
+    },
+    {
+     "x": "Buskerud",
+     "y": 3.2
+    },
+    {
+     "x": "Vestfold",
+     "y": 1.2
+    },
+    {
+     "x": "Telemark",
+     "y": 2.3
+    },
+    {
+     "x": "Agder",
+     "y": 2.4
+    },
+    {
+     "x": "Rogaland",
+     "y": 5.4
+    },
+    {
+     "x": "Vestland",
+     "y": 1.6
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 3.8
+    },
+    {
+     "x": "Trøndelag",
+     "y": 1.4
+    },
+    {
+     "x": "Nordland",
+     "y": 3.7
+    },
+    {
+     "x": "Troms",
+     "y": 2
+    },
+    {
+     "x": "Finnmark",
+     "y": 1.3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Nordland"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 2.6,
+   "tekst": "Hele landet: 2,6"
+  }
+ ]
+}

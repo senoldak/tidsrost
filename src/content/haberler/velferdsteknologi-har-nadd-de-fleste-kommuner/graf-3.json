@@ -1,0 +1,38 @@
+{
+ "tittel": "Digitalt tilsyn har vokst raskest, trygghetsalarmen saktest",
+ "under": "Endring i antall brukere fra 2022 til 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Digitalt tilsyn",
+     "y": 85.5
+    },
+    {
+     "x": "Medisineringsstøtte",
+     "y": 76
+    },
+    {
+     "x": "Lokalisering",
+     "y": 47.6
+    },
+    {
+     "x": "Trygghetsalarm",
+     "y": 14.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Digitalt tilsyn"
+  ]
+ }
+}

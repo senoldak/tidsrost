@@ -1,0 +1,77 @@
+{
+ "tittel": "Bruken er klart høyest blant de eldste",
+ "under": "Brukere per tusen innbyggere i hver aldersgruppe, ved utgangen av året",
+ "enhet": "Brukere per tusen innbyggere i hver aldersgruppe, ved utgangen av året",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "0–49 år",
+   "punkter": [
+    {
+     "x": "Digitalt tilsyn",
+     "y": 0.2
+    },
+    {
+     "x": "Medisineringsstøtte",
+     "y": 0.2
+    }
+   ]
+  },
+  {
+   "navn": "50–66 år",
+   "punkter": [
+    {
+     "x": "Digitalt tilsyn",
+     "y": 0.7
+    },
+    {
+     "x": "Medisineringsstøtte",
+     "y": 0.9
+    }
+   ]
+  },
+  {
+   "navn": "67–79 år",
+   "punkter": [
+    {
+     "x": "Digitalt tilsyn",
+     "y": 5
+    },
+    {
+     "x": "Medisineringsstøtte",
+     "y": 3.6
+    }
+   ]
+  },
+  {
+   "navn": "80–89 år",
+   "punkter": [
+    {
+     "x": "Digitalt tilsyn",
+     "y": 24.7
+    },
+    {
+     "x": "Medisineringsstøtte",
+     "y": 14.7
+    }
+   ]
+  },
+  {
+   "navn": "Nitti år og eldre",
+   "punkter": [
+    {
+     "x": "Digitalt tilsyn",
+     "y": 79.9
+    },
+    {
+     "x": "Medisineringsstøtte",
+     "y": 31.9
+    }
+   ]
+  }
+ ]
+}
