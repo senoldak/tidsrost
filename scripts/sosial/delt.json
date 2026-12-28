@@ -1,31 +1,5 @@
 {
   "_sinir": {},
-  "losavgifter-og-sikkerhetsavgifter-endres-fra-2027": {
-    "tarih": "2026-12-21T17:13:06.645Z",
-    "ig_post": "18092715188651205",
-    "zaman": {
-      "ig_post": "2026-12-21T17:13:19.363Z"
-    },
-    "ig_story": "18457271734127931",
-    "fb_post": "1343803192154866_122126413857509504",
-    "fb_story": "1899524581388383"
-  },
-  "hoyesterett-gir-petter-stordalen-fullt-medhold-i-skattetvist": {
-    "tarih": "2026-12-21T17:13:59.607Z",
-    "ig_post": "18134217769846134",
-    "zaman": {
-      "ig_post": "2026-12-21T17:14:12.409Z"
-    },
-    "ig_story": "18019548755995537",
-    "fb_post": "1343803192154866_122126414289509504",
-    "fb_story": "1234355509254706",
-    "ig_reels": "18064090253558596",
-    "fb_reels": "1529776582366150",
-    "reels": {
-      "gun": "2026-12-22",
-      "dilim": "morgen"
-    }
-  },
   "finnmarkssykehuset-oker-beredskapen-etter-opphopning-av-pasienter": {
     "tarih": "2026-12-22T15:12:19.123Z",
     "ig_post": "18393066613238172",
@@ -311,6 +285,10 @@
     "reels": {
       "gun": "2026-12-28",
       "dilim": "kveld"
+    },
+    "ig_post": "18364032760169855",
+    "zaman": {
+      "ig_post": "2026-12-28T19:54:57.688Z"
     }
   },
   "kontanter-i-norge-realverdien-halvert-siden-2008": {
@@ -322,13 +300,21 @@
     },
     "fb_post": "1343803192154866_122127717291509504",
     "ig_story": "18357059368255878",
-    "fb_story": "1698501228691684"
+    "fb_story": "1698501228691684",
+    "ig_post": "18119750891159504",
+    "zaman": {
+      "ig_post": "2026-12-28T19:55:25.228Z"
+    }
   },
   "kpi-jae-over-inflasjonsmalet-siden-2022": {
     "tarih": "2026-12-28T09:33:42.351Z",
     "ig_story": "18132569758916937",
     "fb_post": "1343803192154866_122127717405509504",
-    "fb_story": "1807647863646660"
+    "fb_story": "1807647863646660",
+    "ig_post": "18113471222363033",
+    "zaman": {
+      "ig_post": "2026-12-28T19:55:51.012Z"
+    }
   },
   "kpi-november-2026-avgifter-stotte-prisvekst": {
     "tarih": "2026-12-28T09:34:15.549Z",
