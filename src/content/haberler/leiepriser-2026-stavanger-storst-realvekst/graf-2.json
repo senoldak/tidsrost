@@ -1,0 +1,54 @@
+{
+ "tittel": "Leien i Stavanger falt i flere år etter en topp",
+ "under": "Predikert månedsleie for toroms, løpende kroner. Perioden før bruddet i tallserien ved kommunereformen",
+ "enhet": "Predikert månedsleie for toroms, løpende kroner. Perioden før bruddet i tallserien ved kommunereformen",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Månedsleie",
+   "punkter": [
+    {
+     "x": "2012",
+     "y": 8270
+    },
+    {
+     "x": "2013",
+     "y": 8800
+    },
+    {
+     "x": "2014",
+     "y": 9500
+    },
+    {
+     "x": "2015",
+     "y": 9800
+    },
+    {
+     "x": "2016",
+     "y": 9000
+    },
+    {
+     "x": "2017",
+     "y": 8400
+    },
+    {
+     "x": "2018",
+     "y": 8300
+    },
+    {
+     "x": "2019",
+     "y": 8500
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2015"
+  ]
+ }
+}

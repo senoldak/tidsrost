@@ -1,0 +1,50 @@
+{
+ "tittel": "Betalt husleie har steget mindre enn konsumprisene",
+ "under": "Endring fra 2020 til 2026 i prosent, løpende kroner. Områdene gjelder nye kontrakter for toroms",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Stavanger",
+     "y": 47.2
+    },
+    {
+     "x": "Oslo sentrum/Frogner",
+     "y": 38.1
+    },
+    {
+     "x": "Bergenhus",
+     "y": 34.3
+    },
+    {
+     "x": "Trondheim Midtbyen",
+     "y": 28.3
+    },
+    {
+     "x": "Betalt husleie i KPI",
+     "y": 21.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Betalt husleie i KPI"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 26.9,
+   "tekst": "KPI i alt: 26,9 %"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "tittel": "Leien har vokst mest i Stavanger når prisveksten er trukket fra",
+ "under": "Predikert månedsleie for toroms på femti kvadratmeter, ny kontrakt, leien fra 2020 omregnet til kroneverdien i 2026",
+ "enhet": "Predikert månedsleie for toroms på femti kvadratmeter, ny kontrakt, leien fra 2020 omregnet til kroneverdien i 2026",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2020",
+   "2026"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Leien har vokst mest i Stavanger når prisveksten er trukket fra",
+   "punkter": [
+    {
+     "x": "Stavanger",
+     "y": 11293,
+     "y2": 13100
+    },
+    {
+     "x": "Kristiansand",
+     "y": 10278,
+     "y2": 11300
+    },
+    {
+     "x": "Oslo sentrum/Frogner",
+     "y": 15988,
+     "y2": 17400
+    },
+    {
+     "x": "Oslo Grorud m.fl.",
+     "y": 14084,
+     "y2": 15300
+    },
+    {
+     "x": "Bergen øvrige",
+     "y": 11800,
+     "y2": 12800
+    },
+    {
+     "x": "Tromsø",
+     "y": 13196,
+     "y2": 14200
+    },
+    {
+     "x": "Bergenhus",
+     "y": 13323,
+     "y2": 14100
+    },
+    {
+     "x": "Trondheim Midtbyen",
+     "y": 13450,
+     "y2": 13600
+    },
+    {
+     "x": "Trondheim Heimdal m.fl.",
+     "y": 12562,
+     "y2": 12600
+    }
+   ]
+  }
+ ]
+}
