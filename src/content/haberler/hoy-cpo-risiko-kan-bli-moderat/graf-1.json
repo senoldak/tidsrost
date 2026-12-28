@@ -1,0 +1,34 @@
+{
+ "tittel": "Tilfellene øker i begge framskrivingene, men mindre med styrket innsats",
+ "under": "Framskrevet antall tilfeller per år, i startåret og sluttåret",
+ "enhet": "Framskrevet antall tilfeller per år, i startåret og sluttåret",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "2026",
+   "2039"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Tilfellene øker i begge framskrivingene, men mindre med styrket innsats",
+   "punkter": [
+    {
+     "x": "Historisk fortsettelse",
+     "y": 278,
+     "y2": 995
+    },
+    {
+     "x": "Kontrollscenario",
+     "y": 278,
+     "y2": 779
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tittel": "Det ugunstige scenarioet ligger over spennet for historisk fortsettelse",
+ "under": "Framskrevet antall tilfeller per år i sluttåret, med grensene i prediksjonsintervallet",
+ "enhet": "Framskrevet antall tilfeller per år i sluttåret, med grensene i prediksjonsintervallet",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Tilfeller",
+   "punkter": [
+    {
+     "x": "Nedre grense, historisk",
+     "y": 461
+    },
+    {
+     "x": "Kontrollscenario",
+     "y": 779
+    },
+    {
+     "x": "Historisk fortsettelse",
+     "y": 995
+    },
+    {
+     "x": "Øvre grense, historisk",
+     "y": 1725
+    },
+    {
+     "x": "Ugunstig scenario",
+     "y": 1989
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Historisk fortsettelse"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "tittel": "De fleste meldte var bærere",
+ "under": "Personer meldt med CPO etter infeksjonsstatus, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Meldte",
+   "punkter": [
+    {
+     "x": "Bærere",
+     "y": 70
+    },
+    {
+     "x": "Infeksjon",
+     "y": 26
+    },
+    {
+     "x": "Ukjent",
+     "y": 4
+    }
+   ]
+  }
+ ]
+}

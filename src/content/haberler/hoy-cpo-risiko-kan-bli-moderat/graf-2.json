@@ -1,0 +1,22 @@
+{
+ "tittel": "Over halvparten av de framskrevne tilfellene er importert",
+ "under": "Importerte tilfeller som andel av alle i sluttåret ved historisk fortsettelse, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Folkehelseinstituttet"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Importert andel",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2039",
+     "y": 56.7
+    }
+   ]
+  }
+ ]
+}
