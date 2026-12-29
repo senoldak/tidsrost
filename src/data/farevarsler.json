@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-29T13:07:43.293Z",
+  "hentet": "2026-12-29T15:09:33.187Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-29T13:05:59+00:00",
+  "sistEndretHosMet": "2026-12-29T15:09:03+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261229100000.0839_7_0",
@@ -114,19 +114,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261228065447.008",
-      "niva": "gult",
-      "hendelse": "Kraftig snøfokk",
-      "omrade": "Deler av fjellet i Sør-Norge",
-      "domene": "land",
-      "start": "2026-12-28T00:00:00+00:00",
-      "slutt": "2026-12-29T15:00:00+00:00",
-      "beskrivelse": "Det ventes lokal snøfokk på fjellovergangene over ca. 400-800 m på grunn av kraftig vind fra vest og lokalt mye snø. Det blir synkende snøgrense fra mandag ettermiddag. Fra tirsdag kveld ettermiddag minker vinden.",
-      "konsekvenser": "Lokalt vanskelig kjøreforhold: Snøfokk gir stedvis redusert sikt og snø som pakker seg i veibanen. Veier kan bli stengt og kolonnekjøring kan bli innført på kort varsel. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme. Kle deg etter forholdene: Snø og vind kan gjøre det vanskelig å bevege seg utendørs.",
-      "rad": "Lokalt vanskelig kjøreforhold: Bruk riktige dekk og kjør etter forholdene. Beregn ekstra tid til transport og kjøring. Følg råd og sjekk status fra transportaktører. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører. Kle deg etter forholdene: Unngå unødvendig ferdsel på utsatte steder, og kle deg etter forholdene.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/snofokk"
-    },
-    {
       "id": "2.49.0.1.578.0.20261228195612.067",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -150,19 +137,6 @@
       "beskrivelse": "Fra mandag kveld vest og sørvest stiv og periodevis sterk kuling 20 m/s.",
       "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261229051651.080",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Svenskegrensa - Stavern",
-      "domene": "hav",
-      "start": "2026-12-28T23:00:00+00:00",
-      "slutt": "2026-12-29T15:00:00+00:00",
-      "beskrivelse": "I dag, tirsdag, fortsatt vestlig periodevis stiv kuling 15 m/s, i ettermiddag minkende.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
@@ -257,5 +231,5 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     }
   ],
-  "endret": "2026-12-29T13:07:43.293Z"
+  "endret": "2026-12-29T15:09:33.187Z"
 }
