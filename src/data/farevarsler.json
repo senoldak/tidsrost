@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-29T01:06:34.159Z",
+  "hentet": "2026-12-29T07:08:34.210Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-29T01:05:06+00:00",
+  "sistEndretHosMet": "2026-12-29T07:08:10+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261228220000.0839_7_0",
@@ -86,19 +86,6 @@
       "konsekvenser": "Stor fare for at småbåter kan synke: Det ventes sterk isvekst på fronten/styrhuset til båten. Det er stor fare for at båten mister stabilitet, velter og synker. Sterk isvekst kan gjøre det vanskelig å få fjernet isen raskt nok før uhellet er ute. Kraftig isvekst på overflater: Det er stor risiko for en betydelig mengde is på overflater på båter som ferdes i området. Isen vil føre til glatte dekk, gelender og stiger, og operasjoner utendørs blir utfordrende. Redningsutstyr kan bli påvirket: Nedising av redningsteknisk utstyr kan forekomme, og isingen kan ødelegge samband- og kommunikasjonsutstyr.",
       "rad": "Kraftig isvekst på overflater: Fjern is raskt fra båten.",
       "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.20261228080053.098",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Torsvåg - Fruholmen",
-      "domene": "hav",
-      "start": "2026-12-27T09:00:00+00:00",
-      "slutt": "2026-12-29T02:00:00+00:00",
-      "beskrivelse": "I formiddag, mandag, økning til sørvest stiv og periodevis sterk kuling 20 m/s. Natt til tirsdag minkende.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
       "id": "2.49.0.1.578.0.20261228074805.024",
@@ -192,32 +179,6 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
     },
     {
-      "id": "2.49.0.1.578.0.20261228092908.077",
-      "niva": "gult",
-      "hendelse": "Mye regn",
-      "omrade": "Deler av Vesterålen og Troms",
-      "domene": "land",
-      "start": "2026-12-28T06:00:00+00:00",
-      "slutt": "2026-12-29T06:00:00+00:00",
-      "beskrivelse": "Fra mandag morgen til tirsdag morgen ventes det mye regn i deler av Vesterålen og Troms, lokalt 30-50 mm i løpet av 12 til 24 timer. Størst intensitet ventes mandag ettermiddag. Snøgrensen vil variere mellom omtrent 200 og 600 meter.",
-      "konsekvenser": "Overvann kan forekomme: Det kan bli overvann i tettbygde områder. Våt is i veibanen: Veibanen kan lokalt bli dekket av våt is.",
-      "rad": "Overvann kan forekomme: Vurder å rense stikkrenner og avløp slik at vannet kan renne unna. Våt is i veibanen: Tilpass farten og kjør etter forholdene.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/farevarsel-for-nedbor"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261228075536.052",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Fruholmen - Slettnes fyr",
-      "domene": "hav",
-      "start": "2026-12-28T11:00:00+00:00",
-      "slutt": "2026-12-29T07:00:00+00:00",
-      "beskrivelse": "I ettermiddag, mandag, økning til sørvest stiv og periodevis sterk kuling 20 m/s. Tirsdag morgen minkende.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.20261228195612.067",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -257,40 +218,14 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261228220000.7083_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Nordbanken",
-      "domene": "hav",
-      "start": "2026-12-28T22:00:00+00:00",
-      "slutt": "2026-12-29T04:00:00+00:00",
-      "beskrivelse": "Sørvest sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.261228220000.0818_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Ytre Skagerrak",
-      "domene": "hav",
-      "start": "2026-12-28T22:00:00+00:00",
-      "slutt": "2026-12-29T03:00:00+00:00",
-      "beskrivelse": "Vestlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.20261228115522.097",
+      "id": "2.49.0.1.578.0.20261229051651.080",
       "niva": "gult",
       "hendelse": "Kuling",
       "omrade": "Svenskegrensa - Stavern",
       "domene": "hav",
       "start": "2026-12-28T23:00:00+00:00",
-      "slutt": "2026-12-29T06:00:00+00:00",
-      "beskrivelse": "Fra sent mandag kveld vestlig periodevis stiv kuling 15 m/s, minkende tirsdag morgen.",
+      "slutt": "2026-12-29T15:00:00+00:00",
+      "beskrivelse": "I dag, tirsdag, fortsatt vestlig periodevis stiv kuling 15 m/s, i ettermiddag minkende.",
       "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
       "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
@@ -322,19 +257,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.261228220000.0817_1_0",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Indre Skagerrak",
-      "domene": "hav",
-      "start": "2026-12-29T03:00:00+00:00",
-      "slutt": "2026-12-29T03:00:00+00:00",
-      "beskrivelse": "Vestlig sterk kuling 20 m/s.",
-      "konsekvenser": "Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Ikke dra ut i småbåt: Det er farlig å være ute i småbåt.",
-      "web": null
-    },
-    {
       "id": "2.49.0.1.578.0.261228220000.0835_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -361,5 +283,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-29T01:06:34.159Z"
+  "endret": "2026-12-29T07:08:34.210Z"
 }
