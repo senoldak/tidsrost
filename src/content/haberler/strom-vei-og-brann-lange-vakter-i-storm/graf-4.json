@@ -1,0 +1,30 @@
+{
+ "tittel": "Sikkerhetsarbeidere og elektrikergruppen oppfatter ulykkesrisikoen som stor oftere enn yrkene samlet",
+ "under": "Forskjell til alle yrker i prosentpoeng, andel som oppfatter risikoen for arbeidsulykker som stor, 2025",
+ "enhet": "Forskjell til alle yrker i prosentpoeng, andel som oppfatter risikoen for arbeidsulykker som stor, 2025",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Over alle yrker",
+   "punkter": [
+    {
+     "x": "Sikkerhetsarbeidere",
+     "y": 14
+    },
+    {
+     "x": "Elektrikergruppen",
+     "y": 10.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sikkerhetsarbeidere"
+  ]
+ }
+}

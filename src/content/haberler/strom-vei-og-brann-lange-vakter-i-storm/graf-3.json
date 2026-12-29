@@ -1,0 +1,46 @@
+{
+ "tittel": "Mer overtid meldes oftere enn stor fysisk og psykisk belastning",
+ "under": "Prosent av tillitsvalgte i LO-forbund som hadde opplevd ekstremvær på arbeidsplassen, 2025",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Hindret fra å komme på jobb",
+     "y": 53
+    },
+    {
+     "x": "Mer overtid",
+     "y": 43
+    },
+    {
+     "x": "Stor fysisk belastning",
+     "y": 29
+    },
+    {
+     "x": "Hindret fra å jobbe",
+     "y": 25
+    },
+    {
+     "x": "Fare for helse og sikkerhet",
+     "y": 23
+    },
+    {
+     "x": "Stor psykisk belastning",
+     "y": 20
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Mer overtid"
+  ]
+ }
+}

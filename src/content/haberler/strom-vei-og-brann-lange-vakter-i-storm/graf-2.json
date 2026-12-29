@@ -1,0 +1,22 @@
+{
+ "tittel": "Montørlaget jobbet lenge i strekk for å få strømmen tilbake til ett hus",
+ "under": "Sammenhengende arbeid under en udatert storm, fortalt av én energimontør",
+ "enhet": "Sammenhengende arbeid under en udatert storm, fortalt av én energimontør",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Timer i strekk",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Timer i strekk",
+     "y": 20
+    }
+   ]
+  }
+ ]
+}

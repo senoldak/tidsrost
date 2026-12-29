@@ -1,0 +1,34 @@
+{
+ "tittel": "Fafo-eksemplet ligger mellom den vanlige overtidsgrensen og den som kan avtales",
+ "under": "Timer overtid: lovens grenser innenfor femtito uker og tilfellene Fafo gjengir",
+ "enhet": "Timer overtid: lovens grenser innenfor femtito uker og tilfellene Fafo gjengir",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Lovdata, Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Timer",
+   "punkter": [
+    {
+     "x": "Grense uten særskilt avtale",
+     "y": 200
+    },
+    {
+     "x": "Fafo: passert allerede i februar",
+     "y": 250
+    },
+    {
+     "x": "Grense med skriftlig avtale",
+     "y": 300
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Fafo: passert allerede i februar"
+  ]
+ }
+}
