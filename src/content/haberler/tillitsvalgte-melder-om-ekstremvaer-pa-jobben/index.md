@@ -93,7 +93,7 @@ En plan kan finnes uten at den tillitsvalgte kjenner til den, og andelen som sva
 Et annet spørsmål ligger nærmere det daglige arbeidet, nemlig om forberedelser til ekstremvær er en del av det systematiske arbeidet med helse, miljø og sikkerhet (HMS). Der svarte 25 prosent ja, 46 prosent nei og 29 prosent at de ikke var sikre. Nei-svarene er flere her enn i spørsmålet om planer, mens ja-svarene er litt færre.
 
 ![Tabell over Færre svarte ja enn nei om planer og om forberedelser i HMS-arbeidet: Planer: Ja: 29 %, Nei: 38 %, Ikke sikker: 33 %; HMS-arbeidet: Ja: 25 %, Nei: 46 %, Ikke sikker: 29 %.](./graf-5.svg)
-*Tillitsvalgtes svar i 2025 om systematiske planer og om forberedelser på ekstremvær i arbeidet med helse, miljø og sikkerhet. Prosent. Kilde: Fafo.*
+*Tillitsvalgtes svar i 2025 om systematiske planer og om forberedelser til ekstremvær i arbeidet med helse, miljø og sikkerhet. Prosent. Kilde: Fafo.*
 
 Størrelsen på virksomheten går igjen også her. Tillitsvalgte i de største virksomhetene svarte oftere enn tillitsvalgte i de minste at det finnes planer, og at slike forberedelser inngår i HMS-arbeidet. De største virksomhetene skiller seg dermed ut på to måter: Tillitsvalgte der melder oftere om påvirkning enn andre, og de svarer oftere enn tillitsvalgte i de minste virksomhetene at det finnes planer. Tillitsvalgte i privat vareproduksjon og i kommunal og fylkeskommunal sektor svarte også oftere enn tillitsvalgte i privat tjenesteproduksjon at det finnes planer. Privat tjenesteproduksjon omfatter blant annet varehandel, transport og renhold.
 
@@ -115,7 +115,7 @@ Vi har lest s. 23, s. 24 og s. 32 i Fafo-rapporten «Klimaendringer som arbeidsl
 
 Egne beregninger er bare enkle summer: de som hadde opplevd påvirkning én gang og flere ganger, de som var blitt hindret fra å jobbe én gang og flere ganger, og de som svarte nei eller ikke var sikre. Vi har ikke regnet ut endringer mellom årene, fordi begrepet i spørsmålet ble endret.
 
-Kildene er ikke helt samstemte. I rapporten om klimaendringer står andelene for planer (29 prosent) og for forberedelser i HMS-arbeidet (25 prosent) oppført som tall fra 2023. I de to panelrapportene er dette tallene for 2025, mens andelene for 2023 var 27 prosent og 23 prosent. Vi følger panelrapportene.
+Kildene er ikke helt samstemte. I rapporten om klimaendringer står andelene for planer (29 prosent) og for forberedelser i HMS-arbeidet (25 prosent) oppført som tall fra 2023. I de to panelrapportene er dette tallene for 2025, mens andelene for 2023 var 27 prosent og 23 prosent. Vi følger panelrapportene. Den siste av dem er heller ikke entydig om hvem som fikk spørsmålene om planer og forberedelser: Figuren oppgir alle de 1537 tillitsvalgte som grunnlag, mens teksten sier at spørsmålene gikk til dem med berørt arbeidsplass.
 
 Enkelte tall om værtyper og om fare for helse og sikkerhet avviker litt mellom rapportene og mellom figurer og oppsummering. Vi bruker tallene fra rapporten fra desember 2026. Rekkefølgen på værtypene er den samme i begge tallsettene.
 
