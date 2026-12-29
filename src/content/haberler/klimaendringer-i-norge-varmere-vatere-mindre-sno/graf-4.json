@@ -1,0 +1,53 @@
+{
+ "tittel": "Anslaget for økning er høyest for de særlig store flommene",
+ "under": "Flomøkning i prosent mot slutten av århundret, høye utslipp. «Østpå» er noen østlandsvassdrag",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Nedre",
+   "punkter": [
+    {
+     "x": "Vanlige",
+     "y": 10
+    },
+    {
+     "x": "Særlig store",
+     "y": 30
+    },
+    {
+     "x": "Store, østpå",
+     "y": 5
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Øvre",
+   "punkter": [
+    {
+     "x": "Vanlige",
+     "y": 30
+    },
+    {
+     "x": "Særlig store",
+     "y": 45
+    },
+    {
+     "x": "Store, østpå",
+     "y": 15
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Særlig store"
+  ]
+ }
+}

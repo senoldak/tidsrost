@@ -1,0 +1,22 @@
+{
+ "tittel": "Ålfotbreen får mange ganger så mye nedbør som Saltdal",
+ "under": "Antall ganger så mye beregnet årsnedbør ved Ålfotbreen som i Saltdal",
+ "enhet": "Antall ganger så mye beregnet årsnedbør ved Ålfotbreen som i Saltdal",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Ganger så mye",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "1991–2020",
+     "y": 28.9
+    }
+   ]
+  }
+ ]
+}

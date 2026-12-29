@@ -1,0 +1,30 @@
+{
+ "tittel": "Den målte økningen i nedbør er større enn den beregnede",
+ "under": "Prosent økning, målt og beregnet med høye utslipp. Utgangspunktene er ulike",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Økning i nedbør",
+   "punkter": [
+    {
+     "x": "Målt 1901–2024",
+     "y": 21
+    },
+    {
+     "x": "Beregnet 2071–2100",
+     "y": 11
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Målt 1901–2024"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "tittel": "Med høye utslipp er den beregnede oppvarmingen større enn den målte",
+ "under": "Grader celsius, målt og beregnet med høye utslipp. Utgangspunktene er ulike",
+ "enhet": "Grader celsius, målt og beregnet med høye utslipp. Utgangspunktene er ulike",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Oppvarming",
+   "punkter": [
+    {
+     "x": "Målt 1901–2024",
+     "y": 1.4
+    },
+    {
+     "x": "Høye utslipp 2071–2100",
+     "y": 3.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Høye utslipp 2071–2100"
+  ]
+ }
+}
