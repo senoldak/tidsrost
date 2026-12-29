@@ -84,6 +84,18 @@ test('medya adı: yalnız verilen liste, büyük/küçük harf duyarlı; liste y
   assert.ok(!kurallar(standartDenetle({ dil: 'en', metin: 'According to Örnek Haber, the deal closed.' })).includes('medya-adi'));
 });
 
+test('medya adı: harfle sıralanmış adsız etiketler ("Ekonomi XY") yayın adı sayılmaz', () => {
+  const medyaAdlari = ['XY'];
+  const denetle = (metin, ekler = []) => kurallar(standartDenetle({ dil: 'tr', metin, ekler, medyaAdlari }));
+  // Sıra Z'yi geçmiş: B ve Z aynı metinde.
+  assert.ok(!denetle('Grafikte ülkeler adsızdır.', ['Ekonomi B', 'Ekonomi Z', 'Ekonomi XY']).includes('medya-adi'));
+  // Aynı metinde gerçek atıf yine yakalanır.
+  assert.ok(denetle("XY'nin haberine göre karar çıktı.", ['Ekonomi B', 'Ekonomi Z', 'Ekonomi XY']).includes('medya-adi'));
+  // Sıra yoksa etiket sayılmaz.
+  assert.ok(denetle('Ekonomi XY bunu bildirdi.').includes('medya-adi'));
+  assert.ok(denetle('Ekonomi B ile Ekonomi XY karşılaştırıldı.').includes('medya-adi'));
+});
+
 test('özel haber kalıbı yazıda ya da kaynak metinde kırmızı', () => {
   assert.ok(kurallar(standartDenetle({ dil: 'tr', metin: 'Edindiğimiz bilgiye göre şirket satılıyor.' })).includes('ozel-haber'));
   const k = standartDenetle({ dil: 'en', metin: 'The company is in talks to sell its unit.', kaynakMetni: 'The company is in talks, people familiar with the matter said.' });

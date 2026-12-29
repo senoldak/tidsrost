@@ -151,6 +151,14 @@ function medyaKaliplari(adlar) {
   return medyaOnbellek.get(anahtar);
 }
 
+// Adsız birimlerin harf etiketleri ("Ekonomi A" … "Ekonomi AD") iki harfli bir yayın kısaltmasıyla çakışabilir. Aynı
+// sözcükle hem "B" hem "Z" etiketi geçiyorsa (sıra Z'yi aşmış) iki harfli etiket boşlukla örtülür; başka yerdeki ad kalır.
+function etiketleriOrt(yazi) {
+  const var_ = (sozcuk, harf) => new RegExp(`${ONCE}${sozcuk} ${harf}${SONRA}`, 'u').test(yazi);
+  return yazi.replace(new RegExp(`${ONCE}(\\p{Lu}\\p{Ll}+) ([A-Z]{2})${SONRA}`, 'gu'), (tum, sozcuk, harfler) =>
+    (var_(sozcuk, 'B') && var_(sozcuk, 'Z') ? `${sozcuk} ${' '.repeat(harfler.length)}` : tum));
+}
+
 export function standartDenetle({ baslik = '', ozet = '', metin = '', ekler = [], dil, kaynakMetni = '', medyaAdlari = [] } = {}) {
   if (!DILLER.includes(dil)) throw new Error(`standart: dil desteklenmiyor: ${dil}`);
   const k = kurallar();
@@ -204,7 +212,7 @@ export function standartDenetle({ baslik = '', ozet = '', metin = '', ekler = []
     if (eb) ekle(kirmizi, 'yatirim-tavsiyesi', tavsiyeMetni, eb);
   }
   // Medya adı: büyük/küçük harf duyarlı, yalnız yazıda (kaynak metinde zaten geçer).
-  const em = ilkEslesme(yazi, medyaKaliplari(medyaAdlari));
+  const em = ilkEslesme(etiketleriOrt(yazi), medyaKaliplari(medyaAdlari));
   if (em) ekle(kirmizi, 'medya-adi', yazi, em);
   // Tek bir yayının özel haberi: kaynak metin de taranır.
   if (kaynakMetni && !kirmizi.some((b) => b.kural === 'ozel-haber')) {
