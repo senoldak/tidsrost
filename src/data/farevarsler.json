@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-29T15:09:33.187Z",
+  "hentet": "2026-12-29T17:04:35.298Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-29T15:09:03+00:00",
+  "sistEndretHosMet": "2026-12-29T17:03:30+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261229100000.0839_7_0",
@@ -114,32 +114,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261228195612.067",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Stad - Ona",
-      "domene": "hav",
-      "start": "2026-12-28T19:57:00+00:00",
-      "slutt": "2026-12-29T17:00:00+00:00",
-      "beskrivelse": "Fra mandag kveld vest og sørvest stiv og periodevis sterk kuling 20 m/s.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
-      "id": "2.49.0.1.578.0.20261228200003.008",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Ona - Frøya",
-      "domene": "hav",
-      "start": "2026-12-28T20:02:00+00:00",
-      "slutt": "2026-12-29T17:00:00+00:00",
-      "beskrivelse": "Fra mandag kveld vest og sørvest stiv og periodevis sterk kuling 20 m/s.",
-      "konsekvenser": "Sjøen bygger seg opp: Det er farlig å være ute i småbåt. Middels høye bølger: Bølgekammene er ved å brytes opp til sjørokk.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.261229100000.0836_1_0",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -231,5 +205,5 @@
       "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     }
   ],
-  "endret": "2026-12-29T15:09:33.187Z"
+  "endret": "2026-12-29T17:04:35.298Z"
 }
