@@ -4,7 +4,7 @@ import { KRAV, validerNye } from './nye-krav.mjs';
 
 /**
  * @typedef {{ x: string|number, y: number|null, y2?: number, til?: string, start?: number, slutt?: number, mal?: number, hoy?: number, lav?: number }} Punkt
- * @typedef {{ navn: string, punkter: Punkt[], rol?: 'ana'|'sammenligning'|'kunye', stil?: 'esik', desimaler?: number, prosent?: boolean }} Serie
+ * @typedef {{ navn: string, punkter: Punkt[], rol?: 'ana'|'sammenligning'|'kunye', stil?: 'esik', desimaler?: number, prosent?: boolean, suffiks?: string, utenTegn?: boolean }} Serie
  * @typedef {{ type: 'mal', y: number, tekst: string } | { type: 'snitt', tekst?: string } | { type: 'periode', fra: string|number, til: string|number, tekst?: string } | { type: 'hendelse', x: string|number, tekst: string }} Merknad
  * @typedef {{
  *   form: string, tittel: string, under?: string, tall?: { verdi: string, etikett?: string },
@@ -43,6 +43,7 @@ export function validerGraf(d) {
   }
   if (d.form === 'bidrag' && !(d.serier?.length === 2 && d.serier[1].punkter?.length === 1 && Number.isFinite(d.serier[1].punkter[0].y))) h.push('bidrag: deler + én totalserie med ett punkt');
   if (d.form === 'kombi' && d.serier?.length !== 2) h.push('kombi: tam 2 serier (søyle + linje)');
+  if (d.form === 'spredning' && d.valg?.akser !== undefined && !(Array.isArray(d.valg.akser) && d.valg.akser.length === 2 && d.valg.akser.every((a) => a?.navn))) h.push('spredning: valg.akser adlı iki eksen olmalı');
   if (d.form === 'spredning') for (const p of d.serier?.[0]?.punkter ?? []) if (!Number.isFinite(p.x)) h.push(`spredning: x sayısal olmalı (${p.x})`);
   if (d.form === 'fossefall' && !Number.isFinite(d.serier?.[0]?.punkter?.[0]?.y)) h.push('fossefall: første verdi (start) eksik');
   if (d.form === 'flyt') for (const p of d.serier?.[0]?.punkter ?? []) if (!p.til) h.push(`flyt: "${p.x}" til eksik`);
