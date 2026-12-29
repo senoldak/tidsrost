@@ -1,0 +1,29 @@
+{
+ "tittel": "Et flertall svarte at arbeidsplassen ikke var påvirket av ekstremvær",
+ "under": "Tillitsvalgte i LO-forbund, svar om de siste to årene før undersøkelsen i 2025. Prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Svar",
+   "punkter": [
+    {
+     "x": "Ja",
+     "y": 35
+    },
+    {
+     "x": "Nei",
+     "y": 60
+    },
+    {
+     "x": "Ikke sikker",
+     "y": 5
+    }
+   ]
+  }
+ ]
+}

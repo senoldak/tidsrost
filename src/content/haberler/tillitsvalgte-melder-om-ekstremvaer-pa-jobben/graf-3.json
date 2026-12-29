@@ -1,0 +1,47 @@
+{
+ "tittel": "Problemer med å komme på jobb er den vanligste følgen",
+ "under": "Tillitsvalgte med berørt arbeidsplass i 2025, flere svar mulig. Prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Problemer med å komme på jobb",
+     "y": 53
+    },
+    {
+     "x": "Mer overtid",
+     "y": 43
+    },
+    {
+     "x": "Stor fysisk belastning",
+     "y": 29
+    },
+    {
+     "x": "Stor psykisk belastning",
+     "y": 20
+    },
+    {
+     "x": "Tapt inntekt",
+     "y": 15
+    },
+    {
+     "x": "Ingen av de nevnte",
+     "y": 12
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Problemer med å komme på jobb"
+  ]
+ }
+}

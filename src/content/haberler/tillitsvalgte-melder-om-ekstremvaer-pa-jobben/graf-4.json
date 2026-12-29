@@ -1,0 +1,39 @@
+{
+ "tittel": "Flere av de berørte så liten fare enn stor i begge undersøkelsene",
+ "under": "Fare for helse og sikkerhet, tillitsvalgte med berørt arbeidsplass. Spørsmålets ordlyd ble endret. Prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "2023",
+   "punkter": [
+    {
+     "x": "Stor fare",
+     "y": 27
+    },
+    {
+     "x": "Liten fare",
+     "y": 43
+    }
+   ]
+  },
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Stor fare",
+     "y": 23
+    },
+    {
+     "x": "Liten fare",
+     "y": 54
+    }
+   ]
+  }
+ ],
+ "bred": true
+}
