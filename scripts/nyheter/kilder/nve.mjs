@@ -147,6 +147,7 @@ export default {
   async hent() {
     const deler = await Promise.allSettled([farevarsler('flood'), farevarsler('landslide'), snoskred()]);
     for (const d of deler) if (d.status === 'rejected') console.error(`  nve: ${d.reason?.message ?? d.reason}`);
+    if (deler.every((d) => d.status === 'rejected')) throw new Error('NVE: ingen av varslene kunne hentes');
     return deler.flatMap((d) => (d.status === 'fulfilled' ? d.value : []));
   },
 };

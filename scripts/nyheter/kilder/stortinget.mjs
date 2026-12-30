@@ -86,7 +86,8 @@ ${kilde}`;
 export default {
   navn: 'stortinget',
   async hent() {
-    const liste = (await hentJson(`${API}/saker?sesjonid=${process.env.STORTINGET_SESJON || sesjon()}&format=json`)).saker_liste ?? [];
+    const liste = (await hentJson(`${API}/saker?sesjonid=${process.env.STORTINGET_SESJON || sesjon()}&format=json`)).saker_liste;
+    if (!Array.isArray(liste)) throw new Error('Uventet svar fra Stortinget (mangler saker_liste)');
     const grense = Date.now() - MAKS_ALDER_DAGER * 864e5;
     const nylige = liste
       .filter((s) => s.status === 1 && msFra(s.sist_oppdatert_dato) >= grense)

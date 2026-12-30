@@ -124,6 +124,8 @@ const JOBBER = [
         arkiv = oppdaterLopende(arkiv, json.features, naa);
       } catch (e) {
         console.error(`varselarkiv.json: all.json FEIL ${e.message}. Beholder egne dager.`);
+        // Kaynak yalnız son 30 günü verir: uzun süren kesinti arşivde delik açar, bu yüzden alarm verilir.
+        await alarmKaydet('varselarkiv.json', e);
       }
       for (let i = 0, m = nesteArkivmaaned(arkiv, naa); i < 3 && m; i++, m = nesteArkivmaaned(arkiv, naa)) {
         try {

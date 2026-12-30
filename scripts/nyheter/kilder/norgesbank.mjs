@@ -23,6 +23,8 @@ const KILDE = { navn: 'Norges Bank', url: 'https://www.norges-bank.no/tema/Stati
 function lesCsv(tekst) {
   const [hode, ...rader] = tekst.trim().split(/\r?\n/);
   const kol = hode.split(';');
+  // Seriler hiçbir zaman boş değildir: satır yoksa yanıt bozuk ya da biçim değişmiş demektir.
+  if (!rader.length || !kol.includes('TIME_PERIOD') || !kol.includes('OBS_VALUE')) throw new Error('Uventet svar fra Norges Bank (ingen rader)');
   return rader.map((r) => Object.fromEntries(r.split(';').map((v, i) => [kol[i], v])));
 }
 

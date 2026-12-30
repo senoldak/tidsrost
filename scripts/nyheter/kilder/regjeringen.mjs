@@ -116,6 +116,8 @@ export default {
   navn: 'regjeringen',
   async hent() {
     const items = lesRss(await hentTekst(FEED));
+    // Akış son haberleri hep taşır: hiç öğe yoksa yanıt bozuktur.
+    if (!items.length) throw new Error('Uventet svar fra regjeringen.no (tom strøm)');
     const naa = Date.now();
     const nye = items
       .filter((i) => i.guid && !HOPP_OVER.some((r) => r.test(i.title)))

@@ -1,13 +1,14 @@
 // Yeni tam haberleri Facebook Sayfasına ve Instagram'a post + story olarak gönderir (Meta Graph API, ücretsiz).
 // sosial.yml her yayından sonra çalıştırır; görseller o yayınla tidsrost.com/sosial/ altına çıkmış olur (bilder.mjs).
-// Durum scripts/sosial/delt.json'da: giden kanal bir daha gitmez, gitmeyen sonraki turda 3 kez denenir.
+// Durum scripts/sosial/delt.json'da: giden kanal bir daha gitmez, gitmeyen sonraki turda 3 kez denenir. Yayın isteğinin
+// yanıtı kaybolursa kanal "belirsiz" yazılır ve yinelenmez (gönderi çıkmış olabilir); iş kırmızı biter, elle bakılır.
 //
 // Ortam: META_TOKEN (tidsrost portföyündeki sistem kullanıcısının süresiz token'ı), META_PAGE_ID, INSTAGRAM_USER_ID,
 // SOSIAL_GUNLUK_TAVAN (24 saatte en çok kaç haber; boş = sınırsız).
 // Kullanım: node scripts/sosial/del.mjs [--kontrol | --baslat | --reels | --test [haber-id] [--kanallar ig_post,ig_story]]
 //   --kontrol: hiçbir şey yayımlamadan erişimi sınar.  --baslat: penceredeki haberleri gönderilmiş sayar (ilk kurulum).
 //   --test: tek haberi (verilmezse görseli yayında olan en yeni tam haberi) gece kuralı ve tavana bakmadan seçilen
-//   kanallara gönderir; giden kanallar delt.json'a işlenir, haber sonraki turlarda tekrar gitmez.
+//   kanallara gönderir; "belirsiz" kanalı yalnız haber adıyla istenirse yeniden gönderir; giden kanallar delt.json'a işlenir, haber sonraki turlarda tekrar gitmez.
 //   --reels: Oslo öğle/akşam diliminde günün en güçlü haberini Instagram ve Facebook Reels olarak gönderir
 //   (sosial.yml zamanlayıcısı; seçim kuralı saker.mjs reelsSec). Video burada üretilir ve doğrudan yüklenir.
 import { readFile, writeFile } from 'node:fs/promises';
@@ -15,7 +16,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { sakerOku, paylasilir, bildetekst, bildeUrl, varselSeviye, varselSuz, reelsDilimi, reelsSec, sakYeri, YERLER } from './saker.mjs';
 import { reelsCiz } from './reels.mjs';
-import { SINIR_UZUN, eksikKanallar, hataIsle, limitHatasi, sinirde, sinirKaydet } from './deneme.mjs';
+import { BELIRSIZ, SINIR_UZUN, baglanamadi, eksikKanallar, hataIsle, limitHatasi, sinirde, sinirKaydet } from './deneme.mjs';
 
 const API = 'https://graph.facebook.com/v25.0';
 const DURUM = 'scripts/sosial/delt.json';
@@ -39,7 +40,8 @@ if (!token || !sayfaId || !igId) {
 const gizle = (m) => [token, sayfaToken].filter(Boolean).reduce((s, t) => s.replaceAll(t, '[TOKEN]'), String(m));
 const bekle = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function graph(yontem, yol, alanlar, tok = token) {
+// yayin: istek gönderiyi görünür kılar; yanıtı kaybolursa yinelenmez, hata `belirsiz` taşır.
+async function graph(yontem, yol, alanlar, tok = token, { yayin = false } = {}) {
   const q = new URLSearchParams({ ...alanlar, access_token: tok });
   for (let deneme = 1; ; deneme++) {
     try {
@@ -49,9 +51,13 @@ async function graph(yontem, yol, alanlar, tok = token) {
         signal: AbortSignal.timeout(60_000),
       });
       const v = await res.json();
-      if (!res.ok || v.error) throw new Error(`Graph ${res.status}: ${hataMetni(v.error, res.headers)}`);
+      if (!res.ok || v.error) {
+        const e = new Error(`Graph ${res.status}: ${hataMetni(v.error, res.headers)}`);
+        throw Object.assign(e, { belirsiz: yayin && res.status >= 500 && !limitHatasi(e.message) });
+      }
       return v;
     } catch (e) {
+      if (yayin && !String(e.message).startsWith('Graph ') && !baglanamadi(e)) throw Object.assign(new Error(`yanıt alınamadı: ${e.message}`), { belirsiz: true });
       // Meta'nın reddettiği istek tekrarlanmaz; yalnız ağ hatası ve zaman aşımı.
       if (String(e.message).startsWith('Graph ') || deneme === 3) throw e;
       await bekle(deneme * 5000);
@@ -86,7 +92,7 @@ async function sayfaTokeni() {
 }
 
 // Hata hangi adımda (kap / durum / yayın): sınır kaba mı yayına mı geliyor, loglardan görülsün.
-const adim = (ad, p) => p.catch((e) => { e.message = `${ad}: ${e.message}`; throw e; });
+const adim = (ad, p) => p.catch((e) => { throw Object.assign(new Error(`${ad}: ${e.message}`), { belirsiz: e.belirsiz }); });
 async function igYayimla(alanlar) {
   const kap = await adim('kap', graph('POST', `${igId}/media`, alanlar));
   // Görsel kabı çoğu zaman birkaç saniyede hazır: önce beklenir, durum sorgusu (çağrı) genelde bir kez yapılır.
@@ -96,7 +102,7 @@ async function igYayimla(alanlar) {
     if (status_code === 'FINISHED') break;
     if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`Instagram medya kabı: ${status_code}`);
   }
-  return (await adim('yayın', graph('POST', `${igId}/media_publish`, { creation_id: kap.id }))).id;
+  return (await adim('yayın', graph('POST', `${igId}/media_publish`, { creation_id: kap.id }, token, { yayin: true }))).id;
 }
 
 // Video bir kez üretilir, iki kanala da aynı dosya gider.
@@ -125,7 +131,7 @@ const konumlu = (gonder) => async (s) => {
     return await gonder(s, true);
   } catch (e) {
     // Sınır hatasında konumsuz deneme yalnız bir çağrı daha harcar.
-    if (!sakYeri(s) || limitHatasi(e.message)) throw e;
+    if (!sakYeri(s) || e.belirsiz || limitHatasi(e.message)) throw e;
     console.warn(`[sosial] ${s.id}: konumla olmadı (${gizle(e.message).slice(0, 150)}), konumsuz deneniyor`);
     return gonder(s, false);
   }
@@ -135,13 +141,13 @@ const GONDER = {
   ig_post: konumlu((s, k) => igYayimla({ image_url: bildeUrl(s.id, 'post'), caption: bildetekst(s, 'instagram'), ...yer(s, 'location_id', k) })),
   ig_story: (s) => igYayimla({ image_url: bildeUrl(s.id, 'story'), media_type: 'STORIES' }),
   fb_post: konumlu(async (s, k) => {
-    const r = await graph('POST', `${sayfaId}/photos`, { url: bildeUrl(s.id, 'post'), message: bildetekst(s, 'facebook'), published: 'true', ...yer(s, 'place', k) }, await sayfaTokeni());
+    const r = await graph('POST', `${sayfaId}/photos`, { url: bildeUrl(s.id, 'post'), message: bildetekst(s, 'facebook'), published: 'true', ...yer(s, 'place', k) }, await sayfaTokeni(), { yayin: true });
     return r.post_id ?? r.id;
   }),
   fb_story: async (s) => {
     const tok = await sayfaTokeni();
     const foto = await graph('POST', `${sayfaId}/photos`, { url: bildeUrl(s.id, 'story'), published: 'false' }, tok);
-    const r = await graph('POST', `${sayfaId}/photo_stories`, { photo_id: foto.id }, tok);
+    const r = await graph('POST', `${sayfaId}/photo_stories`, { photo_id: foto.id }, tok, { yayin: true });
     return r.post_id ?? foto.id;
   },
   ig_reels: konumlu(async (s, k) => {
@@ -156,17 +162,32 @@ const GONDER = {
       if (i >= 40) throw new Error('Instagram Reels kabı 3 dakikada hazır olmadı');
       await bekle(5000);
     }
-    return (await graph('POST', `${igId}/media_publish`, { creation_id: kap.id })).id;
+    return (await graph('POST', `${igId}/media_publish`, { creation_id: kap.id }, token, { yayin: true })).id;
   }),
   fb_reels: async (s) => {
     const veri = await video(s);
     const tok = await sayfaTokeni();
     const bas = await graph('POST', `${sayfaId}/video_reels`, { upload_phase: 'start' }, tok);
     await rupload(bas.upload_url ?? `https://rupload.facebook.com/video-upload/v25.0/${bas.video_id}`, tok, veri);
-    await graph('POST', `${sayfaId}/video_reels`, { upload_phase: 'finish', video_id: bas.video_id, video_state: 'PUBLISHED', description: bildetekst(s, 'facebook') }, tok);
+    await graph('POST', `${sayfaId}/video_reels`, { upload_phase: 'finish', video_id: bas.video_id, video_state: 'PUBLISHED', description: bildetekst(s, 'facebook') }, tok, { yayin: true });
     return bas.video_id;
   },
 };
+
+// Kanala gönderir ve sonucu kayda işler; yanıtı kaybolan yayında kanal kapanır ve false döner. Öteki hatalar fırlar.
+async function kanalaGonder(k, c, s) {
+  try {
+    k[c] = await GONDER[c](s);
+    console.log(`[sosial] ✓ ${s.id} ${c} (${k[c]})`);
+    return true;
+  } catch (e) {
+    if (!e.belirsiz) throw e;
+    k[c] = BELIRSIZ;
+    k.son_hata = gizle(e.message).slice(0, 500);
+    console.error(`::error::[sosial] ${s.id} ${c} belirsiz: ${k.son_hata}. Gönderi çıkmış olabilir, yinelenmeyecek; hesaba bakın.`);
+    return false;
+  }
+}
 
 if (kontrol) {
   const { name } = await graph('GET', sayfaId, { fields: 'name' }, await sayfaTokeni());
@@ -206,12 +227,11 @@ if (process.argv.includes('--test')) {
   let hata = 0;
   console.log(`[sosial] Test: ${s.id} → ${kanallar.join(', ')}`);
   for (const c of kanallar) {
-    if (k[c]) { console.log(`[sosial] ${c} zaten gönderilmiş (${k[c]})`); continue; }
-    try { k[c] = await GONDER[c](s); delete durum._sinir?.[c]; console.log(`[sosial] ✓ ${c} (${k[c]})`); }
+    if (k[c] && !(istenen && k[c] === BELIRSIZ)) { console.log(`[sosial] ${c} zaten gönderilmiş (${k[c]})`); continue; }
+    try { if (await kanalaGonder(k, c, s)) delete durum._sinir?.[c]; else hata++; }
     catch (e) { hata++; console.error(`[sosial] ! ${c}: ${gizle(e.message).slice(0, 500)}`); }
+    await writeFile(DURUM, `${JSON.stringify(durum, null, 2)}\n`);
   }
-  await writeFile(DURUM, `${JSON.stringify(durum, null, 2)}
-`);
   process.exit(hata ? 1 : 0);
 }
 
@@ -232,9 +252,8 @@ if (process.argv.includes('--reels')) {
     if (k[c] || (k.deneme?.[c] ?? 0) >= AZAMI_DENEME) continue;
     if (sinirde(sinir, c)) { console.log(`[sosial] ${c}: sınır beklemesinde (${sinir[c].kadar}'a kadar).`); continue; }
     try {
-      k[c] = await GONDER[c](s);
-      delete sinir[c];
-      console.log(`[sosial] ✓ ${s.id} ${c} (${k[c]})`);
+      if (await kanalaGonder(k, c, s)) delete sinir[c];
+      else hata++;
     } catch (e) {
       const tur = hataIsle(k, c, gizle(e.message));
       console.error(`[sosial] ! ${s.id} ${c}: ${k.son_hata}`);
@@ -245,10 +264,10 @@ if (process.argv.includes('--reels')) {
         if (sayi >= SINIR_UZUN) hata++;
       } else hata++;
     }
+    // Bir kanal bile gittiyse dilim dolmuş sayılır; ikisi de düştüyse dilimin sonraki turu yeniden dener.
+    if (REELS_KANALLAR.some((x) => k[x])) k.reels = { gun: dilim.gun, dilim: dilim.ad };
+    await writeFile(DURUM, `${JSON.stringify(durum, null, 2)}\n`);
   }
-  // Bir kanal bile gittiyse dilim dolmuş sayılır; ikisi de düştüyse dilimin sonraki turu yeniden dener.
-  if (REELS_KANALLAR.some((c) => k[c])) k.reels = { gun: dilim.gun, dilim: dilim.ad };
-  await writeFile(DURUM, `${JSON.stringify(durum, null, 2)}\n`);
   process.exit(hata ? 1 : 0);
 }
 
@@ -322,10 +341,9 @@ for (const s of sira) {
   for (const c of eksik(k)) {
     if (kapali(c)) continue;
     try {
-      k[c] = await GONDER[c](s);
-      delete sinir[c];
+      if (await kanalaGonder(k, c, s)) delete sinir[c];
+      else hata++;
       if (c === 'ig_post') { igPostKalan--; k.zaman = { ...k.zaman, ig_post: new Date().toISOString() }; }
-      console.log(`[sosial] ✓ ${s.id} ${c}`);
     } catch (e) {
       const tur = hataIsle(k, c, gizle(e.message));
       console.error(`[sosial] ! ${s.id} ${c}: ${k.son_hata}`);
@@ -337,8 +355,8 @@ for (const s of sira) {
         if (sayi >= SINIR_UZUN) hata++;
       } else hata++;
     }
+    await kaydet(); // her kanaldan sonra: süreç arada ölürse giden kanal unutulmaz
   }
-  await kaydet();
 }
 await kaydet();
 console.log(`[sosial] ${islenen} haber işlendi, ${hata} kanal hatası.`);

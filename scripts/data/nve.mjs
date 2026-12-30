@@ -46,6 +46,8 @@ export function snoskred(json) {
         };
       }).sort((a, b) => a.dato.localeCompare(b.dato)),
     }));
+  // A bölgeleri sezon dışında da listelenir (seviye 0); hiç yoksa yanıt eksiktir.
+  if (!regioner.length) throw new Error('Uventet svar fra NVE snøskred (ingen A-regioner)');
   return { regioner };
 }
 

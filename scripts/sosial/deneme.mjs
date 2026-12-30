@@ -11,6 +11,14 @@ export const SINIR_UZUN = 4; // art arda bu kadar sınır: iş kırmızı biter 
 const LIMIT = /request limit reached|application request limit|rate limit|too many calls|reduce the amount of data/i;
 export const limitHatasi = (mesaj) => LIMIT.test(String(mesaj ?? ''));
 
+// Yanıtı kaybolan yayın isteği (zaman aşımı, kopan bağlantı, 5xx): gönderi çıkmış olabilir. Kanal bu değerle "gitti"
+// sayılır ve bir daha denenmez; kayıp gönderi çift gönderiden iyidir. Elle: del.mjs --test <haber-id>.
+export const BELIRSIZ = 'belirsiz';
+
+// Bağlantı hiç kurulamadıysa istek Meta'ya ulaşmamıştır; yalnız o zaman yayın isteği de güvenle yinelenir.
+const BAGLANTI_YOK = new Set(['ECONNREFUSED', 'ENOTFOUND', 'EAI_AGAIN', 'ENETUNREACH', 'EHOSTUNREACH', 'UND_ERR_CONNECT_TIMEOUT']);
+export const baglanamadi = (e) => BAGLANTI_YOK.has(e?.cause?.code);
+
 // Hata kaydı: sınır hatası kanal denemesinden düşmez, haberin sınır sayacına (yalnız bilgi) yazılır. Döner: 'limit' | 'hata'.
 export function hataIsle(k, kanal, mesaj) {
   k.son_hata = String(mesaj).slice(0, 500);
