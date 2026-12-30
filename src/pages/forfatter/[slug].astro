@@ -9,7 +9,7 @@ import { FORFATTER_ROLLER, forfatterBeskrivelse } from '../../components/Forfatt
 import { KISISEL_SAYFA, kunyeParcalari } from '../../lib/kunye.mjs';
 import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
-import yazarAktivite from '../../data/yazar-aktivite.json';
+import yazarAktivite from '../../lib/yazar-aktivite';
 import { SITE, formatKortDato } from '../../lib/site';
 import { erSerieSak, forfatterSlug, getNews, newsUrl, type Haber } from '../../lib/news';
 import { ORG_ID, SITE_URL, WEBSITE_ID, breadcrumbs } from '../../lib/seo';
@@ -57,7 +57,7 @@ const SIDER = [
 // Bu sitenin yazıları içerikten; diğer üç site derlemede çekilen listeden (scripts/yazar-aktivite.mjs, prebuild).
 const egne = items.map((h) => ({ site: 'tidsrost', date: h.data.date.toISOString() }));
 const andre = erEier
-  ? Object.entries((yazarAktivite as { sider: Record<string, string[]> }).sider ?? {})
+  ? Object.entries(yazarAktivite.sider ?? {})
       .filter(([site]) => site !== 'tidsrost')
       .flatMap(([site, datoer]) => datoer.map((date) => ({ site, date })))
       .filter((x) => new Date(x.date) <= new Date())

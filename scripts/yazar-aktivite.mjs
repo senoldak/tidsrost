@@ -1,8 +1,9 @@
 // Yazar sayfasının dört siteli gün ızgarası için diğer üç sitenin imzalı yazı tarihlerini çeker (dört sitede aynı dosya).
 // Her site kendi listesini /yazar-aktivite.json adresinde yayımlar ([{ site, date }], yalnız yayımlanmış imzalı yazılar).
 // Kullanım (prebuild): node scripts/yazar-aktivite.mjs <bu-site>   ör. tidsrost
-// Çıktı: src/data/yazar-aktivite.json { oppdatert, sider: { <site>: [ISO tarih, ...] } }. Bu sitenin kendi yazıları
-// dosyaya girmez; sayfa onları derlemede kendi içeriğinden alır. Bir site erişilemezse o sitenin önceki listesi kalır.
+// Çıktı: src/data/yazar-aktivite.yerel.json (git dışı; derleme commit'li dosyayı değiştirmesin) { oppdatert, sider: { <site>: [ISO tarih, ...] } }. Bu sitenin kendi yazıları
+// dosyaya girmez; sayfa onları derlemede kendi içeriğinden alır. Bir site erişilemezse önceki listesi kalır: yerel
+// çıktıdan, o yoksa commit'li src/data/yazar-aktivite.json'dan. Sayfa ikisini src/lib/yazar-aktivite.ts üzerinden okur.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -48,11 +49,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.error(`[yazar-aktivite] bilinmeyen site: ${denne}`);
     process.exit(0); // derlemeyi durdurma
   }
-  const fil = new URL('../src/data/yazar-aktivite.json', import.meta.url);
+  const fil = new URL('../src/data/yazar-aktivite.yerel.json', import.meta.url);
   let onceki = null;
-  try {
-    onceki = JSON.parse(readFileSync(fil, 'utf8'));
-  } catch {}
+  for (const f of [fil, new URL('../src/data/yazar-aktivite.json', import.meta.url)]) {
+    try {
+      onceki ??= JSON.parse(readFileSync(f, 'utf8'));
+    } catch {}
+  }
   const andre = Object.entries(SIDER).filter(([s]) => s !== denne);
   const svar = Object.fromEntries(await Promise.all(andre.map(async ([s, u]) => [s, await hent(s, u)])));
   const ut = birlestir(onceki, svar);
