@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "finland-skjot-ned-uidentifisert-flygende-objekt": {
-    "tarih": "2026-12-23T21:09:20.303Z",
-    "ig_post": "17925931641549385",
-    "zaman": {
-      "ig_post": "2026-12-23T21:09:31.875Z"
-    },
-    "ig_story": "18001961571029105",
-    "fb_post": "1343803192154866_122126867427509504",
-    "fb_story": "1510858054593213",
-    "ig_reels": "18104516204103673",
-    "fb_reels": "1684354699823827",
-    "reels": {
-      "gun": "2026-12-24",
-      "dilim": "kveld"
-    }
-  },
   "norwegian-fly-avbrot-avgang-etter-motorsvikt-pa-oslo-lufthavn": {
     "tarih": "2026-12-23T21:10:04.244Z",
     "ig_story": "18292730410293709",
@@ -342,13 +326,21 @@
     "tarih": "2026-12-30T07:09:31.036Z",
     "ig_story": "18130949828297171",
     "fb_post": "1343803192154866_122128104897509504",
-    "fb_story": "1210590087985359"
+    "fb_story": "1210590087985359",
+    "ig_post": "18125397574748198",
+    "zaman": {
+      "ig_post": "2026-12-30T21:10:03.060Z"
+    }
   },
   "kort-fortalt-30-desember-2026": {
     "tarih": "2026-12-30T07:10:28.462Z",
     "ig_story": "18351290743279712",
     "fb_post": "1343803192154866_122128105095509504",
-    "fb_story": "1670467657512996"
+    "fb_story": "1670467657512996",
+    "ig_post": "18109429568434501",
+    "zaman": {
+      "ig_post": "2026-12-30T21:10:27.788Z"
+    }
   },
   "politiet-blir-generelt-bevaepnet-ved-lov-fra-2027": {
     "tarih": "2026-12-30T09:16:55.556Z",
@@ -360,7 +352,11 @@
       "gun": "2026-12-30",
       "dilim": "kveld"
     },
-    "fb_reels": "1910186650161255"
+    "fb_reels": "1910186650161255",
+    "ig_post": "18141040867750114",
+    "zaman": {
+      "ig_post": "2026-12-30T21:10:54.241Z"
+    }
   },
   "marius-lindvik-vinner-apningsrennet-i-hoppuka": {
     "tarih": "2026-12-30T09:17:30.305Z",
