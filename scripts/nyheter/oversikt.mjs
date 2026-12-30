@@ -131,6 +131,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     if (!ok) process.exitCode = 1;
   } else {
     const dur = await yayinDurduMu({ url: env.MOTOR_URL, anahtar: env.MOTOR_ANAHTARI, site: 'tidsrost' });
+    if (dur.ulasilamadi) process.exitCode = 1; // saate ulaşılamadı: iş kırmızı biter, sahibin durdurmasında yeşil kalır
     const arg = process.argv[2];
     const { listeKart } = await import('./oversikt-kapak.mjs');
     const k = dur.durdu ? (console.log(`Nødstopp: ${dur.neden}`), null) : await oversiktYaz({ ...(DONEMLER[arg] && { donem: arg }), kapakFn: listeKart });

@@ -259,5 +259,5 @@ export async function geminiCagir(
   }
   if (_model) return null;
   geminiKesik = true;
-  throw new Error('Gemini: çok fazla deneme');
+  throw hataYap('Gemini: çok fazla deneme', 'gecici');
 }

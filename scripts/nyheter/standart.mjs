@@ -12,8 +12,9 @@
 //   modülde ve kural dosyasında YAZILMAZ; çağıran verir. Verilmezse medya-adi denetimi atlanır.
 //   Sarı kurallar: olum-kaza, turkiye-resmi, savas-konu, secim, grup-konu.
 //   Belirsizlikte kapalı kalır: yanlış alarm kabul edilir, kaçan kırmızı edilmez.
-// yayinDurduMu({ url, anahtar, site }) -> { durdu, neden }: mecmua-saat'in acil durdurma bayrağı. Saate
-//   ulaşılamazsa (ağ/HTTP hatası) fail-closed olarak durdu: true döner. Dev/test ortamında
+// yayinDurduMu({ url, anahtar, site }) -> { durdu, ulasilamadi, neden }: mecmua-saat'in acil durdurma bayrağı. Saate
+//   ulaşılamazsa (ağ/HTTP hatası) fail-closed olarak durdu ve ulasilamadi true döner; çağıran işi kırmızı bitirir
+//   (sahibin durdurmasında iş yeşil kalır). Dev/test ortamında
 //   process.env.YAYIN_DURDURMA_POLITIKASI === 'esnek' ile fail-open (durdu: false) desteklenir.
 import { readFileSync } from 'node:fs';
 
@@ -259,19 +260,20 @@ export const standartOzeti = (s) =>
  *   ortam?: Record<string, string | undefined>, env?: Record<string, string | undefined> }} [secenek]
  */
 export async function yayinDurduMu({ url, anahtar, site, fetchFn = fetch, ortam, env } = {}) {
-  if (!url || !anahtar) return { durdu: false, neden: 'motor ayarı yok' };
+  if (!url || !anahtar) return { durdu: false, ulasilamadi: false, neden: 'motor ayarı yok' };
   const pEnv = typeof process !== 'undefined' ? process.env : undefined;
   const esnek = (ortam?.YAYIN_DURDURMA_POLITIKASI ?? env?.YAYIN_DURDURMA_POLITIKASI ?? pEnv?.YAYIN_DURDURMA_POLITIKASI) === 'esnek';
+  const ulasilamadi = (neden) => ({ durdu: !esnek, ulasilamadi: !esnek, neden });
   try {
     const res = await fetchFn(`${String(url).replace(/\/$/, '')}/motor/${site}/durum`, {
       headers: { Authorization: `Bearer ${anahtar}` },
       signal: AbortSignal.timeout(10_000),
     });
-    if (!res.ok) return { durdu: !esnek, neden: `saat ${res.status} döndü` };
+    if (!res.ok) return ulasilamadi(`saat ${res.status} döndü`);
     const j = await res.json();
-    if (typeof j?.durdu !== 'boolean') return { durdu: !esnek, neden: 'saat geçersiz yanıt döndü' };
-    return { durdu: j.durdu, neden: j.durdu ? `acil durdurma (${j.zaman ?? '?'})` : 'açık' };
+    if (typeof j?.durdu !== 'boolean') return ulasilamadi('saat geçersiz yanıt döndü');
+    return { durdu: j.durdu, ulasilamadi: false, neden: j.durdu ? `acil durdurma (${j.zaman ?? '?'})` : 'açık' };
   } catch (e) {
-    return { durdu: !esnek, neden: `saate ulaşılamadı: ${String(e?.message ?? e).slice(0, 100)}` };
+    return ulasilamadi(`saate ulaşılamadı: ${String(e?.message ?? e).slice(0, 100)}`);
   }
 }

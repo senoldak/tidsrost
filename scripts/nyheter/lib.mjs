@@ -341,10 +341,14 @@ export async function lagBilde(sak) {
   }
 }
 
+// Yalnız dosya yoksa fallback döner. Bozuk dosyada hata verir: boş durumla başlayıp sağlam kaydın üstüne yazılmasın.
 export async function lesJsonFil(fil, fallback) {
+  let metin;
   try {
-    return JSON.parse(await readFile(fil, 'utf8'));
-  } catch {
-    return fallback;
+    metin = await readFile(fil, 'utf8');
+  } catch (e) {
+    if (e.code === 'ENOENT') return fallback;
+    throw e;
   }
+  return JSON.parse(metin);
 }

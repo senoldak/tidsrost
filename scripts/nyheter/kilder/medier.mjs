@@ -207,10 +207,12 @@ export default {
     const naa = Date.now();
     const saker = [];
     const lenker = new Set();
+    let okunan = 0;
     for (const a of akislar) {
       let liste = [];
       try {
         liste = lesRss(await hentTekst(a.feed));
+        okunan++;
       } catch (e) {
         console.warn(`  medier: ${kildeKode(a.medie)} akış okunamadı (${fjernAdresser(e.message)})`);
         continue;
@@ -224,6 +226,7 @@ export default {
         saker.push({ id, medie: a.medie, tittel: i.title, ingress: htmlTilTekst(i.description ?? ''), url: i.link, tid });
       }
     }
+    if (akislar.length && !okunan) throw new Error('hiçbir medya akışı okunamadı');
     if (!process.env.GEMINI_API_KEY) {
       console.log(`  medier: ${saker.length} overskrifter; gruppering krever GEMINI_API_KEY`);
       return [];
@@ -237,10 +240,8 @@ export default {
     const ham = secilen.length ? await grupper(secilen.map((i) => saker[i]), on ? on.publisert : publisert) : { grupper: [], kjente: new Set() };
     const g = ham && { grupper: ham.grupper.map((grp) => grp.map((i) => secilen[i])), kjente: new Set([...ham.kjente].map((i) => secilen[i])) };
     if (g && on && ayar.kip === 'golge') gommeOlcumu(g, on, ayar.log);
-    if (!g) {
-      console.warn('  medier: gruppering mislyktes; prøver igjen neste kjøring');
-      return [];
-    }
+    // Hata kaynağın sayacına yazılır: art arda sürerse alarm açılır; başlıklar görülmedi kalır, sonraki turda yeniden denenir.
+    if (!g) throw new Error('gruppering mislyktes; prøver igjen neste kjøring');
     const kandidater = [];
     for (const idx of g.grupper) {
       if (idx.some((i) => g.kjente.has(i))) continue;

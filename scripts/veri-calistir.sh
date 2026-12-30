@@ -9,10 +9,12 @@ shift
 if [ -z "${VERI_BETIKLER:-}" ] || [ -z "${VERI_HATALAR:-}" ]; then exec "$@"; fi
 mkdir -p "$VERI_HATALAR"
 echo "$ad" >> "$VERI_BETIKLER"
+# Adımın süresi dolarsa bu betik de öldürülür: hata kaydı baştan durur, yalnız adım başarıyla bitince silinir.
+echo "Adım yarıda kesildi (süre doldu ya da iptal edildi)." > "$VERI_HATALAR/$ad.err"
 err=$(mktemp)
 "$@" 2>"$err"
 kod=$?
 cat "$err" >&2
-if [ "$kod" -ne 0 ]; then cp "$err" "$VERI_HATALAR/$ad.err"; fi
+if [ "$kod" -ne 0 ]; then cp "$err" "$VERI_HATALAR/$ad.err"; else rm -f "$VERI_HATALAR/$ad.err"; fi
 rm -f "$err"
 exit "$kod"

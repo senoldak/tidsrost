@@ -59,5 +59,7 @@ jobs:
           git add src/content/haberler
           if git diff --cached --quiet; then echo "Değişen kapak yok"; exit 0; fi
           git commit -q -m "Kapaklar: son ${{ inputs.gun }} günün editoryal kapakları güncel kart diliyle yeniden çizildi"
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done
+          itildi=0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && itildi=1 && break; git rebase --abort 2>/dev/null || true; sleep 5; done
+          if [ "$itildi" != 1 ]; then echo "::error::Kapaklar push edilemedi (5 deneme)"; exit 1; fi
           gh workflow run yayinla.yml --ref "${{ github.ref_name }}"

@@ -106,7 +106,7 @@ test('400: ayar hatası, zincir denenmez; alan adı sitenin seçimi', async () =
 });
 
 test('hep 503: yazımda 4 model × 3 tur; sonraki çağrı tek tur; başarı sınırı sıfırlar', async () => {
-  let a = await ile([], async () => assert.rejects(yaz(), /çok fazla deneme/));
+  let a = await ile([], async () => assert.rejects(yaz(), (e) => /çok fazla deneme/.test(e.message) && e.gecici === true));
   assert.equal(a.istekler.length, 12);
   assert.deepEqual(a.modeller().slice(0, 4), [L35, L31, F36, F3]);
   a = await ile([], async () => assert.rejects(yaz(), /çok fazla deneme/));

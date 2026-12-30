@@ -150,6 +150,19 @@ test('yayinDurduMu: bayrak, kapalı, ulaşılamaz (fail-closed ve esnek)', async
   assert.equal((await yayinDurduMu({ url: 'https://s', anahtar: 'a', site: 'x', fetchFn: yanit({}), env: esnekEnv })).durdu, false);
 });
 
+test('yayinDurduMu: ulaşılamama ile sahibin durdurması ayrılır', async () => {
+  const cagir = (fetchFn, ortam) => yayinDurduMu({ url: 'https://s', anahtar: 'a', site: 'x', fetchFn, ortam });
+  const yanit = (j, ok = true) => async () => ({ ok, status: ok ? 200 : 500, json: async () => j });
+  assert.equal((await cagir(yanit({ durdu: true }))).ulasilamadi, false);
+  assert.equal((await cagir(yanit({ durdu: false }))).ulasilamadi, false);
+  const kopuk = async () => { throw new Error('ağ'); };
+  for (const f of [yanit({}, false), yanit({}), kopuk]) {
+    const d = await cagir(f);
+    assert.deepEqual([d.durdu, d.ulasilamadi], [true, true]);
+    assert.equal((await cagir(f, { YAYIN_DURDURMA_POLITIKASI: 'esnek' })).ulasilamadi, false);
+  }
+});
+
 test('kurum ve açık olumsuz yargı aynı cümlede kırmızı; olgu cümlesi temiz', () => {
   assert.ok(kurallar(standartDenetle({ dil: 'tr', metin: 'Hükümet bu konuda beceriksizdir.' })).includes('kurum-degerlendirme'));
   assert.ok(kurallar(standartDenetle({ dil: 'nb', metin: 'Regjeringen har feilet.' })).includes('kurum-degerlendirme'));

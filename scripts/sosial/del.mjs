@@ -17,6 +17,7 @@ import path from 'node:path';
 import { sakerOku, paylasilir, bildetekst, bildeUrl, varselSeviye, varselSuz, reelsDilimi, reelsSec, sakYeri, YERLER } from './saker.mjs';
 import { reelsCiz } from './reels.mjs';
 import { sahibeBildir } from './bildir.mjs';
+import { lesJsonFil } from '../nyheter/lib.mjs';
 import { BELIRSIZ, SINIR_UZUN, baglanamadi, eksikKanallar, hataIsle, limitHatasi, sinirde, sinirKaydet } from './deneme.mjs';
 
 const API = 'https://graph.facebook.com/v25.0';
@@ -223,8 +224,7 @@ if (process.argv.includes('--test')) {
   let s = null;
   for (const a of istenen ? adaylar.filter((x) => x.id === istenen) : adaylar) if (await gorselHazir(a.id)) { s = a; break; }
   if (!s) { console.error(`[sosial] Test: ${istenen ?? 'görseli yayında olan tam haber'} bulunamadı.`); process.exit(1); }
-  let durum;
-  try { durum = JSON.parse(await readFile(DURUM, 'utf8')); } catch { durum = {}; }
+  const durum = await lesJsonFil(DURUM, {});
   const k = (durum[s.id] ??= { tarih: new Date().toISOString(), atlandi: 'test' });
   let hata = 0;
   console.log(`[sosial] Test: ${s.id} → ${kanallar.join(', ')}`);
@@ -240,8 +240,8 @@ if (process.argv.includes('--test')) {
 if (process.argv.includes('--reels')) {
   const dilim = reelsDilimi();
   if (!dilim) { console.log('[sosial] Reels: Oslo saati dilim dışında.'); process.exit(0); }
-  let durum;
-  try { durum = JSON.parse(await readFile(DURUM, 'utf8')); } catch { console.log('[sosial] Reels: delt.json yok, atlandı.'); process.exit(0); }
+  const durum = await lesJsonFil(DURUM, null);
+  if (!durum) { console.log('[sosial] Reels: delt.json yok, atlandı.'); process.exit(0); }
   const simdi = Date.now();
   const sinir = (durum._sinir ??= {});
   const tukenmis = (k) => REELS_KANALLAR.every((c) => k?.[c] || (k?.deneme?.[c] ?? 0) >= AZAMI_DENEME);
@@ -281,8 +281,8 @@ if (!baslat && osloSaat >= 1 && osloSaat < 7) {
 }
 
 const simdi = Date.now();
-let delt;
-try { delt = JSON.parse(await readFile(DURUM, 'utf8')); } catch { delt = null; }
+// Bozuk delt.json "ilk kurulum" sayılmaz, hata verir: yoksa bekleyen haberler gönderilmiş işaretlenirdi.
+let delt = await lesJsonFil(DURUM, null);
 const saker = (await sakerOku()).filter((s) => paylasilir(s, simdi));
 const kaydet = () => writeFile(DURUM, `${JSON.stringify(delt, null, 2)}\n`);
 

@@ -40,7 +40,7 @@ export async function main({ argv = process.argv, ortam = process.env } = {}) {
   const BASLANGIC = Date.now();
 
   // Standartlar: acil durdurma bayrağı açıksa tur Gemini'ye ilk çağrıdan önce, hiçbir şey yazmadan ve commit etmeden biter.
-  if (!TORR && (await acilDurdurma())) return 0;
+  if (!TORR && (await acilDurdurma())) return process.exitCode ?? 0;
 
   // Katman 3 (Gemini kota planı): bu turun Gemini payı; yeni habere başlamadan önce geminiPayiBitti() sorulur.
   if (!TORR) console.log(await butceYukle({ url: ortam.MOTOR_URL, anahtar: ortam.MOTOR_ANAHTARI, site: 'tidsrost' }));

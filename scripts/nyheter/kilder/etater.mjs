@@ -1,7 +1,7 @@
 // Haber/bülten akışı olan kamu kurumları. Ortak süreç: pressemelding.mjs.
 // Yeni kurum eklemek için buraya bir lagKilde({...}) ekleyip hent-nyheter.mjs'teki KILDER listesine yaz.
 import { hentTekst, lesRss, decodeEntities, htmlTilTekst } from '../lib.mjs';
-import { lagKilde, mellom } from './pressemelding.mjs';
+import { ikkeTom, lagKilde, mellom } from './pressemelding.mjs';
 
 // Atom akışı → lesRss ile aynı alanlar. Bazı akışlarda varlıklar iki kez kaçışlı (&amp;oslash;).
 function lesAtom(xml) {
@@ -195,12 +195,13 @@ export const skatteetaten = lagKilde({
 // Statens vegvesen: Atom; sadece ulusal basın bültenleri (/om-oss/presse/), yerel yol projeleri atlanır.
 export const vegvesen = lagKilde({
   navn: 'vegvesen',
+  tomOk: true,
   avsender: 'Statens vegvesen',
   kortnavn: 'Vegvesenet',
   sjanger: 'pressemeldingen',
   kategorihint: 'innenriks.',
   underlinje: 'Nyhet fra vegvesen.no',
-  liste: async () => lesAtom(await hentTekst('https://www.vegvesen.no/rss/')).filter((i) => i.link.includes('/om-oss/presse/')),
+  liste: async () => ikkeTom(lesAtom(await hentTekst('https://www.vegvesen.no/rss/'))).filter((i) => i.link.includes('/om-oss/presse/')),
   les: (html) => ({ ingress: '', body: mellom(html, 'class="article', '<footer') }),
 });
 
@@ -404,13 +405,14 @@ export const unnews = lagKilde({
 const EC_TEKST = new Map();
 export const eukommisjonen = lagKilde({
   navn: 'eukommisjonen',
+  tomOk: true,
   avsender: 'Europakommisjonen',
   kortnavn: 'EU-kommisjonen',
   sjanger: 'pressemeldingen (på engelsk; skriv saken på norsk bokmål)',
   kategorihint: 'utenriks; okonomi for handel, konkurranse, finans og energi.',
   underlinje: 'Pressemelding fra ec.europa.eu',
   async liste() {
-    const items = lesRss(await hentTekst('https://ec.europa.eu/commission/presscorner/api/rss?language=en'))
+    const items = ikkeTom(lesRss(await hentTekst('https://ec.europa.eu/commission/presscorner/api/rss?language=en')))
       .filter((i) => /\/detail\/en\/(ip|statement|read)_\d+_\d+$/.test(i.link))
       .filter((i) => Date.now() - new Date(i.pubDate) < 3 * 864e5);
     for (const i of items) {
@@ -418,13 +420,17 @@ export const eukommisjonen = lagKilde({
       try {
         const doc = JSON.parse(await hentTekst(`https://ec.europa.eu/commission/presscorner/api/documents?reference=${ref}&language=en`));
         EC_TEKST.set(i.link, htmlTilTekst(doc.docuLanguageResource?.htmlContent ?? ''));
-      } catch {}
+      } catch (e) {
+        // Metin yoksa les() hata verir: haber sonraki turda yeniden denenir, kısa özetle elenip kaybolmaz.
+        console.warn(`  eukommisjonen: ${ref} metni alınamadı (${e.message})`);
+      }
     }
     return items;
   },
   les: (html) => {
     const url = (html.match(/property="og:url" content="([^"]+)"/)?.[1] ?? '').replaceAll('\\/', '/');
-    return { ingress: '', body: EC_TEKST.get(url) ?? '' };
+    if (!EC_TEKST.has(url)) throw new Error('presscorner metni alınamadı');
+    return { ingress: '', body: EC_TEKST.get(url) };
   },
 });
 
@@ -491,7 +497,7 @@ export const kystverket = lagKilde({
   }),
 });
 
-// Helsedirektoratet: ingen RSS; /nyheter-listen (dato «08. oktober 2026», uten klokkeslett).
+// Helsedirektoratet: ingen RSS; søketjenesten bak /nyheter-listen (dato «08. oktober 2026», uten klokkeslett).
 const MAANED = { januar: 1, februar: 2, mars: 3, april: 4, mai: 5, juni: 6, juli: 7, august: 8, september: 9, oktober: 10, november: 11, desember: 12 };
 export const helsedirektoratet = lagKilde({
   navn: 'helsedirektoratet',
@@ -501,13 +507,19 @@ export const helsedirektoratet = lagKilde({
   kategorihint: 'innenriks.',
   underlinje: 'Nyhet fra helsedirektoratet.no',
   async liste() {
-    const html = await hentTekst('https://www.helsedirektoratet.no/nyheter');
-    return [...html.matchAll(/<a href="(https:\/\/www\.helsedirektoratet\.no\/nyheter\/[^"]+)"\s+class=" b-nav-list__link">([\s\S]*?)<\/a>/g)].flatMap(([, link, kort]) => {
-      const t = kort.match(/<h2[^>]*>([\s\S]*?)<\/h2>/);
-      const d = kort.match(/b-list-item-type__date">\s*(\d{1,2})\. (\p{L}+) (\d{4})/u);
-      if (!t || !d || !MAANED[d[2]]) return [];
-      const dato = `${d[3]}-${String(MAANED[d[2]]).padStart(2, '0')}-${d[1].padStart(2, '0')}T00:00:00+02:00`;
-      return [{ guid: link, title: htmlTilTekst(t[1]), link, description: htmlTilTekst(kort.match(/<p>([\s\S]*?)<\/p>/)?.[1] ?? ''), pubDate: dato }];
+    const sok = new URLSearchParams({
+      count: '20',
+      start: '0',
+      sort: 'x.helsedirektoratet.metadata.sistfagligoppdatert DESC',
+      query: "_path LIKE '/content/helsedirektoratet/nyheter/*'",
+      contentTypes: 'helsedirektoratet:nyhet',
+    });
+    const { list } = JSON.parse(await hentTekst(`https://www.helsedirektoratet.no/nyheter/_/service/helsedirektoratet/getSearchResultsListSearch?${sok}`));
+    return list.flatMap((n) => {
+      const d = n.date?.match(/^(\d{1,2})\. (\p{L}+) (\d{4})$/u);
+      if (!n.link || !d || !MAANED[d[2]]) return [];
+      const link = new URL(n.link, 'https://www.helsedirektoratet.no').href;
+      return [{ guid: link, title: n.title, link, description: n.preface ?? '', pubDate: `${d[3]}-${String(MAANED[d[2]]).padStart(2, '0')}-${d[1].padStart(2, '0')}T00:00:00+02:00` }];
     });
   },
   les: (html) => ({

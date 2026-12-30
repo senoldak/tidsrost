@@ -85,12 +85,20 @@ ${side.body ? `Tekst:\n${side.body.slice(0, 12000)}` : ''}`;
 //   side?: async (item) => ({ ingress, body })   sayfayı item.link'ten indirmek yerine metni kaynak getirir
 //                                   (ör. EUR-Lex: eur-lex.europa.eu bota WAF sınaması döndürür, metin Cellar'dan alınır)
 // }
+/** Kaynağın ham listesi boşsa akış ya da sayfa düzeni değişmiştir: hata, art arda sürerse alarm verir (uyarlayici.mjs). */
+export function ikkeTom(liste) {
+  if (!liste.length) throw new Error('liste boş: akış ya da sayfa düzeni değişmiş olabilir');
+  return liste;
+}
+
 export function lagKilde(etat) {
   return {
     navn: etat.navn,
     async hent() {
       // Akışı olmayan kurumlar için etat.liste() kendi listesini döner (aynı alanlarla).
+      // tomOk: liste() kendi süzgecini uygular, süzülmüş liste boş olabilir (ham listeyi kendisi denetler).
       const liste = etat.liste ? await etat.liste() : lesRss(await hentTekst(etat.feed));
+      if (!etat.tomOk) ikkeTom(liste);
       const naa = Date.now();
       const grense = naa - MAKS_ALDER_DAGER * 864e5;
       return liste

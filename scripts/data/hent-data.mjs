@@ -16,6 +16,7 @@ import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { acilDurdurma } from '../nyheter/kapi.mjs';
+import { lesJsonFil } from '../nyheter/lib.mjs';
 import { RENTE_KILDE, VARSEL_KILDE, endretTidspunkt, farevarsler, hasterPublisering, lesSdmxCsv, sammeInnhold, styringsrente } from './data.mjs';
 import { NVE_KILDE, fareKommuner, nveFareUrl, nveSnoskredUrl, snoskred } from './nve.mjs';
 import { SSB_KILDE, ssbUrl } from './ssb.mjs';
@@ -28,7 +29,7 @@ import { kommuneData } from './ssb-kommune.mjs';
 import { birlestirMaaned, dagsTall, erVarselarkivEndret, hendelser, nesteArkivmaaned, oppdaterLopende } from './varselarkiv.mjs';
 
 // Standartlar: acil durdurma açıksa veri sayfaları da güncellenmez.
-if (await acilDurdurma()) process.exit(0);
+if (await acilDurdurma()) process.exit();
 
 const ROT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DIR = path.join(ROT, 'src/data');
@@ -40,13 +41,7 @@ async function hent(url, accept) {
   return res.text();
 }
 
-const lesJson = async (fil) => {
-  try {
-    return JSON.parse(await readFile(fil, 'utf8'));
-  } catch {
-    return null;
-  }
-};
+const lesJson = (fil) => lesJsonFil(fil, null);
 
 // Son 10 yılın günlük serisi: güncel düzeyin başladığı gün ve son değişiklikler için yeterli.
 function renteUrl(naa = new Date()) {

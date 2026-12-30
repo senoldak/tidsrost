@@ -79,6 +79,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   } else {
     const { yayinDurduMu } = await import('./standart.mjs');
     const dur = await yayinDurduMu({ url: env.MOTOR_URL, anahtar: env.MOTOR_ANAHTARI, site: 'tidsrost' });
+    if (dur.ulasilamadi) process.exitCode = 1; // saate ulaşılamadı: iş kırmızı biter, sahibin durdurmasında yeşil kalır
     let r = null;
     if (dur.durdu) console.log(`Nødstopp: ${dur.neden}`);
     else {

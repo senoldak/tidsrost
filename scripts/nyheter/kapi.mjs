@@ -8,6 +8,7 @@ export async function acilDurdurma({ ortam = process.env, fetchFn, log = console
   const r = await yayinDurduMu({ url: ortam.MOTOR_URL, anahtar: ortam.MOTOR_ANAHTARI, site: 'tidsrost', ...(fetchFn && { fetchFn }) });
   if (r.durdu) {
     log(`Acil durdurma açık: ${r.neden}`);
+    if (r.ulasilamadi) process.exitCode = 1; // saate ulaşılamadı: iş kırmızı biter (çağıran process.exit() ile çıkar)
     return true;
   }
   log(`Acil durdurma: ${r.neden}`);

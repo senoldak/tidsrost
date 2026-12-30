@@ -10,7 +10,7 @@ const DIZIN = 'src/content/haberler';
 const PENCERE_MS = 3 * 86400e3; // son 3 günde tarihi gelenlere bakılır
 
 // Standartlar: acil durdurma açıksa planlı yazılar yayına alınmaz (yayin çıktısı yazılmaz).
-if (await acilDurdurma()) process.exit(0);
+if (await acilDurdurma()) process.exit();
 
 const simdi = Date.now();
 const eksik = [];
