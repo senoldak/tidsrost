@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/strekkode.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Barkod: bütün, yüz ince çubuktur; her pay kendi rengindeki çubuklar ve başındaki bayrakla ayrılır.
 import { kortEnhet, r2, tekst, verdiTekst } from '../felles.mjs';
 import { enSerie, erProsent, ferdig, fordel, RENK, tips } from './kort.mjs';

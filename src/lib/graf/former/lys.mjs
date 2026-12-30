@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/lys.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Mum: gövde açılış (start) ile kapanış (y) arası, ince çizgi en düşük (lav) ile en yüksek (hoy) arası. Düşen mumun içi boştur.
 import { fineTikker, kortEnhet, r2, skala, tall, verdiTekst, xEtiketter, yAkse } from '../felles.mjs';
 import { akseV, ferdig } from './kort.mjs';

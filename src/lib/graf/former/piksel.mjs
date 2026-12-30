@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/piksel.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Piksel sütun: değer kare kare dizilir (en yakın kareye yuvarlanır). Tek seride tepe karesi koyu; 2–3 seri üst üste biner.
 import { etikettIndekser, kortEnhet, kortNavn, r2, tekst, verdiTekst } from '../felles.mjs';
 import { enhetDes, ferdig, flere, flereTips, penEnhet, tips } from './kort.mjs';

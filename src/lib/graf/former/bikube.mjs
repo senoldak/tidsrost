@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/bikube.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Petek: yüz altıgen, ortadan dışa doğru paylara bölünür. Yüzdeler 100'e ulaşmıyorsa kalan hücreler boş durur.
 import { kortEnhet, r2, verdiTekst } from '../felles.mjs';
 import { enSerie, erProsent, ferdig, fordel, RENK, tips } from './kort.mjs';

@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/speil.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Ayna: iki seri ortak bir çizginin üstüne ve altına açılır; ölçek iki yönde aynıdır.
 import { kortEnhet, r2, tall, tekst, tikkDesimaler, tom, xEtiketter } from '../felles.mjs';
 import { akseV, ferdig, flere, flereTips, nullTikker } from './kort.mjs';

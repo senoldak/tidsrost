@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/sylinder.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Silindir: her değer cam tüpteki sıvı düzeyidir; tüpün tepesi eksenin en üst değeri.
 import { kortEnhet, kortNavn, r2, tekst, tom } from '../felles.mjs';
 import { celle, enSerie, ferdig, faarPlass, fremhevet, nullTikker, tips } from './kort.mjs';

@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/segmentlinje.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Parçalı çubuk: her satır 0–valg.maks arası 40 parça; son parça kesriyle dolar.
 import { kortEnhet, kortNavn, r2, tekst, verdiTekst } from '../felles.mjs';
 import { enSerie, ferdig, tips } from './kort.mjs';

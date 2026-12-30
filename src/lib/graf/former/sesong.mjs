@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/sesong.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Yıllar üst üste: her seri bir yıl (ya da dönem), x ay ya da çeyrek. Vurgu valg.fremhev, yoksa son seri; ötekiler gri.
 import { esc, fineTikker, kortEnhet, kortNavn, r2, skala, sti, tall, tekst, tom, verdiTekst, xEtiketter, yAkse } from '../felles.mjs';
 import { hizala } from './flerserie.mjs';

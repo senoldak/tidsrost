@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/nye.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Yeni biçimlerin kaydı (koşulları ../nye-krav.mjs).
 import * as sylinder from './sylinder.mjs';
 import * as prisme from './prisme.mjs';

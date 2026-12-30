@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/punktflate.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Noktalı alan: çizginin altı nokta dokusuyla dolar (kesikli dikey çizgiler; satır içi desen kimliği gerekmez).
 import { fineTikker, kortEnhet, r2, skala, sti, tekst, verdiTekst, xEtiketter, yAkse } from '../felles.mjs';
 import { akseV, enSerie, ferdig, tips } from './kort.mjs';

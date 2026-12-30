@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/plassering.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Sıralama değişimi: her dönemde seriler değerlerine göre sıralanır (en yüksek 1.), çizgiler sırayı izler.
 import { esc, etikettIndekser, kortEnhet, kortNavn, r2, sti, tall, tekst, tom, verdiTekst } from '../felles.mjs';
 import { hizala } from './flerserie.mjs';

@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/stigning.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Eğim: her seri iki dönem arasında bir doğru; değerler iki uçta, ad sağda. Vurgu valg.fremhev, yoksa en çok değişen.
 import { esc, kortEnhet, kortNavn, r2, skala, tall, tekst, verdiTekst } from '../felles.mjs';
 

@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/prisme.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Prizma: üç boyutlu sütun. Üç dikey kenarın boyu da değere eşittir; derinlik değer taşımaz.
 import { kortEnhet, kortNavn, r2, tekst, tom } from '../felles.mjs';
 import { celle, enSerie, ferdig, faarPlass, fremhevet, tips } from './kort.mjs';

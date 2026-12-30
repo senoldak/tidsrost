@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/vindu.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Dönem penceresi: sık sütunlar gri, seçilen dönem (merknad periode) renkli; alttaki ray dönemin bütün içindeki yerini gösterir.
 import { etikettIndekser, kortEnhet, r2, skala, tekst, tom, yAkse } from '../felles.mjs';
 import { akseV, enSerie, ferdig, nullTikker, tips } from './kort.mjs';

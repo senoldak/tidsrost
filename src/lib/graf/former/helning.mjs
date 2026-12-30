@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/helning.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Eğim biçimi emekli (16 Kasım 2026): çizgiler ve etiketler üst üste biniyor, okunmuyordu.
 // Eski 'helning' verisi halter (manual) olarak çizilir: her seri bir satır, iki dönem iki nokta.
 import { tegn as halter } from './manual.mjs';

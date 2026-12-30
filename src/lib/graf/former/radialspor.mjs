@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/radialspor.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // İzli daire: her dönem tam boy açık bir dilim, değer içten dışa dolar; ortada son değer.
 import { kortEnhet, r2, tekst, tom } from '../felles.mjs';
 import { dilim, enSerie, ferdig, fremhevet, kortVerdi, nullTikker, tips } from './kort.mjs';

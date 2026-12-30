@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/kort.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Yeni biçimlerin ortak parçaları: sonuç nesnesi, renk sırası, pay dağıtımı.
 import { fineTikker, r2, svgKabuk, tall, tikkDesimaler, tom, verdiTekst } from '../felles.mjs';
 

@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/nestet.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // İç içe sütun: ikinci seri geniş ve gri zeminde, ilk seri dar ve renkli önde. valg.kapak: sütun yerine yalnız tepe çizgileri.
 import { kortEnhet, r2, skala, tom, xEtiketter, yAkse } from '../felles.mjs';
 import { akseV, ferdig, flere, flereTips, nullTikker } from './kort.mjs';

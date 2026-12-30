@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/sidefordeling.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Yan dağılımlı çizgi: solda seri, sağda aynı eksende değerlerin hangi düzeyde kaç kez görüldüğü.
 import { fineTikker, kortEnhet, r2, skala, sti, tom, xEtiketter, yAkse } from '../felles.mjs';
 import { akseV, enSerie, ferdig, tips } from './kort.mjs';

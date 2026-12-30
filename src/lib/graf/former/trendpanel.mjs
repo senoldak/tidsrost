@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/trendpanel.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Gösterge panosu: her seri kendi satırı ve kendi ölçeği (0'dan), solda ad ve son değer, sağda kapaklı mini sütunlar.
 import { kortEnhet, kortNavn, r2, tekst, tom, verdiTekst } from '../felles.mjs';
 import { celle, ferdig, kortVerdi } from './kort.mjs';

@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/vifte.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Dallanan çizgi: ortak geçmiş tek çizgidir, sonra her senaryo ayrı dal; dalların ucu dikey çizgide değeriyle yazılır.
 import { fineTikker, kortEnhet, kortNavn, r2, skala, sti, tekst, verdiTekst, xEtiketter, yAkse } from '../felles.mjs';
 import { akseV, ferdig, flere, flereTips, spredt } from './kort.mjs';

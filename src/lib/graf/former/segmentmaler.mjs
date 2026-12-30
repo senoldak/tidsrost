@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/segmentmaler.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Parçalı kadran: 0–valg.maks arası 24 parça; dolgu değerin tam açısında biter, parçaya yuvarlanmaz.
 import { kortEnhet, r2, tekst, verdiTekst } from '../felles.mjs';
 import { dilim, enSerie, ferdig, tips } from './kort.mjs';

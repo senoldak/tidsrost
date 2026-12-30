@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/nye-krav.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Yeni biçimlerin veri koşulları (28 Aralık 2026). sema.mjs okur; çizim former/ altındadır.
 // serier/punkter: [en az, en çok]; pos: eksi değer olmaz; tett: boş değer olmaz; like: seriler aynı x'leri taşır;
 // maks: valg.maks zorunlu; sum: toplam 0'dan büyük.

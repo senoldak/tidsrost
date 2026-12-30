@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/linjepynt.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Çizgi grafiğinin ekleri: olay notu (merknad hendelse) ve kareli nokta (valg.merke = 'kare').
 import { r2, tekst } from '../felles.mjs';
 

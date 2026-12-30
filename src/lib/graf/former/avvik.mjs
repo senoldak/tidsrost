@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/avvik.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Sapma: sıfır ortada; artı kırmızı sağa, eksi mavi sola, büyükten küçüğe.
 import { stolper } from './stolper.mjs';
 

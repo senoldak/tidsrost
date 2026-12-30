@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/trappering.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Kademeli halka: dilimin açısı paydır; en büyük dilim en kalın, sıra küçüldükçe halka incelir (kalınlık yalnız sıradır).
 import { kortEnhet, r2, tekst, verdiTekst } from '../felles.mjs';
 import { dilim, enSerie, erProsent, ferdig, kortVerdi, RENK, tips } from './kort.mjs';

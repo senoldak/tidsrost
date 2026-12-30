@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/etikettsoyle.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Etiketli sütun: tek sütun renkli, tepesinden geçen kesik çizgi ve etiket ötekilerle farkı gösterir.
 import { kortEnhet, kortNavn, r2, tekst, tom, verdiTekst } from '../felles.mjs';
 import { enSerie, ferdig, fremhevet, tips } from './kort.mjs';

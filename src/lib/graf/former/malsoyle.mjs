@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/malsoyle.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Hedef çubuğu: her satır bir değer, dikey kesik çizgi hedef (merknad mal; yoksa 100). Hedefi aşan kısım açık renktir.
 import { esc, kortEnhet, kortNavn, r2, skala, tall, tekst, tom, verdiTekst } from '../felles.mjs';
 

@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/andelsstripe.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Bileşim şeridi: bütünü oluşturan parçalar tek yatay şeritte, altında ad ve değer listesi. Sıra korunur.
 import { esc, kortEnhet, kortNavn, r2, tall, tekst, tom, verdiTekst } from '../felles.mjs';
 import { farge } from './flerserie.mjs';

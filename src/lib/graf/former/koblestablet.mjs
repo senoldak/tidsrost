@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/koblestablet.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Bağlı yığın: yığılmış sütunlar, aynı serinin parçaları açık bantlarla bağlanır.
 import { kortEnhet, kortNavn, r2, tekst, verdiTekst } from '../felles.mjs';
 import { ferdig, flere, kortVerdi, RENK } from './kort.mjs';

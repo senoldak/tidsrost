@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/trakt.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Huni akışı: aşamalar soldan sağa, bandın o çizgideki kalınlığı değerdir; aradaki eğri yalnız geçiştir.
 import { kortEnhet, kortNavn, r2, tekst } from '../felles.mjs';
 import { ferdig, flere, flereTips, kortVerdi, RENK, tips } from './kort.mjs';

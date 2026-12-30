@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/kuler.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Boncuk (abaküs): her satır bir değer, her boncuk valg.prikk kadar; kesir son boncuğun soldan o kadarıdır.
 import { esc, kortEnhet, kortNavn, r2, tall, tekst, tom, verdiTekst } from '../felles.mjs';
 

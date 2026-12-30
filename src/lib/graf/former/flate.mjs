@@ -1,3 +1,4 @@
+// Kaynak: mecmua/site-ortak/graf/former/flate.mjs. Burada düzenleme; kaynağı düzenleyip node site-ortak/kopyala.mjs çalıştır.
 // Alan: çizgi + altında gradyan dolgu (ilk seri). Çizim ve izleme linje ile ortak.
 import { tegn as linje } from './linje.mjs';
 
