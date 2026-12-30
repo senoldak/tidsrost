@@ -7,7 +7,7 @@ import Brodsmuler from '../components/Brodsmuler.astro';
 import { jsonLdMetni } from '../lib/json-ld.mjs';
 import { datasideLd } from '../lib/datasider';
 import { SITE_URL } from '../lib/seo';
-import { KRISER } from '../lib/kriser';
+import { KRISER, DAGENS_PRISSTIGNING, DAGENS_RENTE } from '../lib/kriser';
 
 const pageUrl = `${SITE_URL}/historiske-kriser/`;
 const tittel = 'Tarihsel Kriz Hafızası';
@@ -34,7 +34,7 @@ const { sti, jsonLd } = datasideLd({
   <header class="page-head">
     <h1 class="page-title"><Symbol kind="analyse" />Historiske kriser og makroresonans</h1>
     <p class="page-intro">
-      Styringsrenten er 4,50 %, og prisstigningen var 3,6 % i oktober 2026. Her er tallene fra seks tidligere
+      Styringsrenten er {DAGENS_RENTE}, og prisstigningen var {DAGENS_PRISSTIGNING}. Her er tallene fra seks tidligere
       kriser, fra Volckers renteoffensiv og den norske bankkrisen til valutakrisen i 1992. Hvert kort viser kildene
       for tallene.
     </p>
@@ -187,8 +187,8 @@ const { sti, jsonLd } = datasideLd({
   }
 
   .oversikt-kort {
-    background: var(--bg-card, #ffffff);
-    border: 1px solid var(--border, #e5e2db);
+    background: var(--paper);
+    border: 1px solid var(--rule);
     border-radius: 4px;
     padding: var(--sp-l, 1.5rem);
   }
@@ -214,21 +214,21 @@ const { sti, jsonLd } = datasideLd({
   .matrise-tabell th,
   .matrise-tabell td {
     padding: 0.75rem 0.85rem;
-    border-bottom: 1px solid var(--border-subtle, #f0eee9);
+    border-bottom: 1px solid var(--rule);
     vertical-align: top;
   }
 
   .matrise-tabell th {
-    background: var(--bg-subtle, #fbfaf8);
+    background: var(--surface);
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: var(--text-muted, #666);
+    color: var(--muted);
   }
 
   .krise-navn a {
-    color: var(--text, #1a1a1a);
+    color: var(--ink);
     text-decoration: none;
   }
 
@@ -239,7 +239,7 @@ const { sti, jsonLd } = datasideLd({
   .krise-region {
     display: block;
     font-size: 0.78rem;
-    color: var(--text-muted, #666);
+    color: var(--muted);
     margin-top: 0.15rem;
   }
 
@@ -251,7 +251,7 @@ const { sti, jsonLd } = datasideLd({
 
   .krise-tekst {
     font-size: 0.85rem;
-    color: var(--text-muted, #444);
+    color: var(--ink-2);
     min-width: 220px;
     line-height: 1.4;
   }
@@ -267,7 +267,7 @@ const { sti, jsonLd } = datasideLd({
 
   .seksjon-intro p {
     margin: 0;
-    color: var(--text-muted, #666);
+    color: var(--muted);
     font-size: 0.95rem;
   }
 
@@ -278,8 +278,8 @@ const { sti, jsonLd } = datasideLd({
   }
 
   .krise-kort {
-    background: var(--bg-card, #ffffff);
-    border: 1px solid var(--border, #e5e2db);
+    background: var(--paper);
+    border: 1px solid var(--rule);
     border-radius: 4px;
     padding: var(--sp-l, 1.5rem);
     display: flex;
@@ -317,7 +317,7 @@ const { sti, jsonLd } = datasideLd({
   .kort-meta {
     margin: 0;
     font-size: 0.82rem;
-    color: var(--text-muted, #666);
+    color: var(--muted);
   }
 
   .kort-fakta-rader {
@@ -325,8 +325,8 @@ const { sti, jsonLd } = datasideLd({
     grid-template-columns: repeat(3, 1fr);
     gap: 0.5rem;
     padding: 0.75rem 0;
-    border-top: 1px solid var(--border-subtle, #f0eee9);
-    border-bottom: 1px solid var(--border-subtle, #f0eee9);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
   }
 
   .fakta-boks {
@@ -337,7 +337,7 @@ const { sti, jsonLd } = datasideLd({
 
   .fakta-label {
     font-size: 0.72rem;
-    color: var(--text-muted, #777);
+    color: var(--muted);
     text-transform: uppercase;
     letter-spacing: 0.04em;
   }
@@ -354,7 +354,7 @@ const { sti, jsonLd } = datasideLd({
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.03em;
-    color: var(--text-muted, #555);
+    color: var(--ink-2);
   }
 
   .kort-innhold p {
@@ -373,8 +373,8 @@ const { sti, jsonLd } = datasideLd({
   .parallell-boks {
     margin-top: 0.75rem;
     padding: 0.75rem;
-    background: var(--bg-subtle, #fbfaf8);
-    border-left: 3px solid #204c75;
+    background: var(--surface);
+    border-left: 3px solid var(--water);
   }
 
   .kort-innhold ul.krise-kilder {
@@ -383,18 +383,18 @@ const { sti, jsonLd } = datasideLd({
 
   .parallell-boks h4 {
     margin: 0 0 0.25rem;
-    color: #204c75;
+    color: var(--water);
   }
 
   .parallell-boks p {
     margin: 0;
     font-size: 0.85rem;
-    color: var(--text, #222);
+    color: var(--ink);
   }
 
   .laerdommer-oppsummering {
-    background: var(--bg-card, #ffffff);
-    border: 1px solid var(--border, #e5e2db);
+    background: var(--paper);
+    border: 1px solid var(--rule);
     border-radius: 4px;
     padding: var(--sp-l, 1.5rem);
   }
@@ -414,13 +414,13 @@ const { sti, jsonLd } = datasideLd({
   .prinsipp-kort h3 {
     margin: 0 0 0.4rem;
     font-size: 1rem;
-    color: var(--text, #111);
+    color: var(--ink);
   }
 
   .prinsipp-kort p {
     margin: 0;
     font-size: 0.88rem;
-    color: var(--text-muted, #444);
+    color: var(--ink-2);
     line-height: 1.45;
   }
 
@@ -429,13 +429,13 @@ const { sti, jsonLd } = datasideLd({
     flex-wrap: wrap;
     gap: 1rem;
     padding-top: var(--sp-m, 1rem);
-    border-top: 1px solid var(--border, #e5e2db);
+    border-top: 1px solid var(--rule);
   }
 
   .relaterte-lenker a {
     font-size: 0.88rem;
     font-weight: 600;
-    color: var(--link, #204c75);
+    color: var(--water);
     text-decoration: underline;
   }
 </style>

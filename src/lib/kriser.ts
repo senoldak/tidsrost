@@ -5,6 +5,17 @@
  * og nasjonale stabiliseringskriser, fra Volcker-sjokket til dagens inflasjonsbølge.
  */
 
+import prisstigning from '../data/prisstigning.json' with { type: 'json' };
+import styringsrente from '../data/styringsrente.json' with { type: 'json' };
+import arbeidsledighet from '../data/arbeidsledighet.json' with { type: 'json' };
+import { datoTekst, maanedTekst, prosent } from './format.mjs';
+
+const prosent1 = (n: number) => `${n.toLocaleString('nb-NO', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
+
+// Dagens tall hentes fra datafilene, slik at teksten følger nye publiseringer.
+export const DAGENS_PRISSTIGNING = `${prosent1(prisstigning.tolvMnd)} i ${maanedTekst(prisstigning.sisteMaaned)}`;
+export const DAGENS_RENTE = prosent(styringsrente.rente);
+
 export interface Kilde {
   navn: string;
   url: string;
@@ -123,7 +134,7 @@ export const KRISER: KriseEpoke[] = [
     kjerneAarsak: 'Prisene i Brasil steg med over 1 900 % i 1990, 1993 og 1994.',
     politiskeTiltak: ['Brasil innførte Plano Real i 1994. Inflasjonen falt fra 2 076 % i 1994 til 66 % i 1995.'],
     laerdommer: 'Inflasjonen falt kraftig året etter at Plano Real ble innført.',
-    dagensParallell: 'Prisstigningen i Norge var 3,6 % i oktober 2026.',
+    dagensParallell: `Prisstigningen i Norge var ${DAGENS_PRISSTIGNING}.`,
     kilder: [
       { navn: 'World Bank: inflasjon, Brasil (FP.CPI.TOTL.ZG)', url: 'https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BR' },
       { navn: 'SSB, tabell 14700 (KPI)', url: 'https://www.ssb.no/statbank/table/14700' },
@@ -164,14 +175,14 @@ export const KRISER: KriseEpoke[] = [
     kategori: 'inflasjon',
     toppRente: '4,50 % (desember 2023–juni 2025 og fra september 2026)',
     toppInflasjon: '7,5 % (KPI, oktober 2022), 6,9 % (KPI-JAE, juni 2023)',
-    ledighet: '3,2 % (AKU, 2022), 4,6 % (oktober 2026)',
+    ledighet: `3,2 % (AKU, 2022), ${prosent1(arbeidsledighet.prosent)} (${maanedTekst(arbeidsledighet.sisteMaaned)})`,
     kjerneAarsak: 'Prisene på energi og varer steg kraftig etter pandemien og krigen i Ukraina.',
     politiskeTiltak: [
       'Norges Bank satte styringsrenten opp fra 0 % i september 2021 til 4,50 % i desember 2023.',
       'Strømstøtten ble innført i desember 2021, og Norgespris kom 1. oktober 2025.',
     ],
     laerdommer: 'Styringsrenten gikk fra 0 % til 4,50 % på 27 måneder.',
-    dagensParallell: 'Styringsrenten er 4,50 % fra 25. september 2026, og prisstigningen var 3,6 % i oktober 2026.',
+    dagensParallell: `Styringsrenten er ${DAGENS_RENTE} fra ${datoTekst(styringsrente.gjeldendeFra)}, og prisstigningen var ${DAGENS_PRISSTIGNING}.`,
     kilder: [
       NB_RENTE,
       SSB_KPI,

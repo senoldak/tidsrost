@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { KRISER, finnKrise, filtrerKriser, sammenligningsMatrise } from './kriser.ts';
+import prisstigning from '../data/prisstigning.json' with { type: 'json' };
+import { KRISER, DAGENS_PRISSTIGNING, DAGENS_RENTE, finnKrise, filtrerKriser, sammenligningsMatrise } from './kriser.ts';
 
 test('KRISER inneholder 6 historiske kriseepoker', () => {
   assert.equal(KRISER.length, 6);
@@ -45,6 +46,13 @@ test('sammenligningsMatrise gir kompakt oversikt for alle kriser', () => {
     assert.ok(rad.toppInflasjon);
     assert.ok(rad.hovedlaerdom);
   }
+});
+
+test('dagens tall kommer fra datafilene', () => {
+  assert.ok(DAGENS_PRISSTIGNING.startsWith(prisstigning.tolvMnd.toFixed(1).replace('.', ',')));
+  assert.match(DAGENS_PRISSTIGNING, /^\d+,\d\s% i [a-zæøå]+ \d{4}$/);
+  assert.match(DAGENS_RENTE, /^\d+,\d{2}\s%$/);
+  assert.ok(finnKrise('inflasjonssjokket-2021').dagensParallell.includes(DAGENS_PRISSTIGNING));
 });
 
 test('hver krise har minst én kilde med https-adresse', () => {

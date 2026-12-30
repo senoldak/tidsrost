@@ -1,10 +1,13 @@
 // Grensehandelkalkulator: beregner reell gevinst ved svenskehandel (harrytur).
-// Kilder (kontrollert 25.11.2026): Tolletaten (verdigrense), Norges Bank (valutakurs), Eurostat prisnivåindekser
+// Kilder (kontrollert 25.11.2026): Tolletaten (verdigrense), Eurostat prisnivåindekser
 // (prc_ppp_ind, 2024). Reisekostnader, forbruk og bompenger er forutsetninger.
 
-// NOK per 100 SEK. Norges Bank, 25.11.2026: 95,90 (https://data.norges-bank.no/api/data/EXR/B.SEK.NOK.SP).
-export const STANDARD_KURS = 96.0;
-export const KURS_DATO = '25. november 2026';
+/** Siste kurs fra Norges Bank (src/data/valutakurser.json) som NOK per 100 SEK. */
+export function sekKurs(valutakurser) {
+  const sek = valutakurser.kurser.find((k) => k.kode === 'SEK');
+  if (!(sek?.kurs > 0)) throw new Error('valutakurser.json mangler SEK');
+  return { kurs: Math.round((sek.kurs / sek.enhet) * 10000) / 100, dato: sek.dato };
+}
 
 // Prisnivå Norge delt på prisnivå Sverige, samme valuta (Eurostat prc_ppp_ind, PLI EU27=100, 2024).
 // Eurostat skiller ikke ut godteri eller snus: godteri og brus bruker «alkoholfrie drikkevarer», snus bruker «tobakk».
@@ -29,7 +32,7 @@ export const STEDER_PRESETS = [
 export function beregnGrensehandel(input) {
   const {
     varekurv = {},
-    kursNokPer100Sek = STANDARD_KURS,
+    kursNokPer100Sek,
     avstandEnVeiKm = 100,
     drivstoff = 'bensin',
     drivstoffPris = 21,

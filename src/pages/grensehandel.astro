@@ -8,12 +8,17 @@ import KiNotat from '../components/KiNotat.astro';
 import { jsonLdMetni } from '../lib/json-ld.mjs';
 import { datasideLd } from '../lib/datasider';
 import { SITE_URL } from '../lib/seo';
-import { STEDER_PRESETS, STANDARD_KURS, KURS_DATO, beregnGrensehandel } from '../lib/grensehandel.mjs';
+import { STEDER_PRESETS, beregnGrensehandel, sekKurs } from '../lib/grensehandel.mjs';
+import { datoTekst } from '../lib/format.mjs';
+import valutakurser from '../data/valutakurser.json';
+
+const { kurs: SEK_KURS, dato } = sekKurs(valutakurser);
+const KURS_DATO = datoTekst(dato);
 
 // Startverdiene i skjemaet, regnet ut i bygget (siden viser riktige tall også før skriptet har lastet).
 const start = beregnGrensehandel({
   varekurv: { dagligvarerSek: 1000, kjottSek: 800, godteriSek: 400, snusSek: 800, alkoholSek: 0 },
-  kursNokPer100Sek: STANDARD_KURS,
+  kursNokPer100Sek: SEK_KURS,
   avstandEnVeiKm: 120,
   drivstoff: 'bensin',
   drivstoffPris: 21,
@@ -96,8 +101,8 @@ const { sti, jsonLd } = datasideLd({
             </div>
             <div class="felt">
               <label for="f-kurs">Valutakurs (NOK per 100 SEK)</label>
-              <input type="number" id="f-kurs" min="70" max="130" step="0.5" value={STANDARD_KURS} />
-              <small>Norges Bank, {KURS_DATO}: 100 SEK = 95,90 NOK (<a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/">dagens kurs</a>)</small>
+              <input type="number" id="f-kurs" min="70" max="130" step="0.01" value={SEK_KURS} />
+              <small>Norges Bank, {KURS_DATO}: 100 SEK = {SEK_KURS.toLocaleString('nb-NO', { minimumFractionDigits: 2 })} NOK (<a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/">dagens kurs</a>)</small>
             </div>
           </div>
         </fieldset>
@@ -184,7 +189,7 @@ const { sti, jsonLd } = datasideLd({
           <p>Du må handle for minst <strong id="res-nullpunkt">{`${start.nullpunktSek.toLocaleString('nb-NO')} SEK`}</strong> før du har tjent inn reisen.</p>
         </div>
 
-        <div class="kvote-advarsel" id="res-kvote-advarsel" style="display: none;">
+        <div class="kvote-advarsel" id="res-kvote-advarsel" hidden>
           <strong>Tolletatens verdigrense overskredet:</strong>
           <p id="res-kvote-tekst">
             Handlekurven overstiger den tollfrie grensen. Du må fortolle overskytende varer.
@@ -211,8 +216,8 @@ const { sti, jsonLd } = datasideLd({
       <article class="fakta-kort">
         <h3>Kvoten på 10 kg kjøtt og ost</h3>
         <p>
-          Fra EØS-land kan hver person ta med til sammen <strong>10 kg kjøtt, kjøttvarer, ost og fôrvarer</strong>. Det som går
-          utover kvoten, regnes inn i verdigrensen.
+          Fra EØS-land kan hver person ta med til sammen <strong>10 kg kjøtt, kjøttvarer, ost og fôrvarer</strong>. Verdigrensen
+          gjelder i tillegg til kvoten.
           Kilde: <a href="https://www.toll.no/no/varer/mat/handle-kjot-ost">Tolletaten</a>.
         </p>
       </article>
@@ -301,7 +306,7 @@ const { sti, jsonLd } = datasideLd({
       const godteriSek = parseFloat(fGodteri.value) || 0;
       const snusSek = parseFloat(fSnus.value) || 0;
       const alkoholSek = parseFloat(fAlkohol.value) || 0;
-      const kurs = parseFloat(fKurs.value) || 96;
+      const kurs = parseFloat(fKurs.value) || parseFloat(fKurs.defaultValue);
 
       const avstand = parseFloat(fAvstand.value) || 0;
       const bom = parseFloat(fBompenger.value) || 0;
@@ -361,10 +366,10 @@ const { sti, jsonLd } = datasideLd({
 
       if (kvoteBoks && kvoteTekst) {
         if (res.kvoteStatus.verdigrenseOverskredet) {
-          kvoteBoks.style.display = 'block';
+          kvoteBoks.hidden = false;
           kvoteTekst.textContent = `Varer for ${kr(res.kvoteStatus.verdigrenseGrunnlagNok)} (uten alkohol og tobakk) overskrider verdigrensen på ${kr(res.kvoteStatus.verdigrenseNok)}. Du må betale avgift for det som går utover.`;
         } else {
-          kvoteBoks.style.display = 'none';
+          kvoteBoks.hidden = true;
         }
       }
     }
@@ -397,6 +402,19 @@ const { sti, jsonLd } = datasideLd({
 
 <style>
   .grense-layout {
+    --pluss: #047857;
+    --minus: var(--red);
+  }
+
+  :global(:root[data-tema='mork']) .grense-layout {
+    --pluss: #6fcf97;
+  }
+
+  .kvote-advarsel[hidden] {
+    display: none;
+  }
+
+  .grense-layout {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 340px;
     gap: 32px;
@@ -412,10 +430,10 @@ const { sti, jsonLd } = datasideLd({
 
   .grense-gruppe {
     min-width: 0;
-    border: 1px solid var(--border, #dcd9cf);
+    border: 1px solid var(--rule);
     border-radius: 4px;
     padding: 16px 20px;
-    background: var(--paper-2, #f5f3ec);
+    background: var(--surface);
   }
 
   .grense-gruppe legend {
@@ -454,7 +472,7 @@ const { sti, jsonLd } = datasideLd({
     padding: 8px 10px;
     border: 1px solid var(--ink);
     border-radius: 3px;
-    background: var(--paper, #fff);
+    background: var(--paper);
     color: var(--ink);
     font: inherit;
     font-size: 0.95rem;
@@ -475,19 +493,19 @@ const { sti, jsonLd } = datasideLd({
   .resultat-boks {
     padding: 20px;
     border-radius: 4px;
-    border: 1px solid var(--border, #dcd9cf);
-    background: var(--paper, #fff);
+    border: 1px solid var(--rule);
+    background: var(--paper);
     text-align: center;
   }
 
   .resultat-boks.pluss-boks {
-    border-left: 5px solid #10b981;
-    background: #f0fdf4;
+    border-left: 5px solid var(--pluss);
+    background: var(--surface);
   }
 
   .resultat-boks.minus-boks {
-    border-left: 5px solid #ef4444;
-    background: #fef2f2;
+    border-left: 5px solid var(--minus);
+    background: var(--surface);
   }
 
   .status-merke {
@@ -507,11 +525,11 @@ const { sti, jsonLd } = datasideLd({
   }
 
   .hovedtall.pluss {
-    color: #047857;
+    color: var(--pluss);
   }
 
   .hovedtall.minus {
-    color: #b91c1c;
+    color: var(--minus);
   }
 
   .status-tekst {
@@ -522,8 +540,8 @@ const { sti, jsonLd } = datasideLd({
   }
 
   .regnestykke {
-    background: var(--paper, #fff);
-    border: 1px solid var(--border, #dcd9cf);
+    background: var(--paper);
+    border: 1px solid var(--rule);
     border-radius: 4px;
     padding: 16px;
     font-size: 0.85rem;
@@ -539,23 +557,23 @@ const { sti, jsonLd } = datasideLd({
   }
 
   .linje.pluss strong {
-    color: #047857;
+    color: var(--pluss);
   }
 
   .linje.minus strong {
-    color: #b91c1c;
+    color: var(--minus);
   }
 
   .linje.total {
-    border-top: 1px solid var(--border, #dcd9cf);
+    border-top: 1px solid var(--rule);
     padding-top: 8px;
     font-size: 0.95rem;
     font-weight: 700;
   }
 
   .nullpunkt-kile {
-    background: var(--paper-2, #f5f3ec);
-    border: 1px solid var(--border, #dcd9cf);
+    background: var(--surface);
+    border: 1px solid var(--rule);
     border-radius: 4px;
     padding: 12px 14px;
     font-size: 0.8rem;
@@ -599,8 +617,8 @@ const { sti, jsonLd } = datasideLd({
   }
 
   .fakta-kort {
-    background: var(--paper, #fff);
-    border: 1px solid var(--border, #dcd9cf);
+    background: var(--paper);
+    border: 1px solid var(--rule);
     border-radius: 4px;
     padding: 16px;
   }

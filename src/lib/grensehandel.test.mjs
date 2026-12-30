@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   beregnGrensehandel,
-  STANDARD_KURS,
+  sekKurs,
   STEDER_PRESETS
 } from './grensehandel.mjs';
 
@@ -125,5 +125,10 @@ test('beregnGrensehandel: 24 timer eller mindre gir 3 000 kr; norsk pris følger
   const b = beregnGrensehandel({ ...grunn, varekurv: kurv, kursNokPer100Sek: 90, oppholdstimer: 4 });
   assert.equal(a.estimertNorgeNok, 1220);
   assert.equal(b.estimertNorgeNok, 1098);
-  assert.equal(STANDARD_KURS, 96);
+});
+
+test('sekKurs: gir NOK per 100 SEK uansett enhet, og stopper uten SEK', () => {
+  assert.deepEqual(sekKurs({ kurser: [{ kode: 'SEK', enhet: 100, kurs: 94.57, dato: '2026-12-30' }] }), { kurs: 94.57, dato: '2026-12-30' });
+  assert.equal(sekKurs({ kurser: [{ kode: 'SEK', enhet: 1, kurs: 0.9457, dato: '2026-12-30' }] }).kurs, 94.57);
+  assert.throws(() => sekKurs({ kurser: [] }));
 });
