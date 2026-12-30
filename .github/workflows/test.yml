@@ -1,4 +1,4 @@
-# Birim testleri (npm test): elle yapılan push'larda ve PR'larda (Dependabot dahil) çalışır.
+# Birim testleri (npm test) ve tip denetimi (npm run tip: astro check + tsc): elle yapılan push'larda ve PR'larda (Dependabot dahil) çalışır.
 # Yayınla'dan ayrı tutuldu: testlerin çoğu bot betiklerini sınar, bot testi düşerse haber yayını durmasın.
 # Botun push'ları (GITHUB_TOKEN) bu iş akışını tetiklemez; repo herkese açık olduğu için Actions dakikası harcanmaz.
 name: Test
@@ -35,3 +35,18 @@ jobs:
       - run: npm ci --no-audit --no-fund
 
       - run: npm test
+
+  tip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - run: npm run tip
