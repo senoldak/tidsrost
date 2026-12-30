@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-30T13:04:05.797Z",
+  "hentet": "2026-12-30T15:03:25.519Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2026-12-30T13:02:39+00:00",
+  "sistEndretHosMet": "2026-12-30T15:02:02+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261230100000.0833_7_0",
@@ -140,19 +140,6 @@
       "web": null
     },
     {
-      "id": "2.49.0.1.578.0.20261230062428.069",
-      "niva": "gult",
-      "hendelse": "Kuling",
-      "omrade": "Åna-Sira - Karmøy",
-      "domene": "hav",
-      "start": "2026-12-30T06:00:00+00:00",
-      "slutt": "2026-12-30T22:00:00+00:00",
-      "beskrivelse": "Frå onsdag morgon sørvest periodevis stiv kuling 15 m/s. Onsdag kveld dreiande sørleg og seinare minkande.",
-      "konsekvenser": "Grov sjø: Hvitt skum fra bølgetopper som brekker.",
-      "rad": "Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Vurder å la båten ligge: Det kan være farlig å være ute i småbåt. Ved motorstopp kan man drive raskt mot land.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/kuling-stormvarsel-for-kyst-og-naere-fiskebanker"
-    },
-    {
       "id": "2.49.0.1.578.0.20261229215042.085",
       "niva": "gult",
       "hendelse": "Kuling",
@@ -257,5 +244,5 @@
       "web": null
     }
   ],
-  "endret": "2026-12-30T13:04:05.797Z"
+  "endret": "2026-12-30T15:03:25.519Z"
 }
