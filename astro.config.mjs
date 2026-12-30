@@ -196,9 +196,9 @@ export default defineConfig({
   compressHTML: true,
   site: 'https://tidsrost.com',
   integrations: [siteHaritasi, kullanilmayanGorseller(), svgLys(), grafEtkilesim()],
-  // CSP (public/_headers) satır içi stile izin vermez; tüm CSS ayrı dosya olarak yüklenir.
+  // Tüm CSS ayrı dosya olarak yüklenir (önbellekte kalır).
   build: { inlineStylesheets: 'never' },
-  // CSP satır içi script'e de izin vermez: Astro küçük script'leri (ör. DelSaken'deki "Kopier lenke") satır içine
+  // CSP satır içi script'e izin vermez: Astro küçük script'leri (ör. DelSaken'deki "Kopier lenke") satır içine
   // gömmesin, her zaman ayrı dosya (/_astro/*.js) olsun.
   vite: { build: { assetsInlineLimit: 0 } },
   // Ordforklaringer (Bokmålsordboka): første forekomst av høyst tre ord i hver sak blir en knapp (src/lib/rehype-ord.mjs).
