@@ -1,0 +1,3 @@
+#!/bin/sh
+# Push'tan önce testleri yerelde koşar. Kurulum (klon başına bir kez): git config core.hooksPath .githooks
+exec node "$(dirname "$0")/pre-push.mjs"

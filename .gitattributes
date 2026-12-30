@@ -1,0 +1,2 @@
+# Kabuk betiği: CRLF ile Git Bash çalıştıramaz.
+.githooks/pre-push text eol=lf
