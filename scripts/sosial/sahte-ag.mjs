@@ -16,7 +16,7 @@ const { kurallar } = JSON.parse(readFileSync(process.env.SAHTE_AG, 'utf8'));
 const yanit = (govde, status = 200) => new Response(typeof govde === 'string' ? govde : JSON.stringify(govde), { status });
 let no = 0;
 globalThis.fetch = async (url, secenek = {}) => {
-  const alanlar = secenek.body instanceof URLSearchParams ? Object.fromEntries(secenek.body) : {};
+  const alanlar = secenek.body instanceof URLSearchParams ? Object.fromEntries(secenek.body) : typeof secenek.body === 'string' ? JSON.parse(secenek.body) : {};
   const yol = new URL(url).pathname.replace('/v25.0/', '');
   if (secenek.method === 'HEAD') return new Response(null, { status: 200 });
   const { access_token: _, ...acik } = alanlar;

@@ -11,11 +11,12 @@
 //   kanallara gönderir; "belirsiz" kanalı yalnız haber adıyla istenirse yeniden gönderir; giden kanallar delt.json'a işlenir, haber sonraki turlarda tekrar gitmez.
 //   --reels: Oslo öğle/akşam diliminde günün en güçlü haberini Instagram ve Facebook Reels olarak gönderir
 //   (sosial.yml zamanlayıcısı; seçim kuralı saker.mjs reelsSec). Video burada üretilir ve doğrudan yüklenir.
-import { readFile, writeFile } from 'node:fs/promises';
+import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { sakerOku, paylasilir, bildetekst, bildeUrl, varselSeviye, varselSuz, reelsDilimi, reelsSec, sakYeri, YERLER } from './saker.mjs';
 import { reelsCiz } from './reels.mjs';
+import { sahibeBildir } from './bildir.mjs';
 import { BELIRSIZ, SINIR_UZUN, baglanamadi, eksikKanallar, hataIsle, limitHatasi, sinirde, sinirKaydet } from './deneme.mjs';
 
 const API = 'https://graph.facebook.com/v25.0';
@@ -185,6 +186,7 @@ async function kanalaGonder(k, c, s) {
     k[c] = BELIRSIZ;
     k.son_hata = gizle(e.message).slice(0, 500);
     console.error(`::error::[sosial] ${s.id} ${c} belirsiz: ${k.son_hata}. Gönderi çıkmış olabilir, yinelenmeyecek; hesaba bakın.`);
+    await sahibeBildir(`Paylaşım belirsiz: ${s.id} (${c}). Meta'dan yanıt gelmedi, gönderi çıkmış olabilir; yinelenmeyecek. Hesaba bak, yoksa elle gönder.`);
     return false;
   }
 }
@@ -324,6 +326,7 @@ const kapali = (c) => sinirde(sinir, c) || (c === 'ig_post' && igPostKalan <= 0)
 
 let hata = 0;
 let islenen = 0;
+const sorunlar = []; // Redaksjon alarmına gider (bildir.mjs); belirsiz gönderi kendi haberini ayrıca yollar
 for (const s of sira) {
   const yeni = !delt[s.id];
   if (yeni && kalanTavan <= 0) { console.log(`[sosial] Günlük tavan doldu; ${s.id} bekliyor.`); continue; }
@@ -352,8 +355,14 @@ for (const s of sira) {
         const { sayi, kadar } = sinirKaydet(sinir, c);
         console.error(`[sosial] ${c}: Meta istek sınırı (${sayi}. kez), ${kadar}'a kadar denenmez.`);
         // Kısa süreli sınır işi kırmızı yapmaz; art arda SINIR_UZUN kez sürüyorsa kırmızı (kalıcı kısıtlama şüphesi).
-        if (sayi >= SINIR_UZUN) hata++;
-      } else hata++;
+        if (sayi >= SINIR_UZUN) {
+          hata++;
+          sorunlar.push(`${c}: Meta istek sınırı art arda ${sayi} kez`);
+        }
+      } else {
+        hata++;
+        sorunlar.push(`${s.id} ${c}: ${k.son_hata}`);
+      }
     }
     await kaydet(); // her kanaldan sonra: süreç arada ölürse giden kanal unutulmaz
   }
@@ -361,4 +370,5 @@ for (const s of sira) {
 await kaydet();
 console.log(`[sosial] ${islenen} haber işlendi, ${hata} kanal hatası.`);
 for (const [c, { sayi }] of Object.entries(sinir)) if (sayi >= SINIR_UZUN) console.log(`::warning::${c} art arda ${sayi} kez Meta istek sınırına takıldı; Instagram/Meta hesabında kısıtlama olabilir.`);
+if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `bitti=1\nhatalar=${sorunlar.join(' | ').replace(/\s+/g, ' ')}\n`);
 if (hata) process.exitCode = 1;

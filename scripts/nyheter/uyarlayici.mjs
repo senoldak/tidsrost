@@ -23,6 +23,8 @@ import { KILDER } from './kilder/liste.mjs';
 // Bir kaynak ilk kez çalıştığında eski birikim yayınlanmaz: sadece son 24 saatin haberleri alınır.
 const FORSTE_GANG_TIMER = 24;
 const MAKS_FEIL = 3;
+// Kaynak art arda bu kadar turda okunamazsa Redaksjon'a alarm gider (tek seferlik kesinti gürültü yapmasın).
+const KAYNAK_ALARM = 3;
 
 /** Motora giden aday yükü: kaynak yalnız adıyla (resmi kaynak adı ya da 'medier'); yük motorda şifrelenir. */
 export const adayYuku = (a) => ({ id: a.id, kaynak: a.kildeNavn, tittel: String(a.tittel).slice(0, 300), tid: a.tid.toISOString() });
@@ -65,8 +67,9 @@ export function uyarlayiciKur({ tilstand, simdi = new Date(), ayar = {}, bag = {
   tilstand.feil ??= {};
   tilstand.kilder ??= {};
   tilstand.puan ??= {};
+  tilstand.kildeFeil ??= {};
 
-  const ozet = { antall: 0, kortLagt: 0, feilListe: [], utkastListe: [], rettetListe: [], stoppListe: [], kortListe: [], varselListe: [], ventListe: [], standartElendi: [] };
+  const ozet = { antall: 0, kortLagt: 0, feilListe: [], utkastListe: [], rettetListe: [], stoppListe: [], kortListe: [], varselListe: [], ventListe: [], standartElendi: [], kildeVarsel: [] };
   const taze = new Map(); // bu turda taranan adaylar (lag() kapanışlarıyla), motor kimliğine göre
   const zaman = () => simdi.toISOString();
 
@@ -102,8 +105,14 @@ export function uyarlayiciKur({ tilstand, simdi = new Date(), ayar = {}, bag = {
           cikti.push({ kimlik: motorKimlik(k.id), yuk: adayYuku(k), baslik: k.skjult ? '' : k.tittel });
         }
         log(`${kilde.navn}: ${liste.length} nye`);
+        // Alarmı açılmış kaynak düzeldi: hatasız bildirilir, alarm kapanır.
+        if (tilstand.kildeFeil[kilde.navn] >= KAYNAK_ALARM) ozet.kildeVarsel.push({ navn: kilde.navn, hata: null });
+        delete tilstand.kildeFeil[kilde.navn];
       } catch (e) {
         console.error(`${kilde.navn}: FEIL ${rens(kilde, e.message)}`);
+        const sayi = (tilstand.kildeFeil[kilde.navn] ?? 0) + 1;
+        tilstand.kildeFeil[kilde.navn] = sayi;
+        if (sayi >= KAYNAK_ALARM) ozet.kildeVarsel.push({ navn: kilde.navn, hata: `${sayi} turdur okunamıyor: ${rens(kilde, e.message)}` });
       }
     }
     return cikti;

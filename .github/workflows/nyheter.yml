@@ -87,6 +87,9 @@ jobs:
           # Standartlar kural kitabı tek kaynaktan (mecmua/standartlar/siteler); dosya yoksa standart.mjs yerel kopyayı okur.
           STANDART_KURALLAR: ${{ github.workspace }}/.mecmua/standartlar/siteler/tidsrost.json
           MOTOR_DIZIN: ${{ github.workspace }}/.mecmua/motor
+          # Art arda okunamayan kaynaklar veri alarmıyla birlikte bildirilir (aşağıda "Veri durumunu saate bildir").
+          VERI_BETIKLER: ${{ runner.temp }}/veri-betikler.txt
+          VERI_HATALAR: ${{ runner.temp }}/veri-hatalar
         run: |
           if [ -z "$KILDE_NOKKEL" ]; then echo "::error::KILDE_NOKKEL secret'ı yok; haber sitelerinin akışları okunamaz."; exit 1; fi
           node scripts/nyheter/hent-nyheter.mjs

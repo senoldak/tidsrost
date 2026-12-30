@@ -1,5 +1,9 @@
 import { test, mock } from 'node:test';
 import assert from 'node:assert/strict';
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { kaynakAlarmlariYaz } from './hent-nyheter.mjs';
 import { adayYuku, uyarlayiciKur, yerelTur, durumuTemizle } from './uyarlayici.mjs';
 import { motorKimlik, kirmiziKayit, sariKayit } from './motor.mjs';
 import { velg } from './viktighet.mjs';
@@ -625,4 +629,29 @@ test('kaynak benzerliği: kapı yeniden yazdırırsa yeni metin yazılır', asyn
   assert.deepEqual(cagri, [['kilde', ['ord for ord']]]);
   assert.equal(k.yazilan.length, 1);
   assert.equal(k.yazilan[0].body, 'Ny tekst med egne ord.');
+});
+
+test('kaynak art arda 3 turda okunamazsa alarm gider, düzelince kapanır; tek kesinti ses çıkarmaz', async () => {
+  const tilstand = {};
+  const tur = async (...dusen) => {
+    const u = uyarlayiciKur({ tilstand, simdi: SIMDI, bag: { kaynaklar: ['a', 'b'].map((navn) => ({ navn, hent: async () => { if (dusen.includes(navn)) throw new Error('500'); return []; } })) } });
+    await u.adaylar();
+    return u.ozet.kildeVarsel;
+  };
+  assert.deepEqual(await tur('a'), []);
+  assert.deepEqual(await tur(), []);
+  assert.deepEqual([await tur('a'), await tur('a')], [[], []]);
+  assert.deepEqual(await tur('a'), [{ navn: 'a', hata: '3 turdur okunamıyor: 500' }]);
+  assert.deepEqual(await tur(), [{ navn: 'a', hata: null }]);
+  assert.deepEqual(await tur(), []);
+});
+
+test('kaynak alarmları veri alarmının dosyalarına yazılır', async (t) => {
+  const d = mkdtempSync(path.join(os.tmpdir(), 'kaynak-'));
+  t.after(() => rmSync(d, { recursive: true, force: true }));
+  const ortam = { VERI_BETIKLER: path.join(d, 'betikler'), VERI_HATALAR: path.join(d, 'hatalar') };
+  await kaynakAlarmlariYaz([{ navn: 'nve', hata: 'x\ny' }, { navn: 'ssb', hata: null }], ortam);
+  assert.equal(readFileSync(ortam.VERI_BETIKLER, 'utf8'), 'haber-nve\nhaber-ssb\n');
+  assert.deepEqual(readdirSync(ortam.VERI_HATALAR), ['haber-nve.err']);
+  await kaynakAlarmlariYaz([{ navn: 'nve', hata: 'x' }], {});
 });

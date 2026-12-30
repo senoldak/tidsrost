@@ -3,7 +3,7 @@
 // Ortam değişkenleri: GEMINI_API_KEY, GEMINI_MODEL, MAKS_PER_KJORING (varsayılan 12), SURE_DK (varsayılan 15),
 // KILDE_NOKKEL (haber sitelerinin şifreli listesi; bkz. hemmelig.mjs)
 import path from 'node:path';
-import { writeFile, appendFile } from 'node:fs/promises';
+import { writeFile, appendFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { gommeTurSonu } from './vektorler.mjs';
 import { lesJsonFil, mdKacir } from './lib.mjs';
@@ -22,6 +22,17 @@ const DAGSTALL_FIL = path.join(ROT, 'src/data/redaksjonen/dagstall.json');
 
 // Akış gövdesi uyarlayici.mjs'te (adaylar + isle); burası yerel çalıştırıcıdır: durum dosyası, bütçe ve Actions çıktıları.
 // Dosya içe aktarılınca hiçbir şey çalışmaz; yalnız doğrudan çalıştırılınca tur başlar.
+// Kaynak alarmları veri alarmının dosyalarına yazılır; veri-durumu-bildir.mjs saate iletir. Saat turda en çok 60 adım
+// kabul eder, bu yüzden yalnız düşen ve yeni düzelen kaynaklar yazılır.
+export async function kaynakAlarmlariYaz(varsler, { VERI_BETIKLER, VERI_HATALAR }) {
+  if (!VERI_BETIKLER || !VERI_HATALAR) return;
+  await mkdir(VERI_HATALAR, { recursive: true });
+  for (const { navn, hata } of varsler.slice(0, 30)) {
+    await appendFile(VERI_BETIKLER, `haber-${navn}\n`);
+    if (hata) await writeFile(path.join(VERI_HATALAR, `haber-${navn}.err`), `${hata.replace(/\s+/g, ' ')}\n`);
+  }
+}
+
 export async function main({ argv = process.argv, ortam = process.env } = {}) {
   const TORR = argv.includes('--torr');
   const MAKS = Number(ortam.MAKS_PER_KJORING || 12);
@@ -70,6 +81,7 @@ export async function main({ argv = process.argv, ortam = process.env } = {}) {
   // Gemini Faz 2: yayımlanan haberlerin vektör dosyası (GOMME_VEKTOR=1) ve gömme önbelleği; hata turu düşürmez.
   if (!TORR) await gommeTurSonu({ kok: ROT, icerik: 'src/content/haberler', onbellekDosyasi: path.join(HER, 'gomme-onbellek.json'), env: ortam });
   if (!TORR) await writeFile(TILSTAND_FIL, JSON.stringify(tilstand, null, 2) + '\n', 'utf8');
+  if (!TORR) await kaynakAlarmlariYaz(u.ozet.kildeVarsel, ortam);
   console.log(`Ferdig: ${antall} nye saker.`);
   if (ortam.GITHUB_OUTPUT) await appendFile(ortam.GITHUB_OUTPUT, `antall=${antall}\n`);
   // Actions çalışma sayfasında görünen özet.
