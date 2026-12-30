@@ -1,0 +1,38 @@
+{
+  "dato": "2026-12-30",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-30T09:51:03.815Z",
+  "saker": [
+    {
+      "slug": "brann-i-propantank-ved-hotell-i-oygarden",
+      "tittel": "Brann i propantank ved hotell i Øygarden",
+      "ingress": "Nødetatene rykket tirsdag kveld ut til Panorama hotell i Øygarden etter melding om brann i en propantank. Ingen personer ble skadet i hendelsen."
+    },
+    {
+      "slug": "andelen-energifattige-falt-etter-strompristoppen",
+      "tittel": "Andelen energifattige falt, men ikke til nivået før prisøkningen",
+      "ingress": "Andelen husholdninger som brukte mer enn 10 prosent av kjøpekraften på energi, steg fra rundt 4 prosent i EU-SILC 2021 til over 15 prosent i neste måling. I EU-SILC 2024 var den litt over 6 prosent."
+    },
+    {
+      "slug": "stromregning-kald-bolig-leietakere-overrepresentert",
+      "tittel": "Strømregning og kald bolig: leietakere er overrepresentert",
+      "ingress": "SSB har undersøkt hvem som ikke klarer regningen eller ikke har råd til å holde boligen varm. Leietakere, enslige forsørgere og sosialhjelpsmottakere skiller seg ut."
+    },
+    {
+      "slug": "kort-fortalt-30-desember-2026",
+      "tittel": "Kort fortalt 30. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 30. desember 2026, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "politiet-blir-generelt-bevaepnet-ved-lov-fra-2027",
+      "tittel": "Politiet blir generelt bevæpnet ved lov fra 2027",
+      "ingress": "Fra årsskiftet 2027 blir det lovpålagt at politiet bærer skytevåpen i tjenesten. Ordningen har eksistert siden sommeren 2025, men nå skrives praksisen inn i politiloven."
+    },
+    {
+      "slug": "marius-lindvik-vinner-apningsrennet-i-hoppuka",
+      "tittel": "Marius Lindvik vinner åpningsrennet i Hoppuka",
+      "ingress": "Marius Lindvik vant tirsdag åpningsrennet i Hoppuka i Oberstdorf, men seieren følges av kritikk fra den tyske hopplegenden Sven Hannawald knyttet til hendelser under VM i 2025."
+    }
+  ]
+}
