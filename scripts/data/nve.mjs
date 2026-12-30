@@ -54,7 +54,12 @@ export function snoskred(json) {
 /** Herhangi bir bölge, herhangi bir günde seviye ≥1 mi? Hayırsa sezon dışı. */
 export const iSesong = (data) => (data?.regioner ?? []).some((r) => r.dager.some((d) => d.nivaa >= 1));
 
-/** Bir günde seviye ≥1 olan bölgeler, yüksekten alçağa (eşitse ada göre). */
+/**
+ * Bir günde seviye ≥1 olan bölgeler, yüksekten alçağa (eşitse ada göre).
+ * @param {{ regioner?: { id: number, navn: string, dager: { dato: string, nivaa: number, tekst: string | null }[] }[] }} data
+ * @param {string} dag
+ * @returns {{ id: number, navn: string, dato?: string, nivaa: number, tekst: string | null }[]}
+ */
 export function dagNivaaer(data, dag) {
   return (data?.regioner ?? [])
     .map((r) => ({ id: r.id, navn: r.navn, ...(r.dager.find((d) => d.dato === dag) ?? { nivaa: 0, tekst: null }) }))

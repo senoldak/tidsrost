@@ -47,10 +47,14 @@ export const kanApnesForGoogle = ({ id, title, produksjon, antallKilder = 0, har
   !erFarevarsel({ id, title }) &&
   !!harBidrag;
 
-/** İçerik türü yüzünden arama motorlarına kapalı mı (uzunluktan bağımsız)? apnet: Google denemesinde açılan haber. */
+/** İçerik türü yüzünden arama motorlarına kapalı mı (uzunluktan bağımsız)? apnet: Google denemesinde açılan haber.
+ * @param {{ produksjon?: string, id?: string, title?: string, apnet?: boolean }} [sak]
+ */
 export const skjultForSok = ({ produksjon, id, title, apnet = false } = {}) =>
   (SKJULT_PRODUKSJON.has(String(produksjon ?? '').trim()) && !apnet) || erFarevarsel({ id, title });
 
-/** Arama motorlarına açık mı? Kısa haber (src/lib/ordtelling.mjs) ya da kapalı içerik türü değilse açıktır. */
+/** Arama motorlarına açık mı? Kısa haber (src/lib/ordtelling.mjs) ya da kapalı içerik türü değilse açıktır.
+ * @param {{ body?: string, produksjon?: string, id?: string, title?: string, apnet?: boolean }} [sak]
+ */
 export const apenForSok = ({ body, produksjon, id, title, apnet = false } = {}) =>
   indekserbar(body) && !skjultForSok({ produksjon, id, title, apnet });

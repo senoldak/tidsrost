@@ -15,6 +15,8 @@ export const BOT_NOTAT = 'Saken er skrevet automatisk med KI.';
 export const EIER_NOTAT =
   'Skrevet på tyrkisk av forfatteren og oversatt til norsk med KI-verktøy, som også er brukt til språkvask. KI er ikke brukt til innhold, vinkling eller tall. Alle tall er hentet fra offisielle kilder og kontrollert av forfatteren og maskinelt.';
 export const EIER_TITTEL = 'Slik er saken laget';
+/** @typedef {{ etikett: string, tekst: string, lenke?: { parca: string, adres: string } }} Rad */
+/** @type {Rad[]} */
 export const EIER_RADER = [
   {
     etikett: 'Forfatter',
@@ -31,6 +33,7 @@ export const EIER_RADER = [
       'Alle tall er hentet fra offisielle kilder, som er oppført under «Kilder». Tallene er kontrollert mot kildene, både av forfatteren og maskinelt, før publisering.',
   },
 ];
+/** @type {Rad} */
 export const METODE_RAD = { etikett: 'Metode', tekst: 'Beregningene er forklart under «Slik regnet vi».' };
 export const ANSVAR_RAD = {
   etikett: 'Ansvar',
@@ -67,6 +70,7 @@ export const erKjedeSak = ({ produksjon, author, sjanger, dizi } = {}) =>
 
 // Döner: { tekst, lenkeTekst, href, eier, kjede, serie, rader? }. url: sayfanın tam adresi.
 // Sahibin yazısında rader = "Slik er saken laget" satırları (Analyse'de metode satırı da).
+/** @param {{ author?: string, sjanger?: string, produksjon?: string, dizi?: unknown, tittel?: string, url?: string, epost?: string, bot?: boolean }} [sak] */
 export function kiNotat({ author, sjanger, produksjon, dizi, tittel, url, epost = EPOST, bot = false } = {}) {
   const serie = !bot && erSerieKjede({ dizi, produksjon });
   const eier = !bot && !serie && erEierSak({ author, sjanger });

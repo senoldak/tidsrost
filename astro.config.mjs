@@ -16,6 +16,7 @@ import { satteriGraf } from './src/lib/graf/forklart.mjs';
 import { grafEtkilesimDenetle } from './src/lib/graf/etkilesim-denetim.mjs';
 
 // Grafiği olan her sayfa etkileşim betiğini yüklemeli; eksikse grafik sessizce statik kalır, o yüzden derleme durur.
+/** @returns {import('astro').AstroIntegration} */
 const grafEtkilesim = () => ({
   name: 'graf-etkilesim',
   hooks: {
@@ -36,6 +37,7 @@ const grafEtkilesim = () => ({
 //   Sabit kısım (site sayfaları, yazı tipleri, CSS/JS, public/) ~100 dosya. ~250 haberde dist ≈ 750 dosya;
 //   15.000'lik uyarıya ~7.000 haberde varılır. O zaman eski OG görselleri ortak bir görsele çevrilebilir.
 // Açık tema varsayılan: grafik SVG'lerinden cihazın koyu ayarına bakan blok silinir (scripts/svg-lys.mjs).
+/** @returns {import('astro').AstroIntegration} */
 const svgLys = () => ({
   name: 'svg-lys',
   hooks: {
@@ -57,6 +59,7 @@ const svgLys = () => ({
   },
 });
 
+/** @returns {import('astro').AstroIntegration} */
 const kullanilmayanGorseller = () => ({
   name: 'kullanilmayan-gorseller',
   hooks: {
@@ -95,7 +98,7 @@ for (const f of await readdir(haberDizini, { recursive: true })) {
   if (!f.endsWith('.md')) continue;
   const metin = await readFile(path.join(haberDizini, f), 'utf8');
   const fm = metin.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
-  const alan = (ad) => fm.match(new RegExp(`^${ad}:\\s*["']?([^"'\\r\\n]+)`, 'm'))?.[1]?.trim();
+  const alan = (/** @type {string} */ ad) => fm.match(new RegExp(`^${ad}:\\s*["']?([^"'\\r\\n]+)`, 'm'))?.[1]?.trim();
   if (alan('draft') === 'true') continue;
   // Tarihi gelmemiş (planlanmış) haberler derlemeye girmez (src/lib/news.ts yayinda).
   if (new Date(alan('date') ?? '').getTime() > Date.now()) continue;
@@ -147,7 +150,7 @@ for (const [yol, fil] of [['/ki-loven/', 'ki-loven.json']]) {
   } catch {}
 }
 // Datasider (eget kart): sidene over, /tall/ og undersidene til navn, lønn, kommune og røde dager.
-const veriSayfasi = (yol) => veriTarihleri.has(yol) || /^\/(navn|lonn|kommune|rode-dager)\//.test(yol);
+const veriSayfasi = (/** @type {string} */ yol) => veriTarihleri.has(yol) || /^\/(navn|lonn|kommune|rode-dager)\//.test(yol);
 
 const siteHaritasi = sitemap({
   filter: (sayfa) => {

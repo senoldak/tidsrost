@@ -20,7 +20,12 @@ export const manedTittel = (mnd) => {
   return `${n[0].toUpperCase()}${n.slice(1)} ${a}`;
 };
 
-/** Artikler ({ data: { date } }) per dag, nyeste dag først; artiklene i hver dag nyeste først. */
+/**
+ * Artikler ({ data: { date } }) per dag, nyeste dag først; artiklene i hver dag nyeste først.
+ * @template {{ data: { date: Date } }} T
+ * @param {T[]} artikler
+ * @returns {{ dag: string, artikler: T[] }[]}
+ */
 export function delPaDager(artikler) {
   const kart = new Map();
   for (const a of artikler) {
@@ -33,7 +38,12 @@ export function delPaDager(artikler) {
     .sort((a, b) => (a.dag < b.dag ? 1 : -1));
 }
 
-/** Månedskalender med uker som starter på mandag; tomme celler er null. */
+/**
+ * Månedskalender med uker som starter på mandag; tomme celler er null.
+ * @param {string} mnd
+ * @param {Map<string, number>} antall
+ * @returns {({ dag: string, nr: number, antall: number } | null)[][]}
+ */
 export function manedskalender(mnd, antall) {
   const [a, m] = mnd.split('-').map(Number);
   const dagerIMnd = new Date(Date.UTC(a, m, 0)).getUTCDate();
@@ -60,7 +70,12 @@ export function isoUke(dag) {
   return { ar, nr, nokkel: `${ar}-${String(nr).padStart(2, '0')}` };
 }
 
-/** Dager (fra delPaDager) samlet per ISO-uke, nyeste uke først. */
+/**
+ * Dager (fra delPaDager) samlet per ISO-uke, nyeste uke først.
+ * @template {{ dag: string, artikler: unknown[] }} D
+ * @param {D[]} dager
+ * @returns {{ ar: number, nr: number, nokkel: string, dager: D[], forste: string, siste: string, antall: number }[]}
+ */
 export function delPaUker(dager) {
   const kart = new Map();
   for (const d of dager) {

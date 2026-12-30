@@ -57,7 +57,10 @@ export function erKomplett(dk, fra, til) {
   return true;
 }
 
-/** Dönem sayıları: kara toplamı [gult, oransje, rødt], fylke başına uyarı sayısı ve seviye kırılımı, deniz. */
+/**
+ * Dönem sayıları: kara toplamı [gult, oransje, rødt], fylke başına uyarı sayısı ve seviye kırılımı, deniz.
+ * @returns {{ total: number[], fylker: Record<string, number>, fylkerNiva: Record<string, number[]>, hav: number[] }}
+ */
 export function periodeTall(dager, fra, til) {
   let total = [0, 0, 0];
   let hav = [0, 0, 0];

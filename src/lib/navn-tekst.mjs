@@ -112,6 +112,11 @@ export function navnBeskrivelse(n, rang) {
 /**
  * Komşu sayfalar: aynı baş harfliler öncelikli, sonra alfabetik yakınlık. `sider` navne göre sıralı
  * [{ slug, navn, kjonn }]; kendisi hariç en çok `antall`.
+ * @template {{ slug: string, navn: string }} S
+ * @param {S[]} sider
+ * @param {string} slug
+ * @param {number} [antall]
+ * @returns {S[]}
  */
 export function naboer(sider, slug, antall = 5) {
   const i = sider.findIndex((s) => s.slug === slug);

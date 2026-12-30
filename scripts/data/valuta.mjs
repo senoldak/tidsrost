@@ -80,7 +80,12 @@ const ukeStart = (dato) => {
   return new Date(t.getTime() - ((t.getUTCDay() + 6) % 7) * DAG_MS).toISOString().slice(0, 10);
 };
 
-/** Grafik için haftalık seri: her haftanın (pazartesi–pazar) son gözlemi, eskiden yeniye. */
+/**
+ * Grafik için haftalık seri: her haftanın (pazartesi–pazar) son gözlemi, eskiden yeniye.
+ * @template {{ dato: string }} T
+ * @param {T[]} serie
+ * @returns {T[]}
+ */
 export function ukeSlutt(serie) {
   return serie.filter((o, i) => i === serie.length - 1 || ukeStart(serie[i + 1].dato) !== ukeStart(o.dato));
 }

@@ -25,7 +25,7 @@ export interface Farevarsel {
 }
 
 export const RENTE = renteData as typeof renteData & { endret?: string; gjeldendeFra: string | null; endringer: Renteendring[]; trinn?: { fra: string; rente: number }[] };
-export const VARSLER = varselData as typeof varselData & { varsler: Farevarsel[] };
+export const VARSLER = varselData as Omit<typeof varselData, 'varsler'> & { varsler: Farevarsel[] };
 
 // Bu süreden eski veri "güncellenemedi" uyarısıyla gösterilir (bot ~2 saatte bir çalışır; gece arası var).
 export const GAMMEL_RENTE_MS = 3 * 86_400_000;

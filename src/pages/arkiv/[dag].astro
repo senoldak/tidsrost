@@ -3,7 +3,7 @@
 import Base from '../../layouts/Base.astro';
 import Brodsmuler from '../../components/Brodsmuler.astro';
 import StoryRow from '../../components/StoryRow.astro';
-import { getNews } from '../../lib/news';
+import { getNews, type Haber } from '../../lib/news';
 import { SITE } from '../../lib/site';
 import { SITE_URL } from '../../lib/seo';
 import { ARKIV_TERSKEL, dagTittel, delPaDager, manedTittel } from '../../lib/arkiv.mjs';
@@ -24,7 +24,7 @@ export async function getStaticPaths() {
 }
 
 const { d, forrige, neste, oppsummering } = Astro.props as {
-  d: ReturnType<typeof delPaDager>[number];
+  d: ReturnType<typeof delPaDager<Haber>>[number];
   forrige?: string;
   neste?: string;
   oppsummering?: Oppsummering;

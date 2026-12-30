@@ -15,6 +15,10 @@ const pluss = (key, n) => osloDag(+middag(key) + n * DAG);
  * poster: [{ date, site }]. egen: { fra: 'YYYY-MM-DD', til: 'YYYY-MM-DD', sider: [...] } ya da null.
  * Döner: [{ aar, uker: [[{ key, siter, egen, fremtid? } | null]*7], maaneder: [{ kol, mnd }] }]; null = yılın/aralığın dışında,
  * fremtid = bugünden sonraki gün (boş kutu).
+ * @param {{ date: string | Date, site: string }[]} poster
+ * @param {{ fra: string, til: string, sider: string[] } | null} [egen]
+ * @param {Date} [na]
+ * @returns {{ aar: number, uker: ({ key: string, siter: string[], egen: boolean, fremtid?: boolean } | null)[][], maaneder: { kol: number, mnd: string }[] }[]}
  */
 export function aarsRutenett(poster, egen = null, na = new Date()) {
   const perDag = new Map();

@@ -32,6 +32,7 @@ export const STEG = {
 
 const TALL = ['turer', 'funnet', 'vurdert', 'skrevet', 'utkast', 'publisert', 'kortfortalt', 'venter'];
 
+/** @returns {{ turer: number, funnet: number, vurdert: number, skrevet: number, utkast: number, publisert: number, kortfortalt: number, venter: number, avvist: Record<string, number> }} */
 function summer(dager) {
   const s = Object.fromEntries(TALL.map((k) => [k, 0]));
   s.avvist = {};

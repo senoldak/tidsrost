@@ -151,7 +151,15 @@ export function lonnBeskrivelse(y, aar, fra) {
   return null;
 }
 
-/** Aynı ana gruptaki sayfası olan diğer meslekler: en çok `antall`, heltidsekv'e göre; sonra navne göre sıralı. */
+/**
+ * Aynı ana gruptaki sayfası olan diğer meslekler: en çok `antall`, heltidsekv'e göre; sonra navne göre sıralı.
+ * @template {{ kode: string, navn: string }} S
+ * @param {{ yrker: { kode: string, heltidsekv?: number | null }[] }} data
+ * @param {S[]} sider
+ * @param {string} kode
+ * @param {number} [antall]
+ * @returns {S[]}
+ */
 export function lignende(data, sider, kode, antall = 6) {
   const g = gruppeAv(kode);
   const hv = new Map(data.yrker.map((y) => [y.kode, y.heltidsekv ?? 0]));
