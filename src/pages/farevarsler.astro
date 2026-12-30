@@ -70,7 +70,8 @@ const sisteHeleAar = aar.at(-1);
 const flestAar = [...aar].sort((a, b) => b.total - a.total)[0];
 const hittilKomplett = til30 >= `${iAar}-01-01` && erKomplett(dk, `${iAar}-01-01`, til30);
 const hittil = hittilKomplett ? hittilIAar(dager, til30) : null;
-const sammenligning = hittilKomplett ? sammenlign(dager, til30, iAar - 1, iAar) : [];
+const ifjorKomplett = erKomplett(dk, `${iAar - 1}-01-01`, `${iAar - 1}${til30.slice(4)}`);
+const sammenligning = hittilKomplett && ifjorKomplett ? sammenlign(dager, til30, iAar - 1, iAar) : [];
 const hull = dk.arkivTil && dk.egneFra && dk.egneFra > dk.arkivTil ? { fra: minusDager(dk.arkivTil, -1), til: minusDager(dk.egneFra, 1) } : null;
 
 const tittel = 'Farevarsler i Norge';
@@ -263,7 +264,7 @@ const grupper = [
         {hull && (
           <p class="data-merknad">
             Meteorologisk institutt oppdaterer varselarkivet sitt én gang i året. Varsler fra {datoTekst(hull.fra)} til
-            {' '}{datoTekst(hull.til)} er ikke med ennå, og derfor viser vi ikke tall for hele {iAar} før arkivet er oppdatert.
+            {' '}{datoTekst(hull.til)} er ikke med ennå, og derfor viser vi ikke tall for hele {hull.fra.slice(0, 4)} før arkivet er oppdatert.
           </p>
         )}
       </section>

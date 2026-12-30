@@ -86,7 +86,7 @@ const JOBBER = [
     async lag(gammel) {
       const befolkning = kiBefolkning(JSON.parse(await hent(ssbUrl('14365', { Kjonn: ['0', '1', '2'], Alder: '*', ContentsCode: '*', Tid: '*' }), 'application/json')));
       const foretak = kiForetak(JSON.parse(await hent(ssbUrl('14942', { NACE2025: '*', SyssGrpIKT: '*', ContentsCode: '*', Tid: 'top(1)' }), 'application/json')));
-      const europa = await hentEuropa(async () => JSON.parse(await hent(eurostatUrl(), 'application/json')), gammel);
+      const europa = await hentEuropa(async () => JSON.parse(await hent(eurostatUrl(), 'application/json')), gammel, (e) => alarmKaydet('kunstig-intelligens-eurostat', e));
       return { kilde: { ssb: SSB_KILDE, eurostat: EUROSTAT_KILDE }, tabeller: '14365, 14942', befolkning, foretak, europa };
     },
   },
@@ -234,12 +234,13 @@ const JOBBER = [
     },
   },
   {
-    // NVE flom- og jordskredvarsel: fylke → kommune, yalnız bugünün seviye ≥2 uyarıları (iki ayrı API, ~400 KB'lık yanıtlar).
+    // NVE flom- og jordskredvarsel: fylke → kommune, yalnız şu an ya da bugün geçerli seviye ≥2 uyarılar (iki ayrı API, ~400 KB'lık yanıtlar).
     fil: 'flom.json',
     async lag() {
       const dag = osloDato();
-      const flom = fareKommuner(JSON.parse(await hent(nveFareUrl('flom', dag, osloDato(1)), 'application/json')), 'flom', dag);
-      const jord = fareKommuner(JSON.parse(await hent(nveFareUrl('jordskred', dag, osloDato(1)), 'application/json')), 'jordskred', dag);
+      const naa = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Oslo', dateStyle: 'short', timeStyle: 'medium' }).format(new Date()).replace(' ', 'T');
+      const flom = fareKommuner(JSON.parse(await hent(nveFareUrl('flom', osloDato(-1), dag), 'application/json')), 'flom', naa);
+      const jord = fareKommuner(JSON.parse(await hent(nveFareUrl('jordskred', osloDato(-1), dag), 'application/json')), 'jordskred', naa);
       return { kilde: NVE_KILDE, dato: dag, flom: flom.fylker, jordskred: jord.fylker };
     },
   },
@@ -274,12 +275,14 @@ for (const jobb of JOBBER) {
     let ulik;
     if (jobb.fil === 'varselarkiv.json') {
       const ulikVarsel = erVarselarkivEndret(gammel, lagret);
-      if (!ulikVarsel) {
+      // Sayım değişmese de alma zamanı 12 saatte bir yazılır (oppdaterLopende): sayfa onu "son başarılı alma" sayar.
+      const nyttTidspunkt = gammel?.lopende?.hentet !== lagret.lopende?.hentet;
+      if (!ulikVarsel && !nyttTidspunkt) {
         console.log(`${jobb.fil}: uendret innhold (hoppet over skriving)`);
         continue;
       }
       ny = { hentet: new Date().toISOString(), ...lagret };
-      ulik = true;
+      ulik = ulikVarsel;
     } else {
       ny = { hentet: new Date().toISOString(), ...lagret };
       ulik = !sammeInnhold(gammel, ny);

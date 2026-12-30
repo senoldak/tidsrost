@@ -119,7 +119,7 @@ export function kpiHistorisk(aarJson, mndJson) {
   for (const [k, v] of [...Object.entries(aar), ...Object.entries(mnd)]) {
     if (!innen(v, 0, 100_000)) throw new Error(`SSB 14711/14710: urimelig indeks ${v} for ${k}`);
   }
-  return { oppdatert: a.oppdatert ?? m.oppdatert, aar, mnd, sisteAar, sisteMnd };
+  return { oppdatert: [a.oppdatert, m.oppdatert].filter(Boolean).sort().at(-1), aar, mnd, sisteAar, sisteMnd };
 }
 
 /**

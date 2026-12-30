@@ -89,17 +89,17 @@ test('hasterNve snøskred: haster bare når en region på 3 eller mer endres', (
 });
 
 test('fareKommuner: bare grønt gir tomt fylkeskart, og Svalbard/Jan Mayen er utelatt', () => {
-  const f = fareKommuner(FLOM, 'flom', '2026-10-29');
+  const f = fareKommuner(FLOM, 'flom', '2026-10-29T12:00:00');
   assert.equal(f.dato, '2026-10-29');
   assert.deepEqual(f.fylker, {});
-  assert.deepEqual(fareKommuner(JORD, 'jordskred', '2026-10-29').fylker, {});
+  assert.deepEqual(fareKommuner(JORD, 'jordskred', '2026-10-29T12:00:00').fylker, {});
 });
 
 test('fareKommuner: bare nivå 2 eller mer teller, høyeste nivå per fylke, kommuner sortert', () => {
   let json = medNiva(FLOM, '34', 0, 2);
   json = medNiva(json, '34', 1, 3, 'Fare for flom i store elver.');
   json = medNiva(json, '46', 2, 4);
-  const f = fareKommuner(json, 'flom', '2026-10-29');
+  const f = fareKommuner(json, 'flom', '2026-10-29T12:00:00');
   assert.deepEqual(Object.keys(f.fylker).sort(), ['34', '46']);
   assert.equal(f.fylker['34'].nivaa, 3);
   assert.equal(f.fylker['34'].kommuner.length, 2);
@@ -110,29 +110,40 @@ test('fareKommuner: bare nivå 2 eller mer teller, høyeste nivå per fylke, kom
 
 test('fareKommuner: nivå 1 (grønt) i en kommune teller ikke, og uyldig dato gir ingenting', () => {
   const json = medNiva(FLOM, '03', 0, 1);
-  assert.deepEqual(fareKommuner(json, 'flom', '2026-10-29').fylker, {});
+  assert.deepEqual(fareKommuner(json, 'flom', '2026-10-29T12:00:00').fylker, {});
   const json2 = medNiva(FLOM, '03', 0, 3);
-  assert.deepEqual(fareKommuner(json2, 'flom', '2020-01-01').fylker, {});
+  assert.deepEqual(fareKommuner(json2, 'flom', '2020-01-01T12:00:00').fylker, {});
 });
 
 test('fareKommuner: ukjent type og uventet svar avvises', () => {
-  assert.throws(() => fareKommuner(FLOM, 'storm', '2026-10-29'));
-  assert.throws(() => fareKommuner({ feil: 1 }, 'flom', '2026-10-29'));
+  assert.throws(() => fareKommuner(FLOM, 'storm', '2026-10-29T12:00:00'));
+  assert.throws(() => fareKommuner({ feil: 1 }, 'flom', '2026-10-29T12:00:00'));
 });
 
 test('fareKommuner: tekst faller tilbake til null når NVE bare har fargenavn', () => {
   const json = medNiva(FLOM, '34', 0, 3, 'Oransje nivå');
-  assert.equal(fareKommuner(json, 'flom', '2026-10-29').fylker['34'].tekst, null);
+  assert.equal(fareKommuner(json, 'flom', '2026-10-29T12:00:00').fylker['34'].tekst, null);
 });
 
 test('hasterNve flom: haster når oransje/rødt-settet endres, ikke ved gult', () => {
   const tom = { flom: {}, jordskred: {} };
-  const gul = { flom: fareKommuner(medNiva(FLOM, '34', 0, 2), 'flom', '2026-10-29').fylker, jordskred: {} };
-  const oransje = { flom: fareKommuner(medNiva(FLOM, '34', 0, 3), 'flom', '2026-10-29').fylker, jordskred: {} };
-  const oransje2 = { flom: fareKommuner(medNiva(FLOM, '34', 1, 3), 'flom', '2026-10-29').fylker, jordskred: {} };
+  const gul = { flom: fareKommuner(medNiva(FLOM, '34', 0, 2), 'flom', '2026-10-29T12:00:00').fylker, jordskred: {} };
+  const oransje = { flom: fareKommuner(medNiva(FLOM, '34', 0, 3), 'flom', '2026-10-29T12:00:00').fylker, jordskred: {} };
+  const oransje2 = { flom: fareKommuner(medNiva(FLOM, '34', 1, 3), 'flom', '2026-10-29T12:00:00').fylker, jordskred: {} };
   assert.equal(hasterNve('flom.json', tom, gul), false);
   assert.equal(hasterNve('flom.json', gul, oransje), true);
   assert.equal(hasterNve('flom.json', oransje, oransje), false);
   assert.equal(hasterNve('flom.json', oransje, oransje2), true);
   assert.equal(hasterNve('flom.json', oransje, tom), true);
+});
+
+test('fareKommuner: varselet fra i går gjelder til 06.59 og er med etter midnatt', () => {
+  const json = medNiva(FLOM, '34', 0, 3);
+  assert.equal(fareKommuner(json, 'flom', '2026-10-30T02:00:00').fylker['34'].nivaa, 3);
+  assert.equal(fareKommuner(json, 'flom', '2026-10-30T07:00:00').fylker['34'], undefined);
+  assert.equal(fareKommuner(json, 'flom', '2026-10-28T23:00:00').fylker['34'], undefined);
+});
+
+test('fareKommuner: tom fylkesliste er en feil, ikke "ingen varsler"', () => {
+  assert.throws(() => fareKommuner({ CountyList: [] }, 'flom', '2026-10-29T12:00:00'), /ingen fylker/);
 });

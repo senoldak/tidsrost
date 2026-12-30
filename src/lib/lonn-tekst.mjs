@@ -72,7 +72,9 @@ export function lonnSetninger(data, y, rang, antallSider) {
     ut.push(`Nedre kvartil er ${kroner(y.nedre)} og øvre kvartil ${kroner(y.ovre)}: en fjerdedel av månedslønnene ligger under det første beløpet, og en fjerdedel over det andre.`);
   }
   if (er(y.kvinner) && er(y.menn)) {
-    const k = y.menn >= y.kvinner ? forskjell(y.menn, y.kvinner) : { ...forskjell(y.kvinner, y.menn), retning: 'under' };
+    const omvendt = y.menn < y.kvinner;
+    const k = omvendt ? { ...forskjell(y.kvinner, y.menn) } : forskjell(y.menn, y.kvinner);
+    if (omvendt && k.retning !== 'lik') k.retning = 'under';
     if (k.retning === 'lik') ut.push(`Median månedslønn er omtrent lik for kvinner og menn: ${kroner(y.kvinner)} for kvinner og ${kroner(y.menn)} for menn.`);
     else
       ut.push(

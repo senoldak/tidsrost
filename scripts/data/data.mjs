@@ -28,7 +28,7 @@ export function lesSdmxCsv(tekst) {
   if (iDato < 0 || iVerdi < 0) throw new Error('Uventet CSV-format fra Norges Bank (mangler TIME_PERIOD/OBS_VALUE)');
   return rader
     .map((r) => r.split(';'))
-    .map((c) => ({ dato: c[iDato], verdi: Number(c[iVerdi]) }))
+    .map((c) => ({ dato: c[iDato], verdi: c[iVerdi]?.trim() ? Number(c[iVerdi]) : NaN }))
     .filter((o) => /^\d{4}-\d{2}-\d{2}$/.test(o.dato) && rimelig(o.verdi))
     .sort((a, b) => a.dato.localeCompare(b.dato));
 }

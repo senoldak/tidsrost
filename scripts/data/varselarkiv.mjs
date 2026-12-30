@@ -153,7 +153,8 @@ export function oppdaterLopende(arkiv, features, naa = new Date()) {
   return {
     ...(arkiv ?? {}),
     lopende: {
-      hentet: endret ? naa.toISOString() : (arkiv?.lopende?.hentet ?? naa.toISOString()),
+      // Değişmeyen sayımda da en geç 12 saatte bir yenilenir; yoksa sakin günlerde sayfa "alınamadı" der.
+      hentet: endret || !(naa.getTime() - Date.parse(arkiv.lopende.hentet) < DOGN / 2) ? naa.toISOString() : arkiv.lopende.hentet,
       fra: tidligste,
       dager: sorterteDager,
     },

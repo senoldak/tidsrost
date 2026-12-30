@@ -131,13 +131,17 @@ export function kiEuropa(json) {
 
 /**
  * Eurostat ikincil kaynak: istek ya da okuma başarısız olursa önceki dosyadaki europa korunur (yoksa null),
- * SSB verisi bekletilmez. hentJson: () => Promise<object>.
+ * SSB verisi bekletilmez. hentJson: () => Promise<object>. vedFeil: hatayı veri alarmına yazar.
  */
-export async function hentEuropa(hentJson, gammel) {
+export async function hentEuropa(hentJson, gammel, vedFeil = async () => {}) {
   try {
-    return kiEuropa(await hentJson());
+    const ny = kiEuropa(await hentJson());
+    if (!ny) throw new Error('mangler tall for Norge');
+    await vedFeil(null);
+    return ny;
   } catch (err) {
     console.warn(`kunstig-intelligens.json: Eurostat ikke oppdatert (${err.message})`);
+    await vedFeil(err);
     return gammel?.europa ?? null;
   }
 }

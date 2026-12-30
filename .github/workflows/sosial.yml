@@ -50,6 +50,8 @@ jobs:
       # paylas modunda kurulum 25–35 sn boşa gidiyordu.
       - name: ffmpeg
         if: github.event.inputs.mod == 'reels' || github.event.inputs.mod == 'test'
+        # 23 Ekim ve 6 Kasım'da apt-get 30 dk asılı kaldı: iş sınırı doldu, sıradaki paylaşımlar bekledi.
+        timeout-minutes: 5
         run: command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
 
       # Standartlar: acil durdurma açıksa paylaşım yapılmaz (GitHub zamanlayıcısıyla başlayan tur dahil).

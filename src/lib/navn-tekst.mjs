@@ -81,7 +81,9 @@ export function navnSetninger(data, n, rang) {
       const best = t.reduce((m, x) => (x.snitt > m.snitt ? x : m));
       ut.push(`Målt per år var navnet mest brukt i ${best.tiaar}-årene, med i snitt ${tall(best.snitt)} barn i året.`);
     }
-    const r = fodtRang(data, n, siste);
+    // Diğer adların doğum sayısı yalnız verinin son yılı için tam (ssb-navn.mjs komprimer); eski yılda sıra hesaplanamaz.
+    const nyeste = data.fornavn.reduce((m, x) => { const a = aarSortert(x.fodte ?? {}).at(-1) ?? ''; return a > m ? a : m; }, '');
+    const r = siste === nyeste ? fodtRang(data, n, siste) : null;
     if (r) ut.push(`Etter antall barn som fikk navnet i ${siste} står ${navn} på ${r}. plass blant ${type}ene i SSBs liste.`);
   }
   return ut;

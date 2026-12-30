@@ -68,14 +68,18 @@ const FARGENAVN = /^(grønt|gult|oransje|rødt)\s+nivå\.?$/i;
 /**
  * CountySummary (flom ya da jordskred) → verilen günün seviye ≥2 uyarıları, fylke bazında.
  * Seviye 1 (grønn) uyarı değildir. Svalbard ve Jan Mayen (fylke listesinde yok) atlanır.
- * Bir uyarı, ValidFrom tarihi o gün olan kayıttır.
+ * NVE dönemleri 07.00–06.59 (Oslo saati) sürer: verilen günde henüz bitmemiş ve o gün başlamış ya da daha önce başlamış
+ * kayıtlar alınır. Böylece dünkü uyarı gece yarısından 06.59'a kadar sayfada kalır.
  * @param {'flom' | 'jordskred'} type
- * @param {string} dag ÅÅÅÅ-AA-GG (Oslo tarihi)
+ * @param {string} naa ÅÅÅÅ-AA-GGTSS:DD:SS (Oslo saati, ofsetsiz)
  * @returns {{ dato: string, fylker: Record<string, { nivaa: number, kommuner: string[], tekst: string | null }> }}
  */
-export function fareKommuner(json, type, dag) {
+export function fareKommuner(json, type, naa) {
+  const dag = dato(naa);
   if (type !== 'flom' && type !== 'jordskred') throw new Error(`Ukjent NVE-type: ${type}`);
   if (!json || !Array.isArray(json.CountyList)) throw new Error('Uventet svar fra NVE (mangler CountyList)');
+  // Uyarı olmasa da bütün fylker listelenir; boş liste "uyarı yok" demek değildir.
+  if (!json.CountyList.some((c) => GYLDIGE_FYLKER.has(String(c.Id ?? '').padStart(2, '0')))) throw new Error('Uventet svar fra NVE (ingen fylker)');
   const fylker = {};
   for (const c of json.CountyList) {
     const kode = String(c.Id ?? '').padStart(2, '0');
@@ -86,7 +90,7 @@ export function fareKommuner(json, type, dag) {
     for (const k of c.MunicipalityList ?? []) {
       let kommuneNivaa = 0;
       for (const w of k.WarningList ?? []) {
-        if (dato(w.ValidFrom) !== dag) continue;
+        if (dato(w.ValidFrom) > dag || String(w.ValidTo ?? '') < naa) continue;
         const n = Number(w.ActivityLevel);
         if (!Number.isInteger(n) || n < 2) continue;
         kommuneNivaa = Math.max(kommuneNivaa, n);

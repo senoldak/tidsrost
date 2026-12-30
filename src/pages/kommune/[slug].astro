@@ -62,7 +62,10 @@ const bevegelse: [string, number | null, boolean][] = [
   ['Nettoinnflytting', e.netto, true],
   ['Folketilvekst', e.tilvekst, true],
 ];
-const landE = land.endring as unknown as Record<string, number | null>;
+// SSB'nin ülke satırındaki inn-/utflytting yalnız yurt dışıyla olan taşınmadır; kommune satırları kommuneler arası
+// taşınmayı da içerir. Aynı ölçü için ülke değeri bütün kommunelerin toplamıdır (netto ikisinde de aynıdır).
+const sumKommuner = (felt: 'innflytting' | 'utflytting') => data.kommuner.reduce((s, x) => s + (x.endring[felt] ?? 0), 0);
+const landE = { ...land.endring, innflytting: sumKommuner('innflytting'), utflytting: sumKommuner('utflytting') } as unknown as Record<string, number | null>;
 const landFelt = ['fodte', 'dode', 'fodselsoverskudd', 'innflytting', 'utflytting', 'netto', 'tilvekst'];
 const aldersrader = k.andel
   ? [
@@ -180,7 +183,7 @@ const googleNoindex = process.env.KOMMUNE_SIDER_INDEKS === '0';
           tittel={`Folketall i ${k.navn}, ${serieAar[0]} til ${serieAar.at(-1)}`}
           under={`Innbyggere 1. januar, ${k.navn}`}
           enhet="innbyggere"
-          kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '07459' }}
+          kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '06913' }}
           serier={fraLinjer([{ navn: k.navn, punkter: serieAar.map((a) => ({ etikett: a, verdi: k.serie10[a] })) }])}
         />
         <div class="prose data-tabell kommune-enkel">

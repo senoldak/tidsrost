@@ -22,6 +22,8 @@ const aar = data.aar as Record<string, number>;
 const aarListe = Object.keys(aar);
 const forsteAar = aarListe[0];
 const sisteAar = data.sisteAar;
+// Referanseåret (indeks 100) ligger fast hos SSB til de bytter basisår; det er ikke nødvendigvis siste år.
+const grunnAar = aarListe.filter((a) => aar[a as keyof typeof aar] === 100).at(-1);
 const sisteMnd = data.sisteMnd;
 const krone = (v: number) => Math.round(v).toLocaleString('nb-NO');
 // Sluttåret kan være et år som ikke er avsluttet (har bare månedsindeks).
@@ -134,8 +136,8 @@ const kpiData = { aar: data.aar, mnd: data.mnd, sisteAar, sisteMnd };
       form="linje"
       visTittel={false}
       desimaler={0}
-      tittel={`Konsumprisindeksen for hvert år fra ${forsteAar} til ${sisteAar}, med ${sisteAar} satt til 100`}
-      under={`Konsumprisindeks, ${sisteAar} = 100`}
+      tittel={`Konsumprisindeksen for hvert år fra ${forsteAar} til ${sisteAar}${grunnAar ? `, med ${grunnAar} satt til 100` : ''}`}
+      under={`Konsumprisindeks${grunnAar ? `, ${grunnAar} = 100` : ''}`}
       enhet="indeks"
       kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '14711' }}
       serier={fraLinjer([{ navn: 'KPI', punkter: aarListe.map((a) => ({ etikett: a, verdi: aar[a] })) }])}
@@ -180,13 +182,15 @@ const kpiData = { aar: data.aar, mnd: data.mnd, sisteAar, sisteMnd };
   const svar = document.getElementById('pr-svar')!;
   const MND = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];
   const periode = (aar: string, mnd: string) => (mnd ? `${aar}-${mnd}` : aar);
+  // Måned valgt bare på én side: omregn() bruker årsindeksen for begge, så svaret nevner bare årene.
   const tekst = (p: string) => (p.length > 4 ? `${MND[Number(p.slice(5)) - 1]} ${p.slice(0, 4)}` : p);
   const tall = (v: number, d = 0) => v.toLocaleString('nb-NO', { minimumFractionDigits: d, maximumFractionDigits: d });
 
   function regn() {
     const belop = Number($('pr-belop').value.replace(/\s/g, '').replace(',', '.'));
-    const fra = periode($('pr-fra').value, $('pr-fra-mnd').value);
-    const til = periode($('pr-til').value, $('pr-til-mnd').value);
+    const begge = $('pr-fra-mnd').value && $('pr-til-mnd').value;
+    const fra = periode($('pr-fra').value, begge ? $('pr-fra-mnd').value : '');
+    const til = periode($('pr-til').value, begge ? $('pr-til-mnd').value : '');
     const res = omregn(data, belop, fra, til);
     const pst = endringProsent(data, fra, til);
     if (res === null || pst === null) {

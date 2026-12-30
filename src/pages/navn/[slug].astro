@@ -119,7 +119,7 @@ const sti = [sti3[0], sti3[1], { name: 'Navnestatistikk', url: `${SITE_URL}/navn
           tittel={`Antall barn som fikk fornavnet ${n.navn} hvert år fra ${fodtAar[0]} til ${fodtAar.at(-1)}`}
           under={`Barn som fikk navnet ${n.navn} per år`}
           enhet="barn"
-          kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '10501' }}
+          kilde={{ navn: 'SSB', url: 'https://www.ssb.no/', tabell: '10467' }}
           serier={fraLinjer([{ navn: n.navn, punkter: fodtAar.map((a) => ({ etikett: a, verdi: n.fodte[a] })) }])}
         />
         {hull && <p class="data-merknad">SSB oppgir ikke tall for alle år. Linjen går da rett mellom årene som har tall.</p>}

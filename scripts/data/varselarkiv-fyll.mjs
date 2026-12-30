@@ -17,14 +17,16 @@ const tving = process.argv.includes('--tving');
 let arkiv = { fra, maaneder: {} };
 try {
   arkiv = JSON.parse(await readFile(FIL, 'utf8'));
-} catch {}
+} catch (e) {
+  if (e.code !== 'ENOENT') throw e; // bozuk dosya boş sayılıp üzerine yazılmaz: kendi kaydımız geri alınamaz
+}
 
 const maaneder = [];
 for (let d = new Date(`${fra}-01T00:00:00Z`); d <= new Date(); d.setUTCMonth(d.getUTCMonth() + 1)) maaneder.push(d.toISOString().slice(0, 7));
 
 for (const m of maaneder) {
   if (!tving && arkiv.maaneder?.[m]) continue;
-  const res = await fetch(`https://api.met.no/weatherapi/metalerts/2.0/archive.json?period=${m}`, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' } });
+  const res = await fetch(`https://api.met.no/weatherapi/metalerts/2.0/archive.json?period=${m}`, { headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' }, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) {
     console.error(`${m}: ${res.status} ${res.statusText}, ikke i arkivet ennå; stopper`);
     break;

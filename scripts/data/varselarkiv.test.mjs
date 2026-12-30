@@ -202,3 +202,7 @@ test('erVarselarkivEndret: ignorerer hentet og arkivForsok når dager er uendret
   assert.equal(erVarselarkivEndret(omvendtLopende, sortertLopende), false);
 });
 
+test('oppdaterLopende: hentet fornyes etter 12 timer selv om dagene er uendret', () => {
+  const arkiv = { lopende: { hentet: '2026-10-29T10:00:00.000Z', fra: '2026-10-02', dager: {} } };
+  assert.equal(oppdaterLopende(arkiv, [], new Date('2026-10-29T22:00:00Z')).lopende.hentet, '2026-10-29T22:00:00.000Z');
+});
