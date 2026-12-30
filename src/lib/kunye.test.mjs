@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { kunyeParcalari, satirParcalari } from './kunye.mjs';
+import { HAKKINDA } from './hakkinda.mjs';
 
 test('kunyeParcalari: dört yayın adı bağlanır, gerisi düz metin', () => {
   const p = kunyeParcalari('kifobu, finfolis, JEN DUME ve tidsrøst aracılığıyla');
@@ -26,4 +27,15 @@ test('satirParcalari: parça bağlanır; parça yoksa tek düz metin', () => {
 test('jenDume yazımı da jendume.com\'a bağlanır', () => {
   const p = kunyeParcalari('kifobu, jenDume og tidsrøst');
   assert.equal(p.find((x) => x.metin === 'jenDume')?.adres, 'https://jendume.com/');
+});
+
+test('Hakkımda metni: ferden.dev bir kez, dört yayın da bağlanır; metin parçalanınca değişmez', () => {
+  for (const h of [HAKKINDA]) {
+    const paragraflar = h.bolumler.flatMap((b) => b.paragraflar);
+    const parcalar = paragraflar.map((p) => kunyeParcalari(p));
+    const adresler = parcalar.flat().flatMap((x) => (x.adres ? [x.adres] : []));
+    assert.equal(adresler.filter((a) => a === 'https://ferden.dev/').length, 1);
+    for (const y of ['kifobu', 'finfolis', 'jendume', 'tidsrost']) assert.ok(adresler.includes(`https://${y}.com/`), y);
+    assert.deepEqual(parcalar.map((p) => p.map((x) => x.metin).join('')), paragraflar);
+  }
 });

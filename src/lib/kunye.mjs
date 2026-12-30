@@ -1,4 +1,4 @@
-// Künyedeki yayın adlarını o yayınların ana sayfasına bağlar (dört sitede aynı dosya).
+// Künyedeki yayın adlarını o yayınların ana sayfasına, ferden.dev adını sahibinin kişisel sayfasına bağlar (dört sitede aynı dosya).
 export const YAYINLAR = {
   kifobu: 'https://kifobu.com/',
   finfolis: 'https://finfolis.com/',
@@ -7,14 +7,17 @@ export const YAYINLAR = {
   'tidsrøst': 'https://tidsrost.com/',
 };
 
-const AD = /(kifobu|finfolis|JEN DUME|jenDume|tidsrøst)/;
+// Kişisel sayfa yayın değildir; YAYINLAR'a girmez (tidsrøst'te JSON-LD worksFor o listeden kurulur).
+const ADRESLER = { ...YAYINLAR, 'ferden.dev': 'https://ferden.dev/' };
 
-/** Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı olan parçanın adresi dolu. */
+const AD = /(kifobu|finfolis|JEN DUME|jenDume|tidsrøst|ferden\.dev)/;
+
+/** Paragrafı parçalara böler: [{ metin, adres? }]; yayın adı ya da ferden.dev olan parçanın adresi dolu. */
 export function kunyeParcalari(paragraf) {
   return paragraf
     .split(AD)
     .filter((p) => p !== '')
-    .map((p) => (YAYINLAR[p] ? { metin: p, adres: YAYINLAR[p] } : { metin: p }));
+    .map((p) => (ADRESLER[p] ? { metin: p, adres: ADRESLER[p] } : { metin: p }));
 }
 
 /** Satırı bağlantılı parçalara böler: baglanti { parca, adres } metnin içindeki parçayı bağlar. */

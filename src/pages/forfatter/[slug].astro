@@ -5,8 +5,9 @@
 import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import Base from '../../layouts/Base.astro';
 import Symbol from '../../components/Symbol.astro';
-import { FORFATTER_KUNYE, FORFATTER_ROLLER, forfatterBeskrivelse } from '../../components/ForfatterKort.astro';
+import { FORFATTER_ROLLER, forfatterBeskrivelse } from '../../components/ForfatterKort.astro';
 import { kunyeParcalari } from '../../lib/kunye.mjs';
+import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
 import yazarAktivite from '../../data/yazar-aktivite.json';
 import { SITE, formatKortDato } from '../../lib/site';
@@ -153,9 +154,16 @@ const jsonLd = {
         {
           erEier && (
             <div class="fp-bio" itemprop="description">
-              {FORFATTER_KUNYE.map((avsnitt, i) => (
-                <p class={i === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(avsnitt).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+              {HAKKINDA.bolumler.map((b, i) => (
+                <>
+                  <h2>{b.baslik}</h2>
+                  {b.paragraflar.map((p, j) => (
+                    <p class={i === 0 && j === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+                  ))}
+                </>
               ))}
+              <p><strong>{HAKKINDA.kapanis}</strong></p>
+              <p>{HAKKINDA.imza}</p>
             </div>
           )
         }
@@ -323,6 +331,13 @@ const jsonLd = {
   .fp-sep {
     color: var(--muted);
     padding: 0 0.5em;
+  }
+  .fp-bio h2 {
+    margin: 36px 0 14px;
+    font: 650 clamp(1.375rem, 2.2vw, 1.75rem) / 1.2 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
+  }
+  .fp-bio h2:first-child {
+    margin-top: 0;
   }
   .fp-bio p {
     font: 400 1.0625rem/1.6 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
