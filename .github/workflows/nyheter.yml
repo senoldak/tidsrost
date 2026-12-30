@@ -48,6 +48,15 @@ jobs:
             standartlar
           persist-credentials: false
 
+      # Gömme önbelleği (şifreli, turdan tura taşınır) depoda değil Actions önbelleğinde durur: her turda commit edilince
+      # depo iki ayda yüzlerce MB büyüyordu. Önbellek yoksa bot boş başlar, vektörler yeniden alınır.
+      - name: Gömme önbelleğini getir
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: scripts/nyheter/gomme-onbellek.json
+          key: gomme-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: gomme-
+
       - name: Hent nyheter
         id: hent
         env:
@@ -65,7 +74,7 @@ jobs:
           GOMME_ALT_ESIK: ${{ vars.GOMME_ALT_ESIK }}
           GOMME_UST_ESIK: ${{ vars.GOMME_UST_ESIK }}
           GOMME_VEKTOR: ${{ vars.GOMME_VEKTOR }}
-          # Gömme önbelleği açık repoda şifreli durur (aday başlıklar gizli kaynakları ele vermesin): kaynak anahtarından
+          # Gömme önbelleği şifreli yazılır (aday başlıklar gizli kaynakları ele vermesin): kaynak anahtarından
           # ayrı amaçla türetilen anahtar (gomme.mjs). Anahtar yoksa önbellek dosyası yazılmaz.
           GOMME_ANAHTARI: ${{ secrets.KILDE_NOKKEL }}
           # Gölge denetim (20 Ekim): turda en çok bu kadar denetim kararı Gemma'ya da sorulur, yalnız loga yazılır (golge.mjs).
@@ -93,6 +102,14 @@ jobs:
         run: |
           if [ -z "$KILDE_NOKKEL" ]; then echo "::error::KILDE_NOKKEL secret'ı yok; haber sitelerinin akışları okunamaz."; exit 1; fi
           node scripts/nyheter/hent-nyheter.mjs
+
+      - name: Gömme önbelleğini sakla
+        if: ${{ !cancelled() && hashFiles('scripts/nyheter/gomme-onbellek.json') != '' }}
+        continue-on-error: true
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: scripts/nyheter/gomme-onbellek.json
+          key: gomme-${{ github.run_id }}-${{ github.run_attempt }}
 
       # Sürekli güncel veri sayfaları (/styringsrenten/, /farevarsler/): Norges Bank ve MET'in resmi, anahtarsız açık
       # API'leri (bkz. scripts/data/hent-data.mjs). Hata haber botunu durdurmaz; son bilinen veri dosyada kalır.
@@ -144,8 +161,6 @@ jobs:
           git config user.name "tidsrost-nyhetsbot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/content/haberler scripts/nyheter/sett.json src/data
-          # Gömme dosyaları ilk açılışa kadar yoktur; yoksa git add pathspec hatası verir.
-          [ -f scripts/nyheter/gomme-onbellek.json ] && git add scripts/nyheter/gomme-onbellek.json
           if git diff --cached --quiet; then
             echo "Ingen endringer."
             exit 0

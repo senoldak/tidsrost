@@ -48,3 +48,5 @@ AGENTS.md
 
 # impeccable tasarım aracı dosyaları
 .impeccable/
+# gömme önbelleği: Actions önbelleğinde durur (.github/workflows/nyheter.yml)
+scripts/nyheter/gomme-onbellek.json
