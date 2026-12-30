@@ -32,9 +32,10 @@ test('jenDume yazımı da jendume.com\'a bağlanır', () => {
 test('Hakkımda metni: ferden.dev bir kez, dört yayın da bağlanır; metin parçalanınca değişmez', () => {
   for (const h of [HAKKINDA]) {
     const paragraflar = h.bolumler.flatMap((b) => b.paragraflar);
-    const parcalar = paragraflar.map((p) => kunyeParcalari(p));
+    const parcalar = paragraflar.map((p) => kunyeParcalari(p, h.kisisel.adres));
     const adresler = parcalar.flat().flatMap((x) => (x.adres ? [x.adres] : []));
-    assert.equal(adresler.filter((a) => a === 'https://ferden.dev/').length, 1);
+    assert.equal(adresler.filter((a) => a === h.kisisel.adres).length, 1);
+    assert.match(h.kisisel.adres, /^https:\/\/ferden\.dev\/(tr|en|nb)\/$/);
     for (const y of ['kifobu', 'finfolis', 'jendume', 'tidsrost']) assert.ok(adresler.includes(`https://${y}.com/`), y);
     assert.deepEqual(parcalar.map((p) => p.map((x) => x.metin).join('')), paragraflar);
   }

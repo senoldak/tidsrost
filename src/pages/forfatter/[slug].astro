@@ -6,7 +6,7 @@ import { jsonLdMetni } from '../../lib/json-ld.mjs';
 import Base from '../../layouts/Base.astro';
 import Symbol from '../../components/Symbol.astro';
 import { FORFATTER_ROLLER, forfatterBeskrivelse } from '../../components/ForfatterKort.astro';
-import { kunyeParcalari } from '../../lib/kunye.mjs';
+import { KISISEL_SAYFA, kunyeParcalari } from '../../lib/kunye.mjs';
 import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
 import yazarAktivite from '../../data/yazar-aktivite.json';
@@ -120,6 +120,7 @@ const jsonLd = {
         ...(foto ? { image: `${SITE_URL}${foto}` } : {}),
         description,
         url: pageUrl,
+        ...(erEier ? { sameAs: [KISISEL_SAYFA] } : {}),
         ...(SITE.epost ? { email: SITE.epost } : {}),
         worksFor: { '@id': ORG_ID },
       },
@@ -151,6 +152,7 @@ const jsonLd = {
           {erEier ? FORFATTER_ROLLER : <span itemprop="jobTitle">Journalist</span>}
           {erEier && <meta itemprop="jobTitle" content="Journalist" />}
         </p>
+        {erEier && <p class="fp-kisisel">{HAKKINDA.kisisel.etiket}: <a href={HAKKINDA.kisisel.adres} rel="me">ferden.dev</a></p>}
         {
           erEier && (
             <div class="fp-bio" itemprop="description">
@@ -158,7 +160,7 @@ const jsonLd = {
                 <>
                   <h2>{b.baslik}</h2>
                   {b.paragraflar.map((p, j) => (
-                    <p class={i === 0 && j === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+                    <p class={i === 0 && j === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p, HAKKINDA.kisisel.adres).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
                   ))}
                 </>
               ))}
@@ -332,6 +334,11 @@ const jsonLd = {
     color: var(--muted);
     padding: 0 0.5em;
   }
+  .fp-kisisel {
+    margin: -10px 0 26px;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
   .fp-bio h2 {
     margin: 36px 0 14px;
     font: 650 clamp(1.375rem, 2.2vw, 1.75rem) / 1.2 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
@@ -350,7 +357,8 @@ const jsonLd = {
     line-height: 1.5;
     color: var(--ink);
   }
-  .fp-bio a {
+  .fp-bio a,
+  .fp-kisisel a {
     color: var(--water);
     text-decoration: underline;
     text-decoration-thickness: 1px;

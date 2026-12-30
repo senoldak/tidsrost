@@ -1,4 +1,4 @@
-import { YAYINLAR } from './kunye.mjs';
+import { KISISEL_SAYFA, YAYINLAR } from './kunye.mjs';
 import { REDAKTOR_NAVN } from './forfatter.mjs';
 
 // <script type="application/ld+json" set:html={...}> için JSON metni. set:html içeriği kaçırmaz; JSON.stringify de
@@ -36,7 +36,8 @@ export function eierKisi(beskrivelse) {
     url: EIER_URL,
     jobTitle: 'Journalist',
     ...(beskrivelse ? { description: beskrivelse } : {}),
-    // sameAs betyr «samme enhet»; yayın ana sayfaları kişiyle aynı şey değil, bu yüzden worksFor. Kişisel profil adresi yok.
+    // sameAs betyr «samme enhet»: yalnız kişisel sayfa. Yayın ana sayfaları kişiyle aynı şey değil, bu yüzden worksFor.
+    sameAs: [KISISEL_SAYFA],
     worksFor: Object.entries(YAYINLAR).map(([name, url]) => ({ '@type': 'NewsMediaOrganization', name, url })),
   };
 }
