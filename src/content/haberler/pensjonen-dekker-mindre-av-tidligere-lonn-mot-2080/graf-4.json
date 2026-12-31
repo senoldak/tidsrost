@@ -1,0 +1,33 @@
+{
+ "tittel": "Den årlige ytelsen fra folketrygden synker mest i de første tiårene",
+ "under": "Gjennomsnittlig årlig ytelse i faste lønnskroner, framskriving",
+ "enhet": "Gjennomsnittlig årlig ytelse i faste lønnskroner, framskriving",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "prikksoyle",
+ "serier": [
+  {
+   "navn": "Årlig ytelse",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 300000
+    },
+    {
+     "x": "2055",
+     "y": 250000
+    },
+    {
+     "x": "2080",
+     "y": 230000
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "bakgrunn": true,
+  "prikk": 50000
+ }
+}

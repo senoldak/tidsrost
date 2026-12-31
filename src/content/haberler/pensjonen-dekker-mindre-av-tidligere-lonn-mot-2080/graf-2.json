@@ -1,0 +1,32 @@
+{
+ "tittel": "Folketrygden vil fortsatt stå for det meste av pensjonen",
+ "under": "Folketrygdens andel av samlet pensjon, egen utregning",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Andel i framskrivingen",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2080",
+     "y": 67.3
+    }
+   ]
+  },
+  {
+   "navn": "Til sammenlikning",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 72.1
+    }
+   ]
+  }
+ ]
+}

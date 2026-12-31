@@ -1,0 +1,43 @@
+{
+ "tittel": "Pensjonen dekker mindre av tidligere inntekt i framskrivingen",
+ "under": "Kompensasjonsgrad før skatt, prosent av tidligere inntekt",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Samlet pensjon",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 61
+    },
+    {
+     "x": "2080",
+     "y": 49
+    }
+   ]
+  },
+  {
+   "navn": "Folketrygden",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 44
+    },
+    {
+     "x": "2080",
+     "y": 33
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Samlet pensjon"
+  ]
+ }
+}

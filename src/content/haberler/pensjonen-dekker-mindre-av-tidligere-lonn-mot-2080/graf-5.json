@@ -1,0 +1,30 @@
+{
+ "tittel": "Yngre årskull får høyere normert pensjonsalder i forslaget",
+ "under": "Departementets anslag for normert pensjonsalder, forslag på høring",
+ "enhet": "Departementets anslag for normert pensjonsalder, forslag på høring",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Arbeids- og inkluderingsdepartementet"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Pensjonsalder",
+   "punkter": [
+    {
+     "x": "Født i 1976",
+     "y": 68
+    },
+    {
+     "x": "Født i 2010",
+     "y": 71
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Født i 2010"
+  ]
+ }
+}

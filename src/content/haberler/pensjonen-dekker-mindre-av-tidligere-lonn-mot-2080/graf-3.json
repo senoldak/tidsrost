@@ -1,0 +1,61 @@
+{
+ "tittel": "Tjenestepensjon og AFP endrer seg lite, folketrygden mest",
+ "under": "Bidrag til kompensasjonsgraden før skatt, prosent av tidligere inntekt",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Folketrygden",
+     "y": 44
+    },
+    {
+     "x": "Offentlig tjenestepensjon",
+     "y": 6
+    },
+    {
+     "x": "Privat tjenestepensjon",
+     "y": 8
+    },
+    {
+     "x": "AFP",
+     "y": 3
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "2080",
+   "punkter": [
+    {
+     "x": "Folketrygden",
+     "y": 33
+    },
+    {
+     "x": "Offentlig tjenestepensjon",
+     "y": 5
+    },
+    {
+     "x": "Privat tjenestepensjon",
+     "y": 7.000000000000001
+    },
+    {
+     "x": "AFP",
+     "y": 3
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Folketrygden"
+  ]
+ }
+}
