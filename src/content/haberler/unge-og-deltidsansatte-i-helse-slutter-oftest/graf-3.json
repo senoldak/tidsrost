@@ -1,0 +1,61 @@
+{
+ "tittel": "Pasientrettet arbeid skiller klart mest i sykehusene",
+ "under": "Andel ansatte som sluttet i 2024, i pasientrettede og andre stillinger, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Pasient",
+   "punkter": [
+    {
+     "x": "Kommunehelse",
+     "y": 24.3
+    },
+    {
+     "x": "Institusjon",
+     "y": 26.9
+    },
+    {
+     "x": "Hjemmetjeneste",
+     "y": 29.4
+    },
+    {
+     "x": "Sykehus",
+     "y": 22.7
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Annet",
+   "punkter": [
+    {
+     "x": "Kommunehelse",
+     "y": 24.6
+    },
+    {
+     "x": "Institusjon",
+     "y": 22.8
+    },
+    {
+     "x": "Hjemmetjeneste",
+     "y": 24.1
+    },
+    {
+     "x": "Sykehus",
+     "y": 14.3
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sykehus"
+  ]
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "tittel": "For turnus og lang utdanning snur sammenhengen når andre kjennetegn holdes fast",
+ "under": "Koeffisienter for å slutte i 2024; over null betyr oftere enn sammenlikningsgruppen",
+ "enhet": "Koeffisienter for å slutte i 2024; over null betyr oftere enn sammenlikningsgruppen",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Turnus",
+   "punkter": [
+    {
+     "x": "Uten kontroll",
+     "y": 0.034
+    },
+    {
+     "x": "Med kontroll",
+     "y": -0.033
+    }
+   ]
+  },
+  {
+   "navn": "Lang utdanning",
+   "punkter": [
+    {
+     "x": "Uten kontroll",
+     "y": -0.093
+    },
+    {
+     "x": "Med kontroll",
+     "y": 0.031
+    }
+   ]
+  },
+  {
+   "navn": "Institusjon",
+   "punkter": [
+    {
+     "x": "Uten kontroll",
+     "y": 0.023
+    },
+    {
+     "x": "Med kontroll",
+     "y": 0
+    }
+   ]
+  },
+  {
+   "navn": "Hjemmetjeneste",
+   "punkter": [
+    {
+     "x": "Uten kontroll",
+     "y": 0.047
+    },
+    {
+     "x": "Med kontroll",
+     "y": 0.024
+    }
+   ]
+  },
+  {
+   "navn": "Sykehus",
+   "punkter": [
+    {
+     "x": "Uten kontroll",
+     "y": -0.035
+    },
+    {
+     "x": "Med kontroll",
+     "y": -0.035
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Turnus"
+  ]
+ }
+}

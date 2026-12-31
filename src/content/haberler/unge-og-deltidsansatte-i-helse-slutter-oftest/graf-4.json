@@ -1,0 +1,47 @@
+{
+ "tittel": "Gapet mellom deltid og heltid er størst utenfor helse og omsorg",
+ "under": "Andel som sluttet i 2024, deltidsansatte minus heltidsansatte, prosentpoeng",
+ "enhet": "Andel som sluttet i 2024, deltidsansatte minus heltidsansatte, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Forskjell",
+   "punkter": [
+    {
+     "x": "Kommunehelse",
+     "y": 11.3
+    },
+    {
+     "x": "Institusjon",
+     "y": 12.7
+    },
+    {
+     "x": "Hjemmetjeneste",
+     "y": 14.1
+    },
+    {
+     "x": "Sykehus",
+     "y": 13.2
+    },
+    {
+     "x": "Øvrige næringer",
+     "y": 22.2
+    },
+    {
+     "x": "Alle sysselsatte",
+     "y": 20.3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Øvrige næringer"
+  ]
+ }
+}

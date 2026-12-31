@@ -1,0 +1,81 @@
+{
+ "tittel": "Unge slutter langt oftere enn eldre i alle fire tjenestene",
+ "under": "Andel ansatte som sluttet i stillingen i 2024, etter alder, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Kommunehelse",
+   "punkter": [
+    {
+     "x": "Under tretti",
+     "y": 44.7
+    },
+    {
+     "x": "Mellom",
+     "y": 21.3
+    },
+    {
+     "x": "Fra femti",
+     "y": 19.9
+    }
+   ]
+  },
+  {
+   "navn": "Institusjon",
+   "punkter": [
+    {
+     "x": "Under tretti",
+     "y": 44.2
+    },
+    {
+     "x": "Mellom",
+     "y": 20.6
+    },
+    {
+     "x": "Fra femti",
+     "y": 17.5
+    }
+   ]
+  },
+  {
+   "navn": "Hjemmetjeneste",
+   "punkter": [
+    {
+     "x": "Under tretti",
+     "y": 44.2
+    },
+    {
+     "x": "Mellom",
+     "y": 23.9
+    },
+    {
+     "x": "Fra femti",
+     "y": 20.3
+    }
+   ]
+  },
+  {
+   "navn": "Sykehus",
+   "punkter": [
+    {
+     "x": "Under tretti",
+     "y": 35.5
+    },
+    {
+     "x": "Mellom",
+     "y": 17.2
+    },
+    {
+     "x": "Fra femti",
+     "y": 15.4
+    }
+   ]
+  }
+ ],
+ "bred": true
+}
