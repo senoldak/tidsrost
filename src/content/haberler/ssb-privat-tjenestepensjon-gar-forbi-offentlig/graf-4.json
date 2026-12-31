@@ -1,0 +1,35 @@
+{
+ "tittel": "Høyere nettorente gir høyere beregnede ytelser fra privat tjenestepensjon",
+ "under": "Nettorente i to alternativer og utslaget på samlede private ytelser i 2080, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Prosent",
+   "punkter": [
+    {
+     "x": "Nettorente i basisalternativet",
+     "y": 1
+    },
+    {
+     "x": "Nettorente i alternativet",
+     "y": 2
+    },
+    {
+     "x": "Høyere ytelser i 2080",
+     "y": 33
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Høyere ytelser i 2080"
+  ]
+ }
+}

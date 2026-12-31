@@ -1,0 +1,25 @@
+{
+ "tittel": "Det meste av pensjonen ventes å komme fra andre kilder enn privat tjenestepensjon",
+ "under": "Privat tjenestepensjons andel av all pensjon mot slutten av framskrivingsperioden, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Privat tjenestepensjon",
+     "y": 18
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": []
+ }
+}

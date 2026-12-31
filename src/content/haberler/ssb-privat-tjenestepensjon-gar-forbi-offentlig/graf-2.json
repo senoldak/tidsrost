@@ -1,0 +1,22 @@
+{
+ "tittel": "Samlet opptjeningssats er høyere i offentlig enn i privat sektor",
+ "under": "Forskjellen i gjennomsnittlig opptjeningssats inkludert folketrygden mellom offentlig og privat sektor i 2024",
+ "enhet": "Forskjellen i gjennomsnittlig opptjeningssats inkludert folketrygden mellom offentlig og privat sektor i 2024",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Forskjell",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "I offentlig sektors favør",
+     "y": 2.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "tittel": "Privat tjenestepensjon bidrar mer til kompensasjonsgraden enn offentlig, nå og i framskrivingen",
+ "under": "Bidrag til kompensasjonsgraden, prosent av tidligere inntekt",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Privat",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 8
+    },
+    {
+     "x": "2080",
+     "y": 7.000000000000001
+    }
+   ]
+  },
+  {
+   "navn": "Offentlig",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 6
+    },
+    {
+     "x": "2080",
+     "y": 5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Privat"
+  ]
+ }
+}
