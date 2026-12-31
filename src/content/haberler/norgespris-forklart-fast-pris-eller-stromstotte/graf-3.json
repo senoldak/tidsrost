@@ -1,0 +1,43 @@
+{
+ "tittel": "Støtten per kWh økte med flest øre for dem med Norgespris",
+ "under": "Gjennomsnittlig støtte per kWh til husholdninger i hver av de to ordningene, øre",
+ "enhet": "Gjennomsnittlig støtte per kWh til husholdninger i hver av de to ordningene, øre",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Norgespris",
+   "punkter": [
+    {
+     "x": "4. kv. 2025",
+     "y": 54.8
+    },
+    {
+     "x": "3. kv. 2026",
+     "y": 106.1
+    }
+   ]
+  },
+  {
+   "navn": "Strømstøtte",
+   "punkter": [
+    {
+     "x": "4. kv. 2025",
+     "y": 10.1
+    },
+    {
+     "x": "3. kv. 2026",
+     "y": 33.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Norgespris"
+  ]
+ }
+}

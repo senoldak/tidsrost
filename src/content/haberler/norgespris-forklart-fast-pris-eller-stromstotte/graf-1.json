@@ -1,0 +1,58 @@
+{
+ "tittel": "Norgespris er dyrest bare ved den laveste spotprisen i eksempelet",
+ "under": "Pris per kWh etter spotpris med satsene for 2027, øre uten merverdiavgift, nettleie og avgifter, regnet som om spotprisen var lik i alle timer",
+ "enhet": "Pris per kWh etter spotpris med satsene for 2027, øre uten merverdiavgift, nettleie og avgifter, regnet som om spotprisen var lik i alle timer",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "NVE, Energidepartementet"
+ },
+ "form": "baand",
+ "serier": [
+  {
+   "navn": "Strømstøtte – Norgespris",
+   "punkter": [
+    {
+     "x": "Spot 23,1",
+     "y": 23.1,
+     "y2": 45
+    },
+    {
+     "x": "Spot 60,7",
+     "y": 60.7,
+     "y2": 45
+    },
+    {
+     "x": "Spot 93,6",
+     "y": 80.46,
+     "y2": 45
+    },
+    {
+     "x": "Spot 132,5",
+     "y": 84.35,
+     "y2": 45
+    }
+   ]
+  },
+  {
+   "navn": "Norgespris",
+   "punkter": [
+    {
+     "x": "Spot 23,1",
+     "y": 45
+    },
+    {
+     "x": "Spot 60,7",
+     "y": 45
+    },
+    {
+     "x": "Spot 93,6",
+     "y": 45
+    },
+    {
+     "x": "Spot 132,5",
+     "y": 45
+    }
+   ]
+  }
+ ]
+}

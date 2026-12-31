@@ -1,0 +1,42 @@
+{
+ "tittel": "Bare i Nord-Norge ga Norgespris en høyere regning enn strømstøtte",
+ "under": "Anslått strømkostnad med strømstøtte minus med Norgespris i tredje kvartal 2026, samme årsforbruk, kroner inkludert nettleie og avgifter",
+ "enhet": "Anslått strømkostnad med strømstøtte minus med Norgespris i tredje kvartal 2026, samme årsforbruk, kroner inkludert nettleie og avgifter",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "NVE"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Forskjell",
+   "punkter": [
+    {
+     "x": "Sørøst-Norge",
+     "y": 1422
+    },
+    {
+     "x": "Sørvest-Norge",
+     "y": 1432
+    },
+    {
+     "x": "Midt-Norge",
+     "y": 1277
+    },
+    {
+     "x": "Vest-Norge",
+     "y": 1469
+    },
+    {
+     "x": "Nord-Norge",
+     "y": -530
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Nord-Norge"
+  ]
+ }
+}
