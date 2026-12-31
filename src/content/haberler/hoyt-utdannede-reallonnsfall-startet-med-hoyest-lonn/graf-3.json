@@ -1,0 +1,53 @@
+{
+ "tittel": "Gruppen med fall hadde færre kvinner og flere med doktorgrad enn høyvekstgruppen",
+ "under": "Andel i gruppene med negativ og høy reallønnsvekst fra 2015 til 2024, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Fall",
+   "punkter": [
+    {
+     "x": "Kvinner",
+     "y": 44
+    },
+    {
+     "x": "Doktorgrad",
+     "y": 11.1
+    },
+    {
+     "x": "Byttet sektor",
+     "y": 17.4
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Høy",
+   "punkter": [
+    {
+     "x": "Kvinner",
+     "y": 47.7
+    },
+    {
+     "x": "Doktorgrad",
+     "y": 7.7
+    },
+    {
+     "x": "Byttet sektor",
+     "y": 18.9
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Doktorgrad"
+  ]
+ }
+}

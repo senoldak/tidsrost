@@ -1,0 +1,50 @@
+{
+ "tittel": "Helsefag hadde høyest andel med reallønnsfall",
+ "under": "Andel med negativ reallønnsvekst fra 2015 til 2024 etter fagfelt, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Andel med fall",
+   "punkter": [
+    {
+     "x": "Helsefag",
+     "y": 29
+    },
+    {
+     "x": "Naturvitenskap og matematikk",
+     "y": 28
+    },
+    {
+     "x": "Humaniora og estetikk",
+     "y": 27
+    },
+    {
+     "x": "Ingeniørfag og teknologi",
+     "y": 27
+    },
+    {
+     "x": "Samfunnsvitenskap",
+     "y": 24
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Helsefag"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 26.1,
+   "tekst": "Alle i målingen: 26 %"
+  }
+ ]
+}

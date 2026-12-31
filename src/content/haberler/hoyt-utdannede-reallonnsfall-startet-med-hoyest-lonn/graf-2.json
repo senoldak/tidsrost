@@ -1,0 +1,38 @@
+{
+ "tittel": "Gruppen med fall startet høyest, men ble passert av høyvekstgruppen",
+ "under": "Median lønn i faste kroner, gruppene med negativ og høy reallønnsvekst",
+ "enhet": "Median lønn i faste kroner, gruppene med negativ og høy reallønnsvekst",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Negativ vekst",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 715982
+    },
+    {
+     "x": "2024",
+     "y": 614011
+    }
+   ]
+  },
+  {
+   "navn": "Høy vekst",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 525000
+    },
+    {
+     "x": "2024",
+     "y": 841091
+    }
+   ]
+  }
+ ]
+}
