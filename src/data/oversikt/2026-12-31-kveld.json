@@ -1,0 +1,18 @@
+{
+  "dato": "2026-12-31",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2026-12-31T17:51:15.754Z",
+  "saker": [
+    {
+      "slug": "tour-de-ski-starten-trues-av-kraftig-uvaer-i-frankrike",
+      "tittel": "Tour de Ski-starten trues av kraftig uvær i Frankrike",
+      "ingress": "Kraftig vind og store snømengder skaper usikkerhet foran åpningen av Tour de Ski i franske Les Rousses 1. nyttårsdag. Det internasjonale skiforbundet vurderer nå tiltak for å sikre gjennomføringen av rennet."
+    },
+    {
+      "slug": "legevakter-i-storbyer-opplever-kraftig-okning-i-telefonhenvendelser",
+      "tittel": "Legevakter i storbyer opplever kraftig økning i telefonhenvendelser",
+      "ingress": "Oslos helsebyråd mistenker at kunstig intelligens gir unødvendige anrop ved å anbefale folk å kontakte legevakten."
+    }
+  ]
+}
