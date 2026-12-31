@@ -1,0 +1,50 @@
+{
+ "tittel": "Jordbruksarealene tok imot mest av slammet",
+ "under": "Disponert avløpsslam i 2025 etter formål, tonn tørrstoff",
+ "enhet": "Disponert avløpsslam i 2025 etter formål, tonn tørrstoff",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Disponert slam",
+   "punkter": [
+    {
+     "x": "Jordbruksareal",
+     "y": 69489
+    },
+    {
+     "x": "Grøntareal",
+     "y": 17555
+    },
+    {
+     "x": "Jordprodusenter",
+     "y": 28277
+    },
+    {
+     "x": "Toppdekke på fyllinger",
+     "y": 7693
+    },
+    {
+     "x": "Deponi",
+     "y": 4267
+    },
+    {
+     "x": "Forbrenning",
+     "y": 6651
+    },
+    {
+     "x": "Annen disponering",
+     "y": 12572
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Jordbruksareal"
+  ]
+ }
+}

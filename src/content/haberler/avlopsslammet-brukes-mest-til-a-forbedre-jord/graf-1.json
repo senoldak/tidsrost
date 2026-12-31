@@ -1,0 +1,24 @@
+{
+ "tittel": "Det meste av avløpsslammet gikk til jordforbedring",
+ "under": "Andel av disponert slam i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "maler",
+ "serier": [
+  {
+   "navn": "Jordforbedring",
+   "punkter": [
+    {
+     "x": "Jordforbedring",
+     "y": 79
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "maks": 100
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "tittel": "Agder hadde lavest jordbruksandel av fylkene med slik bruk",
+ "under": "Andel av disponert slam til jordbruksareal i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Til jordbruksareal",
+   "punkter": [
+    {
+     "x": "Østfold",
+     "y": 100
+    },
+    {
+     "x": "Oslo",
+     "y": 100
+    },
+    {
+     "x": "Vestfold",
+     "y": 100
+    },
+    {
+     "x": "Akershus",
+     "y": 82.9
+    },
+    {
+     "x": "Trøndelag",
+     "y": 75.2
+    },
+    {
+     "x": "Innlandet",
+     "y": 55.5
+    },
+    {
+     "x": "Buskerud",
+     "y": 42.5
+    },
+    {
+     "x": "Telemark",
+     "y": 38.9
+    },
+    {
+     "x": "Vestland",
+     "y": 17.3
+    },
+    {
+     "x": "Rogaland",
+     "y": 11.6
+    },
+    {
+     "x": "Agder",
+     "y": 8.5
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 0
+    },
+    {
+     "x": "Nordland",
+     "y": 0
+    },
+    {
+     "x": "Troms",
+     "y": 0
+    },
+    {
+     "x": "Finnmark",
+     "y": 0
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Agder"
+  ]
+ }
+}

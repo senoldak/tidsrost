@@ -1,0 +1,84 @@
+{
+ "tittel": "Middelverdiene for tungmetaller lå under grensene i klasse II",
+ "under": "Tungmetaller i slam i 2025, milligram per kilo tørrstoff",
+ "enhet": "Tungmetaller i slam i 2025, milligram per kilo tørrstoff",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB, Landbruks- og matdepartementet"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Middelverdi",
+   "punkter": [
+    {
+     "x": "Kadmium",
+     "y": 0.5
+    },
+    {
+     "x": "Krom",
+     "y": 17.2
+    },
+    {
+     "x": "Kobber",
+     "y": 165.6
+    },
+    {
+     "x": "Kvikksølv",
+     "y": 0.3
+    },
+    {
+     "x": "Nikkel",
+     "y": 14.3
+    },
+    {
+     "x": "Bly",
+     "y": 10
+    },
+    {
+     "x": "Sink",
+     "y": 368.2
+    }
+   ]
+  },
+  {
+   "navn": "Grense klasse II",
+   "punkter": [
+    {
+     "x": "Kadmium",
+     "y": 2
+    },
+    {
+     "x": "Krom",
+     "y": 100
+    },
+    {
+     "x": "Kobber",
+     "y": 650
+    },
+    {
+     "x": "Kvikksølv",
+     "y": 3
+    },
+    {
+     "x": "Nikkel",
+     "y": 50
+    },
+    {
+     "x": "Bly",
+     "y": 80
+    },
+    {
+     "x": "Sink",
+     "y": 800
+    }
+   ],
+   "utenTegn": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Kadmium"
+  ]
+ }
+}
