@@ -1,0 +1,30 @@
+{
+ "tittel": "Med lavere aldersgrense er andelen uten jobb mindre",
+ "under": "Personer med sykepleierutdanning som ikke var sysselsatt, prosent av aldersgruppen (SSB)",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "2015",
+   "punkter": [
+    {
+     "x": "15–74 år",
+     "y": 15.2
+    },
+    {
+     "x": "15–66 år",
+     "y": 9.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "15–74 år"
+  ]
+ }
+}

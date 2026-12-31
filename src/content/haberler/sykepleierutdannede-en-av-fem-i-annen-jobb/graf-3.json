@@ -1,0 +1,42 @@
+{
+ "tittel": "Ledelse er den største enkeltgruppen",
+ "under": "Sykepleierutdannede i annen jobb i helse- og sosialtjenester i 2025, personer etter yrkesområde",
+ "enhet": "Sykepleierutdannede i annen jobb i helse- og sosialtjenester i 2025, personer etter yrkesområde",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Ledere",
+     "y": 5881
+    },
+    {
+     "x": "Konsulenter og rådgivere",
+     "y": 2817
+    },
+    {
+     "x": "Andre fagstillinger",
+     "y": 2633
+    },
+    {
+     "x": "Assistenter",
+     "y": 468
+    },
+    {
+     "x": "Øvrig",
+     "y": 5119
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Ledere"
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "tittel": "Annen jobb og ingen jobb er omtrent like vanlig",
+ "under": "Personer med registrert sykepleierutdanning i 2025, fordelt i prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Som sykepleier",
+     "y": 59
+    },
+    {
+     "x": "Annen jobb",
+     "y": 21.2
+    },
+    {
+     "x": "Ikke i jobb",
+     "y": 19.7
+    }
+   ]
+  }
+ ]
+}
