@@ -1,0 +1,59 @@
+{
+ "tittel": "Hjemmetjenesten har flere ansatte enn sykehusene, men færre ledere",
+ "under": "Ansatte og personer i lederstillinger i 2025",
+ "enhet": "Ansatte og personer i lederstillinger i 2025",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Ansatte",
+   "punkter": [
+    {
+     "x": "Omsorg i hjemmet",
+     "y": 122296
+    },
+    {
+     "x": "Omsorg i institusjon",
+     "y": 78888
+    },
+    {
+     "x": "Sykehus",
+     "y": 119396
+    },
+    {
+     "x": "Øvrige næringer",
+     "y": 2461893
+    }
+   ]
+  },
+  {
+   "navn": "Ledere",
+   "punkter": [
+    {
+     "x": "Omsorg i hjemmet",
+     "y": 2983
+    },
+    {
+     "x": "Omsorg i institusjon",
+     "y": 2066
+    },
+    {
+     "x": "Sykehus",
+     "y": 5958
+    },
+    {
+     "x": "Øvrige næringer",
+     "y": 230544
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Omsorg i hjemmet"
+  ]
+ }
+}

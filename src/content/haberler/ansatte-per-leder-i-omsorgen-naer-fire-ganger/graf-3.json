@@ -1,0 +1,287 @@
+{
+ "tittel": "Omsorgen har hatt flest ansatte per leder i alle årene",
+ "under": "Ansatte per leder, kommunale tjenester, sykehus og øvrige næringer",
+ "enhet": "Ansatte per leder, kommunale tjenester, sykehus og øvrige næringer",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "2015",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 43.5
+    },
+    {
+     "x": "Institusjon",
+     "y": 41
+    },
+    {
+     "x": "Helse",
+     "y": 21.5
+    },
+    {
+     "x": "Sykehus",
+     "y": 21.8
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.5
+    }
+   ]
+  },
+  {
+   "navn": "2016",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 43.6
+    },
+    {
+     "x": "Institusjon",
+     "y": 41.1
+    },
+    {
+     "x": "Helse",
+     "y": 22.7
+    },
+    {
+     "x": "Sykehus",
+     "y": 21.6
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.6
+    }
+   ]
+  },
+  {
+   "navn": "2017",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 42.4
+    },
+    {
+     "x": "Institusjon",
+     "y": 39.3
+    },
+    {
+     "x": "Helse",
+     "y": 22.1
+    },
+    {
+     "x": "Sykehus",
+     "y": 21.3
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.7
+    }
+   ]
+  },
+  {
+   "navn": "2018",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 42.4
+    },
+    {
+     "x": "Institusjon",
+     "y": 39
+    },
+    {
+     "x": "Helse",
+     "y": 22.6
+    },
+    {
+     "x": "Sykehus",
+     "y": 21.1
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.7
+    }
+   ]
+  },
+  {
+   "navn": "2019",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 41.9
+    },
+    {
+     "x": "Institusjon",
+     "y": 38.5
+    },
+    {
+     "x": "Helse",
+     "y": 23
+    },
+    {
+     "x": "Sykehus",
+     "y": 20.9
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.8
+    }
+   ]
+  },
+  {
+   "navn": "2020",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 41.5
+    },
+    {
+     "x": "Institusjon",
+     "y": 39.1
+    },
+    {
+     "x": "Helse",
+     "y": 23.5
+    },
+    {
+     "x": "Sykehus",
+     "y": 20.7
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.6
+    }
+   ]
+  },
+  {
+   "navn": "2021",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 40.6
+    },
+    {
+     "x": "Institusjon",
+     "y": 37.9
+    },
+    {
+     "x": "Helse",
+     "y": 23.9
+    },
+    {
+     "x": "Sykehus",
+     "y": 20.2
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.7
+    }
+   ]
+  },
+  {
+   "navn": "2022",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 40.1
+    },
+    {
+     "x": "Institusjon",
+     "y": 38.5
+    },
+    {
+     "x": "Helse",
+     "y": 23.1
+    },
+    {
+     "x": "Sykehus",
+     "y": 20
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.7
+    }
+   ]
+  },
+  {
+   "navn": "2023",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 40.1
+    },
+    {
+     "x": "Institusjon",
+     "y": 38.3
+    },
+    {
+     "x": "Helse",
+     "y": 23.3
+    },
+    {
+     "x": "Sykehus",
+     "y": 20
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.7
+    }
+   ]
+  },
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 40.1
+    },
+    {
+     "x": "Institusjon",
+     "y": 37.6
+    },
+    {
+     "x": "Helse",
+     "y": 22.7
+    },
+    {
+     "x": "Sykehus",
+     "y": 20.2
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.7
+    }
+   ]
+  },
+  {
+   "navn": "2025",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 41
+    },
+    {
+     "x": "Institusjon",
+     "y": 38.2
+    },
+    {
+     "x": "Helse",
+     "y": 23.4
+    },
+    {
+     "x": "Sykehus",
+     "y": 20
+    },
+    {
+     "x": "Øvrige",
+     "y": 10.7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "tittel": "Pleie og omsorg i kommunene har flest ansatte per leder",
+ "under": "Ansatte per leder i 2025",
+ "enhet": "Ansatte per leder i 2025",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Ansatte per leder",
+   "punkter": [
+    {
+     "x": "Omsorg i hjemmet",
+     "y": 41
+    },
+    {
+     "x": "Omsorg i institusjon",
+     "y": 38.2
+    },
+    {
+     "x": "Helsetjenester",
+     "y": 23.4
+    },
+    {
+     "x": "Sykehus",
+     "y": 20
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Omsorg i hjemmet"
+  ]
+ },
+ "merknader": [
+  {
+   "type": "mal",
+   "y": 10.7,
+   "tekst": "Øvrige næringer: 10,7"
+  }
+ ]
+}

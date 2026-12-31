@@ -1,0 +1,69 @@
+{
+ "tittel": "Ledergruppen vokste raskere enn staben i omsorgen og på sykehus",
+ "under": "Vekst i antall ledere og ansatte fra 2015 til 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Ledere",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 33.1
+    },
+    {
+     "x": "Institusjon",
+     "y": 4
+    },
+    {
+     "x": "Helse",
+     "y": 22.6
+    },
+    {
+     "x": "Sykehus",
+     "y": 24.4
+    },
+    {
+     "x": "Øvrige",
+     "y": 9.8
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Ansatte",
+   "punkter": [
+    {
+     "x": "Hjemme",
+     "y": 25.3
+    },
+    {
+     "x": "Institusjon",
+     "y": -3.2
+    },
+    {
+     "x": "Helse",
+     "y": 33.2
+    },
+    {
+     "x": "Sykehus",
+     "y": 14.3
+    },
+    {
+     "x": "Øvrige",
+     "y": 11.7
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hjemme"
+  ]
+ }
+}
