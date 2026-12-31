@@ -1,0 +1,30 @@
+{
+ "tittel": "Anslått tid med overløp var lavere i 2025 enn året før",
+ "under": "Samlet antall timer med overløp på ledningsnettet, hele landet",
+ "enhet": "Samlet antall timer med overløp på ledningsnettet, hele landet",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Timer med overløp",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 513699
+    },
+    {
+     "x": "2025",
+     "y": 457039
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

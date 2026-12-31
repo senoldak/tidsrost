@@ -1,0 +1,78 @@
+{
+ "tittel": "Rogaland har det største overløpsvolumet",
+ "under": "Anslått volum fra overløp på ledningsnettet i 2025. De fire største og fire andre fylker",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Volum",
+   "punkter": [
+    {
+     "x": "Rogaland",
+     "y": 9.663,
+     "desimaler": 1,
+     "prosent": false,
+     "suffiks": "millioner kubikkmeter"
+    },
+    {
+     "x": "Vestland",
+     "y": 6.111,
+     "desimaler": 1,
+     "prosent": false,
+     "suffiks": "millioner kubikkmeter"
+    },
+    {
+     "x": "Trøndelag",
+     "y": 3.294,
+     "desimaler": 1,
+     "prosent": false,
+     "suffiks": "millioner kubikkmeter"
+    },
+    {
+     "x": "Vestfold",
+     "y": 3.289,
+     "desimaler": 1,
+     "prosent": false,
+     "suffiks": "millioner kubikkmeter"
+    },
+    {
+     "x": "Agder",
+     "y": 741,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "tusen kubikkmeter"
+    },
+    {
+     "x": "Innlandet",
+     "y": 331,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "tusen kubikkmeter"
+    },
+    {
+     "x": "Finnmark",
+     "y": 235,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "tusen kubikkmeter"
+    },
+    {
+     "x": "Oslo",
+     "y": 11,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "tusen kubikkmeter"
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Rogaland"
+  ]
+ }
+}

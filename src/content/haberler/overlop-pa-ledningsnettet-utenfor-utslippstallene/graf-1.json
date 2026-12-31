@@ -1,0 +1,25 @@
+{
+ "tittel": "Regnvannsoverløpene står for det meste av overløpsvannet",
+ "under": "Andel av anslått volum fra overløp på ledningsnettet i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Andel av volumet",
+   "punkter": [
+    {
+     "x": "Regnvannsoverløp",
+     "y": 61.8
+    },
+    {
+     "x": "Nødoverløp",
+     "y": 38.2
+    }
+   ]
+  }
+ ]
+}

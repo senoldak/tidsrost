@@ -1,0 +1,64 @@
+{
+ "tittel": "Nødoverløpene er flest, men regnvannsoverløpene gir mest vann",
+ "under": "Nødoverløp og regnvannsoverløp på ledningsnettet i 2025. Timer og volum er anslag",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Hele landet",
+   "punkter": [
+    {
+     "x": "Antall nødoverløp",
+     "y": 7784,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "overløp"
+    },
+    {
+     "x": "Antall regnvannsoverløp",
+     "y": 1977,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "overløp"
+    },
+    {
+     "x": "Tid, nødoverløp",
+     "y": 215711,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "timer"
+    },
+    {
+     "x": "Tid, regnvannsoverløp",
+     "y": 241328,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "timer"
+    },
+    {
+     "x": "Volum, nødoverløp",
+     "y": 13.074,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "millioner kubikkmeter"
+    },
+    {
+     "x": "Volum, regnvannsoverløp",
+     "y": 21.15,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "millioner kubikkmeter"
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Volum, regnvannsoverløp"
+  ]
+ }
+}
