@@ -1,0 +1,24 @@
+{
+ "tittel": "Østerrikes byggenæringsfond dekker over halvparten av tapt lønn",
+ "under": "Andel av tapt lønn som fondet dekker ved værstans i Østerrikes byggenæring, ifølge Fafo",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "segmentlinje",
+ "serier": [
+  {
+   "navn": "Dekket andel",
+   "punkter": [
+    {
+     "x": "Dekket av fondet",
+     "y": 60
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "maks": 100
+ }
+}

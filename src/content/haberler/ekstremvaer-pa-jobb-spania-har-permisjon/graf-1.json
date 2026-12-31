@@ -1,0 +1,22 @@
+{
+ "tittel": "Noen EU-land dekker tapt inntekt når været stanser arbeidet",
+ "under": "Antall EU-land med slike ordninger, ifølge en europeisk gjennomgang gjengitt av Fafo",
+ "enhet": "Antall EU-land med slike ordninger, ifølge en europeisk gjennomgang gjengitt av Fafo",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Med ordning",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 7
+    }
+   ]
+  }
+ ]
+}

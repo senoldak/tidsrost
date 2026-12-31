@@ -1,0 +1,36 @@
+{
+ "tittel": "Spania setter en ramme i dager, Italia en terskel i grader",
+ "under": "Betalt permisjon i Spania og temperaturgrense for lønnsordningen i Italia",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Ordningen",
+   "punkter": [
+    {
+     "x": "Spania: permisjon, inntil",
+     "y": 4,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "dager"
+    },
+    {
+     "x": "Italia: varmegrense, over",
+     "y": 35,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "grader"
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Spania: permisjon, inntil"
+  ]
+ }
+}
