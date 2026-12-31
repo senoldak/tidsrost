@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-31T09:05:32.359Z",
+  "hentet": "2026-12-31T11:06:53.603Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -168,8 +168,8 @@
       "dager": [
         {
           "dato": "2026-12-31",
-          "nivaa": 1,
-          "tekst": "Det er stort sett stabile tilhøve. Enkelte stadar i fjellet kan det vere mogleg å løyse ut skred i fokksnø, som i hovudsak finnast i nord- og austvendt terreng."
+          "nivaa": 2,
+          "tekst": "Over 1000 moh. kan en skikjører lett løse ut middels store skred på et vedvarende svakt lag. Det er stor usikkerhet knyttet til lagets utbredelse."
         },
         {
           "dato": "2027-01-01",
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-31T09:05:32.359Z"
+  "endret": "2026-12-31T11:06:53.603Z"
 }
