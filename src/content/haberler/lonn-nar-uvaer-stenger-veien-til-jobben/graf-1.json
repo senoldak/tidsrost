@@ -1,0 +1,22 @@
+{
+ "tittel": "Uvær har hindret ansatte i å komme på jobb",
+ "under": "Tillitsvalgte der ekstremvær hadde berørt arbeidsplassen, prosent, 2025",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Ansatte forhindret fra å komme på jobb",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 53
+    }
+   ]
+  }
+ ]
+}

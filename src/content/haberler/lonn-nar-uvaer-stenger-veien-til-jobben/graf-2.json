@@ -1,0 +1,50 @@
+{
+ "tittel": "Sterk vind og store nedbørsmengder nevnes oftest",
+ "under": "Værtyper oppgitt av tillitsvalgte som meldte at arbeidstakere var påvirket, prosent, 2025",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Sterk vind",
+     "y": 64
+    },
+    {
+     "x": "Store nedbørsmengder",
+     "y": 58
+    },
+    {
+     "x": "Flom",
+     "y": 32
+    },
+    {
+     "x": "Skred eller ras",
+     "y": 27
+    },
+    {
+     "x": "Ekstremt varmt vær",
+     "y": 16
+    },
+    {
+     "x": "Ekstremt kaldt vær",
+     "y": 12
+    },
+    {
+     "x": "Skogbrann",
+     "y": 4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sterk vind"
+  ]
+ }
+}

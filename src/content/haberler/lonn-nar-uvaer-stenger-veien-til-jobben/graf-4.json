@@ -1,0 +1,31 @@
+{
+ "tittel": "Brannstillingen i distriktene er ofte liten, ifølge en tillitsvalgt",
+ "under": "Vanlig stillingsstørrelse i brann og redning, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Stillingsstørrelse",
+   "punkter": [
+    {
+     "x": "Nedre grense",
+     "y": 1
+    },
+    {
+     "x": "Øvre grense",
+     "y": 4
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Øvre grense"
+  ]
+ }
+}

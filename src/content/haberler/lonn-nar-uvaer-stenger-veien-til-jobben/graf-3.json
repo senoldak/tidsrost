@@ -1,0 +1,30 @@
+{
+ "tittel": "Færre melder om tapt inntekt enn om ansatte som ikke kom seg på jobb",
+ "under": "Tillitsvalgte der ekstremvær hadde berørt arbeidsplassen, prosent, 2025",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Tapt inntekt",
+     "y": 15
+    },
+    {
+     "x": "Forhindret fra å komme på jobb",
+     "y": 53
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Tapt inntekt"
+  ]
+ }
+}
