@@ -1,6 +1,8 @@
 // Yazar sayfasının "Hakkımda" metni: sahibinin kendi metni, ferden.dev'deki onaylı sürümle birebir aynı. Değiştirilmez;
 // sahibi değiştirirse dört site ve ferden.dev birlikte güncellenir. kisisel: ferden.dev'in bu dildeki sayfası.
 export const HAKKINDA = {
+  // Navnet slik det uttales på norsk; samme skrivemåte som på ferden.dev.
+  okunus: 'sje-nol dakk',
   kisisel: { etiket: 'Min personlige side', adres: 'https://ferden.dev/nb/' },
   bolumler: [
     {

@@ -11,6 +11,8 @@ import { ayAnahtari, dalga, duraklar, gorunenAylar, yukseklik } from '../lib/yaz
 
 type SiteId = 'tidsrost' | 'jendume' | 'finfolis' | 'kifobu';
 interface Hakkinda {
+  /** Adın bu dilde okunuşu, heceler '-' ile ('sje-nol dakk'). Türkçede gerekmez. */
+  okunus?: string;
   kisisel: { etiket: string; adres: string };
   bolumler: { baslik: string; paragraflar: string[] }[];
   kapanis: string;
@@ -43,19 +45,19 @@ const T = {
   tr: {
     etiket: 'tr-TR', saat: 'Europe/Istanbul', eposta: `${ad.split(' ')[0]}'a e-posta gönder`,
     izgara: 'Dört sitede yayımlanan yazılar', izgaraEtiketi: 'Dört sitede yayımlanan yazıların gün gün dağılımı.', yilSec: 'Yıl seçin',
-    yazilar: 'Yazılar', ara: 'Yazılarda ara', aySec: 'Ay seçin', tumu: 'Tümü', bir: 'yazı', cok: 'yazı',
+    okunus: 'Okunuşu', yazilar: 'Yazılar', ara: 'Yazılarda ara', aySec: 'Ay seçin', tumu: 'Tümü', bir: 'yazı', cok: 'yazı',
     dahaFazla: 'Daha fazla göster', yok: 'Bu aramayla eşleşen yazı yok.', temizle: 'Temizle',
   },
   en: {
     etiket: 'en-GB', saat: 'Europe/Istanbul', eposta: `Email ${ad.split(' ')[0]}`,
     izgara: 'Published on four sites', izgaraEtiketi: 'Pieces published on the four sites, day by day.', yilSec: 'Choose year',
-    yazilar: 'Pieces', ara: 'Search pieces', aySec: 'Choose month', tumu: 'All', bir: 'piece', cok: 'pieces',
+    okunus: 'Say it', yazilar: 'Pieces', ara: 'Search pieces', aySec: 'Choose month', tumu: 'All', bir: 'piece', cok: 'pieces',
     dahaFazla: 'Show more', yok: 'No pieces match this search.', temizle: 'Clear',
   },
   nb: {
     etiket: 'nb-NO', saat: 'Europe/Oslo', eposta: `Send e-post til ${ad.split(' ')[0]}`,
     izgara: 'Publisert på fire nettsteder', izgaraEtiketi: 'Saker publisert på de fire nettstedene, dag for dag.', yilSec: 'Velg år',
-    yazilar: 'Saker', ara: 'Søk i sakene', aySec: 'Velg måned', tumu: 'Alle', bir: 'sak', cok: 'saker',
+    okunus: 'Uttales', yazilar: 'Saker', ara: 'Søk i sakene', aySec: 'Velg måned', tumu: 'Alle', bir: 'sak', cok: 'saker',
     dahaFazla: 'Vis flere', yok: 'Ingen saker passer til søket.', temizle: 'Nullstill',
   },
 }[dil];
@@ -141,8 +143,16 @@ const gunBasligi = (c: { key: string; siter: string[] }) =>
       )
     }
     <div class="yp-kunye">
-      <h1 id="yp-ad">{ad}</h1>
-      <p class="yp-rol">{rol}</p>
+      <div class="yp-baslik">
+        <h1 id="yp-ad"><span data-ad>{ad}</span>{hakkinda?.okunus && <span class="yp-sahne" aria-hidden="true" data-sahne hidden />}</h1>
+        {hakkinda?.okunus && (
+          <button class="yp-okunus" type="button" data-okunus={hakkinda.okunus}>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M4 9v6M9 5v14M14 8v8M19 10.5v3" /></svg>
+            <span>{T.okunus}</span> <strong>{hakkinda.okunus}</strong>
+          </button>
+        )}
+        <p class="yp-rol">{rol}</p>
+      </div>
       {hakkinda && (
         <p class="yp-giris">{kunyeParcalari(hakkinda.bolumler[0].paragraflar[0], hakkinda.kisisel.adres).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
       )}
@@ -346,6 +356,91 @@ const gunBasligi = (c: { key: string; siter: string[] }) =>
   });
   for (const a of hepsi('[data-arac]')) a.hidden = false;
   ciz();
+
+  // Ad kendini seslendirir: imleç adı siler, okunuşu ince harflerle yazar, heceler söylenir gibi sırayla kalınlaşır, ad geri yazılır.
+  // Gerçek ad başlıkta hep durur (yalnız görünmez olur); oyun ekran okuyucudan gizli. Bir kez kendiliğinden, sonra düğmeyle.
+  const okunus = kok.querySelector<HTMLElement>('[data-okunus]');
+  if (okunus) {
+    const gercek = bul('[data-ad]');
+    const sahne = bul('[data-sahne]');
+    const sakin = matchMedia('(prefers-reduced-motion: reduce)');
+    let oyun = 0;
+
+    const hece = (metin: string, sinif = '') => {
+      const s = document.createElement('span');
+      s.textContent = metin;
+      s.className = sinif;
+      return s;
+    };
+    async function oyna() {
+      const bu = ++oyun;
+      // Yeni bir oyun başladıysa eskisi olduğu yerde biter.
+      const bekle = (ms: number) => new Promise<void>((tamam) => setTimeout(() => bu === oyun && tamam(), ms));
+      const ad = gercek.textContent!;
+      const satir = hece('');
+      sahne.replaceChildren(hece('\u200b'), satir, hece('', 'imlec'));
+      satir.textContent = ad;
+      sahne.hidden = false;
+      gercek.classList.add('gizli');
+      const sil = async () => {
+        while (satir.textContent) {
+          const son = satir.lastChild!;
+          son.textContent = [...son.textContent!].slice(0, -1).join('');
+          if (!son.textContent) son.remove();
+          await bekle(45);
+        }
+      };
+      await bekle(500);
+      await sil();
+
+      // Okunuş, bütün heceleri kalınken de tek satıra sığacak boyda.
+      const parcalar = okunus!.dataset.okunus!.split(/([- ])/).map((p) => (p === '-' ? hece('-', 'ara') : p === ' ' ? hece('\u00a0') : hece(p, 'hece soylenen')));
+      satir.className = 'olcu';
+      satir.replaceChildren(...parcalar);
+      const oran = Math.min(1, (sahne.clientWidth * 0.96) / satir.offsetWidth);
+      satir.style.fontSize = `${oran}em`;
+      satir.className = 'okunus';
+      const yazilacak = parcalar.map((p) => [p, p.textContent!] as const);
+      satir.replaceChildren();
+      await bekle(250);
+      for (const [p, metin] of yazilacak) {
+        p.classList.remove('soylenen');
+        p.textContent = '';
+        satir.append(p);
+        for (const h of metin) {
+          p.textContent += h;
+          await bekle(70);
+        }
+      }
+      await bekle(350);
+      for (const [p] of yazilacak.filter(([p]) => p.classList.contains('hece'))) {
+        p.classList.add('soylenen');
+        await bekle(420);
+        p.classList.remove('soylenen');
+      }
+      await bekle(900);
+      await sil();
+      satir.className = '';
+      satir.style.fontSize = '';
+      await bekle(200);
+      for (const h of ad) {
+        satir.textContent += h;
+        await bekle(70);
+      }
+      await bekle(500);
+      gercek.classList.remove('gizli');
+      sahne.hidden = true;
+    }
+    okunus.addEventListener('click', oyna);
+    if (!sakin.matches) {
+      const goz = new IntersectionObserver((g) => {
+        if (!g[0].isIntersecting) return;
+        goz.disconnect();
+        document.fonts.ready.then(() => setTimeout(() => oyun === 0 && oyna(), 900));
+      }, { threshold: 1 });
+      goz.observe(gercek);
+    }
+  }
 </script>
 
 <style>
@@ -432,6 +527,73 @@ const gunBasligi = (c: { key: string; siter: string[] }) =>
     line-height: 0.95;
     letter-spacing: -0.03em;
     text-wrap: balance;
+  }
+  .yp-baslik {
+    display: grid;
+    justify-items: start;
+    gap: clamp(14px, 1.6vw, 22px);
+  }
+  .yp h1 {
+    position: relative;
+    width: 100%;
+  }
+  .yp h1 .gizli {
+    opacity: 0;
+  }
+  .yp-sahne {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: baseline;
+    white-space: nowrap;
+  }
+  /* Harfler betikle eklenir, kapsamlı stil onlara ulaşmaz. */
+  .yp-sahne :global(.okunus) {
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+  .yp-sahne :global(.hece) {
+    transition: font-weight 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .yp-sahne :global(.soylenen) {
+    font-weight: var(--yp-kalin, 700);
+  }
+  .yp-sahne :global(.ara) {
+    opacity: 0.6;
+  }
+  .yp-sahne :global(.imlec) {
+    align-self: center;
+    flex: none;
+    width: 0.05em;
+    height: 0.8em;
+    margin-left: 0.06em;
+    background: currentColor;
+    animation: yp-imlec 900ms steps(2, jump-none) infinite;
+  }
+  @keyframes yp-imlec {
+    to { opacity: 0; }
+  }
+  .yp-okunus {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    margin: -8px 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: 400 clamp(1rem, 1.3vw, 1.125rem) / 1.2 var(--yp-etiket);
+    cursor: pointer;
+  }
+  .yp-okunus strong {
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+  }
+  .yp-okunus:hover strong {
+    text-decoration-thickness: 3px;
   }
   .yp-rol {
     font: 600 clamp(0.9375rem, 1.2vw, 1.0625rem) / 1.5 var(--yp-etiket);
