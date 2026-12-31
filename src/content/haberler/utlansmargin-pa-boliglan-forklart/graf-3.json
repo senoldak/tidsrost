@@ -1,0 +1,39 @@
+{
+ "tittel": "Nye boliglån bundet i ett til tre år hadde den høyeste renta",
+ "under": "Rente på nye lån med pant i bolig til husholdninger etter bindingstid, prosent, oktober 2026",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Rente",
+   "punkter": [
+    {
+     "x": "Flytende",
+     "y": 5.39
+    },
+    {
+     "x": "Ett til tre år",
+     "y": 5.75
+    },
+    {
+     "x": "Tre til fem år",
+     "y": 5.55
+    },
+    {
+     "x": "Over fem år",
+     "y": 5.49
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Ett til tre år"
+  ]
+ }
+}

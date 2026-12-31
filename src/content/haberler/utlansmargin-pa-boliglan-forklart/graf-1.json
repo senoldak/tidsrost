@@ -1,0 +1,28 @@
+{
+ "tittel": "Utlånsmarginen er en liten del av renta på nye boliglån",
+ "under": "Rente på nye lån med pant i bolig til husholdninger, prosent, oktober 2026",
+ "enhet": "prosent",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "fossefall",
+ "serier": [
+  {
+   "navn": "Deler",
+   "punkter": [
+    {
+     "x": "NIBOR",
+     "y": 4.94
+    },
+    {
+     "x": "Utlånsmargin",
+     "y": 0.45
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sum": true
+ }
+}
