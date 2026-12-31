@@ -1,0 +1,30 @@
+{
+ "tittel": "Gebyrene ga mer enn full dekning der flertallet bor",
+ "under": "Andel med finansiell dekningsgrad over hundre prosent i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Kommunene",
+     "y": 57
+    },
+    {
+     "x": "Befolkningen",
+     "y": 68
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Befolkningen"
+  ]
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "tittel": "Gebyrinntektene lå under gebyrgrunnlaget i 2021 og 2023, men over i 2025",
+ "under": "Gebyrinntekter minus gebyrgrunnlag for avløp, løpende priser, millioner kroner",
+ "enhet": "millioner kroner",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Differanse",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": -189.877
+    },
+    {
+     "x": "2023",
+     "y": -993.821
+    },
+    {
+     "x": "2025",
+     "y": 490.472
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2025"
+  ]
+ }
+}

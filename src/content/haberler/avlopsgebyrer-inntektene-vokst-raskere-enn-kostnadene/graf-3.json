@@ -1,0 +1,56 @@
+{
+ "tittel": "Rentekostnadene har vokst mest av de store postene",
+ "under": "Poster i gebyrgrunnlaget for avløp, løpende priser, milliarder kroner",
+ "enhet": "milliarder kroner",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Direkte driftsutgifter",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 6.136902
+    },
+    {
+     "x": "2025",
+     "y": 8.062106
+    }
+   ]
+  },
+  {
+   "navn": "Rentekostnader",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 1.156057
+    },
+    {
+     "x": "2025",
+     "y": 3.550855
+    }
+   ]
+  },
+  {
+   "navn": "Avskrivninger",
+   "punkter": [
+    {
+     "x": "2021",
+     "y": 2.381887
+    },
+    {
+     "x": "2025",
+     "y": 3.014288
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Rentekostnader"
+  ]
+ }
+}

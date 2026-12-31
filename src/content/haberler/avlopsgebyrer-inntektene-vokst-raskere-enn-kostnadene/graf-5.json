@@ -1,0 +1,45 @@
+{
+ "tittel": "Nær full selvkostgrad omfatter en større andel av innbyggerne enn av kommunene",
+ "under": "Andel av kommunene og av befolkningen etter selvkostgrad for avløp i 2025",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Kommuner",
+   "punkter": [
+    {
+     "x": "Selvkost nær full",
+     "y": 86
+    },
+    {
+     "x": "Selvkost ≤ 90 %",
+     "y": 5
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Befolkning",
+   "punkter": [
+    {
+     "x": "Selvkost nær full",
+     "y": 97
+    },
+    {
+     "x": "Selvkost ≤ 90 %",
+     "y": 1
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Selvkost nær full"
+  ]
+ }
+}
