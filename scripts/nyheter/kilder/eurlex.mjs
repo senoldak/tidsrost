@@ -114,6 +114,7 @@ export const eurlexEtat = {
   underlinje: 'Rettsakt fra eur-lex.europa.eu',
   lisens: 'EU-kommisjonens gjenbruksvedtak 2011/833/EU',
   pressemelding: false,
+  tomOk: true, // son 3 günde Norveç'i ilgilendiren belge olmayabilir; bozuk yanıtı lesSonuclar yakalar
   liste,
   side: async (item) => ({ ingress: '', body: await belgeTekst(item.guid) }),
   tilskriving: TILSKRIVING,

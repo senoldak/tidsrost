@@ -6,6 +6,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { lagKilde } from './kilder/pressemelding.mjs';
 import { eukommisjonen, helsedirektoratet } from './kilder/etater.mjs';
+import digdir from './kilder/digdir.mjs';
+import eurlex from './kilder/eurlex.mjs';
 import { lesJsonFil } from './lib.mjs';
 
 const ekte = globalThis.fetch;
@@ -52,4 +54,16 @@ test('Helsedirektoratet: søketjenestens liste gir adresse og dato; tom liste er
   assert.match(JSON.stringify(saker[0]), /https:\/\/www\.helsedirektoratet\.no\/nyheter\/ny-sak/);
   list = [];
   await assert.rejects(helsedirektoratet.hent({}), /liste boş/);
+});
+
+test('digdir ve eurlex: uygun haber yoksa boş liste olağan, sayfa düzeni ya da yanıt bozuksa hata', async () => {
+  const kort = '<article class="teaser-card"><a class="teaser-card__link" href="/x/1"></a><h3 class="teaser-card__title">Ny standard for post</h3><span class="teaser-card__meta-item">17. desember 2026</span></article>';
+  globalThis.fetch = async () => svar(kort);
+  assert.deepEqual(await digdir.hent({}), []);
+  globalThis.fetch = async () => svar('<html>endret</html>');
+  await assert.rejects(digdir.hent({}), /liste boş/);
+  globalThis.fetch = async () => svar('{"results":{"bindings":[]}}');
+  assert.deepEqual(await eurlex.hent({}), []);
+  globalThis.fetch = async () => svar('{}');
+  await assert.rejects(eurlex.hent({}), /sonuç listesi yok/);
 });

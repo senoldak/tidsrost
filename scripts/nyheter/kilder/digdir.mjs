@@ -2,7 +2,7 @@
 // RSS yok; haber arşivi sayfası okunur. Yapay zekâ dışı haberler (eID, Altinn, standartlar) alınmaz:
 // bot hacmi konu dışında büyümesin (spec 2026-12-06-ki-kilder-design.md). Ortak süreç: pressemelding.mjs.
 import { hentTekst, htmlTilTekst } from '../lib.mjs';
-import { lagKilde, mellom } from './pressemelding.mjs';
+import { ikkeTom, lagKilde, mellom } from './pressemelding.mjs';
 import { TEMAER } from '../../../src/lib/tema.mjs';
 
 const TABAN = 'https://www.digdir.no';
@@ -64,8 +64,9 @@ export default lagKilde({
   sjanger: 'nyhetssaken',
   kategorihint: 'teknologi for KI og digitalisering; ellers innenriks.',
   underlinje: 'Nyhet fra digdir.no',
+  tomOk: true, // arşivde yapay zekâ haberi olmayabilir
   async liste() {
-    return lesDigdirArkiv(await hentTekst(ARKIV)).filter(erKiSak);
+    return ikkeTom(lesDigdirArkiv(await hentTekst(ARKIV))).filter(erKiSak);
   },
   les: lesDigdirSak,
 });
