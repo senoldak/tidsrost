@@ -1,0 +1,38 @@
+{
+ "tittel": "Gapet var størst i privat tjenestepensjon",
+ "under": "Kjønnsgapet i pensjon etter del av pensjonen i 2024, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Kjønnsgapet",
+   "punkter": [
+    {
+     "x": "Privat",
+     "y": 44.2
+    },
+    {
+     "x": "Offentlig",
+     "y": 34.5
+    },
+    {
+     "x": "Folketrygden",
+     "y": 17.5
+    },
+    {
+     "x": "AFP",
+     "y": 13.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Privat"
+  ]
+ }
+}

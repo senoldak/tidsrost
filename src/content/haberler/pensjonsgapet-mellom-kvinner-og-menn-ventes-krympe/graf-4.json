@@ -1,0 +1,43 @@
+{
+ "tittel": "Gapet ventes å falle mest i offentlig tjenestepensjon",
+ "under": "Endring i kjønnsgapet fra 2024 til 2080, prosentpoeng",
+ "enhet": "Endring i kjønnsgapet fra 2024 til 2080, prosentpoeng",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Samlet pensjon",
+     "y": -11
+    },
+    {
+     "x": "Folketrygden",
+     "y": -6.4
+    },
+    {
+     "x": "Offentlig tjenestepensjon",
+     "y": -31.9
+    },
+    {
+     "x": "Privat tjenestepensjon",
+     "y": -2.7
+    },
+    {
+     "x": "AFP",
+     "y": -5.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Offentlig tjenestepensjon"
+  ]
+ }
+}

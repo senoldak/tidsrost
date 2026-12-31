@@ -1,0 +1,32 @@
+{
+ "tittel": "Menn hadde oftere rettigheter i privat tjenestepensjon",
+ "under": "Andel menn med opptjente rettigheter sammen med folketrygden i 2020, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Privat tjenestepensjon",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Privat tjenestepensjon",
+     "y": 65
+    }
+   ]
+  },
+  {
+   "navn": "Til sammenligning",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Offentlig tjenestepensjon",
+     "y": 24
+    }
+   ]
+  }
+ ]
+}

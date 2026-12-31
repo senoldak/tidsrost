@@ -1,0 +1,69 @@
+{
+ "tittel": "Det offentlige gapet nesten lukkes, det private blir stående",
+ "under": "Kjønnsgapet i pensjon i 2024 og framskrevet til 2080, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Offentlig",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 34.5
+    },
+    {
+     "x": "2080",
+     "y": 2.6
+    }
+   ]
+  },
+  {
+   "navn": "Privat",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 44.2
+    },
+    {
+     "x": "2080",
+     "y": 41.5
+    }
+   ]
+  },
+  {
+   "navn": "Folketrygden",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 17.5
+    },
+    {
+     "x": "2080",
+     "y": 11.1
+    }
+   ]
+  },
+  {
+   "navn": "AFP",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 13.2
+    },
+    {
+     "x": "2080",
+     "y": 7.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Offentlig"
+  ]
+ }
+}
