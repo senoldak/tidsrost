@@ -1,0 +1,56 @@
+{
+ "tittel": "Privat sektor gikk forbi akademia mens det samme doktorgradskullet ble eldre",
+ "under": "Median reallønn i faste priser fra 2015, kroner, personer med doktorgrad i 2015",
+ "enhet": "Median reallønn i faste priser fra 2015, kroner, personer med doktorgrad i 2015",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Akademia",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 651700
+    },
+    {
+     "x": "2024",
+     "y": 717000
+    }
+   ]
+  },
+  {
+   "navn": "Privat sektor",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 639200
+    },
+    {
+     "x": "2024",
+     "y": 761600
+    }
+   ]
+  },
+  {
+   "navn": "Offentlig sektor",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 614400
+    },
+    {
+     "x": "2024",
+     "y": 609100
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Privat sektor"
+  ]
+ }
+}

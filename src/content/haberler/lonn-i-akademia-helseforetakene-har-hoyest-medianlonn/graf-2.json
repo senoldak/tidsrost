@@ -1,0 +1,50 @@
+{
+ "tittel": "Professorene er den største stillingsgruppen i kullet",
+ "under": "Andel av de sju stillingsgruppene i 2024, prosent, blant dem som hadde master- eller doktorgrad i 2015",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Professor",
+     "y": 27.3
+    },
+    {
+     "x": "Forsker",
+     "y": 24.7
+    },
+    {
+     "x": "Førsteamanuensis",
+     "y": 17.8
+    },
+    {
+     "x": "Lege/psykolog",
+     "y": 12.2
+    },
+    {
+     "x": "UoH-lektor",
+     "y": 9.6
+    },
+    {
+     "x": "Stipendiat",
+     "y": 6.4
+    },
+    {
+     "x": "Postdoktor",
+     "y": 2.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Professor"
+  ]
+ }
+}

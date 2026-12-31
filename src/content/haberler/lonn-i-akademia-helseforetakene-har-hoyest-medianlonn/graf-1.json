@@ -1,0 +1,50 @@
+{
+ "tittel": "Leger og psykologer har høyest medianlønn i akademia, stipendiatene lavest",
+ "under": "Median reallønn i 2024 i faste priser fra 2015, kroner, blant dem som hadde master- eller doktorgrad i 2015",
+ "enhet": "Median reallønn i 2024 i faste priser fra 2015, kroner, blant dem som hadde master- eller doktorgrad i 2015",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Median reallønn",
+   "punkter": [
+    {
+     "x": "Lege/psykolog",
+     "y": 1066673
+    },
+    {
+     "x": "Professor",
+     "y": 748175
+    },
+    {
+     "x": "Forsker",
+     "y": 608144
+    },
+    {
+     "x": "Førsteamanuensis",
+     "y": 590399
+    },
+    {
+     "x": "UoH-lektor",
+     "y": 530632
+    },
+    {
+     "x": "Postdoktor",
+     "y": 502759
+    },
+    {
+     "x": "Stipendiat",
+     "y": 464035
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Lege/psykolog"
+  ]
+ }
+}

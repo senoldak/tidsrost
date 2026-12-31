@@ -1,0 +1,32 @@
+{
+ "tittel": "Med fast alder vokste reallønnen i kullet mindre enn for lønnstakere generelt",
+ "under": "Reallønnsvekst fra 2015 til 2024, prosent. Lønnstakere i kullet med master- eller doktorgrad, ikke delt opp på sektorer",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Kullet med fast alder",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Kullet med fast alder",
+     "y": 1.5
+    }
+   ]
+  },
+  {
+   "navn": "Sammenlignet med",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Alle lønnstakere",
+     "y": 4.4
+    }
+   ]
+  }
+ ]
+}

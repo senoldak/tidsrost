@@ -1,0 +1,34 @@
+{
+ "tittel": "Helseforetakene har høyest medianlønn i akademia-klyngen",
+ "under": "Median reallønn i 2024 i faste priser fra 2015, kroner, blant dem som hadde master- eller doktorgrad i 2015",
+ "enhet": "Median reallønn i 2024 i faste priser fra 2015, kroner, blant dem som hadde master- eller doktorgrad i 2015",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Median reallønn",
+   "punkter": [
+    {
+     "x": "UoH-sektoren",
+     "y": 611843
+    },
+    {
+     "x": "Instituttsektoren",
+     "y": 687201
+    },
+    {
+     "x": "Helseforetak",
+     "y": 937475
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Helseforetak"
+  ]
+ }
+}
