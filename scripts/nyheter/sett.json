@@ -26362,7 +26362,26 @@
     "medier:3ee47ced8e40b1bb": "2026-12-31T11:01:17.963Z",
     "medier:605ec700b823c0ec": "2026-12-31T11:01:17.963Z",
     "medier:ced0a3fadc1091e6": "2026-12-31T11:01:17.963Z",
-    "medier:becce2b56b069608": "2026-12-31T11:01:17.963Z"
+    "medier:becce2b56b069608": "2026-12-31T11:01:17.963Z",
+    "medier:96e712eb45e69820": "2026-12-31T13:01:08.720Z",
+    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/disse-skal-vurdere-samiskspraaklige-boeker-for-kulturraadet-2": "2026-12-31T13:01:08.720Z",
+    "unnews:https://news.un.org/en/story/2026/12/1169093": "2026-12-31T13:01:08.720Z",
+    "medier:44c5cf99061c6263": "2026-12-31T13:01:08.720Z",
+    "medier:81fcc128e1bf421f": "2026-12-31T13:01:08.720Z",
+    "medier:0fc7da541967ba2c": "2026-12-31T13:01:08.720Z",
+    "medier:d1d17cf2b4970ba3": "2026-12-31T13:01:08.720Z",
+    "medier:3348668f83f1b091": "2026-12-31T13:01:08.720Z",
+    "medier:b46701de75cb4d23": "2026-12-31T13:01:08.720Z",
+    "met:icing:lid:2027-01-01": "2026-12-31T13:01:08.720Z",
+    "met:icing:a5:2026-12-31": "2026-12-31T13:01:08.720Z",
+    "met:icing:bns:2026-12-31": "2026-12-31T13:01:08.720Z",
+    "medier:fa80af8478f3db1c": "2026-12-31T13:01:08.720Z",
+    "medier:194f2e5cd28d545b": "2026-12-31T13:01:08.720Z",
+    "medier:7faa66fb55a4393e": "2026-12-31T13:01:08.720Z",
+    "medier:3ff0473c8dc89ccc": "2026-12-31T13:01:08.720Z",
+    "medier:22cb1adeef295653": "2026-12-31T13:01:08.720Z",
+    "medier:9c927eec4bad83c8": "2026-12-31T13:01:08.720Z",
+    "medier:14dd9f4df35bc5fe": "2026-12-31T13:01:08.720Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -26483,60 +26502,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:f215ddafeab88e3f": {
-      "p": 83,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "medier:0481fe1ff1efbd1b": {
-      "p": 55,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "medier:dd6e6b266a493fdc": {
-      "p": 51,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "regjeringen:3198599": {
-      "p": 84,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "mattilsynet:https://www.mattilsynet.no/dyr/dyresykdommer/fugleinfluensa/mattilsynet-opphever-vernesone-i-rogaland": {
-      "p": 56,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/unntak-broyteutstyr/": {
-      "p": 52,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "handball:https://www.handball.no/nyheter/2026/12/elverum-snudde-nm-finalen-og-tok-seieren/": {
-      "p": 60,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "unnews:https://news.un.org/en/story/2026/12/1169080": {
-      "p": 55,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
-    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892": {
-      "p": 48,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-28T13:03:04.303Z",
-      "k": "karar"
-    },
     "medier:f2ee83f18c91d186": {
       "p": 57,
       "v": "ac46d0f9d66c",
@@ -28018,10 +27983,40 @@
       "v": "ac46d0f9d66c",
       "t": "2026-12-31T11:03:34.400Z",
       "k": "karar"
+    },
+    "unnews:https://news.un.org/en/story/2026/12/1169093": {
+      "p": 49,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-31T13:03:25.647Z",
+      "k": "karar"
+    },
+    "medier:44c5cf99061c6263": {
+      "p": 67,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-31T13:03:25.647Z",
+      "k": "karar"
+    },
+    "medier:d1d17cf2b4970ba3": {
+      "p": 48,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-31T13:03:25.647Z",
+      "k": "karar"
+    },
+    "medier:fa80af8478f3db1c": {
+      "p": 79,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-31T13:03:25.647Z",
+      "k": "karar"
+    },
+    "kulturdirektoratet:https://www.kulturdirektoratet.no/aktuelt/disse-skal-vurdere-samiskspraaklige-boeker-for-kulturraadet-2": {
+      "p": 43,
+      "v": "ac46d0f9d66c",
+      "t": "2026-12-31T13:03:25.647Z",
+      "k": "karar"
     }
   },
   "kildeFeil": {
-    "digdir": 6,
-    "eurlex": 6
+    "digdir": 7,
+    "eurlex": 7
   }
 }
