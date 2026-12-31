@@ -1,0 +1,38 @@
+{
+ "tittel": "Sykehusansatte blir oftest i helse og omsorg",
+ "under": "Prosent av de mobile fra hvert område fra 2024 til 2025, egne summer",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Ble i helse og omsorg",
+   "punkter": [
+    {
+     "x": "Sykehus",
+     "y": 58.4
+    },
+    {
+     "x": "Helsetjenester",
+     "y": 50.1
+    },
+    {
+     "x": "Institusjon",
+     "y": 49.4
+    },
+    {
+     "x": "Hjemmetjeneste",
+     "y": 47
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sykehus"
+  ]
+ }
+}

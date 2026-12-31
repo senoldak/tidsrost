@@ -1,0 +1,117 @@
+{
+ "tittel": "Sykehusansatte går i stor grad til nye sykehusjobber",
+ "under": "Kolonner: hvor de kom fra. Rader: hvor de gikk. Prosent av de mobile fra 2024 til 2025",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Helsetjenester",
+   "punkter": [
+    {
+     "x": "Helse",
+     "y": 24.9
+    },
+    {
+     "x": "Institusjon",
+     "y": 3
+    },
+    {
+     "x": "Hjemme",
+     "y": 2.7
+    },
+    {
+     "x": "Sykehus",
+     "y": 7.2
+    }
+   ]
+  },
+  {
+   "navn": "Institusjon",
+   "punkter": [
+    {
+     "x": "Helse",
+     "y": 4.5
+    },
+    {
+     "x": "Institusjon",
+     "y": 17.8
+    },
+    {
+     "x": "Hjemme",
+     "y": 10.1
+    },
+    {
+     "x": "Sykehus",
+     "y": 3.2
+    }
+   ]
+  },
+  {
+   "navn": "Hjemme",
+   "punkter": [
+    {
+     "x": "Helse",
+     "y": 7.4
+    },
+    {
+     "x": "Institusjon",
+     "y": 20.3
+    },
+    {
+     "x": "Hjemme",
+     "y": 28.8
+    },
+    {
+     "x": "Sykehus",
+     "y": 4.8
+    }
+   ]
+  },
+  {
+   "navn": "Sykehus",
+   "punkter": [
+    {
+     "x": "Helse",
+     "y": 13.3
+    },
+    {
+     "x": "Institusjon",
+     "y": 8.3
+    },
+    {
+     "x": "Hjemme",
+     "y": 5.4
+    },
+    {
+     "x": "Sykehus",
+     "y": 43.2
+    }
+   ]
+  },
+  {
+   "navn": "Ikke i jobb",
+   "punkter": [
+    {
+     "x": "Helse",
+     "y": 29.1
+    },
+    {
+     "x": "Institusjon",
+     "y": 29.1
+    },
+    {
+     "x": "Hjemme",
+     "y": 27.1
+    },
+    {
+     "x": "Sykehus",
+     "y": 23.6
+    }
+   ]
+  }
+ ]
+}

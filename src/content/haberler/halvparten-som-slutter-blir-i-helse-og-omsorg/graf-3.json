@@ -1,0 +1,33 @@
+{
+ "tittel": "Avstanden til øvrige næringer er størst for sykehusansatte",
+ "under": "Prosentpoeng lavere andel ikke i jobb enn i øvrige næringer, fra 2024 til 2025, egne beregninger",
+ "enhet": "Prosentpoeng lavere andel ikke i jobb enn i øvrige næringer, fra 2024 til 2025, egne beregninger",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "piksel",
+ "serier": [
+  {
+   "navn": "Lavere andel ikke i jobb",
+   "punkter": [
+    {
+     "x": "Helse",
+     "y": 4.7
+    },
+    {
+     "x": "Institusjon",
+     "y": 4.7
+    },
+    {
+     "x": "Hjemme",
+     "y": 6.7
+    },
+    {
+     "x": "Sykehus",
+     "y": 10.2
+    }
+   ]
+  }
+ ]
+}
