@@ -1,0 +1,30 @@
+{
+ "tittel": "Avkastningen i SSBs eksempel lå over veksten i G",
+ "under": "Årlig avkastning og vekst i grunnbeløpet, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Prosent",
+   "punkter": [
+    {
+     "x": "Fondert offentlig ordning",
+     "y": 7.9
+    },
+    {
+     "x": "Vekst i grunnbeløpet G",
+     "y": 4.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Fondert offentlig ordning"
+  ]
+ }
+}

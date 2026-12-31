@@ -1,0 +1,38 @@
+{
+ "tittel": "Gapet i opptjeningssats er størst rett under øvre tak",
+ "under": "Avstand mellom privat og offentlig effektiv total opptjeningssats, prosentpoeng",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Avstand i opptjeningssats",
+   "punkter": [
+    {
+     "x": "Ett til to G",
+     "y": 3.6999999999999997
+    },
+    {
+     "x": "Sju til åtte G",
+     "y": 1.7000000000000002
+    },
+    {
+     "x": "Elleve til tolv G",
+     "y": 5
+    },
+    {
+     "x": "Tolv G og over",
+     "y": 4.3999999999999995
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Elleve til tolv G"
+  ]
+ }
+}

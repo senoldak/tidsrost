@@ -1,0 +1,54 @@
+{
+ "tittel": "Marginal tjenestepensjon hopper langt høyere i offentlig sektor",
+ "under": "Marginal opptjeningssats utenom folketrygd ved utvalgte inntektsnivåer, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Privat sektor",
+   "punkter": [
+    {
+     "x": "1–2 G",
+     "y": 2.7
+    },
+    {
+     "x": "6–7 G",
+     "y": 3.2
+    },
+    {
+     "x": "7–8 G",
+     "y": 6.6000000000000005
+    },
+    {
+     "x": "11–12 G",
+     "y": 8.799999999999999
+    }
+   ]
+  },
+  {
+   "navn": "Offentlig sektor",
+   "punkter": [
+    {
+     "x": "1–2 G",
+     "y": 5.7
+    },
+    {
+     "x": "6–7 G",
+     "y": 5.7
+    },
+    {
+     "x": "7–8 G",
+     "y": 23.799999999999997
+    },
+    {
+     "x": "11–12 G",
+     "y": 23.799999999999997
+    }
+   ]
+  }
+ ]
+}

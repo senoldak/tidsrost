@@ -1,0 +1,29 @@
+{
+ "tittel": "Flertallet av yrkesaktive arbeider i privat sektor",
+ "under": "Andel av alle yrkesaktive etter sektor, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Andel yrkesaktive",
+   "punkter": [
+    {
+     "x": "Privat sektor",
+     "y": 61
+    },
+    {
+     "x": "Offentlig sektor",
+     "y": 32
+    },
+    {
+     "x": "Selvstendig næringsdrivende",
+     "y": 7
+    }
+   ]
+  }
+ ]
+}
