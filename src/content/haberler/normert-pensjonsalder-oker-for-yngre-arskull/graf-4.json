@@ -1,0 +1,59 @@
+{
+ "tittel": "SSBs alternativer spriker med flere år for det yngste kullet",
+ "under": "Normalaldersgrensen for dem som er født i 2010, hele år og måneder i tillegg",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "År",
+   "desimaler": 0,
+   "prosent": false,
+   "suffiks": "år",
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "Lavalternativet",
+     "y": 69
+    },
+    {
+     "x": "Mellomalternativet",
+     "y": 71
+    },
+    {
+     "x": "Høyalternativet",
+     "y": 72
+    }
+   ]
+  },
+  {
+   "navn": "Måneder",
+   "desimaler": 0,
+   "prosent": false,
+   "suffiks": "måneder",
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "Lavalternativet",
+     "y": 4
+    },
+    {
+     "x": "Mellomalternativet",
+     "y": 0
+    },
+    {
+     "x": "Høyalternativet",
+     "y": 9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Mellomalternativet"
+  ]
+ }
+}

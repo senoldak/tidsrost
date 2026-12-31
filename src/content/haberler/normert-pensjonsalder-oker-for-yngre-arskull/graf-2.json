@@ -1,0 +1,83 @@
+{
+ "tittel": "Aldersgrensen stiger for hvert yngre årskull i utvalget",
+ "under": "Normalaldersgrensen i SSBs mellomalternativ etter fødselsår, hele år og måneder i tillegg",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "År",
+   "desimaler": 0,
+   "prosent": false,
+   "suffiks": "år",
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "1965",
+     "y": 67
+    },
+    {
+     "x": "1970",
+     "y": 67
+    },
+    {
+     "x": "1980",
+     "y": 68
+    },
+    {
+     "x": "1990",
+     "y": 69
+    },
+    {
+     "x": "2000",
+     "y": 70
+    },
+    {
+     "x": "2010",
+     "y": 71
+    }
+   ]
+  },
+  {
+   "navn": "Måneder",
+   "desimaler": 0,
+   "prosent": false,
+   "suffiks": "måneder",
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "1965",
+     "y": 0
+    },
+    {
+     "x": "1970",
+     "y": 5
+    },
+    {
+     "x": "1980",
+     "y": 5
+    },
+    {
+     "x": "1990",
+     "y": 5
+    },
+    {
+     "x": "2000",
+     "y": 3
+    },
+    {
+     "x": "2010",
+     "y": 0
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "2010"
+  ]
+ }
+}

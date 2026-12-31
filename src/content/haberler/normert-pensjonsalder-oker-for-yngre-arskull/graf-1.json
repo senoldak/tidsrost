@@ -1,0 +1,34 @@
+{
+ "tittel": "Departementet anslår høyere pensjonsalder for det yngste kullet",
+ "under": "Anslått normert pensjonsalder etter fødselsår, i år",
+ "enhet": "Anslått normert pensjonsalder etter fødselsår, i år",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Arbeids- og inkluderingsdepartementet"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Ledd",
+   "punkter": [
+    {
+     "x": "Født i 1963",
+     "y": 67
+    },
+    {
+     "x": "Forskjell",
+     "y": 4
+    }
+   ]
+  },
+  {
+   "navn": "Sum",
+   "punkter": [
+    {
+     "x": "Født i 2010",
+     "y": 71
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "tittel": "Anslagene er justert mest ned for de yngste årskullene",
+ "under": "Endring fra forrige stortingsmelding etter fødselsår, i måneder",
+ "enhet": "Endring fra forrige stortingsmelding etter fødselsår, i måneder",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Arbeids- og inkluderingsdepartementet"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "1967",
+     "y": -1
+    },
+    {
+     "x": "1968",
+     "y": -1
+    },
+    {
+     "x": "1973",
+     "y": -2
+    },
+    {
+     "x": "1978",
+     "y": -3
+    },
+    {
+     "x": "1983",
+     "y": -3
+    },
+    {
+     "x": "1993",
+     "y": -4
+    },
+    {
+     "x": "2003",
+     "y": -4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "2003"
+  ]
+ }
+}
