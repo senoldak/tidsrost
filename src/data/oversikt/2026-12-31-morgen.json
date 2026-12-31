@@ -1,0 +1,33 @@
+{
+  "dato": "2026-12-31",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2026-12-31T09:51:01.619Z",
+  "saker": [
+    {
+      "slug": "hver-fjerde-eldre-fikk-kommunale-omsorgstjenester",
+      "tittel": "Hver fjerde eldre fikk kommunale omsorgstjenester i 2025",
+      "ingress": "Blant innbyggere på nitti år og eldre var andelen 86 prosent, viser Helsedirektoratets rapport. For dem på 80–89 år gikk andelen ned fra 2014 til 2024."
+    },
+    {
+      "slug": "hvor-mange-energifattige-avhenger-av-malematen",
+      "tittel": "Målemåten avgjør hvor mange som regnes som energifattige",
+      "ingress": "To indikatorer i samme SSB-rapport gir 73 prosent og 35,8 prosent energifattige blant husholdninger i blokk i 2022. Forskjellen ligger i hva som måles."
+    },
+    {
+      "slug": "norgespris-forklart-fast-pris-eller-stromstotte",
+      "tittel": "Norgespris forklart: fast pris i stedet for strømstøtte",
+      "ingress": "Norgespris blir 45 øre per kWh uten merverdiavgift i 2027. Er spotprisen lavere, betaler kunden et tillegg, mens strømstøtten først slår inn over 79 øre."
+    },
+    {
+      "slug": "utlansmargin-pa-boliglan-forklart",
+      "tittel": "Utlånsmargin på boliglån forklart: NIBOR er det meste av renta",
+      "ingress": "Marginen er forskjellen mellom utlånsrenta og pengemarkedsrenta. I 4. kvartal 2025 var den 0,94 prosentpoeng på utestående boliglån, men i 3. kvartal 2026 var den falt til 0,39 prosentpoeng."
+    },
+    {
+      "slug": "kort-fortalt-31-desember-2026",
+      "tittel": "Kort fortalt 31. desember 2026",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 31. desember 2026, med lenke til hele saken hos avsenderen."
+    }
+  ]
+}
