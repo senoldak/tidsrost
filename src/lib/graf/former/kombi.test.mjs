@@ -35,3 +35,17 @@ test('smaa: panel sayısı = seri sayısı, ortak ölçek', () => {
   assert.match(t.punkter[0].tekst, /S0\nSiste: 3,0 %/);
 });
 test('smaa: tek x NaN yok', () => assert.ok(!smaa({ ...sm(2), serier: sm(2).serier.map((s) => ({ ...s, punkter: s.punkter.slice(0, 1) })) }).svg.includes('NaN')));
+test('smaa: geniş kartta da okunur genişlik; ölçek, ilk ve son dönem ile başlangıç değeri yazılı', () => {
+  const t = smaa({ ...sm(2), desimaler: 0, serier: [['A', [9303, 9056, 10288]], ['B', [33547, 32105, 30641]]].map(([navn, ys]) => ({ navn, punkter: ys.map((y, i) => ({ x: `${2015 + i * 5}`, y })) })) }, { bred: true });
+  assert.equal(t.bredde, 400);
+  for (const s of ['>0<', '>20\u00a0000<', '>40\u00a0000<', '>33\u00a0547<', '>30\u00a0641<', '>9\u00a0303<', '>10\u00a0288<']) assert.ok(t.svg.includes(s), s);
+  assert.equal(t.svg.split('>2015<').length - 1, 2);
+  assert.equal(t.svg.split('>2025<').length - 1, 2);
+});
+test('smaa: uzun ad kısaltılmaz, satıra bölünür; boş nokta NaN vermez', () => {
+  const d = sm(3);
+  d.serier[0].navn = 'Én variant, av E. coli med OXA-gener';
+  d.serier[1].punkter[0].y = null;
+  const { svg } = smaa(d);
+  assert.ok(!svg.includes('…') && !svg.includes('NaN') && svg.includes('OXA-gener'));
+});

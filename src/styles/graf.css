@@ -193,8 +193,19 @@
   font-size: 18px;
   font-weight: 800;
 }
-.g-smaa-bunn {
-  stroke: var(--rule);
+/* Küçük çoklular 400 birim çizilir; geniş kartta yazı başlıktan büyük olmasın. */
+.g-svg:has(.g-smaa-linje) {
+  max-width: 640px;
+}
+.g-smaa-punkt {
+  fill: var(--water);
+}
+.g-svg .g-smaa-start,
+.g-svg:has(.g-smaa-linje) .g-siste {
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 4;
+  stroke-linejoin: round;
 }
 .g-smaa-linje {
   fill: none;
