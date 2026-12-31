@@ -17,7 +17,7 @@ key_points:
 
 Gjennomsnittlig månedslønn for alle sektorer var 62 070 kroner per heltidsekvivalent i november 2025, opp 4,5 prosent fra 59 370 kroner året før. Det viser lønnsstatistikken fra Statistisk sentralbyrå (SSB), publisert 5. februar 2026. Heltidsekvivalent betyr at deltidslønn er regnet om til det den ville vært i full stilling.
 
-![Stolpediagram over Lønnen har økt hvert år: Begge kjønn: 42 580 i 2015, 43 640 i 2016, 44 660 i 2017, 46 010 i 2018, 47 720 i 2019, 48 750 i 2020, 50 790 i 2021, 53 150 i 2022, 56 360 i 2023, 59 370 i 2024, 62 070 i 2025.](./graf-1.svg)
+![Linjediagram over Lønnen har økt hvert år: Begge kjønn: 42 580 i 2015, 43 640 i 2016, 44 660 i 2017, 46 010 i 2018, 47 720 i 2019, 48 750 i 2020, 50 790 i 2021, 53 150 i 2022, 56 360 i 2023, 59 370 i 2024, 62 070 i 2025.](./graf-1.svg)
 *Gjennomsnittlig månedslønn per heltidsekvivalent, alle sektorer, november 2015–2025. Kilde: SSB, tabell 11418.*
 
 Fra 2015 til 2025 økte gjennomsnittslønnen med 45,8 prosent, fra 42 580 til 62 070 kroner. Ifølge SSB har lønnsveksten avtatt siden toppen i 2023. SSB anslår den foreløpige reallønnsveksten i 2025 til 1,9 prosent: årslønnen økte 5,0 prosent, og konsumprisindeksen 3,1 prosent.
@@ -26,7 +26,7 @@ Fra 2015 til 2025 økte gjennomsnittslønnen med 45,8 prosent, fra 42 580 til 62
 
 Menn hadde i 2025 en gjennomsnittlig månedslønn på 65 610 kroner, opp 4,7 prosent. Kvinner hadde 57 690 kroner, opp 4,4 prosent. Kvinners lønn utgjorde dermed 87,9 prosent av menns, mot 88,2 prosent i 2024. I 2015 var andelen 85,3 prosent.
 
-![Stolpediagram over Lite endring i lønnsgapet de siste årene: Kvinners andel: 85,3 % i 2015, 86,4 % i 2016, 87,1 % i 2017, 87,5 % i 2018, 87,8 % i 2019, 87,5 % i 2020, 87,9 % i 2021, 87,6 % i 2022, 88,4 % i 2023, 88,2 % i 2024, 87,9 % i 2025.](./graf-2.svg)
+![Linjediagram over Lite endring i lønnsgapet de siste årene: Kvinners andel: 85,3 % i 2015, 86,4 % i 2016, 87,1 % i 2017, 87,5 % i 2018, 87,8 % i 2019, 87,5 % i 2020, 87,9 % i 2021, 87,6 % i 2022, 88,4 % i 2023, 88,2 % i 2024, 87,9 % i 2025.](./graf-2.svg)
 *Kvinners gjennomsnittlige månedslønn i prosent av menns, alle sektorer, 2015–2025. Kilde: SSB, tabell 11418.*
 
 Ifølge SSB økte lønnen mest for jobbene med høyest lønn i 2025. Det bidro til økt lønnsulikhet og et større lønnsgap mellom kvinner og menn.
@@ -35,7 +35,7 @@ Ifølge SSB økte lønnen mest for jobbene med høyest lønn i 2025. Det bidro t
 
 Statsforvaltningen hadde høyest gjennomsnittslønn med 66 530 kroner, og kommuneforvaltningen lavest med 55 080 kroner. Forskjellen mellom kvinner og menn var minst i kommuneforvaltningen.
 
-![Tabell over Minst lønnsgap i kommunene: Kvinners andel: Alle sektorer: 87,9 %, Kommuneforvaltningen: 94,6 %, Statsforvaltningen: 88,8 %, Privat sektor og offentlig eide foretak: 88,0 %.](./graf-3.svg)
+![Stolpediagram over Minst lønnsgap i kommunene: Kvinners andel: Alle sektorer: 87,9 %, Kommuneforvaltningen: 94,6 %, Statsforvaltningen: 88,8 %, Privat sektor og offentlig eide foretak: 88,0 %.](./graf-3.svg)
 *Kvinners gjennomsnittlige månedslønn i prosent av menns, etter sektor, 2025. Den stiplede linjen viser alle sektorer. Kilde: SSB, tabell 11418.*
 
 | Sektor, 2025 | Kvinner | Menn | Begge kjønn | Kvinners andel av menns lønn |

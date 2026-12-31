@@ -51,14 +51,14 @@ Både antallet sysselsatte og sysselsettingsandelen er altså høyere i 2025 enn
 
 Det andre målet er husholdningenes disponible realinntekt, altså inntekt etter skatt, justert for prisvekst. Tallene gjelder husholdningssektoren samlet. Realinntekten vokste med 6,1 prosent i 2015. I 2025 var veksten 3,3 prosent. Tallet var altså 2,8 prosentpoeng lavere i 2025.
 
-![Avviksdiagram over Husholdningenes realinntekt falt i 2016 og i 2023, og var uendret i 2022: Realinntekt: −0,5 % i 2016, 2,8 % i 2017, 1,8 % i 2018, 3,4 % i 2019, 1,5 % i 2020, 5,7 % i 2021, 0,0 % i 2022, −0,9 % i 2023, 3,0 % i 2024, 3,3 % i 2025.](./graf-2.svg)
+![Søylediagram over Husholdningenes realinntekt falt i 2016 og i 2023, og var uendret i 2022: Realinntekt: −0,5 % i 2016, 2,8 % i 2017, 1,8 % i 2018, 3,4 % i 2019, 1,5 % i 2020, 5,7 % i 2021, 0,0 % i 2022, −0,9 % i 2023, 3,0 % i 2024, 3,3 % i 2025.](./graf-2.svg)
 *Prosentvis endring i disponibel realinntekt fra året før. Kilde: Statistisk sentralbyrå.*
 
 Mellom de to årene var forløpet ujevnt. Realinntekten endret seg med −0,5 prosent i 2016 og med −0,9 prosent i 2023, og med 0,0 prosent i 2022. Den vokste med 5,7 prosent i 2021, men bare med 1,5 prosent i 2020. I 2024 steg den med 3,0 prosent. I 2025 steg den med 3,3 prosent.
 
 Spareraten viser et annet mønster. Den var 5,5 prosent i 2015 og 5,3 prosent i 2025, bare 0,2 prosentpoeng lavere. I 2020 var den 7,4 prosent, høyere enn i begge sammenligningsårene. Spareraten var altså omtrent like høy i 2025 som i 2015.
 
-![Prikkdiagram over Veksten i gjeld og realinntekt er lavere, mens ledighet og sparerate er omtrent uendret: i 2015: Gjeldsvekst: 6,8 %, Realinntektsvekst: 6,1 %, Sparerate: 5,5 %, Ledighet: 4,5 %; i 2025: Gjeldsvekst: 4,5 %, Realinntektsvekst: 3,3 %, Sparerate: 5,3 %, Ledighet: 4,5 %.](./graf-3.svg)
+![Helningsdiagram over Veksten i gjeld og realinntekt er lavere, mens ledighet og sparerate er omtrent uendret: i 2015: Gjeldsvekst: 6,8 %, Realinntektsvekst: 6,1 %, Sparerate: 5,5 %, Ledighet: 4,5 %; i 2025: Gjeldsvekst: 4,5 %, Realinntektsvekst: 3,3 %, Sparerate: 5,3 %, Ledighet: 4,5 %.](./graf-3.svg)
 *Prosent, andre kvartal for gjeldsveksten og årsgjennomsnitt for de andre. Kilde: Statistisk sentralbyrå.*
 
 ## Gjeld og rente: to mål, hver for seg

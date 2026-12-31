@@ -43,7 +43,7 @@ Juli var måneden med lavest bruttoforbruk, 9 222 GWh. Husholdningene brukte 1 8
 
 Forskjellen mellom husholdningenes største og minste måned var 3 368 GWh. For industrien var den tilsvarende forskjellen 809 GWh, mellom 5 498 GWh i januar og 4 689 GWh i juni. Forholdet mellom januar og juli gir en enkel måte å sammenligne gruppene på. Husholdningene har 2,8, hytter og fritidshus 2,5, tertiærnæringene 1,6 og primærnæringene 1,5. Sekundærnæringene har 1,2. Hytter og fritidshus er en del av husholdningstallet. De brukte 327 GWh i januar og 131 GWh i juli, og svinger litt mindre enn boligene.
 
-![Søylediagram over Husholdningene svinger mest mellom januar og juli: Forholdstall: Husholdninger: 2,82, Hytter og fritidshus: 2,48, Tjenester: 1,62, Primærnæringer: 1,54, Industri: 1,15.](./graf-2.svg)
+![Stolpediagram over Husholdningene svinger mest mellom januar og juli: Forholdstall: Husholdninger: 2,82, Hytter og fritidshus: 2,48, Tjenester: 1,62, Primærnæringer: 1,54, Industri: 1,15.](./graf-2.svg)
 *Januar delt på juli, hele landet. Kilde: Statistisk sentralbyrå.*
 
 Eksporten fulgte ikke forbruket ned. I juli var eksporten 3 095 GWh, mot 2 301 GWh i juni. Importen var 853 GWh i juli, og netto eksport steg til 2 242 GWh, fra 1 222 GWh i juni. Månedstallene sier hvor mye som gikk over grensen, ikke hvorfor det varierte.
@@ -56,7 +56,7 @@ Vindkraften svinger mer enn vannkraften. Den produserte 1 415 GWh i januar og 45
 
 Setter vi januar mot juli, svinger husholdningenes forbruk 2,8 ganger, mens samlet produksjon svinger 1,5 ganger.
 
-![Prikkdiagram over Husholdningenes forbruk faller brattest fra januar til juli: Januar: Husholdninger: 5 216, Tjenester: 2 829, Industri: 5 498, Primærnæringer: 261; Juli: Husholdninger: 1 848, Tjenester: 1 743, Industri: 4 772, Primærnæringer: 169.](./graf-3.svg)
+![Helningsdiagram over Husholdningenes forbruk faller brattest fra januar til juli: Januar: Husholdninger: 5 216, Tjenester: 2 829, Industri: 5 498, Primærnæringer: 261; Juli: Husholdninger: 1 848, Tjenester: 1 743, Industri: 4 772, Primærnæringer: 169.](./graf-3.svg)
 *Gigawattimer per måned, hele landet. Kilde: Statistisk sentralbyrå.*
 
 ## Høsten: forbruket tar seg opp igjen

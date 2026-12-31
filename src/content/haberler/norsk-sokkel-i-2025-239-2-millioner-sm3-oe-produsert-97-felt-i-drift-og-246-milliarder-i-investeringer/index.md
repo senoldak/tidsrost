@@ -44,7 +44,7 @@ Ved utgangen av 2025 pågikk 19 utbyggingsprosjekter, 12 nye feltutbygginger og 
 
 Det ble solgt 121,8 milliarder Sm³ gass i 2025. Om lag 95 prosent av gassen går i rørledninger til andre land i Europa. Resten eksporteres som flytende naturgass (LNG) fra Melkøya ved Hammerfest. Tyskland er det største første leveringspunktet, med 40,6 prosent av eksporten.
 
-![Søylediagram over Mest gass til Tyskland: Eksport: Tyskland: 49,0, Storbritannia: 29,1, Belgia: 14,9, Frankrike: 14,7, Danmark: 9,1, LNG fra Melkøya: 4,1.](./graf-2.svg)
+![Stolpediagram over Mest gass til Tyskland: Eksport: Tyskland: 49,0, Storbritannia: 29,1, Belgia: 14,9, Frankrike: 14,7, Danmark: 9,1, LNG fra Melkøya: 4,1.](./graf-2.svg)
 *Norsk gasseksport etter første leveringspunkt, 2025. Kilde: Sokkeldirektoratet/Gassco, figurgrunnlag på norskpetroleum.no.*
 
 Første leveringspunkt er der gassen kommer i land. Mye av gassen sendes videre til andre land. Eksporten etter leveringspunkt var 120,82 milliarder Sm³, 3,8 prosent mindre enn i 2024. Det er en annen oppstilling enn salgsvolumet, og tallene er derfor ikke identiske.

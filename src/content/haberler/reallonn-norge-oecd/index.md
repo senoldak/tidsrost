@@ -32,7 +32,7 @@ SSB beregner konsumprisindeksen (KPI), som følger prisene på varer og tjeneste
 
 Regnestykket vårt er enkelt. Vi tar lønnen i hvert år og regner den om til prisnivået i 2025, med forholdet mellom KPI i 2025 og KPI i det aktuelle året. I 2015 var lønnen 519 800 kroner, og den tilsvarer da 715 978 kroner i prisnivået i 2025. I 2025 var lønnen 746 700 kroner. Forskjellen er 30 722 kroner, eller 4,3 prosent. Det er tiårets reallønnsvekst, og den tilsvarer om lag 0,4 prosent i året.
 
-![Små linjediagrammer over Reell lønn har vokst langt mindre enn lønnen i kroner: Nominell lønn: 519 800 i 2015, 528 900 i 2016, 541 000 i 2017, 556 300 i 2018, 575 700 i 2019, 593 500 i 2020, 614 300 i 2021, 640 700 i 2022, 674 000 i 2023, 711 700 i 2024, 746 700 i 2025; Reell lønn: 715 978 i 2015, 703 324 i 2016, 706 266 i 2017, 706 861 i 2018, 716 045 i 2019, 728 221 i 2020, 728 707 i 2021, 718 274 i 2022, 716 259 i 2023, 732 956 i 2024, 746 700 i 2025.](./graf-2.svg)
+![Linjediagram over Reell lønn har vokst langt mindre enn lønnen i kroner: Nominell lønn: 519 800 i 2015, 528 900 i 2016, 541 000 i 2017, 556 300 i 2018, 575 700 i 2019, 593 500 i 2020, 614 300 i 2021, 640 700 i 2022, 674 000 i 2023, 711 700 i 2024, 746 700 i 2025; Reell lønn: 715 978 i 2015, 703 324 i 2016, 706 266 i 2017, 706 861 i 2018, 716 045 i 2019, 728 221 i 2020, 728 707 i 2021, 718 274 i 2022, 716 259 i 2023, 732 956 i 2024, 746 700 i 2025.](./graf-2.svg)
 *Gjennomsnittlig årslønn i kroner; reell lønn er regnet om til prisnivået i det siste året. Kilde: Statistisk sentralbyrå (SSB).*
 
 ## Reallønnen år for år
@@ -45,7 +45,7 @@ SSB publiserer også en egen serie for endringen i reallønn fra år til år. En
 
 To av de tre årene med fall kom samtidig med sterk lønnsvekst i kroner. Lønnen steg med 4,3 prosent i 2022, men reallønnen endret seg med −1,4 prosent. Lønnen steg med 5,2 prosent i 2023, men reallønnen endret seg med −0,3 prosent. Prisene steg altså raskere enn lønnen begge årene.
 
-![Avviksdiagram over Reallønnen falt i tre av de ti årene: Reell lønnsendring: −1,8 % i 2016, 0,4 % i 2017, 0,1 % i 2018, 1,2 % i 2019, 1,8 % i 2020, 0,0 % i 2021, −1,4 % i 2022, −0,3 % i 2023, 2,4 % i 2024, 1,8 % i 2025.](./graf-3.svg)
+![Søylediagram over Reallønnen falt i tre av de ti årene: Reell lønnsendring: −1,8 % i 2016, 0,4 % i 2017, 0,1 % i 2018, 1,2 % i 2019, 1,8 % i 2020, 0,0 % i 2021, −1,4 % i 2022, −0,3 % i 2023, 2,4 % i 2024, 1,8 % i 2025.](./graf-3.svg)
 *Endring i reallønn fra året før, prosent. Kilde: Statistisk sentralbyrå (SSB).*
 
 ## Norge ved siden av OECD og naboene
@@ -62,7 +62,7 @@ Siden 2021 er bildet et annet. Reallønnen i Sverige falt med 3,9 prosent. I Fin
 
 Danmark har fortsatt høyere lønnsnivå enn Norge i OECDs serie. Avstanden har likevel blitt mindre. Norges lønn lå 5 898 dollar under den danske i 2015. I 2025 lå den 4 629 dollar under.
 
-![Prikkdiagram over Norge ligger over OECD-snittet i reell lønn, men under Danmark, Tyskland og USA: i 2015: Norge: 67 127, Danmark: 73 026, Tyskland: 71 244, USA: 76 999, Storbritannia: 64 199, Finland: 60 740, Sverige: 59 542, OECD-snitt: 59 422; i 2025: Norge: 73 462, Danmark: 78 090, Tyskland: 76 285, USA: 86 977, Storbritannia: 66 299, Finland: 63 053, Sverige: 61 443, OECD-snitt: 64 803.](./graf-1.svg)
+![Helningsdiagram over Norge ligger over OECD-snittet i reell lønn, men under Danmark, Tyskland og USA: i 2015: Norge: 67 127, Danmark: 73 026, Tyskland: 71 244, USA: 76 999, Storbritannia: 64 199, Finland: 60 740, Sverige: 59 542, OECD-snitt: 59 422; i 2025: Norge: 73 462, Danmark: 78 090, Tyskland: 76 285, USA: 86 977, Storbritannia: 66 299, Finland: 63 053, Sverige: 61 443, OECD-snitt: 64 803.](./graf-1.svg)
 *Gjennomsnittlig årslønn i faste priser, amerikanske dollar justert for prisnivået (PPP). Kilde: OECD.*
 
 Når lønnen regnes i hvert lands egen valuta og i løpende priser, er veksten stor overalt. Norge hadde en økning på 42,6 prosent i perioden 2015–2025, Sverige 37,1 prosent, Danmark 29,4 prosent og Finland 25,2 prosent. Tyskland hadde 40,3 prosent, Storbritannia 40,4 prosent og USA 47,3 prosent.

@@ -64,7 +64,7 @@ Den yngste gruppen, fra femten til tjuefire år, gikk motsatt vei i rangeringen.
 
 Til sammen gir dette et bilde der Norges forsprang på OECD samlet for aldersgruppen fra femten til sekstifire år har blitt mindre: forskjellen mellom Norge og OECD samlet var 9,6 prosentpoeng i 2005. I 2025 var den 6,2 prosentpoeng. Blant årene vi har regnet ut, var forskjellen størst i 2010, med 10,9 prosentpoeng. Vi har ikke regnet ut årene imellom. De tre gruppene sier tre ulike ting. Blant de yngste og de eldste har Norge økt, men blant dem mellom tjuefem og femtifire år, har raten stått stille mens OECD samlet har økt. Vi har ikke tall som forklarer hvorfor den midterste aldersgruppen står stille, og vi vil ikke gjette på en årsak.
 
-![Søylediagram over Norges forsprang på OECD samlet er mindre enn i 2010: Norge minus OECD samlet: 9,6 i 2005, 10,9 i 2010, 8,5 i 2015, 6,6 i 2019, 8,5 i 2020, 6,8 i 2024, 6,2 i 2025.](./graf-3.svg)
+![Linjediagram over Norges forsprang på OECD samlet er mindre enn i 2010: Norge minus OECD samlet: 9,6 i 2005, 10,9 i 2010, 8,5 i 2015, 6,6 i 2019, 8,5 i 2020, 6,8 i 2024, 6,2 i 2025.](./graf-3.svg)
 *Norges sysselsettingsrate minus OECD samlet, prosentpoeng. Kilde: OECD.*
 
 ## Fire nordiske veier

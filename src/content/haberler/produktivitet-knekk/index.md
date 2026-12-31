@@ -38,7 +38,7 @@ Tabellen hos SSB oppgir bare årlig prosentendring i produktivitet. Nivået har 
 
 Første stopp er året 1970. Da skapte hver arbeidstime i Fastlands-Norge 307 kroner i faste priser. Fem år senere var tallet 376 kroner, og i 1985 var det 469 kroner.
 
-![Søylediagram over Hver arbeidstime skaper nesten tre ganger så mye verdi som i starten av serien: Kroner per time: 307 i 1970, 376 i 1975, 420 i 1980, 469 i 1985, 501 i 1990, 557 i 1995, 617 i 2000, 714 i 2005, 749 i 2010, 800 i 2015, 829 i 2020, 888 i 2025.](./graf-2.svg)
+![Linjediagram over Hver arbeidstime skaper nesten tre ganger så mye verdi som i starten av serien: Kroner per time: 307 i 1970, 376 i 1975, 420 i 1980, 469 i 1985, 501 i 1990, 557 i 1995, 617 i 2000, 714 i 2005, 749 i 2010, 800 i 2015, 829 i 2020, 888 i 2025.](./graf-2.svg)
 *Fastlands-Norge, bruttoprodukt per utførte timeverk, kroner per time i faste priser, hvert femte år. Kilde: Statistisk sentralbyrå.*
 
 Nivået steg i alle de tre femårsperiodene fram til 1985. Fra 1975 til 1985 økte verdien per time med 24,7 prosent – en nyttig målestokk for resten av serien. Ser vi på 1970–1980 ut fra femårstallene, var økningen 36,5 prosent, men det tiåret faller utenfor de fem faste tiårsperiodene vi sammenligner her.
@@ -61,7 +61,7 @@ Slår vi sammen de to tiårene 1985–2005, blir den samlede økningen 52,3 pros
 
 Så endrer bildet seg. I 2005–2015 økte verdien per time med 12,1 prosent, og i 2015–2025 med 11,0 prosent. Begge tiårene ligger under halvparten av økningen i tiåret 1995–2005.
 
-![Stolpediagram over Veksten per arbeidstime var under halvparten så stor i de to siste tiårene som tiåret før: Fastlands-Norge: 1975–1985: 24,7 %, 1985–1995: 18,8 %, 1995–2005: 28,1 %, 2005–2015: 12,1 %, 2015–2025: 11,0 %.](./graf-1.svg)
+![Søylediagram over Veksten per arbeidstime var under halvparten så stor i de to siste tiårene som tiåret før: Fastlands-Norge: 1975–1985: 24,7 %, 1985–1995: 18,8 %, 1995–2005: 28,1 %, 2005–2015: 12,1 %, 2015–2025: 11,0 %.](./graf-1.svg)
 *Fastlands-Norge, endring i bruttoprodukt per utførte timeverk i faste priser over ti år, prosent. Kilde: Statistisk sentralbyrå.*
 
 Veksten var 3,4 prosent i 2005, 1,9 prosent i 2006 og 1,3 prosent i 2007. Årsveksten var −0,8 prosent i 2008 og 0,4 prosent i 2009.

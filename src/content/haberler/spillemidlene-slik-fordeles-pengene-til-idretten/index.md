@@ -62,7 +62,7 @@ Fra 2025 til 2026 gikk posten for idrettsanlegg ned med 160,7 millioner kroner, 
 
 Fra 2021 til 2025 økte hovedfordelingen hvert år, fra 3 231 til 4 254 millioner kroner. I 2026 ble den lavere for første gang i perioden.
 
-![Søylediagram over Første nedgang siden 2021: Hovedfordelingen: 3,23 milliarder kroner i 2021, 3,29 milliarder kroner i 2022, 3,43 milliarder kroner i 2023, 3,72 milliarder kroner i 2024, 4,25 milliarder kroner i 2025, 4,12 milliarder kroner i 2026.](./graf-2.svg)
+![Linjediagram over Første nedgang siden 2021: Hovedfordelingen: 3,23 milliarder kroner i 2021, 3,29 milliarder kroner i 2022, 3,43 milliarder kroner i 2023, 3,72 milliarder kroner i 2024, 4,25 milliarder kroner i 2025, 4,12 milliarder kroner i 2026.](./graf-2.svg)
 *Spillemidler til idrettsformål i hovedfordelingen, 2021–2026, løpende kroner. Kilde: Kultur- og likestillingsdepartementet.*
 
 Ifølge departementet var ventetiden for utbetaling av anleggstilskudd nesten tre år i 2021. Departementet opplyste 7. mai 2026 at ventetiden nå er «på veg ned mot eit halvt år».

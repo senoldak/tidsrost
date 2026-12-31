@@ -35,12 +35,12 @@ Til sammenligning med de 142 000 frivillige årsverkene var lønnet sysselsettin
 
 I SSBs undersøkelse for 2025 var dugnad eller innsamling den vanligste typen frivillig innsats. Deretter fulgte styrearbeid eller administrasjon (19,8 prosent), annen frivillig innsats (13,1 prosent), instruksjon eller trening (10,9 prosent) og informasjonsarbeid, kampanjer eller politisk arbeid (7,1 prosent). Andelen var høyere i 2025 enn i 2022 for alle de fem typene.
 
-![Prikkdiagram over Flere var med på dugnad: i 2022: Dugnad: 30,7 %, Styrearbeid: 18,0 %, Annet: 10,1 %, Trening: 9,7 %, Kampanjer: 6,9 %; i 2025: Dugnad: 37,3 %, Styrearbeid: 19,8 %, Annet: 13,1 %, Trening: 10,9 %, Kampanjer: 7,1 %.](./graf-1.svg)
+![Helningsdiagram over Flere var med på dugnad: i 2022: Dugnad: 30,7 %, Styrearbeid: 18,0 %, Annet: 10,1 %, Trening: 9,7 %, Kampanjer: 6,9 %; i 2025: Dugnad: 37,3 %, Styrearbeid: 19,8 %, Annet: 13,1 %, Trening: 10,9 %, Kampanjer: 7,1 %.](./graf-1.svg)
 *Andel av befolkningen som har gjort frivillig innsats av hver type de siste tolv månedene, 2022 og 2025. Kilde: SSB, tabell 13826.*
 
 Blant dem mellom 25 og 66 år hadde 40,2 prosent vært på dugnad eller innsamling i 2025, mot 31,4 prosent av 16–24-åringene og 31,5 prosent av dem som er 67 år eller eldre.
 
-![Søylediagram over Fire av ti voksne i yrkesaktiv alder var på dugnad: Dugnad: Seksten til tjuefire år: 31,4 %, Tjuefem til førtifire år: 40,2 %, Førtifem til sekstiseks år: 40,2 %, Sekstisju år og eldre: 31,5 %.](./graf-2.svg)
+![Stolpediagram over Fire av ti voksne i yrkesaktiv alder var på dugnad: Dugnad: Seksten til tjuefire år: 31,4 %, Tjuefem til førtifire år: 40,2 %, Førtifem til sekstiseks år: 40,2 %, Sekstisju år og eldre: 31,5 %.](./graf-2.svg)
 *Andel som har deltatt i dugnad eller innsamling siste tolv måneder, etter alder, 2025. Kilde: SSB, tabell 13826.*
 
 ## Over 72 000 registrerte enheter

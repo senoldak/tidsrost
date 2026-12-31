@@ -35,14 +35,14 @@ Gjennomsnittlig G for 2026 er 134 419 kroner. Det er lavere enn selve grunnbelø
 
 Siden 2016 har grunnbeløpet økt med 47,5 prosent, fra 92 576 til 136 549 kroner. Den største årlige økningen siden 2005 kom i 2023, med 6,41 prosent.
 
-![Tabell over Størst økning i 2023: Økning: 2,78 % i 2016, 1,14 % i 2017, 3,47 % i 2018, 3,07 % i 2019, 1,50 % i 2020, 4,98 % i 2021, 4,77 % i 2022, 6,41 % i 2023, 4,56 % i 2024, 4,94 % i 2025, 4,91 % i 2026.](./graf-2.svg)
+![Stolpediagram over Størst økning i 2023: Økning: 2,78 % i 2016, 1,14 % i 2017, 3,47 % i 2018, 3,07 % i 2019, 1,50 % i 2020, 4,98 % i 2021, 4,77 % i 2022, 6,41 % i 2023, 4,56 % i 2024, 4,94 % i 2025, 4,91 % i 2026.](./graf-2.svg)
 *Økning i grunnbeløpet fra året før, 2016–2026. Kilde: Nav.*
 
 ## Hva de ulike ytelsene får
 
 Alderspensjon under utbetaling økte med 4,69 prosent fra 1. mai. AFP i offentlig sektor reguleres på samme måte. Alderspensjon under opptjening, uføretrygd og andre ytelser som følger G, økte med 4,91 prosent. Departementet regnet med en prisvekst på 3,5 prosent i 2026, og skriver at både pensjonister og trygdede dermed får økt kjøpekraft. Trygdeoppgjøret gjelder om lag 1,5 millioner alderspensjonister og trygdede.
 
-![Tabell over Både G og pensjonene økte mer enn prisene ventes å gjøre: Prosent: Grunnbeløpet og uføretrygd: 4,9 %, Alderspensjon under utbetaling: 4,7 %, Forventet prisvekst: 3,5 %.](./graf-3.svg)
+![Stolpediagram over Både G og pensjonene økte mer enn prisene ventes å gjøre: Prosent: Grunnbeløpet og uføretrygd: 4,9 %, Alderspensjon under utbetaling: 4,7 %, Forventet prisvekst: 3,5 %.](./graf-3.svg)
 *Regulering fra 1. mai 2026 og forventet prisvekst i 2026. Kilde: Arbeids- og inkluderingsdepartementet.*
 
 ## Minste pensjonsnivå og uføretrygd

@@ -33,14 +33,14 @@ En igangsettingstillatelse betyr at kommunen har godkjent oppstart av selve bygg
 
 Antallet fullførte boliger har falt etter antallet igangsatte. I 2022 ble 28 056 boliger fullført, i 2023 27 975 og i 2024 24 032. I 2025 ble 19 498 boliger fullført, færre enn de 20 184 som ble igangsatt samme år.
 
-![Små linjediagrammer over Færre boliger blir også ferdige: Igangsatte: 30 189 i 2012, 30 450 i 2013, 27 250 i 2014, 31 301 i 2015, 36 203 i 2016, 35 273 i 2017, 31 647 i 2018, 31 643 i 2019, 29 948 i 2020, 30 091 i 2021, 29 727 i 2022, 22 778 i 2023, 18 679 i 2024, 20 184 i 2025; Fullførte: 26 267 i 2012, 28 496 i 2013, 28 100 i 2014, 28 137 i 2015, 29 394 i 2016, 31 557 i 2017, 32 844 i 2018, 30 373 i 2019, 29 604 i 2020, 28 397 i 2021, 28 056 i 2022, 27 975 i 2023, 24 032 i 2024, 19 498 i 2025.](./graf-3.svg)
+![Linjediagram over Færre boliger blir også ferdige: Igangsatte: 30 189 i 2012, 30 450 i 2013, 27 250 i 2014, 31 301 i 2015, 36 203 i 2016, 35 273 i 2017, 31 647 i 2018, 31 643 i 2019, 29 948 i 2020, 30 091 i 2021, 29 727 i 2022, 22 778 i 2023, 18 679 i 2024, 20 184 i 2025; Fullførte: 26 267 i 2012, 28 496 i 2013, 28 100 i 2014, 28 137 i 2015, 29 394 i 2016, 31 557 i 2017, 32 844 i 2018, 30 373 i 2019, 29 604 i 2020, 28 397 i 2021, 28 056 i 2022, 27 975 i 2023, 24 032 i 2024, 19 498 i 2025.](./graf-3.svg)
 *Igangsatte og fullførte boliger per år, 2012–2025. Kilde: SSB, tabell 05940.*
 
 ## Boligbyggingen over tid
 
 I perioden 2000–2025 ble det i gjennomsnitt gitt igangsettingstillatelse til rundt 27 800 boliger i året. Fra 2012 til 2022 lå tallet over 27 000 hvert år, med en topp på 36 203 boliger i 2016. Deretter falt det til 22 778 i 2023 og 18 679 i 2024. Det forrige bunnåret i tabellen var 2009, med 19 748 boliger.
 
-![Linjediagram med perioder over Færrest nye boliger i: Igangsatte: 23 550 i 2000, 25 266 i 2001, 22 980 i 2002, 23 177 i 2003, 29 999 i 2004, 31 608 i 2005, 33 314 i 2006, 32 520 i 2007, 25 950 i 2008, 19 748 i 2009, 21 145 i 2010, 27 735 i 2011, 30 189 i 2012, 30 450 i 2013, 27 250 i 2014, 31 301 i 2015, 36 203 i 2016, 35 273 i 2017, 31 647 i 2018, 31 643 i 2019, 29 948 i 2020, 30 091 i 2021, 29 727 i 2022, 22 778 i 2023, 18 679 i 2024, 20 184 i 2025.](./graf-1.svg)
+![Linjediagram over Færrest nye boliger i 2024: Igangsatte: 23 550 i 2000, 25 266 i 2001, 22 980 i 2002, 23 177 i 2003, 29 999 i 2004, 31 608 i 2005, 33 314 i 2006, 32 520 i 2007, 25 950 i 2008, 19 748 i 2009, 21 145 i 2010, 27 735 i 2011, 30 189 i 2012, 30 450 i 2013, 27 250 i 2014, 31 301 i 2015, 36 203 i 2016, 35 273 i 2017, 31 647 i 2018, 31 643 i 2019, 29 948 i 2020, 30 091 i 2021, 29 727 i 2022, 22 778 i 2023, 18 679 i 2024, 20 184 i 2025.](./graf-1.svg)
 *Boliger med igangsettingstillatelse per år, 2000–2025. Kilde: SSB, tabell 05940.*
 
 ## Prisene på brukte boliger

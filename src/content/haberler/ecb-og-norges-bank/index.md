@@ -32,7 +32,7 @@ Det er en rimelig parallell, men ikke en identisk en. Begge rentene er styringsr
 
 Begge sentralbankene oppgir rentene dag for dag i sine datatjenester. Vi har lest av begge rentene på samme dato, siste handelsdag hvert år i perioden 2014–2025, og i tillegg 21. oktober 2026. Gapet er Norges Banks rente minus ECBs innskuddsrente, i prosentpoeng.
 
-![Små linjediagrammer over Styringsrenten har ligget over innskuddsrenten ved hvert årsskifte: Norges Bank: 1,25 % i 2014, 0,75 % i 2015, 0,50 % i 2016, 0,50 % i 2017, 0,75 % i 2018, 1,50 % i 2019, 0,00 % i 2020, 0,50 % i 2021, 2,75 % i 2022, 4,50 % i 2023, 4,50 % i 2024, 4,00 % i 2025, okt. 2026: 4,50 %; ECB: −0,20 % i 2014, −0,30 % i 2015, −0,40 % i 2016, −0,40 % i 2017, −0,40 % i 2018, −0,50 % i 2019, −0,50 % i 2020, −0,50 % i 2021, 2,00 % i 2022, 4,00 % i 2023, 3,00 % i 2024, 2,00 % i 2025, okt. 2026: 2,50 %.](./graf-1.svg)
+![Linjediagram over Styringsrenten har ligget over innskuddsrenten ved hvert årsskifte: Norges Bank: 1,25 % i 2014, 0,75 % i 2015, 0,50 % i 2016, 0,50 % i 2017, 0,75 % i 2018, 1,50 % i 2019, 0,00 % i 2020, 0,50 % i 2021, 2,75 % i 2022, 4,50 % i 2023, 4,50 % i 2024, 4,00 % i 2025, okt. 2026: 4,50 %; ECB: −0,20 % i 2014, −0,30 % i 2015, −0,40 % i 2016, −0,40 % i 2017, −0,40 % i 2018, −0,50 % i 2019, −0,50 % i 2020, −0,50 % i 2021, 2,00 % i 2022, 4,00 % i 2023, 3,00 % i 2024, 2,00 % i 2025, okt. 2026: 2,50 %.](./graf-1.svg)
 *Siste handelsdag hvert år, og siste punkt i oktober, prosent. Kilde: Norges Bank, Den europeiske sentralbanken.*
 
 ## Gapet ved hvert årsskifte
@@ -47,7 +47,7 @@ Nivåene bak gapet er disse. Ved utgangen av året 2020 var styringsrenten 0,00 
 
 Ved årsskiftene vi har lest av, har gapet aldri vært negativt, og det har ikke vært større enn 2,00 prosentpoeng.
 
-![Stolpediagram over Gapet er nå like stort som det største vi finner ved noe årsskifte: Gap: 1,45 i 2014, 1,05 i 2015, 0,90 i 2016, 0,90 i 2017, 1,15 i 2018, 2,00 i 2019, 0,50 i 2020, 1,00 i 2021, 0,75 i 2022, 0,50 i 2023, 1,50 i 2024, 2,00 i 2025, okt. 2026: 2,00.](./graf-2.svg)
+![Søylediagram over Gapet er nå like stort som det største vi finner ved noe årsskifte: Gap: 1,45 i 2014, 1,05 i 2015, 0,90 i 2016, 0,90 i 2017, 1,15 i 2018, 2,00 i 2019, 0,50 i 2020, 1,00 i 2021, 0,75 i 2022, 0,50 i 2023, 1,50 i 2024, 2,00 i 2025, okt. 2026: 2,00.](./graf-2.svg)
 *Norges Banks styringsrente minus ECBs innskuddsrente, prosentpoeng. Kilde: Den europeiske sentralbanken, Norges Bank.*
 
 ## Oppgangen: samme størrelse, ulik tid

@@ -37,7 +37,7 @@ Folketrygden betaler blant annet alderspensjon, uføretrygd, sykepenger, arbeids
 
 Skatter og avgifter fra Fastlands-Norge gir 1 560,4 milliarder kroner. Tre inntekter er størst: arbeidsgiveravgift og trygdeavgift (510,3 milliarder), skatt på formue og inntekt (493,2 milliarder) og merverdiavgift (444,6 milliarder). Til sammen er det 83,9 prosent av inntektene utenom petroleum.
 
-![Tabell over Tre inntekter står for det meste: Inntekter: Arbeidsgiver- og trygdeavgift: 510,3 milliarder kroner, Skatt på formue og inntekt: 493,2 milliarder kroner, Merverdiavgift: 444,6 milliarder kroner, Renter og aksjeutbytte: 91,9 milliarder kroner, Andre inntekter: 67,0 milliarder kroner, Andre avgifter: 58,4 milliarder kroner, Tobakk og alkohol: 24,8 milliarder kroner, Motorvogner: 19,6 milliarder kroner.](./graf-3.svg)
+![Stolpediagram over Tre inntekter står for det meste: Inntekter: Arbeidsgiver- og trygdeavgift: 510,3 milliarder kroner, Skatt på formue og inntekt: 493,2 milliarder kroner, Merverdiavgift: 444,6 milliarder kroner, Renter og aksjeutbytte: 91,9 milliarder kroner, Andre inntekter: 67,0 milliarder kroner, Andre avgifter: 58,4 milliarder kroner, Tobakk og alkohol: 24,8 milliarder kroner, Motorvogner: 19,6 milliarder kroner.](./graf-3.svg)
 *De største inntektene utenom petroleum i forslaget til statsbudsjett for 2027, milliarder kroner. Kilde: Finansdepartementet.*
 
 ## Forskjellen dekkes av oljefondet

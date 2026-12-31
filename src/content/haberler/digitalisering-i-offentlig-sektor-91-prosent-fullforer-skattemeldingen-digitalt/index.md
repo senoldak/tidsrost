@@ -23,7 +23,7 @@ Det er faktisk de yngste som bruker tjenesten sjeldnest: 78 prosent av 16–24-�
 
 På tvers av alle de seks formålene i SSBs tabell sank bruken fra 2025 til 2026. Nedgangen var størst for timebestilling og møteavtaler (fra 39 til 32 prosent), innhenting av informasjon fra offentlige nettsider (fra 74 til 68 prosent) og tilgang til egen informasjon hos det offentlige (fra 85 til 80 prosent).
 
-![Prikkdiagram over Litt færre brukte de offentlige nettjenestene: i 2025: Skattemeldingen: 92 %, Post via brukerkonto: 91 %, Egen informasjon: 85 %, Informasjon fra nettsider: 74 %, Timebestilling: 39 %, Søkt om ytelser: 35 %; i 2026: Skattemeldingen: 91 %, Post via brukerkonto: 90 %, Egen informasjon: 80 %, Informasjon fra nettsider: 68 %, Timebestilling: 32 %, Søkt om ytelser: 32 %.](./graf-1.svg)
+![Helningsdiagram over Litt færre brukte de offentlige nettjenestene: i 2025: Skattemeldingen: 92 %, Post via brukerkonto: 91 %, Egen informasjon: 85 %, Informasjon fra nettsider: 74 %, Timebestilling: 39 %, Søkt om ytelser: 35 %; i 2026: Skattemeldingen: 91 %, Post via brukerkonto: 90 %, Egen informasjon: 80 %, Informasjon fra nettsider: 68 %, Timebestilling: 32 %, Søkt om ytelser: 32 %.](./graf-1.svg)
 *Andel av befolkningen 16–79 år som har brukt offentlige nettjenester til formålet de siste tolv månedene, 2025 og 2026. Kilde: SSB, tabell 11004.*
 
 | Formål (siste 12 måneder, 16–79 år) | 2025 | 2026 |
@@ -41,7 +41,7 @@ På tvers av alle de seks formålene i SSBs tabell sank bruken fra 2025 til 2026
 
 I alle aldersgrupper fra 25 år og oppover hadde minst 93 prosent fullført skattemeldingen digitalt i 2026. Blant 16–24-åringene var andelen 78 prosent.
 
-![Søylediagram over De yngste skiller seg ut: Skattemeldingen: Seksten til tjuefire år: 78 %, Tjuefem til trettifire år: 94 %, Trettifem til førtifire år: 93 %, Førtifem til femtifire år: 93 %, Femtifem til sekstifire år: 93 %, Sekstifem til syttifire år: 93 %, Syttifem til syttini år: 96 %.](./graf-2.svg)
+![Stolpediagram over De yngste skiller seg ut: Skattemeldingen: Seksten til tjuefire år: 78 %, Tjuefem til trettifire år: 94 %, Trettifem til førtifire år: 93 %, Førtifem til femtifire år: 93 %, Femtifem til sekstifire år: 93 %, Sekstifem til syttifire år: 93 %, Syttifem til syttini år: 96 %.](./graf-2.svg)
 *Andel som selv har fullført, redigert eller godkjent skattemeldingen på nett eller i app, etter alder, 2026. Kilde: SSB, tabell 11004.*
 
 For søknader om ytelser eller rettigheter er mønsteret motsatt: 55 prosent av 16–24-åringene hadde søkt om ytelser på nett, mot 22 prosent av 65–74-åringene og 5 prosent av dem mellom 75 og 79 år.

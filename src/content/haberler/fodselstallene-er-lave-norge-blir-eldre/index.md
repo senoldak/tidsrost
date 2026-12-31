@@ -52,7 +52,7 @@ Ved inngangen til 2026 hadde Norge 5 627 400 innbyggere. Av disse var 959 633 pe
 
 I SSBs hovedalternativ vokser folketallet til 6 214 071 i 2050. Da ventes gruppen på 67 år og over å telle 1 425 792 personer, eller 22,9 prosent av befolkningen, mens antallet over 80 år mer enn dobles til 588 212. De over 80 år vil dermed utgjøre 9,5 prosent av befolkningen i 2050 og 10,8 prosent i 2060. Andelen barn og unge under 20 år går ned fra 22,0 prosent i 2026 til 20,0 prosent i 2050.
 
-![Prikkdiagram over De eldre blir flere enn de unge: i 2026: Barn og unge: 22,0 %, Eldre: 17,1 %, De eldste: 5,1 %; i 2050: Barn og unge: 20,0 %, Eldre: 22,9 %, De eldste: 9,5 %.](./graf-3.svg)
+![Helningsdiagram over De eldre blir flere enn de unge: i 2026: Barn og unge: 22,0 %, Eldre: 17,1 %, De eldste: 5,1 %; i 2050: Barn og unge: 20,0 %, Eldre: 22,9 %, De eldste: 9,5 %.](./graf-3.svg)
 *Barn og unge: under 20 år. Eldre: 67 år og over. De eldste: 80 år og over (inngår også i gruppen 67 år og over). Tallet for 2026 er befolkningen 1. januar 2026, tallet for 2050 SSBs hovedalternativ. Kilde: SSB, tabell 14740.*
 
 I 2032 passerer Norge en demografisk milepæl på landsbasis: Da vil det for første gang være flere innbyggere over 65 år enn barn og unge under 20 år. I Innlandet, Telemark, Vestfold, Nordland og Troms har dette skiftet allerede funnet sted, mens Oslo ventes å passere det innen 2046.

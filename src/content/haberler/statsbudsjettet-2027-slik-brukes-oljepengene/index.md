@@ -43,7 +43,7 @@ Utenom lånetransaksjoner er statens samlede utgifter i 2027 anslått til 2 322 
 
 Folketrygden er den største utgiftsposten med 794,1 milliarder kroner, der alderspensjonene alene utgjør 378,2 milliarder. Deretter følger rammetilskuddene til kommuner og fylkeskommuner (277,6 milliarder kroner), de regionale helseforetakene (250,4 milliarder) og samferdsel (99,9 milliarder).
 
-![Tabell over Folketrygden er den klart største posten: Utgifter: Folketrygden: 794,1 milliarder kroner, Rammetilskudd til kommunesektoren: 277,6 milliarder kroner, Regionale helseforetak: 250,4 milliarder kroner, Samferdsel: 99,9 milliarder kroner, Høyere utdanning og forskning: 68,6 milliarder kroner, Bistand: 53,4 milliarder kroner, Politi og påtalemyndighet: 33,6 milliarder kroner, Jordbruksavtalen: 33,4 milliarder kroner, Barnetrygd og kontantstøtte: 30,8 milliarder kroner, Renter på statsgjeld: 24,4 milliarder kroner.](./graf-2.svg)
+![Stolpediagram over Folketrygden er den klart største posten: Utgifter: Folketrygden: 794,1 milliarder kroner, Rammetilskudd til kommunesektoren: 277,6 milliarder kroner, Regionale helseforetak: 250,4 milliarder kroner, Samferdsel: 99,9 milliarder kroner, Høyere utdanning og forskning: 68,6 milliarder kroner, Bistand: 53,4 milliarder kroner, Politi og påtalemyndighet: 33,6 milliarder kroner, Jordbruksavtalen: 33,4 milliarder kroner, Barnetrygd og kontantstøtte: 30,8 milliarder kroner, Renter på statsgjeld: 24,4 milliarder kroner.](./graf-2.svg)
 *Utvalgte utgiftsposter i statsbudsjettet 2027, milliarder kroner, utenom lånetransaksjoner og petroleumsvirksomheten. Samlede utgifter utenom petroleum er 2 286,8 milliarder kroner. Kilde: Finansdepartementet, Statsbudsjettet 2027, tabell 1.*
 
 ## Hva som endres

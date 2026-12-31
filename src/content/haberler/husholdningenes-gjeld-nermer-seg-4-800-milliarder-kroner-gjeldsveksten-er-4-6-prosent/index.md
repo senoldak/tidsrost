@@ -39,7 +39,7 @@ Gjeldsveksten er lavere enn for ti år siden. Fra 2010 til 2017 lå tolvmåneder
 
 Den samlede innenlandske lånegjelden til publikum var 8 048 milliarder kroner i august 2026, og husholdningene sto for 59,5 prosent av den. For ikke-finansielle foretak økte gjeldsveksten fra 2,0 til 4,8 prosent siste år. For kommuneforvaltningen falt den fra 8,3 til 3,0 prosent.
 
-![Prikkdiagram over Foretakenes gjeldsvekst økte mest: i 2025: Publikum i alt: 4,0 %, Husholdninger: 4,3 %, Foretak: 2,0 %, Kommunene: 8,3 %; i 2026: Publikum i alt: 4,5 %, Husholdninger: 4,6 %, Foretak: 4,8 %, Kommunene: 3,0 %.](./graf-3.svg)
+![Helningsdiagram over Foretakenes gjeldsvekst økte mest: i 2025: Publikum i alt: 4,0 %, Husholdninger: 4,3 %, Foretak: 2,0 %, Kommunene: 8,3 %; i 2026: Publikum i alt: 4,5 %, Husholdninger: 4,6 %, Foretak: 4,8 %, Kommunene: 3,0 %.](./graf-3.svg)
 *Tolvmånedersvekst i innenlandsk lånegjeld etter låntakersektor, august 2025 og august 2026. Kilde: SSB, tabell 11599.*
 
 | Sektor | Gjeld, mrd. kroner | Vekst siste 12 mnd. |

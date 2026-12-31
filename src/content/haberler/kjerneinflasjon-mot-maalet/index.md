@@ -83,7 +83,7 @@ Hvilket mål vi velger, påvirker også forskjellen fra 2 prosent. I september 2
 
 Gjennom hele saken har vi holdt oss til målte tall. Det finnes likevel en offentlig fremskriving av tallet, og den er Norges Banks, ikke vår. I Pengepolitisk rapport fra september 2026, publisert 24. september 2026, anslår Norges Bank at KPI-JAE blir 3,0 prosent i 2026, 2,7 prosent i 2027, 2,4 prosent i 2028 og 2,1 prosent i 2029.
 
-![Søylediagram over Norges Banks anslag for KPI-JAE faller fra 3,0 prosent til 2,1 prosent: Anslag: 3,0 % i 2026, 2,7 % i 2027, 2,4 % i 2028, 2,1 % i 2029, Mål: 2,0 %.](./graf-4.svg)
+![Stolpediagram over Norges Banks anslag for KPI-JAE faller fra 3,0 prosent til 2,1 prosent: Anslag: 3,0 % i 2026, 2,7 % i 2027, 2,4 % i 2028, 2,1 % i 2029, Mål: 2,0 %.](./graf-4.svg)
 *KPI-JAE, anslag i Pengepolitisk rapport fra september 2026, prosent. Kilde: Norges Bank, Finansdepartementet.*
 
 Regnet mekanisk fra dette anslaget er forskjellen fra 2 prosent 0,7 prosentpoeng i 2027, 0,4 prosentpoeng i 2028, og 0,1 prosentpoeng i 2029. Forskjellen er vår beregning, ikke Norges Banks. Anslaget for KPI er 3,3 prosent i 2026 og 2,6 prosent i 2027.

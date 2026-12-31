@@ -28,7 +28,7 @@ En liste uten fast lege betyr at kommunen ikke har avtale med en fast lege for d
 
 Går vi tilbake til 2015, sto bare 30 985 personer på lister uten fast lege, ifølge SSB. Deretter steg tallet hvert år unntatt 2017, før det nådde en topp på 213 173 i 2022 – hele 3,9 prosent av listeinnbyggerne. Siden har utviklingen snudd og falt tre år på rad, til 117 899 i 2025.
 
-![Tabell over Toppen kom i: Uten fast lege: 30 985 i 2015, 45 134 i 2016, 36 218 i 2017, 54 098 i 2018, 75 539 i 2019, 107 595 i 2020, 138 453 i 2021, 213 173 i 2022, 206 772 i 2023, 163 030 i 2024, 117 899 i 2025.](./graf-2.svg)
+![Linjediagram over Toppen kom i 2022: Uten fast lege: 30 985 i 2015, 45 134 i 2016, 36 218 i 2017, 54 098 i 2018, 75 539 i 2019, 107 595 i 2020, 138 453 i 2021, 213 173 i 2022, 206 772 i 2023, 163 030 i 2024, 117 899 i 2025.](./graf-2.svg)
 *Personer på fastlegeliste uten fast lege, 2015–2025. Kilde: SSB, tabell 12005.*
 
 Antallet ubesatte lister følger samme kurve. SSB registrerte 321 slike lister i 2022 og 197 i 2025, mens Helsedirektoratet teller 179 i mai 2026.
@@ -50,7 +50,7 @@ Bak bedringen ligger sterk vekst i antall fastleger. Fra 4 858 leger i 2019 økt
 
 Samtidig har legene færre pasienter hver. Ifølge SSB falt gjennomsnittlig listelengde fra 1 128 i 2015 til 958 i 2025, en nedgang på 170, eller 15,1 prosent. Listelengden avtales individuelt mellom fastlegen og kommunen.
 
-![Tabell over Kortere lister hvert år: Listelengde: 1 128 i 2015, 1 120 i 2016, 1 106 i 2017, 1 097 i 2018, 1 084 i 2019, 1 068 i 2020, 1 057 i 2021, 1 033 i 2022, 1 005 i 2023, 977 i 2024, 958 i 2025.](./graf-3.svg)
+![Linjediagram over Kortere lister hvert år: Listelengde: 1 128 i 2015, 1 120 i 2016, 1 106 i 2017, 1 097 i 2018, 1 084 i 2019, 1 068 i 2020, 1 057 i 2021, 1 033 i 2022, 1 005 i 2023, 977 i 2024, 958 i 2025.](./graf-3.svg)
 *Gjennomsnittlig listelengde (personer per fastlegeliste), 2015–2025. Kilde: SSB, tabell 12005.*
 
 I et lengre perspektiv økte antallet fastleger med 2 020, eller 54 prosent, fra 2002 til 2025, mens folketallet økte med 24 prosent, ifølge SSB. Antall innbyggere per fastlege gikk ned fra 1 222 til 978.
