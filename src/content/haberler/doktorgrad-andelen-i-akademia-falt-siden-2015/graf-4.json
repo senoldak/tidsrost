@@ -1,0 +1,58 @@
+{
+ "tittel": "Akademias andel faller mindre blant dem som fortsatt er i sektorene",
+ "under": "Andel av hele gruppen og av de tre sektorene samlet, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "baand",
+ "serier": [
+  {
+   "navn": "Andel av hele gruppen – Andel av de tre sektorene",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 35,
+     "y2": 46.1
+    },
+    {
+     "x": "2018",
+     "y": 32,
+     "y2": 46.4
+    },
+    {
+     "x": "2021",
+     "y": 29,
+     "y2": 44.6
+    },
+    {
+     "x": "2024",
+     "y": 25,
+     "y2": 41.7
+    }
+   ]
+  },
+  {
+   "navn": "Andel av de tre sektorene",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 46.1
+    },
+    {
+     "x": "2018",
+     "y": 46.4
+    },
+    {
+     "x": "2021",
+     "y": 44.6
+    },
+    {
+     "x": "2024",
+     "y": 41.7
+    }
+   ]
+  }
+ ]
+}

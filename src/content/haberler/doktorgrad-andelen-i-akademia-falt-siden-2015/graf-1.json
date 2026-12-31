@@ -1,0 +1,101 @@
+{
+ "tittel": "Akademias andel sank ved hver måling, mens flere sto utenfor",
+ "under": "Andel av dem som hadde doktorgrad, utvalgte kategorier, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "sesong",
+ "serier": [
+  {
+   "navn": "Akademia",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 35
+    },
+    {
+     "x": "2018",
+     "y": 32
+    },
+    {
+     "x": "2021",
+     "y": 29
+    },
+    {
+     "x": "2024",
+     "y": 25
+    }
+   ]
+  },
+  {
+   "navn": "Privat sektor",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 30
+    },
+    {
+     "x": "2018",
+     "y": 26
+    },
+    {
+     "x": "2021",
+     "y": 25
+    },
+    {
+     "x": "2024",
+     "y": 24
+    }
+   ]
+  },
+  {
+   "navn": "Utlandet/ukjent",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 12
+    },
+    {
+     "x": "2018",
+     "y": 17
+    },
+    {
+     "x": "2021",
+     "y": 18
+    },
+    {
+     "x": "2024",
+     "y": 19
+    }
+   ]
+  },
+  {
+   "navn": "Varig utenfor",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 5
+    },
+    {
+     "x": "2018",
+     "y": 8
+    },
+    {
+     "x": "2021",
+     "y": 10
+    },
+    {
+     "x": "2024",
+     "y": 14
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Akademia"
+  ]
+ }
+}

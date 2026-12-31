@@ -1,0 +1,42 @@
+{
+ "tittel": "Størst nedgang i akademia og størst vekst for varig utenfor",
+ "under": "Endring i andel fra 2015 til 2024, prosentpoeng",
+ "enhet": "Endring i andel fra 2015 til 2024, prosentpoeng",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Akademia",
+     "y": -10
+    },
+    {
+     "x": "Privat sektor",
+     "y": -6
+    },
+    {
+     "x": "Offentlig sektor",
+     "y": 0
+    },
+    {
+     "x": "Utlandet/ukjent",
+     "y": 7
+    },
+    {
+     "x": "Varig utenfor",
+     "y": 9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Akademia"
+  ]
+ }
+}

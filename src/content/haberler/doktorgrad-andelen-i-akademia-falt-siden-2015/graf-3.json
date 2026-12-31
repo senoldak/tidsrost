@@ -1,0 +1,42 @@
+{
+ "tittel": "Flertallet fra akademia var fortsatt der, og pensjon var vanligste vei ut",
+ "under": "Status i 2024 for dem som var i akademia i 2015, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Fortsatt i akademia",
+     "y": 63
+    },
+    {
+     "x": "Pensjon",
+     "y": 11
+    },
+    {
+     "x": "Offentlig sektor",
+     "y": 8
+    },
+    {
+     "x": "Utlandet",
+     "y": 6
+    },
+    {
+     "x": "Privat sektor",
+     "y": 6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Fortsatt i akademia"
+  ]
+ }
+}

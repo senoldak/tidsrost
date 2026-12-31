@@ -1,0 +1,43 @@
+{
+ "tittel": "Flere forskere og faglig ansatte med doktorgrad i begge sektorer",
+ "under": "Forskere med doktorgrad i universitets-, høgskole- og instituttsektoren, personer",
+ "enhet": "Forskere med doktorgrad i universitets-, høgskole- og instituttsektoren, personer",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "UH-sektoren",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 11620
+    },
+    {
+     "x": "2024",
+     "y": 16271
+    }
+   ]
+  },
+  {
+   "navn": "Instituttsektoren",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 4350
+    },
+    {
+     "x": "2024",
+     "y": 5738
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "UH-sektoren"
+  ]
+ }
+}
