@@ -1,0 +1,34 @@
+{
+ "tittel": "Bare offentlig sektor fikk flere personer",
+ "under": "Endring i antall personer i sektoren fra 2015 til 2024, innenfor hvert karrieremønster",
+ "enhet": "Endring i antall personer i sektoren fra 2015 til 2024, innenfor hvert karrieremønster",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Nettoendring",
+   "punkter": [
+    {
+     "x": "Privat sektor",
+     "y": -967
+    },
+    {
+     "x": "Offentlig sektor",
+     "y": 6094
+    },
+    {
+     "x": "Akademia",
+     "y": -401
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Offentlig sektor"
+  ]
+ }
+}

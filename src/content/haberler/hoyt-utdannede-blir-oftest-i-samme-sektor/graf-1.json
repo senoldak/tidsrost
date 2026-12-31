@@ -1,0 +1,50 @@
+{
+ "tittel": "Privat sektor er det største karrieremønsteret",
+ "under": "Andel av personene i hvert karrieremønster 2015–2024, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "tre",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Privat sektor",
+     "y": 37.3
+    },
+    {
+     "x": "Offentlig sektor",
+     "y": 22.1
+    },
+    {
+     "x": "Akademia",
+     "y": 7.1
+    },
+    {
+     "x": "Utlandet",
+     "y": 11.2
+    },
+    {
+     "x": "Selvstendig",
+     "y": 6.4
+    },
+    {
+     "x": "Varig utenfor, eldre",
+     "y": 12.5
+    },
+    {
+     "x": "Fra aktiv til utenfor",
+     "y": 3.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Privat sektor"
+  ]
+ }
+}

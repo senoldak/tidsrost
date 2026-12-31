@@ -1,0 +1,33 @@
+{
+ "tittel": "Sektorbytte var vanligst i begge ender av lønnsveksten",
+ "under": "Andel som byttet sektor 2015–2024 etter reallønnsvekst, lønnstakere med positiv lønn i 2015 og 2024, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "piksel",
+ "serier": [
+  {
+   "navn": "Byttet sektor",
+   "punkter": [
+    {
+     "x": "Negativ",
+     "y": 17.4
+    },
+    {
+     "x": "Lav",
+     "y": 10.9
+    },
+    {
+     "x": "Middels",
+     "y": 15
+    },
+    {
+     "x": "Høy",
+     "y": 18.9
+    }
+   ]
+  }
+ ]
+}

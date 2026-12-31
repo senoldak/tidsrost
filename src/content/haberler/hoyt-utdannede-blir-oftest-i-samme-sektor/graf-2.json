@@ -1,0 +1,47 @@
+{
+ "tittel": "Stabiliteten er størst i offentlig sektor",
+ "under": "Andel i samme tilstand ved alle fire målingene 2015–2024, seks karrieremønstre, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Stabile",
+   "punkter": [
+    {
+     "x": "Offentlig sektor",
+     "y": 72
+    },
+    {
+     "x": "Privat sektor",
+     "y": 67.4
+    },
+    {
+     "x": "Varig utenfor, eldre",
+     "y": 58.9
+    },
+    {
+     "x": "Akademia",
+     "y": 55.3
+    },
+    {
+     "x": "Selvstendig",
+     "y": 43.1
+    },
+    {
+     "x": "Utlandet",
+     "y": 34.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Offentlig sektor"
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "tittel": "De største andelene ble i sektoren de startet i",
+ "under": "Startsektor (rader) og tilstand ved slutten (kolonner) 2015–2024, prosent av dem i hvert karrieremønster som startet i sektoren",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Privat",
+   "punkter": [
+    {
+     "x": "Privat",
+     "y": 85.2
+    },
+    {
+     "x": "Offentlig",
+     "y": 5.9
+    },
+    {
+     "x": "Akademia",
+     "y": 0.6
+    },
+    {
+     "x": "Selvstendig",
+     "y": 1.4
+    }
+   ]
+  },
+  {
+   "navn": "Offentlig",
+   "punkter": [
+    {
+     "x": "Privat",
+     "y": 4.4
+    },
+    {
+     "x": "Offentlig",
+     "y": 91.5
+    },
+    {
+     "x": "Akademia",
+     "y": 1.7
+    },
+    {
+     "x": "Selvstendig",
+     "y": 2.1
+    }
+   ]
+  },
+  {
+   "navn": "Akademia",
+   "punkter": [
+    {
+     "x": "Privat",
+     "y": 3.7
+    },
+    {
+     "x": "Offentlig",
+     "y": 10.4
+    },
+    {
+     "x": "Akademia",
+     "y": 76.5
+    },
+    {
+     "x": "Selvstendig",
+     "y": 2.9
+    }
+   ]
+  }
+ ]
+}
