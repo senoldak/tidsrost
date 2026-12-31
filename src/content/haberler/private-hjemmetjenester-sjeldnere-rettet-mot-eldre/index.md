@@ -24,7 +24,7 @@ Av de private virksomhetene i hjemmetjenesten var 56,8 prosent rettet mot utvikl
 
 Også hos kommunene er utviklingshemming den største av målgruppene, men avstanden ned til eldre og demens er kortere. Blant de kommunale virksomhetene var 43,6 prosent rettet mot utviklingshemming og 13,5 prosent mot eldre og demens, ifølge rapporten.
 
-Den lave andelen for eldre kan lett misforstås. Blant dem som får hjelp hjemme, er eldre ingen liten gruppe: Vi har regnet ut at 53,0 prosent av brukerne av hjemmetjenester i 2025 var i alderen 67–79 år eller eldre. Rapporten teller noe annet, nemlig virksomheter, sortert etter hvem de selv oppgir at tjenestene er rettet mot.
+Den lave andelen for eldre kan lett misforstås. Blant dem som får hjelp hjemme, er eldre ingen liten gruppe: Vi har regnet ut at 53,0 prosent av brukerne av hjemmetjenester i 2025 var 67 år eller eldre. Rapporten teller noe annet, nemlig virksomheter, sortert etter hvem de selv oppgir at tjenestene er rettet mot.
 
 ## Private er oftere rettet mot utviklingshemming
 
@@ -101,7 +101,7 @@ Inndelingen har regler som påvirker hvor virksomhetene havner. Hver virksomhet 
 
 Om selve inndelingen heter det i rapporten at «klassifiseringen bygger på virksomhetenes rapportering av hvilke målgrupper tjenestene er rettet mot, og ikke på antall brukere eller omfanget av tjenestene innen de ulike målgruppene».
 
-Hvor mange av brukerne som er eldre, går fram av en annen statistikk. Hjemmetjenesten hadde 218 701 brukere i 2024, og 51,9 prosent av dem var i alderen 67–79 år eller eldre. Samme år var 458 av virksomhetene rettet særskilt mot eldre og demens. Virksomheter med eldre og demens som målgruppe er altså en langt mindre del av virksomhetene enn de eldre er av brukerne.
+Hvor mange av brukerne som er eldre, går fram av en annen statistikk. Hjemmetjenesten hadde 218 701 brukere i 2024, og 51,9 prosent av dem var 67 år eller eldre. Samme år var 458 av virksomhetene rettet særskilt mot eldre og demens. Virksomheter med eldre og demens som målgruppe er altså en langt mindre del av virksomhetene enn de eldre er av brukerne.
 
 Brukerstatistikken skiller ikke mellom kommunale og private tjenester, og derfor lar det seg ikke lese ut av disse kildene hvor stor del av de eldre som får hjelp av private. Aldersutviklingen i hele befolkningen er omtalt i artikkelen om [fødselstallene og andelen eldre](/artikkel/fodselstallene-er-lave-norge-blir-eldre/).
 
@@ -115,7 +115,7 @@ I SSBs rapport om private aktører i hjemmetjenesten har vi lest sidene med tabe
 
 Forskjeller i prosentpoeng er privat andel minus kommunal andel. Den private andelen av årsverkene er private årsverk delt på alle årsverk i samme målgruppe. Forholdet mellom gjennomsnittene er det private snittet delt på det kommunale. Resultatene er rundet av til én desimal.
 
-Andelen eldre brukere er antallet brukere som var enten 67–79 år eller enda eldre, delt på alle brukere av hjemmetjenester i Statistikkbanken. Forklaringene av boligbase, enetiltak, BPA og samlemålgruppe er hentet fra SSBs rapport om hjemmetjenestens målgrupper og organisering, publisert 9. mars 2026.
+Andelen eldre brukere er antallet brukere som var 67 år eller eldre, delt på alle brukere av hjemmetjenester i Statistikkbanken. Forklaringene av boligbase, enetiltak, BPA og samlemålgruppe er hentet fra SSBs rapport om hjemmetjenestens målgrupper og organisering, publisert 9. mars 2026.
 
 ## Kilder
 
