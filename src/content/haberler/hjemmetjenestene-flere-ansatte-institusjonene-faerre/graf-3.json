@@ -1,0 +1,43 @@
+{
+ "tittel": "En større del av de ansatte arbeider i hjemmetjenestene",
+ "under": "Andel av ansatte i hjemmetjenester og institusjon samlet, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Hjemmetjenester",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 54.5
+    },
+    {
+     "x": "2025",
+     "y": 60.8
+    }
+   ]
+  },
+  {
+   "navn": "Institusjon",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 45.5
+    },
+    {
+     "x": "2025",
+     "y": 39.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hjemmetjenester"
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "tittel": "Private har en større del i hjemmetjenestene enn på institusjon",
+ "under": "Andel ansatte i private virksomheter i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Privat andel",
+   "punkter": [
+    {
+     "x": "Helsetjenester",
+     "y": 24.3
+    },
+    {
+     "x": "Hjemmetjenester",
+     "y": 14.1
+    },
+    {
+     "x": "Sykehus",
+     "y": 9.1
+    },
+    {
+     "x": "Institusjon",
+     "y": 7.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hjemmetjenester"
+  ]
+ }
+}

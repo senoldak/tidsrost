@@ -1,0 +1,61 @@
+{
+ "tittel": "Institusjonene har fått færre brukere",
+ "under": "Brukere av institusjonstjenester, alle aldre",
+ "enhet": "Brukere av institusjonstjenester, alle aldre",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Brukere",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 46396
+    },
+    {
+     "x": "2016",
+     "y": 46512
+    },
+    {
+     "x": "2017",
+     "y": 46143
+    },
+    {
+     "x": "2018",
+     "y": 44893
+    },
+    {
+     "x": "2019",
+     "y": 45138
+    },
+    {
+     "x": "2020",
+     "y": 43626
+    },
+    {
+     "x": "2021",
+     "y": 43751
+    },
+    {
+     "x": "2022",
+     "y": 43658
+    },
+    {
+     "x": "2023",
+     "y": 44022
+    },
+    {
+     "x": "2024",
+     "y": 43592
+    },
+    {
+     "x": "2025",
+     "y": 43338
+    }
+   ]
+  }
+ ]
+}

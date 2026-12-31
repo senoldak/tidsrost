@@ -1,0 +1,78 @@
+{
+ "tittel": "Etter 2023 har de yngre brukerne blitt færre, de eldste flere",
+ "under": "Brukere av hjemmetjenester per 31. desember, etter alder",
+ "enhet": "Brukere av hjemmetjenester per 31. desember, etter alder",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "trendpanel",
+ "serier": [
+  {
+   "navn": "0–66 år",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 99764
+    },
+    {
+     "x": "2020",
+     "y": 101219
+    },
+    {
+     "x": "2021",
+     "y": 104794
+    },
+    {
+     "x": "2022",
+     "y": 105986
+    },
+    {
+     "x": "2023",
+     "y": 107845
+    },
+    {
+     "x": "2024",
+     "y": 105231
+    },
+    {
+     "x": "2025",
+     "y": 100332
+    }
+   ]
+  },
+  {
+   "navn": "80 år og over",
+   "punkter": [
+    {
+     "x": "2019",
+     "y": 69239
+    },
+    {
+     "x": "2020",
+     "y": 68296
+    },
+    {
+     "x": "2021",
+     "y": 68611
+    },
+    {
+     "x": "2022",
+     "y": 68303
+    },
+    {
+     "x": "2023",
+     "y": 69078
+    },
+    {
+     "x": "2024",
+     "y": 70122
+    },
+    {
+     "x": "2025",
+     "y": 70662
+    }
+   ]
+  }
+ ]
+}

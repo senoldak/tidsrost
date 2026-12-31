@@ -1,0 +1,42 @@
+{
+ "tittel": "Bare institusjonene har færre ansatte enn før",
+ "under": "Endring i antall ansatte 2015–2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Helsetjenester",
+     "y": 33.2
+    },
+    {
+     "x": "Hjemmetjenester",
+     "y": 25.3
+    },
+    {
+     "x": "Sykehus",
+     "y": 14.3
+    },
+    {
+     "x": "Øvrige næringer",
+     "y": 11.7
+    },
+    {
+     "x": "Institusjon",
+     "y": -3.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Institusjon"
+  ]
+ }
+}
