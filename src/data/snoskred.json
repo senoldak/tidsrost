@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-31T07:03:31.822Z",
+  "hentet": "2026-12-31T09:05:32.359Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -32,8 +32,8 @@
       "dager": [
         {
           "dato": "2026-12-31",
-          "nivaa": 1,
-          "tekst": "Det er stort sett lite snø i regionen, men vær forsiktig i leområder som samler fokksnø. Husk at også små skred kan få store konsekvenser pga. oppstikkende stein."
+          "nivaa": 2,
+          "tekst": "Skredfaren øker langs kysten utover dagen. En skikjører kan lett løse ut skred i områder med fersk fokksnø."
         },
         {
           "dato": "2027-01-01",
@@ -49,8 +49,8 @@
       "dager": [
         {
           "dato": "2026-12-31",
-          "nivaa": 1,
-          "tekst": "Det er generelt lite snø og stabile forhold, men vær varsom i terreng som har samlet fokksnø. Husk at små skred kan få konsekvenser pga. mye oppstikkende stein."
+          "nivaa": 2,
+          "tekst": "Skredfaren øker utover dagen, særlig i ytre strøk rundt Sørøya og Kvaløya. En skikjører kan lett løse ut skred i områder med fersk fokksnø. Vær også oppmerksom på eldre fokksnøflak i andre himmelretninger."
         },
         {
           "dato": "2027-01-01",
@@ -390,7 +390,7 @@
         {
           "dato": "2026-12-31",
           "nivaa": 2,
-          "tekst": "Vær varsom i terreng som har samlet fersk fokksnø. Skred er lettest å løse ut der snødekket er tynt og mykt."
+          "tekst": "Vær varsom i terreng hvor med myke flak av vindtransportert snø. Skred er lettest å løse ut der snødekket er tynt og mykt."
         },
         {
           "dato": "2027-01-01",
@@ -407,7 +407,7 @@
         {
           "dato": "2026-12-31",
           "nivaa": 2,
-          "tekst": "Vær varsom i terreng som har samla fokksnø. Skred er lettest å løse ut der fokksnølaget er tynt eller mykt."
+          "tekst": "Vær varsom i terreng som har samla myke flak av vindtransportert snø. Skred er lettest å løse ut der flakene er tynne eller myke."
         },
         {
           "dato": "2027-01-01",
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-30T23:04:15.471Z"
+  "endret": "2026-12-31T09:05:32.359Z"
 }
