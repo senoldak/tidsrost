@@ -1,0 +1,69 @@
+{
+ "tittel": "Helsefagarbeidernes andel gikk ned både hjemme og på institusjon",
+ "under": "Prosent av alle ansatte i tjenesteområdet, pleie og omsorg i kommunene",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Ufaglærte, institusjon",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 26.9
+    },
+    {
+     "x": "2025",
+     "y": 29.1
+    }
+   ]
+  },
+  {
+   "navn": "Ufaglærte, hjemme",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 33.1
+    },
+    {
+     "x": "2025",
+     "y": 33.6
+    }
+   ]
+  },
+  {
+   "navn": "Helsefag, institusjon",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 42.7
+    },
+    {
+     "x": "2025",
+     "y": 40.4
+    }
+   ]
+  },
+  {
+   "navn": "Helsefag, hjemme",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 37.4
+    },
+    {
+     "x": "2025",
+     "y": 33.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Helsefag, hjemme"
+  ]
+ }
+}

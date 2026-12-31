@@ -1,0 +1,35 @@
+{
+ "tittel": "Tallet på helsefagarbeidere vokste langt saktere enn staben",
+ "under": "Prosentvis endring i antall ansatte fra 2015 til 2025, kommunale helse- og omsorgstjenester og sykehus",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Alle ansatte",
+     "y": 14.9
+    },
+    {
+     "x": "Ufaglærte",
+     "y": 17.6
+    },
+    {
+     "x": "Helsefagarbeidere",
+     "y": 1.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Helsefagarbeidere"
+  ]
+ }
+}

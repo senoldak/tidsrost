@@ -1,0 +1,65 @@
+{
+ "tittel": "Blant fire yrker tok ufaglærte større plass og helsefagarbeidere mindre",
+ "under": "Prosent av sykepleiere, vernepleiere, helsefagarbeidere og ufaglærte, ikke av alle ansatte",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "smaa",
+ "serier": [
+  {
+   "navn": "Helsefagarbeidere",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 35.1
+    },
+    {
+     "x": "2025",
+     "y": 32.1
+    }
+   ]
+  },
+  {
+   "navn": "Ufaglærte",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 25.9
+    },
+    {
+     "x": "2025",
+     "y": 27.4
+    }
+   ]
+  },
+  {
+   "navn": "Sykepleiere",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 34.6
+    },
+    {
+     "x": "2025",
+     "y": 34.6
+    }
+   ]
+  },
+  {
+   "navn": "Vernepleiere",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 4.4
+    },
+    {
+     "x": "2025",
+     "y": 5.9
+    }
+   ]
+  }
+ ],
+ "bred": true
+}
