@@ -1,0 +1,51 @@
+{
+ "tittel": "De minste kommunene har høyest snitt, men lavest median",
+ "under": "Årsgebyr for avløp i 2025 etter folketall i kommunen, uten merverdiavgift, kroner",
+ "enhet": "Årsgebyr for avløp i 2025 etter folketall i kommunen, uten merverdiavgift, kroner",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Snitt",
+   "punkter": [
+    {
+     "x": "4 999 eller færre",
+     "y": 6626
+    },
+    {
+     "x": "5 000–19 999",
+     "y": 6471
+    },
+    {
+     "x": "20 000 eller flere",
+     "y": 6343
+    }
+   ]
+  },
+  {
+   "navn": "Median",
+   "punkter": [
+    {
+     "x": "4 999 eller færre",
+     "y": 6221
+    },
+    {
+     "x": "5 000–19 999",
+     "y": 6371
+    },
+    {
+     "x": "20 000 eller flere",
+     "y": 6300
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "4 999 eller færre"
+  ]
+ }
+}

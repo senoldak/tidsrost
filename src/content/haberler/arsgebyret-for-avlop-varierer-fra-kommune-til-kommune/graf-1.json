@@ -1,0 +1,147 @@
+{
+ "tittel": "Lillestrøm går forbi Drammen og får høyest avløpsgebyr blant de største",
+ "under": "Rangering av de ti største kommunene etter årsgebyr uten merverdiavgift, høyest øverst",
+ "enhet": "Rangering av de ti største kommunene etter årsgebyr uten merverdiavgift, høyest øverst",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "plassering",
+ "serier": [
+  {
+   "navn": "Oslo",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 4311
+    },
+    {
+     "x": "2026",
+     "y": 3803
+    }
+   ]
+  },
+  {
+   "navn": "Bergen",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 3715
+    },
+    {
+     "x": "2026",
+     "y": 3714
+    }
+   ]
+  },
+  {
+   "navn": "Trondheim",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 4331
+    },
+    {
+     "x": "2026",
+     "y": 4607
+    }
+   ]
+  },
+  {
+   "navn": "Stavanger",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 3846
+    },
+    {
+     "x": "2026",
+     "y": 3673
+    }
+   ]
+  },
+  {
+   "navn": "Bærum",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 5078
+    },
+    {
+     "x": "2026",
+     "y": 5078
+    }
+   ]
+  },
+  {
+   "navn": "Kristiansand",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 5418
+    },
+    {
+     "x": "2026",
+     "y": 4662
+    }
+   ]
+  },
+  {
+   "navn": "Drammen",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 8257
+    },
+    {
+     "x": "2026",
+     "y": 9167
+    }
+   ]
+  },
+  {
+   "navn": "Asker",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 6848
+    },
+    {
+     "x": "2026",
+     "y": 7090
+    }
+   ]
+  },
+  {
+   "navn": "Lillestrøm",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 8110
+    },
+    {
+     "x": "2026",
+     "y": 11198
+    }
+   ]
+  },
+  {
+   "navn": "Fredrikstad",
+   "punkter": [
+    {
+     "x": "2025",
+     "y": 7292
+    },
+    {
+     "x": "2026",
+     "y": 8451
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Lillestrøm"
+  ]
+ }
+}

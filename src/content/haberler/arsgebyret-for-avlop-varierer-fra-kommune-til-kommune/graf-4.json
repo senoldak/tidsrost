@@ -1,0 +1,38 @@
+{
+ "tittel": "Snittgebyret steg mest i mellomstore kommuner, klart mer enn konsumprisene",
+ "under": "Endring fra 2024 til 2025, prosent. Kommunene er gruppert etter folketall",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Endring",
+   "punkter": [
+    {
+     "x": "Minste",
+     "y": 9.1
+    },
+    {
+     "x": "Mellomstore",
+     "y": 9.7
+    },
+    {
+     "x": "Største",
+     "y": 3.7
+    },
+    {
+     "x": "Konsumpriser",
+     "y": 3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Mellomstore"
+  ]
+ }
+}

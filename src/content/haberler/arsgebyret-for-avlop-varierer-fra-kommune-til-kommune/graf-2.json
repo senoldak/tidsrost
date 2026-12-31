@@ -1,0 +1,79 @@
+{
+ "tittel": "Østfold har det høyeste snittgebyret for avløp og Troms det laveste",
+ "under": "Årsgebyr for avløp i 2026 etter fylke, uten merverdiavgift, kroner. Oslo er ikke med",
+ "enhet": "Årsgebyr for avløp i 2026 etter fylke, uten merverdiavgift, kroner. Oslo er ikke med",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Årsgebyr",
+   "punkter": [
+    {
+     "x": "Østfold",
+     "y": 10497
+    },
+    {
+     "x": "Buskerud",
+     "y": 8788
+    },
+    {
+     "x": "Innlandet",
+     "y": 8639
+    },
+    {
+     "x": "Akershus",
+     "y": 8386
+    },
+    {
+     "x": "Vestfold",
+     "y": 7856
+    },
+    {
+     "x": "Telemark",
+     "y": 7804
+    },
+    {
+     "x": "Agder",
+     "y": 7723
+    },
+    {
+     "x": "Trøndelag",
+     "y": 7183
+    },
+    {
+     "x": "Vestland",
+     "y": 5998
+    },
+    {
+     "x": "Rogaland",
+     "y": 5769
+    },
+    {
+     "x": "Nordland",
+     "y": 5330
+    },
+    {
+     "x": "Finnmark",
+     "y": 5264
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 5195
+    },
+    {
+     "x": "Troms",
+     "y": 5071
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Østfold"
+  ]
+ }
+}

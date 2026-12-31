@@ -1,0 +1,32 @@
+{
+ "tittel": "Over en lengre periode har gebyret økt mye mer enn konsumprisene",
+ "under": "Vekst i landstallet for årsgebyret og i konsumprisindeksen, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Årsgebyret",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "2016–2024",
+     "y": 59.8
+    }
+   ]
+  },
+  {
+   "navn": "Sammenlikning",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "Konsumprisindeksen",
+     "y": 29.1
+    }
+   ]
+  }
+ ]
+}
