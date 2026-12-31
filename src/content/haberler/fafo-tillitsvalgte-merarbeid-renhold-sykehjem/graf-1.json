@@ -1,0 +1,22 @@
+{
+ "tittel": "Finnmark kan få flere dager med veksling mellom frost og tining",
+ "under": "Anslått økning, opptil, i dager med nullgradspasseringer mot slutten av århundret ved høye utslipp",
+ "enhet": "Anslått økning, opptil, i dager med nullgradspasseringer mot slutten av århundret ved høye utslipp",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Ekspertutvalget om klimatilpasning"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Flere dager",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Opptil, Finnmark",
+     "y": 25
+    }
+   ]
+  }
+ ]
+}

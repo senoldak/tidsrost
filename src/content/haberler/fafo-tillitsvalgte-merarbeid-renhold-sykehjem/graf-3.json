@@ -1,0 +1,31 @@
+{
+ "tittel": "Det meste av varmebelastningen på jobb kan komme utenom hetebølgene",
+ "under": "Andel utenfor hetebølger, øvre anslag fra ILO gjengitt av Fafo, ikke norske tall",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Fafo"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Hetestress",
+     "y": 90
+    },
+    {
+     "x": "Varmeskader",
+     "y": 80
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Hetestress"
+  ]
+ }
+}

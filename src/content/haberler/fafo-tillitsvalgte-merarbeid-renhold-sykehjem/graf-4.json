@@ -1,0 +1,38 @@
+{
+ "tittel": "Helsefagarbeiderne er flest blant yrkene i sammenligningen",
+ "under": "Sysselsatte i alle næringer, 4. kvartal 2025",
+ "enhet": "Sysselsatte i alle næringer, 4. kvartal 2025",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Sysselsatte",
+   "punkter": [
+    {
+     "x": "Helsefagarbeidere",
+     "y": 94246
+    },
+    {
+     "x": "Andre pleiemedarbeidere",
+     "y": 69871
+    },
+    {
+     "x": "Sykepleiere",
+     "y": 60208
+    },
+    {
+     "x": "Renholdere i bedrifter",
+     "y": 56967
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Renholdere i bedrifter"
+  ]
+ }
+}

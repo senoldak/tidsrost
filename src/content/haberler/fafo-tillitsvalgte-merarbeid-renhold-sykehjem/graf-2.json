@@ -1,0 +1,61 @@
+{
+ "tittel": "Det har blitt færre beboere på sykehjem",
+ "under": "Beboere i sykehjem, hele landet, antall",
+ "enhet": "Beboere i sykehjem, hele landet, antall",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Beboere",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 40272
+    },
+    {
+     "x": "2016",
+     "y": 40028
+    },
+    {
+     "x": "2017",
+     "y": 39507
+    },
+    {
+     "x": "2018",
+     "y": 38643
+    },
+    {
+     "x": "2019",
+     "y": 39088
+    },
+    {
+     "x": "2020",
+     "y": 38218
+    },
+    {
+     "x": "2021",
+     "y": 38278
+    },
+    {
+     "x": "2022",
+     "y": 38213
+    },
+    {
+     "x": "2023",
+     "y": 37909
+    },
+    {
+     "x": "2024",
+     "y": 37395
+    },
+    {
+     "x": "2025",
+     "y": 37116
+    }
+   ]
+  }
+ ]
+}

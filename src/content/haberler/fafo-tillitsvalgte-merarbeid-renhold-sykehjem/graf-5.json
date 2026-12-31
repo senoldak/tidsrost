@@ -1,0 +1,35 @@
+{
+ "tittel": "Mer enn halvparten i hvert av yrkene arbeider deltid",
+ "under": "Andel deltidsansatte, egen beregning, 4. kvartal 2025",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Deltid",
+   "punkter": [
+    {
+     "x": "Andre pleiemedarbeidere",
+     "y": 81.8
+    },
+    {
+     "x": "Helsefagarbeidere",
+     "y": 59.3
+    },
+    {
+     "x": "Renholdere i bedrifter",
+     "y": 53.3
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Andre pleiemedarbeidere"
+  ]
+ }
+}
