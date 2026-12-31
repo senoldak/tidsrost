@@ -1,0 +1,29 @@
+{
+ "tittel": "De fleste hører til anlegg der rensekravene står som oppfylt",
+ "under": "Andel innbyggere tilknyttet store avløpsanlegg, prosent, 2025. «Oppfylt» omfatter også anlegg uten rensekrav",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Innbyggere",
+   "punkter": [
+    {
+     "x": "Oppfylt",
+     "y": 74.7
+    },
+    {
+     "x": "Ikke oppfylt",
+     "y": 21
+    },
+    {
+     "x": "Kan ikke vurderes",
+     "y": 4.5
+    }
+   ]
+  }
+ ]
+}

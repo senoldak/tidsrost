@@ -1,0 +1,79 @@
+{
+ "tittel": "Østfold og Trøndelag har de høyeste andelene uten oppfylte krav",
+ "under": "Andel tilknyttede innbyggere der rensekravene ikke var oppfylt, etter fylke unntatt Oslo, prosent, 2025",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Ikke oppfylt",
+   "punkter": [
+    {
+     "x": "Østfold",
+     "y": 63.4
+    },
+    {
+     "x": "Trøndelag",
+     "y": 53.2
+    },
+    {
+     "x": "Buskerud",
+     "y": 37.3
+    },
+    {
+     "x": "Finnmark",
+     "y": 28.7
+    },
+    {
+     "x": "Innlandet",
+     "y": 28.5
+    },
+    {
+     "x": "Rogaland",
+     "y": 21.9
+    },
+    {
+     "x": "Akershus",
+     "y": 19.7
+    },
+    {
+     "x": "Telemark",
+     "y": 19.5
+    },
+    {
+     "x": "Møre og Romsdal",
+     "y": 17.3
+    },
+    {
+     "x": "Vestfold",
+     "y": 11.6
+    },
+    {
+     "x": "Agder",
+     "y": 11.6
+    },
+    {
+     "x": "Troms",
+     "y": 10.5
+    },
+    {
+     "x": "Nordland",
+     "y": 9.2
+    },
+    {
+     "x": "Vestland",
+     "y": 7.3
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Østfold"
+  ]
+ }
+}

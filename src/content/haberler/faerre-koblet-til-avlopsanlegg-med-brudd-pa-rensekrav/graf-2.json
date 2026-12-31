@@ -1,0 +1,68 @@
+{
+ "tittel": "Andelen uten oppfylte krav endte på seriens laveste nivå",
+ "under": "Andel innbyggere tilknyttet store anlegg der rensekravene ikke er oppfylt, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Ikke oppfylt",
+   "punkter": [
+    {
+     "x": "2015",
+     "y": 32.6
+    },
+    {
+     "x": "2016",
+     "y": 32.9
+    },
+    {
+     "x": "2017",
+     "y": 33.7
+    },
+    {
+     "x": "2018",
+     "y": 32.4
+    },
+    {
+     "x": "2019",
+     "y": 58.1
+    },
+    {
+     "x": "2020",
+     "y": 53.6
+    },
+    {
+     "x": "2021",
+     "y": 25.3
+    },
+    {
+     "x": "2022",
+     "y": 25.6
+    },
+    {
+     "x": "2023",
+     "y": 22.9
+    },
+    {
+     "x": "2024",
+     "y": 24.3
+    },
+    {
+     "x": "2025",
+     "y": 21
+    }
+   ]
+  }
+ ],
+ "merknader": [
+  {
+   "type": "hendelse",
+   "x": "2019",
+   "tekst": "Toppen"
+  }
+ ]
+}

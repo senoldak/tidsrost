@@ -1,0 +1,53 @@
+{
+ "tittel": "Uvurderte utgjør en langt større del av anleggene enn av innbyggerne",
+ "under": "Fordeling av store avløpsanlegg og av tilknyttede innbyggere etter oppfyllelse av rensekrav, prosent, 2025",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Anlegg",
+   "punkter": [
+    {
+     "x": "Oppfylt",
+     "y": 54.3
+    },
+    {
+     "x": "Ikke oppfylt",
+     "y": 13.9
+    },
+    {
+     "x": "Kan ikke vurderes",
+     "y": 31.8
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Innbyggere",
+   "punkter": [
+    {
+     "x": "Oppfylt",
+     "y": 74.7
+    },
+    {
+     "x": "Ikke oppfylt",
+     "y": 21
+    },
+    {
+     "x": "Kan ikke vurderes",
+     "y": 4.5
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Kan ikke vurderes"
+  ]
+ }
+}
