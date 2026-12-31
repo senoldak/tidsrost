@@ -1,0 +1,1020 @@
+---
+// Yazar sayfasının gövdesi: renk bandında portre, ad ve künye; üç sütun hikâye; dört siteli gün ızgarası; imzalı kapanış;
+// yazılar için zaman yolu (her ay bir durak), arama ve liste. Dört sitede aynı dosya (finfolis, kifobu, jendume, tidsrost):
+// site yalnız renk ve yazı tipini verir (--yp-*, sayfanın kendi stilinde).
+// Geniş renk bantları marka kurallarından sahibinin onayladığı istisnadır (31.12.2026), yalnız bu sayfa için.
+// Metin sahibinindir (HAKKINDA), değiştirilmez. Satır içi stil yok (CSP). JS yoksa bütün yazılar düz liste kalır.
+import { aarsRutenett } from '../lib/aktivitet.mjs';
+import { kunyeParcalari } from '../lib/kunye.mjs';
+import yazarAktivite from '../lib/yazar-aktivite';
+import { ayAnahtari, dalga, duraklar, gorunenAylar, yukseklik } from '../lib/yazar-yolu.mjs';
+
+type SiteId = 'tidsrost' | 'jendume' | 'finfolis' | 'kifobu';
+interface Hakkinda {
+  kisisel: { etiket: string; adres: string };
+  bolumler: { baslik: string; paragraflar: string[] }[];
+  kapanis: string;
+}
+interface Yazi {
+  baslik: string;
+  ozet: string;
+  adres: string;
+  tur: string;
+  tarih: Date;
+  tarihMetni: string;
+}
+interface Props {
+  site: SiteId;
+  dil: 'tr' | 'en' | 'nb';
+  ad: string;
+  rol: string;
+  eposta?: string;
+  /** Yalnız sahibinin sayfasında: portre, kendi metni ve dört sitenin ızgarası. */
+  foto?: string;
+  hakkinda?: Hakkinda;
+  /** Yeniden eskiye. */
+  yazilar: Yazi[];
+  /** Izgarada bu sitenin günleri (varsayılan: yazilar). */
+  gunler?: Date[];
+}
+const { site, dil, ad, rol, eposta, foto, hakkinda, yazilar, gunler = yazilar.map((y) => y.tarih) } = Astro.props;
+
+const T = {
+  tr: {
+    etiket: 'tr-TR', saat: 'Europe/Istanbul', eposta: `${ad.split(' ')[0]}'a e-posta gönder`,
+    izgara: 'Dört sitede yayımlanan yazılar', izgaraEtiketi: 'Dört sitede yayımlanan yazıların gün gün dağılımı.', yilSec: 'Yıl seçin',
+    yazilar: 'Yazılar', ara: 'Yazılarda ara', aySec: 'Ay seçin', tumu: 'Tümü', bir: 'yazı', cok: 'yazı',
+    dahaFazla: 'Daha fazla göster', yok: 'Bu aramayla eşleşen yazı yok.', temizle: 'Temizle',
+  },
+  en: {
+    etiket: 'en-GB', saat: 'Europe/Istanbul', eposta: `Email ${ad.split(' ')[0]}`,
+    izgara: 'Published on four sites', izgaraEtiketi: 'Pieces published on the four sites, day by day.', yilSec: 'Choose year',
+    yazilar: 'Pieces', ara: 'Search pieces', aySec: 'Choose month', tumu: 'All', bir: 'piece', cok: 'pieces',
+    dahaFazla: 'Show more', yok: 'No pieces match this search.', temizle: 'Clear',
+  },
+  nb: {
+    etiket: 'nb-NO', saat: 'Europe/Oslo', eposta: `Send e-post til ${ad.split(' ')[0]}`,
+    izgara: 'Publisert på fire nettsteder', izgaraEtiketi: 'Saker publisert på de fire nettstedene, dag for dag.', yilSec: 'Velg år',
+    yazilar: 'Saker', ara: 'Søk i sakene', aySec: 'Velg måned', tumu: 'Alle', bir: 'sak', cok: 'saker',
+    dahaFazla: 'Vis flere', yok: 'Ingen saker passer til søket.', temizle: 'Nullstill',
+  },
+}[dil];
+
+const bas = (s: string) => s.charAt(0).toLocaleUpperCase(T.etiket) + s.slice(1);
+const utc = (gun: string) => new Date(`${gun}T12:00:00Z`);
+const bicim = (secenek: Intl.DateTimeFormatOptions) => {
+  const f = new Intl.DateTimeFormat(T.etiket, { ...secenek, timeZone: 'UTC' });
+  return (gun: string) => bas(f.format(utc(gun)));
+};
+const ayUzun = bicim({ month: 'long' });
+const ayKisa = bicim({ month: 'short' });
+const gunUzun = bicim({ weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+// Zaman yolu
+const aylar = yazilar.map((y) => ayAnahtari(y.tarih, T.saat));
+const yol = duraklar(aylar);
+const ilkGorunen = gorunenAylar(yol.map((d) => d.ay), '');
+const yollarinYillari = [...new Set(yol.map((d) => d.ay.slice(0, 4)))];
+// Duraktan sonrakine yatay çıkan ve yatay varan eğri; son duraktan sonra yol kesik çizgiyle sürer.
+const egri = (i: number) => {
+  const y0 = yukseklik(yol[i].ay);
+  const y1 = i + 1 < yol.length ? yukseklik(yol[i + 1].ay) : 50;
+  return `M0 ${y0}C50 ${y0} 50 ${y1} 100 ${y1}`;
+};
+
+// Gün ızgarası: her gün dört parçalı kutu, her site kendi renginde (konumlar sabit). Bu sitenin günleri içerikten,
+// diğerleri derlemede çekilen listeden (scripts/yazar-aktivite.mjs, prebuild).
+const SITELER: { id: SiteId; ad: string }[] = [
+  { id: 'tidsrost', ad: 'tidsrøst' },
+  { id: 'jendume', ad: 'jenDume' },
+  { id: 'finfolis', ad: 'finfolis' },
+  { id: 'kifobu', ad: 'kifobu' },
+];
+const digerleri = Object.entries(yazarAktivite.sider ?? {})
+  .filter(([s]) => s !== site)
+  .flatMap(([s, tarihler]) => (tarihler as string[]).map((date) => ({ site: s, date })))
+  .filter((x) => new Date(x.date) <= new Date());
+// 10.08.2022 (ilk kifobu bülteni) – 13.10.2026: gün gün kayıt yok; bu dönemde üç sitede her gün yazı (sahibinin anlatımı).
+// Bu günler aynı kutularla açık tonda gösterilir; sahibinin kararıyla sayfada bu dönemle ilgili hiçbir not yok.
+const EGEN = { fra: '2022-08-10', til: '2026-10-13', sider: ['jendume', 'finfolis', 'kifobu'] };
+const yillar = hakkinda
+  ? aarsRutenett([...gunler.map((d) => ({ site, date: d.toISOString() })), ...digerleri], EGEN).reverse()
+  : [];
+// Kayıtsız günlerde aynı üç site dolu; yalnız parçaların yeri tarihe bağlı karışır (dama deseni olmasın). Her derlemede aynı.
+function karisik(gun: string): (string | null)[] {
+  let t = 2166136261;
+  for (const ch of gun) t = Math.imul(t ^ ch.charCodeAt(0), 16777619);
+  const kutular: (string | null)[] = [...EGEN.sider, null];
+  for (let i = kutular.length - 1; i > 0; i--) {
+    t = Math.imul(t ^ (t >>> 15), 2246822507) >>> 0;
+    const j = t % (i + 1);
+    [kutular[i], kutular[j]] = [kutular[j], kutular[i]];
+  }
+  return kutular;
+}
+// Yıl iki yarıya bölünür (ocak–haziran, temmuz–aralık): geniş ekranda yan yana, dar ekranda alt alta.
+type Yil = (typeof yillar)[number];
+function yarilar(r: Yil) {
+  const i = r.uker.findIndex((u) => (u.find(Boolean)?.key.slice(5, 7) ?? '00') >= '07');
+  const kes = i < 0 ? r.uker.length : i;
+  const parca = (bas: number, son: number) => ({
+    haftalar: r.uker.slice(bas, son),
+    // Her hafta sütununa bir hücre; ayın ilk haftasında ad (satır içi grid-column yok, CSP).
+    adlar: r.uker.slice(bas, son).map((_, k) => {
+      const m = r.maaneder.find((x) => x.kol === bas + k);
+      return m ? ayKisa(`${m.mnd}-15`).replace('.', '') : '';
+    }),
+  });
+  return [parca(0, kes), parca(kes, r.uker.length)].filter((h) => h.haftalar.length > 0);
+}
+const gunBasligi = (c: { key: string; siter: string[] }) =>
+  [gunUzun(c.key), SITELER.filter((x) => c.siter.includes(x.id)).map((x) => x.ad).join(', ')].filter(Boolean).join(': ');
+---
+
+<div class="yp" data-yp>
+  <section class="yp-bant yp-kahraman" aria-labelledby="yp-ad">
+    {
+      foto ? (
+        <img class="yp-foto" src={foto} width="480" height="480" alt={ad} fetchpriority="high" />
+      ) : (
+        <div class="yp-foto yp-harf" aria-hidden="true">{ad.split(/\s+/).map((d) => d[0]).join('').slice(0, 2)}</div>
+      )
+    }
+    <div class="yp-kunye">
+      <h1 id="yp-ad">{ad}</h1>
+      <p class="yp-rol">{rol}</p>
+      {hakkinda && (
+        <p class="yp-giris">{kunyeParcalari(hakkinda.bolumler[0].paragraflar[0], hakkinda.kisisel.adres).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+      )}
+      <p class="yp-dugmeler">
+        {hakkinda && (
+          <a class="yp-kisisel" href={hakkinda.kisisel.adres} rel="me">
+            <span>{hakkinda.kisisel.etiket}</span> <strong>ferden.dev</strong>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11" /></svg>
+          </a>
+        )}
+        {eposta && <a class="yp-eposta" href={`mailto:${eposta}`}>{T.eposta}</a>}
+      </p>
+    </div>
+  </section>
+
+  {
+    hakkinda?.bolumler.map((b, i) => (
+      <>
+        <section class="yp-ic yp-hikaye">
+          <h2>{b.baslik}</h2>
+          <div class="yp-sutunlar">
+            {b.paragraflar.slice(i === 0 ? 1 : 0).map((p) => (
+              <p>{kunyeParcalari(p, hakkinda.kisisel.adres).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+            ))}
+          </div>
+        </section>
+        {i === 0 && yillar.length > 0 && (
+          <section class="yp-ic yp-akt" aria-labelledby="yp-akt-baslik">
+            <h2 id="yp-akt-baslik">{T.izgara}</h2>
+            {/* Yıl seçimi: varsayılan en yeni yıl. JS yok; radyo + :has. Yıl satırları düğmelerle aynı sırada, eşleşme CSS'te. */}
+            <fieldset class="yp-yil-sec">
+              <legend class="yp-gizli">{T.yilSec}</legend>
+              {yillar.map((r, k) => (
+                <label>
+                  <input type="radio" name="yp-yil" value={String(r.aar)} checked={k === yillar.length - 1} />
+                  <span>{r.aar}</span>
+                </label>
+              ))}
+            </fieldset>
+            <div class="yp-yillar" role="img" aria-label={T.izgaraEtiketi}>
+              {yillar.map((r) => (
+                <div class="yp-yil" aria-hidden="true">
+                  {yarilar(r).map((h) => (
+                    <div class="yp-yari">
+                      <div class="yp-ay-adlari">{h.adlar.map((x) => <span>{x}</span>)}</div>
+                      <div class="yp-gunler">
+                        {h.haftalar.flat().map((c) =>
+                          !c ? (
+                            <span class="d x" />
+                          ) : c.fremtid ? (
+                            <span class="d f" />
+                          ) : c.egen ? (
+                            <span class="d h e">{karisik(c.key).map((id) => <i class={id ? `s-${id}` : undefined} />)}</span>
+                          ) : c.siter.length ? (
+                            <span class="d h" title={gunBasligi(c)}>{SITELER.map((x) => <i class={c.siter.includes(x.id) ? `s-${x.id}` : undefined} />)}</span>
+                          ) : (
+                            <span class="d" title={gunBasligi(c)} />
+                          ),
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ))}
+            </div>
+            <ul class="yp-siteler">
+              {SITELER.map((x) => (
+                <li><i class={`s-${x.id}`} aria-hidden="true" />{x.ad}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </>
+    ))
+  }
+
+  {
+    hakkinda && (
+      <section class="yp-bant yp-ic yp-kapanis">
+        <p>{hakkinda.kapanis}</p>
+        {/* Ad, WindSong (SIL OFL) harflerinden çizim; sahibinin gerçek imzası değil. */}
+        <svg class="yp-imza" viewBox="-69 -645 6078 1035" fill="currentColor" role="img" aria-label={ad}><path d="M320 131Q248 131 187.5 97Q127 63 86 9Q45 -45 31 -106Q-6 -112 -36.5 -126Q-67 -140 -69 -159Q-69 -170 -62.5 -177.5Q-56 -185 -37 -185Q-23 -185 -6 -181Q15 -177 26.5 -166Q38 -155 42 -144Q86 -139 158 -133.5Q230 -128 315 -126Q309 -139 305 -152.5Q301 -166 297 -179Q275 -244 255 -313Q235 -382 238 -444Q241 -500 275 -538.5Q309 -577 361.5 -600.5Q414 -624 473 -634.5Q532 -645 584 -645Q642 -645 698.5 -635.5Q755 -626 800.5 -607Q846 -588 873 -558.5Q900 -529 900 -490Q900 -462 876.5 -437.5Q853 -413 818 -395Q783 -377 745.5 -367Q708 -357 680 -357Q672 -357 667.5 -362Q663 -367 663 -373Q663 -378 667.5 -383Q672 -388 680 -388Q708 -388 740.5 -395.5Q773 -403 801.5 -416Q830 -429 848.5 -447.5Q867 -466 867 -487Q867 -518 840 -539Q813 -560 770.5 -572Q728 -584 680 -589Q632 -594 590 -594Q495 -594 435 -578Q375 -562 341.5 -536.5Q308 -511 293 -483.5Q278 -456 275 -432Q272 -408 272 -396Q272 -341 288 -286.5Q304 -232 323 -182Q327 -172 333 -157.5Q339 -143 345 -126Q477 -126 586.5 -138Q696 -150 763 -184Q767 -186 771 -186Q780 -186 776 -176Q775 -172 772 -168.5Q769 -165 765 -162Q733 -140 669.5 -125Q606 -110 525.5 -102Q445 -94 360 -91Q375 -60 391 -18.5Q407 23 407 58Q407 89 388 110Q369 131 320 131ZM279 82Q283 83 286.5 83Q290 83 293 83Q351 83 351 29Q351 3 344.5 -28Q338 -59 327 -90Q251 -89 181 -93Q111 -97 56 -105Q84 -41 123 -1.5Q162 38 203 58Q244 78 279 82ZM120 390Q107 390 107 375Q107 368 119 363Q137 360 155 357Q173 354 191 352Q223 343 223 298Q223 287 198 250Q171 212 171 191Q171 172 176 157Q181 142 191 129Q210 102 235 100L241 100Q249 100 254 102Q259 104 261 106Q242 110 228.5 128.5Q215 147 215 174Q215 184 222 192.5Q229 201 243 220Q273 259 273 287Q273 336 218 367Q170 390 120 390ZM835 2Q813 2 791 -4.5Q769 -11 750 -26Q732 -40 724 -57Q716 -74 716 -93Q716 -127 738.5 -161Q761 -195 794 -224.5Q827 -254 858 -272Q870 -279 887.5 -282.5Q905 -286 921 -286Q927 -286 933 -286Q939 -286 943 -284Q969 -277 981.5 -262.5Q994 -248 994 -229Q994 -201 975.5 -182.5Q957 -164 929.5 -152.5Q902 -141 874 -135Q846 -129 826 -127Q819 -126 812.5 -126Q806 -126 799 -126Q792 -126 784.5 -126.5Q777 -127 772 -128Q765 -117 760 -106Q755 -95 753 -85Q752 -82 752 -79Q752 -76 752 -73Q752 -54 768 -39.5Q784 -25 824 -25Q864 -25 908 -42Q952 -59 995.5 -86.5Q1039 -114 1078.5 -144.5Q1118 -175 1149 -202Q1154 -205 1157 -205Q1166 -205 1166 -197Q1166 -192 1162 -187Q1151 -171 1124.5 -148.5Q1098 -126 1066.5 -102.5Q1035 -79 1009 -61.5Q983 -44 973 -38Q943 -23 907 -10.5Q871 2 835 2ZM786 -147Q805 -145 829 -151Q844 -154 866 -161Q888 -168 910 -179Q932 -190 947 -205Q962 -220 962 -238Q962 -251 943 -251Q936 -251 925 -248.5Q914 -246 900 -239Q872 -226 840.5 -201Q809 -176 786 -147ZM1048 8L1043 8Q1035 8 1031.5 3Q1028 -2 1028 -9Q1028 -20 1033 -30Q1038 -40 1039 -43Q1047 -59 1064 -86.5Q1081 -114 1103.5 -145Q1126 -176 1150 -203.5Q1174 -231 1195.5 -249Q1217 -267 1233 -267Q1237 -267 1250.5 -260.5Q1264 -254 1270 -250Q1277 -246 1277 -238Q1277 -226 1266 -226Q1260 -226 1258 -225Q1256 -225 1248 -222Q1231 -215 1205.5 -192.5Q1180 -170 1153.5 -141Q1127 -112 1106 -86Q1137 -113 1176.5 -140Q1216 -167 1251 -181Q1263 -186 1273.5 -188.5Q1284 -191 1293 -191Q1324 -191 1334 -168Q1344 -145 1347 -122Q1349 -113 1349.5 -104Q1350 -95 1351 -87Q1355 -50 1366 -38Q1377 -26 1393 -26Q1406 -26 1423 -31.5Q1440 -37 1460 -47Q1501 -67 1545 -97.5Q1589 -128 1629 -161L1691 -211Q1699 -217 1704 -217Q1709 -217 1710 -215L1710 -213Q1710 -211 1709 -206.5Q1708 -202 1705 -197Q1698 -187 1684 -171Q1670 -155 1648 -138Q1622 -117 1588.5 -91.5Q1555 -66 1518.5 -43.5Q1482 -21 1446 -6.5Q1410 8 1377 8Q1344 8 1328.5 -10.5Q1313 -29 1307.5 -55.5Q1302 -82 1297 -105Q1296 -112 1294 -118Q1292 -124 1290 -129Q1281 -151 1263 -151Q1251 -151 1235 -144.5Q1219 -138 1195 -122Q1164 -101 1139 -79.5Q1114 -58 1094 -38Q1088 -33 1081.5 -25.5Q1075 -18 1068 -11L1056 1Q1052 5 1050 6.5Q1048 8 1048 8ZM1646 18Q1609 18 1592 -2Q1575 -22 1575 -47Q1575 -60 1580 -77Q1588 -100 1605.5 -125.5Q1623 -151 1645 -170Q1667 -189 1689 -193Q1693 -194 1704 -189.5Q1715 -185 1725.5 -179.5Q1736 -174 1738 -170Q1740 -164 1740 -162Q1740 -149 1727 -156Q1718 -162 1701 -150Q1684 -138 1667.5 -121Q1651 -104 1641 -92Q1629 -79 1620.5 -61.5Q1612 -44 1612 -30Q1612 -22 1618 -15.5Q1624 -9 1642 -9Q1647 -9 1652.5 -9.5Q1658 -10 1665 -11Q1684 -15 1712.5 -29Q1741 -43 1772.5 -64.5Q1804 -86 1831 -111Q1845 -125 1859 -141.5Q1873 -158 1883 -176Q1831 -177 1776.5 -183Q1722 -189 1693 -205Q1679 -213 1672.5 -222Q1666 -231 1666 -239Q1666 -248 1672 -254Q1678 -260 1685 -260Q1691 -260 1696 -256Q1699 -254 1702 -251.5Q1705 -249 1708 -247Q1745 -267 1781.5 -275.5Q1818 -284 1845 -284Q1876 -284 1901.5 -271Q1927 -258 1931 -224Q1932 -218 1932 -212.5Q1932 -207 1932 -202L1991 -202Q2021 -202 2052.5 -206Q2084 -210 2110.5 -216.5Q2137 -223 2150 -230Q2157 -234 2162 -234Q2172 -234 2172 -227Q2172 -216 2153 -209Q2131 -199 2086 -189Q2041 -179 1991 -177Q1979 -176 1962.5 -175.5Q1946 -175 1926 -175Q1915 -135 1883.5 -100Q1852 -65 1810 -38.5Q1768 -12 1724.5 3Q1681 18 1646 18ZM1896 -204Q1899 -213 1899 -221Q1899 -237 1886 -247Q1873 -257 1841 -257Q1813 -257 1787 -250.5Q1761 -244 1738 -233Q1773 -220 1814 -213Q1855 -206 1896 -204ZM2216 18Q2165 18 2128.5 -8Q2092 -34 2091 -96Q2091 -104 2092.5 -118.5Q2094 -133 2096 -145Q2081 -145 2081 -154Q2081 -159 2089 -167Q2100 -174 2104.5 -178Q2109 -182 2110 -186Q2125 -228 2151.5 -274Q2178 -320 2212 -363.5Q2246 -407 2283.5 -442Q2321 -477 2358.5 -497.5Q2396 -518 2430 -518Q2451 -518 2461 -508Q2471 -498 2471 -484Q2471 -446 2444 -405Q2417 -364 2375 -325Q2333 -286 2287.5 -252Q2242 -218 2203.5 -194.5Q2165 -171 2146 -162Q2141 -149 2138.5 -134.5Q2136 -120 2136 -105Q2136 -65 2154.5 -36Q2173 -7 2213 -7Q2242 -7 2276.5 -19Q2311 -31 2348 -48Q2390 -69 2429 -94.5Q2468 -120 2498 -142.5Q2528 -165 2541 -177Q2545 -181 2547.5 -181.5Q2550 -182 2551 -182Q2556 -180 2556 -175Q2556 -166 2547 -155Q2506 -114 2457 -76.5Q2408 -39 2353 -14Q2321 1 2285 9.5Q2249 18 2216 18ZM2156 -198Q2175 -209 2209 -232.5Q2243 -256 2282 -287Q2321 -318 2356.5 -352.5Q2392 -387 2415 -421Q2438 -455 2438 -485Q2438 -489 2435 -489Q2425 -489 2405 -476.5Q2385 -464 2361 -444.5Q2337 -425 2315 -404.5Q2293 -384 2278 -368Q2247 -335 2213.5 -291.5Q2180 -248 2156 -198ZM4033 95Q3960 95 3894 82.5Q3828 70 3781 45Q3762 35 3762 28Q3762 22 3775 22Q3779 22 3783 22.5Q3787 23 3791 24Q3856 42 3913.5 48Q3971 54 4028 53Q4059 52 4108 46Q4157 40 4215.5 28.5Q4274 17 4335.5 0.5Q4397 -16 4454.5 -38.5Q4512 -61 4558 -89Q4605 -118 4634.5 -153.5Q4664 -189 4664 -228Q4664 -260 4638.5 -295.5Q4613 -331 4551 -368Q4489 -406 4402 -429Q4315 -452 4211.5 -463Q4108 -474 3994 -474Q3855 -474 3709.5 -460Q3564 -446 3425.5 -421Q3287 -396 3166.5 -363.5Q3046 -331 2953.5 -293Q2861 -255 2809 -215.5Q2757 -176 2756 -138Q2756 -119 2772 -104Q2788 -89 2813.5 -78.5Q2839 -68 2868 -62.5Q2897 -57 2923 -57Q2927 -57 2942.5 -56Q2958 -55 2972 -56L2976 -56Q2988 -56 2996 -50Q2999 -47 2999 -43Q2999 -35 2987 -30Q2975 -26 2958.5 -24.5Q2942 -23 2926 -23Q2894 -23 2857.5 -33Q2821 -43 2789 -61Q2757 -79 2736.5 -103Q2716 -127 2716 -155Q2716 -205 2768 -250Q2820 -295 2911.5 -335Q3003 -375 3123.5 -407Q3244 -439 3381.5 -462Q3519 -485 3663.5 -497.5Q3808 -510 3946 -510Q4077 -510 4196 -497.5Q4315 -485 4412.5 -459Q4510 -433 4575 -391Q4631 -355 4666 -307Q4701 -259 4701 -195Q4701 -147 4672.5 -108Q4644 -69 4595.5 -39Q4547 -9 4486.5 13.5Q4426 36 4360.5 51.5Q4295 67 4232.5 76.5Q4170 86 4118 90.5Q4066 95 4033 95ZM3594 103Q3579 98 3567 82.5Q3555 67 3555 54Q3555 42 3563.5 24.5Q3572 7 3583.5 -12Q3595 -31 3606 -47Q3617 -63 3623 -70Q3644 -97 3671.5 -131.5Q3699 -166 3728.5 -202Q3758 -238 3784 -268Q3777 -274 3777 -281Q3777 -287 3783 -295Q3805 -319 3830 -334.5Q3855 -350 3859 -350Q3870 -350 3882.5 -334.5Q3895 -319 3895 -310Q3895 -308 3884.5 -295Q3874 -282 3857.5 -263.5Q3841 -245 3823.5 -225Q3806 -205 3791 -189Q3742 -134 3695 -75.5Q3648 -17 3615 36Q3610 42 3610 46Q3610 47 3612 47Q3616 47 3623 43Q3630 39 3645 31.5Q3660 24 3678 15Q3696 5 3714.5 -5Q3733 -15 3746 -24Q3752 -26 3754 -26Q3761 -26 3761 -20Q3761 -16 3756 -11Q3752 -7 3747 -3Q3742 1 3735 6Q3729 10 3722 14.5Q3715 19 3707 24Q3699 29 3682.5 41.5Q3666 54 3648.5 68.5Q3631 83 3619 96Q3612 103 3604.5 103.5Q3597 104 3594 103ZM5095 11Q5065 11 5040.5 -4.5Q5016 -20 5016 -61Q5016 -76 5020 -92.5Q5024 -109 5029 -125Q5012 -108 4987 -85.5Q4962 -63 4932.5 -42Q4903 -21 4873.5 -7.5Q4844 6 4818 6Q4786 6 4766 -17Q4752 -32 4752 -57Q4752 -85 4770.5 -117.5Q4789 -150 4819.5 -181.5Q4850 -213 4885.5 -237Q4921 -261 4955 -272Q5002 -287 5030 -287Q5062 -287 5076 -270.5Q5090 -254 5094 -225L5094 -222Q5094 -209 5085 -202Q5081 -200 5079 -200Q5069 -200 5069 -215Q5069 -222 5066 -234.5Q5063 -247 5046 -248Q5023 -251 4991.5 -238.5Q4960 -226 4927 -203.5Q4894 -181 4864.5 -154Q4835 -127 4815.5 -100.5Q4796 -74 4793 -54Q4792 -51 4792 -48Q4792 -45 4792 -43Q4792 -28 4798.5 -23Q4805 -18 4814 -18Q4831 -18 4853 -28.5Q4875 -39 4894.5 -52Q4914 -65 4922 -72Q4953 -98 4992.5 -129.5Q5032 -161 5063 -188Q5068 -192 5078 -192Q5093 -192 5103 -184Q5107 -181 5107 -173Q5107 -161 5098 -143Q5082 -109 5071 -82Q5060 -55 5060 -38Q5060 -14 5088 -14Q5110 -14 5159 -31Q5210 -50 5262.5 -84Q5315 -118 5357 -152Q5362 -157 5367 -160.5Q5372 -164 5376 -167Q5381 -171 5385.5 -174.5Q5390 -178 5396 -183Q5399 -184 5403 -184Q5411 -184 5411 -177Q5411 -171 5406 -166Q5400 -158 5377 -137Q5354 -116 5320.5 -90Q5287 -64 5247.5 -40.5Q5208 -17 5168 -3Q5153 2 5133.5 6.5Q5114 11 5095 11ZM5666 17Q5621 17 5591 -6.5Q5561 -30 5546 -66Q5531 -102 5530 -141Q5499 -115 5467.5 -84.5Q5436 -54 5408 -22Q5407 -21 5406 -19Q5405 -17 5403 -15Q5399 -9 5394 0Q5389 9 5384 13Q5375 20 5366 20Q5353 20 5347 7Q5343 -3 5341 -14.5Q5339 -26 5339 -37Q5339 -67 5351 -101.5Q5363 -136 5383 -174Q5371 -174 5371 -181Q5371 -188 5380 -195Q5393 -203 5398.5 -207.5Q5404 -212 5406 -216Q5427 -259 5457.5 -307Q5488 -355 5525 -401Q5562 -447 5602 -484Q5642 -521 5683 -543.5Q5724 -566 5762 -566Q5791 -566 5804.5 -552Q5818 -538 5818 -517Q5818 -491 5797 -457Q5767 -408 5709.5 -362Q5652 -316 5583.5 -276.5Q5515 -237 5450 -206Q5431 -169 5413 -131.5Q5395 -94 5387 -57L5387 -46Q5392 -52 5398 -58.5Q5404 -65 5410 -71Q5431 -92 5463 -120Q5495 -148 5532 -179Q5534 -190 5536.5 -199Q5539 -208 5542 -217Q5556 -250 5573 -250Q5582 -250 5588 -244Q5594 -238 5598 -230Q5641 -262 5683.5 -288.5Q5726 -315 5761 -331Q5796 -347 5818 -347Q5850 -347 5850 -321Q5850 -308 5839 -297Q5828 -286 5808 -283Q5754 -275 5699.5 -250.5Q5645 -226 5594 -191Q5588 -175 5584.5 -158.5Q5581 -142 5581 -125Q5581 -82 5602.5 -49Q5624 -16 5673 -16Q5706 -16 5743.5 -29.5Q5781 -43 5819.5 -64.5Q5858 -86 5893 -110Q5928 -134 5954 -155Q5959 -160 5964.5 -163Q5970 -166 5974 -170Q5981 -175 5994 -186Q5997 -187 6001 -187Q6009 -187 6009 -179Q6009 -174 6004 -169Q5998 -161 5977 -142.5Q5956 -124 5925.5 -100.5Q5895 -77 5859.5 -54Q5824 -31 5789 -14Q5769 -4 5734.5 6.5Q5700 17 5666 17ZM5469 -245Q5522 -274 5564.5 -298.5Q5607 -323 5642 -348Q5680 -375 5710.5 -406Q5741 -437 5768 -479Q5771 -484 5778.5 -496.5Q5786 -509 5786 -518Q5786 -529 5773 -529Q5755 -529 5722.5 -511.5Q5690 -494 5657 -469Q5624 -444 5602 -419Q5582 -396 5561.5 -373Q5541 -350 5523 -327Q5507 -308 5493.5 -287.5Q5480 -267 5469 -245Z" /></svg>
+      </section>
+    )
+  }
+
+  <section class="yp-ic yp-yazilar" aria-labelledby="yp-yazilar-baslik">
+    <div class="yp-ust">
+      <h2 id="yp-yazilar-baslik">{T.yazilar}</h2>
+      <label class="yp-ara" hidden data-arac>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5.5 5.5" /></svg>
+        <input type="search" aria-label={T.ara} placeholder={T.ara} autocomplete="off" data-ara />
+      </label>
+    </div>
+    <div hidden data-arac>
+      {yollarinYillari.length > 1 && (
+        <div class="yp-yil-sec" role="group" aria-label={T.yilSec}>
+          {yollarinYillari.map((y) => <button type="button" aria-pressed="false" data-donem={y} data-ad={y}>{y}</button>)}
+        </div>
+      )}
+      <div class="yp-yol" role="group" aria-label={T.aySec} data-yol data-cok={ilkGorunen.length > 4 ? '' : undefined}>
+        {yol.map((d, i) => (
+          <button
+            type="button"
+            aria-pressed="false"
+            data-donem={d.ay}
+            data-ad={`${ayUzun(`${d.ay}-15`)} ${d.ay.slice(0, 4)}`}
+            data-dalga={dalga(d.ay)}
+            hidden={!ilkGorunen.includes(d.ay)}
+          >
+            <span class="yp-durak">
+              <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d={egri(i)} vector-effect="non-scaling-stroke" /></svg>
+              <b>{d.adet}<span class="yp-gizli"> {d.adet === 1 ? T.bir : T.cok},</span></b>
+            </span>
+            <span class="yp-durak-ad">{ayUzun(`${d.ay}-15`)} <span>{d.ay.slice(0, 4)}</span></span>
+          </button>
+        ))}
+      </div>
+    </div>
+    <div class="yp-dizin">
+      <div class="yp-durum" hidden data-arac>
+        <p aria-live="polite"><strong data-donem-adi>{T.tumu}</strong> <span data-adet>{yazilar.length} {yazilar.length === 1 ? T.bir : T.cok}</span></p>
+        <button type="button" hidden data-temizle>{T.temizle}</button>
+      </div>
+      <div class="yp-liste" data-liste data-tumu={T.tumu} data-bir={T.bir} data-cok={T.cok}>
+        {yazilar.map((y, i) => (
+          <article data-ay={aylar[i]}>
+            <h3><a href={y.adres}>{y.baslik}</a></h3>
+            <p class="yp-meta"><strong>{y.tur}</strong> <time datetime={y.tarih.toISOString()}>{y.tarihMetni}</time></p>
+            <p class="yp-ozet">{y.ozet}</p>
+          </article>
+        ))}
+        <p hidden data-yok>{T.yok}</p>
+        <button class="yp-daha" type="button" hidden data-daha>{T.dahaFazla}</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  import { gorunenAylar, normalle, suz } from '../lib/yazar-yolu.mjs';
+
+  const kok = document.querySelector<HTMLElement>('[data-yp]')!;
+  const bul = <E extends HTMLElement = HTMLElement>(s: string) => kok.querySelector<E>(s)!;
+  const hepsi = (s: string) => [...kok.querySelectorAll<HTMLElement>(s)];
+  const girdi = bul<HTMLInputElement>('[data-ara]');
+  const liste = bul('[data-liste]');
+  const yol = bul('[data-yol]');
+  const dugmeler = hepsi('button[data-donem]');
+  const duraklar = dugmeler.filter((d) => d.dataset.donem!.length > 4);
+  const makaleler = hepsi('article[data-ay]');
+  const yazilar = makaleler.map((m) => ({ ay: m.dataset.ay!, metin: normalle(m.querySelector('h3')!.textContent + ' ' + m.querySelector('.yp-ozet')!.textContent) }));
+
+  const ILK = 5;
+  const EK = 10;
+  let donem = '';
+  let sinir = ILK;
+
+  function ciz() {
+    const uygun = suz(yazilar, donem, girdi.value);
+    let sira = 0;
+    makaleler.forEach((m, i) => (m.hidden = !uygun[i] || ++sira > sinir));
+    const secili = dugmeler.find((d) => d.dataset.donem === donem);
+    for (const d of dugmeler) d.setAttribute('aria-pressed', String(d === secili || (d.dataset.donem!.length === 4 && donem.startsWith(d.dataset.donem!))));
+    // Ay seçimi yolu değiştirmez; yalnız yıl düğmesi ya da temizleme başka ayları getirir.
+    if (donem.length !== 7) {
+      const gorunen = gorunenAylar(duraklar.map((d) => d.dataset.donem!), donem);
+      for (const d of duraklar) d.hidden = !gorunen.includes(d.dataset.donem!);
+      yol.toggleAttribute('data-cok', gorunen.length > 4);
+    }
+    yol.toggleAttribute('data-secili', donem.length === 7);
+    bul('[data-donem-adi]').textContent = secili?.dataset.ad ?? liste.dataset.tumu!;
+    bul('[data-adet]').textContent = `${sira} ${sira === 1 ? liste.dataset.bir : liste.dataset.cok}`;
+    bul('[data-temizle]').hidden = !donem && !girdi.value;
+    bul('[data-yok]').hidden = sira > 0;
+    bul('[data-daha]').hidden = sira <= sinir;
+  }
+
+  for (const d of dugmeler)
+    d.addEventListener('click', () => {
+      donem = donem === d.dataset.donem ? '' : d.dataset.donem!;
+      sinir = ILK;
+      ciz();
+    });
+  girdi.addEventListener('input', () => {
+    sinir = ILK;
+    ciz();
+  });
+  bul('[data-temizle]').addEventListener('click', () => {
+    donem = '';
+    girdi.value = '';
+    sinir = ILK;
+    ciz();
+    girdi.focus();
+  });
+  bul('[data-daha]').addEventListener('click', () => {
+    const ilkYeni = makaleler.filter((_, i) => suz(yazilar, donem, girdi.value)[i])[sinir];
+    sinir += EK;
+    ciz();
+    ilkYeni?.querySelector('a')!.focus();
+  });
+  for (const a of hepsi('[data-arac]')) a.hidden = false;
+  ciz();
+</script>
+
+<style>
+  /* Sayfa kenardan kenara: site kabuğunun dar sütunu yalnız burada açılır; içerik üst menüyle aynı çizgide başlar. */
+  :global(main:has(.yp .yp-kahraman)),
+  :global(main > .container:has(.yp .yp-kahraman)) {
+    max-width: none;
+    padding: 0;
+  }
+  .yp {
+    --ic: max(var(--yp-kenar), calc((100% - var(--yp-en)) / 2 + var(--yp-kenar)));
+    margin-top: clamp(16px, 2.5vw, 36px);
+    color: var(--yp-murekkep);
+  }
+  .yp [hidden] {
+    display: none !important;
+  }
+  .yp-gizli {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .yp h1,
+  .yp h2,
+  .yp h3,
+  .yp p {
+    margin: 0;
+  }
+  .yp h1,
+  .yp h2,
+  .yp h3,
+  .yp-kapanis p {
+    font-family: var(--yp-baslik);
+    font-weight: var(--yp-kalin, 700);
+  }
+  .yp h2 {
+    font-size: clamp(2.125rem, 3.7vw, 3.25rem);
+    line-height: 1.04;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  .yp-ic {
+    padding: clamp(44px, 6vw, 88px) var(--ic);
+  }
+  .yp-bant {
+    background: var(--yp-renk);
+    color: var(--yp-ustu);
+  }
+  .yp-bant :focus-visible {
+    outline-color: var(--yp-ustu);
+  }
+
+  /* Açılış */
+  .yp-kahraman {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .yp-foto {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: 50% 20%;
+  }
+  .yp-harf {
+    display: grid;
+    place-items: center;
+    font: 800 6rem/1 var(--yp-etiket);
+  }
+  .yp-kunye {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: clamp(440px, 42vw, 640px);
+    padding: clamp(32px, 4vw, 56px) var(--yp-kenar) clamp(32px, 4vw, 56px) clamp(28px, 2.8vw, 40px);
+  }
+  .yp h1 {
+    font-size: clamp(3.5rem, 9.4vw, 8.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .yp-rol {
+    font: 600 clamp(0.9375rem, 1.2vw, 1.0625rem) / 1.5 var(--yp-etiket);
+    text-wrap: pretty;
+  }
+  .yp-giris {
+    max-width: 45rem;
+    font-size: clamp(1.25rem, 1.75vw, 1.5625rem);
+    line-height: 1.45;
+    text-wrap: pretty;
+  }
+  .yp-dugmeler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font: 400 1rem/1.2 var(--yp-etiket);
+  }
+  .yp-dugmeler a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 0 22px;
+    text-decoration: none;
+  }
+  .yp-kisisel {
+    background: var(--yp-dugme, #fff);
+    color: var(--yp-dugme-vurgu, var(--yp-renk));
+  }
+  .yp-kisisel span {
+    color: var(--yp-dugme-yazi, var(--yp-murekkep));
+  }
+  .yp-kisisel strong {
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  .yp-kisisel svg {
+    flex: none;
+    transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .yp-kisisel:hover svg {
+    transform: translate(2px, -2px);
+  }
+  .yp-eposta {
+    border: 2px solid;
+    font-weight: 600;
+  }
+  .yp-eposta:hover {
+    background: var(--yp-ustu);
+    color: var(--yp-renk);
+    border-color: var(--yp-ustu);
+  }
+
+  /* Hikâye: başlık üstte, metin üç sütun. */
+  .yp-hikaye {
+    display: grid;
+    gap: clamp(20px, 2.8vw, 40px);
+  }
+  .yp-sutunlar {
+    columns: 3 17rem;
+    column-gap: 40px;
+    font-size: clamp(1.0625rem, 1.25vw, 1.125rem);
+    line-height: 1.62;
+    color: var(--yp-murekkep-2);
+  }
+  .yp-sutunlar p {
+    margin-bottom: 20px;
+    break-inside: avoid;
+  }
+  .yp-sutunlar p:last-child {
+    margin-bottom: 0;
+  }
+  .yp-sutunlar a {
+    color: var(--yp-vurgu);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  .yp-sutunlar a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  /* Gün ızgarası: kutu boyu genişlikten; dar yerde yarım yıl, geniş yerde bütün yıl bir satırı doldurur. */
+  .yp-akt {
+    --c-tidsrost: #1f5f99;
+    --c-jendume: #00924a;
+    --c-finfolis: #c2502b;
+    --c-kifobu: #e8b40c;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(16px, 2vw, 28px) 32px;
+    padding-block: clamp(40px, 4.5vw, 64px);
+    background: var(--yp-zemin-2);
+  }
+  .yp-akt h2 {
+    font-size: clamp(1.625rem, 2.4vw, 2.125rem);
+    line-height: 1.15;
+  }
+  .yp-yillar,
+  .yp-siteler {
+    grid-column: 1 / -1;
+  }
+  .yp-yil-sec {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+    font: 600 1rem/1 var(--yp-etiket);
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  .yp-yil-sec label {
+    position: relative;
+    cursor: pointer;
+  }
+  .yp-yil-sec input {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .yp-yil-sec label span,
+  .yp-yil-sec button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 3px 4px 0;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: var(--yp-gri);
+    font: inherit;
+    cursor: pointer;
+  }
+  .yp-yil-sec :is(label, button):hover,
+  .yp-yil-sec label:hover span {
+    color: var(--yp-murekkep);
+  }
+  .yp-yil-sec input:checked + span,
+  .yp-yil-sec button[aria-pressed='true'] {
+    color: var(--yp-vurgu);
+    border-bottom-color: var(--yp-renk);
+  }
+  .yp-yil-sec input:focus-visible + span {
+    outline: 2px solid;
+    outline-offset: 2px;
+  }
+  /* Düğme k seçiliyse k. yıl satırı görünür (en fazla 12 yıl). :has yoksa bütün yıllar alt alta. */
+  @supports selector(:has(*)) {
+    .yp-yil { display: none; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(1) input:checked) .yp-yil:nth-of-type(1) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(2) input:checked) .yp-yil:nth-of-type(2) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(3) input:checked) .yp-yil:nth-of-type(3) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(4) input:checked) .yp-yil:nth-of-type(4) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(5) input:checked) .yp-yil:nth-of-type(5) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(6) input:checked) .yp-yil:nth-of-type(6) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(7) input:checked) .yp-yil:nth-of-type(7) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(8) input:checked) .yp-yil:nth-of-type(8) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(9) input:checked) .yp-yil:nth-of-type(9) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(10) input:checked) .yp-yil:nth-of-type(10) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(11) input:checked) .yp-yil:nth-of-type(11) { display: flex; }
+    .yp-akt:has(.yp-yil-sec label:nth-of-type(12) input:checked) .yp-yil:nth-of-type(12) { display: flex; }
+  }
+  @supports not selector(:has(*)) {
+    .yp-akt .yp-yil-sec { display: none; }
+    .yp-yil { margin-bottom: 24px; }
+  }
+  .yp-yillar {
+    container-type: inline-size;
+  }
+  .yp-yil {
+    --ara: 2px;
+    --kutu: min(calc((99.9cqi - 26 * var(--ara)) / 27), 22px);
+    flex-wrap: wrap;
+    gap: 20px var(--ara);
+  }
+  @container (min-width: 860px) {
+    .yp-yil {
+      --ara: 3px;
+      --kutu: calc((99.9cqi - 52 * var(--ara)) / 53);
+    }
+  }
+  .yp-ay-adlari,
+  .yp-gunler {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: var(--kutu);
+    gap: var(--ara);
+  }
+  .yp-ay-adlari {
+    height: 22px;
+    font: 600 0.75rem/1 var(--yp-etiket);
+    color: var(--yp-gri);
+    white-space: nowrap;
+  }
+  .yp-gunler {
+    grid-template-rows: repeat(7, var(--kutu));
+  }
+  .d {
+    display: block;
+    background: var(--yp-bos);
+  }
+  .d.x {
+    background: none;
+  }
+  /* Bugünden sonraki günler: boş kutu, biraz daha soluk. */
+  .d.f {
+    opacity: 0.55;
+  }
+  .d.h {
+    display: grid;
+    grid-template: 1fr 1fr / 1fr 1fr;
+    gap: 1px;
+  }
+  .s-tidsrost { background: var(--c-tidsrost); }
+  .s-jendume { background: var(--c-jendume); }
+  .s-finfolis { background: var(--c-finfolis); }
+  .s-kifobu { background: var(--c-kifobu); }
+  /* Kayıtsız dönem açık tonda (renk %52 zeminle karışık). */
+  .d.e .s-jendume { background: color-mix(in srgb, var(--c-jendume) 52%, var(--yp-zemin)); }
+  .d.e .s-finfolis { background: color-mix(in srgb, var(--c-finfolis) 52%, var(--yp-zemin)); }
+  .d.e .s-kifobu { background: color-mix(in srgb, var(--c-kifobu) 52%, var(--yp-zemin)); }
+  .yp-siteler {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+    margin: 0;
+    padding: 0;
+    font: 600 1rem/1.2 var(--yp-etiket);
+  }
+  .yp-siteler li {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .yp-siteler i {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* Kapanış */
+  .yp-kapanis {
+    display: grid;
+    gap: clamp(28px, 2.6vw, 36px);
+  }
+  .yp-kapanis p {
+    font-size: clamp(2.75rem, 6.4vw, 5.75rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .yp-imza {
+    width: clamp(250px, 30vw, 430px);
+    height: auto;
+    margin-left: 40%;
+    rotate: -4deg;
+  }
+
+  /* Yazılar */
+  .yp-yazilar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(20px, 2vw, 28px);
+  }
+  .yp-ust {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 32px;
+  }
+  .yp-ara {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-sizing: border-box;
+    width: min(100%, 400px);
+    min-height: 52px;
+    padding: 0 16px;
+    border: 2px solid var(--yp-murekkep);
+    background: var(--yp-alan, var(--yp-zemin));
+  }
+  .yp-ara:focus-within {
+    outline: 2px solid var(--yp-murekkep);
+    outline-offset: 2px;
+  }
+  .yp-ara svg {
+    flex: none;
+  }
+  .yp-ara input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: none;
+    color: inherit;
+    font: 400 1.0625rem/1.2 var(--yp-etiket);
+  }
+  .yp-ara input::placeholder {
+    color: var(--yp-gri);
+    opacity: 1;
+  }
+
+  /* Zaman yolu: durak satırda takvim ayına bağlı yükseklikte (yazar-yolu.mjs, DALGA); çizgi duraktan sonrakine gider. */
+  .yp-yol {
+    --cap: 52px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    overflow-x: clip;
+    font-family: var(--yp-etiket);
+  }
+  .yp-yol[data-cok] {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    row-gap: 8px;
+  }
+  .yp-yol button {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    outline: 0;
+  }
+  .yp-durak {
+    position: relative;
+    display: block;
+    height: calc(var(--cap) * 1.5);
+  }
+  .yp-durak svg {
+    position: absolute;
+    left: calc(var(--cap) / 2);
+    top: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    pointer-events: none;
+  }
+  .yp-durak path {
+    fill: none;
+    stroke: var(--yp-murekkep);
+    stroke-width: 2;
+  }
+  .yp-yol button:last-child svg {
+    width: calc(100% - var(--cap) / 2);
+  }
+  .yp-yol button:last-child path {
+    stroke-dasharray: 2 8;
+  }
+  .yp-durak b {
+    position: absolute;
+    left: 0;
+    top: var(--y);
+    translate: 0 -50%;
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    width: var(--cap);
+    height: var(--cap);
+    border: 2px solid var(--yp-renk);
+    border-radius: 50%;
+    background: var(--yp-renk);
+    color: var(--yp-ustu);
+    font-size: 1.1875rem;
+    line-height: 1;
+    font-weight: 700;
+    font-variant-numeric: lining-nums tabular-nums;
+    transition: background-color 160ms, color 160ms, border-color 160ms;
+  }
+  [data-dalga='0'] { --y: 63%; }
+  [data-dalga='1'],
+  [data-dalga='5'] { --y: 56.5%; }
+  [data-dalga='2'],
+  [data-dalga='4'] { --y: 43.5%; }
+  [data-dalga='3'] { --y: 37%; }
+  .yp-yol[data-secili] button[aria-pressed='false'] b {
+    border-color: var(--yp-murekkep);
+    background: var(--yp-zemin);
+    color: var(--yp-murekkep);
+  }
+  .yp-yol button:hover .yp-durak-ad {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+  .yp-yol button:focus-visible b {
+    outline: 3px solid var(--yp-murekkep);
+    outline-offset: 2px;
+  }
+  .yp-durak-ad {
+    display: block;
+    padding: 6px 4px 10px 0;
+    font-size: 0.9375rem;
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  .yp-dizin {
+    display: grid;
+    gap: 4px;
+  }
+  .yp-durum {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .yp-durum strong {
+    display: block;
+    font: var(--yp-kalin, 700) clamp(1.375rem, 2.1vw, 1.875rem) / 1.2 var(--yp-baslik);
+    letter-spacing: -0.02em;
+  }
+  .yp-durum span {
+    font: 400 1rem/1.5 var(--yp-etiket);
+    color: var(--yp-gri);
+  }
+  .yp-durum button {
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--yp-vurgu);
+    font: 600 1rem/1 var(--yp-etiket);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+  }
+  .yp-liste article {
+    display: grid;
+    gap: 8px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--yp-cizgi);
+  }
+  .yp h3 {
+    font-size: clamp(1.25rem, 1.7vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.25;
+    text-wrap: pretty;
+  }
+  .yp h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .yp h3 a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.18em;
+  }
+  .yp-meta {
+    order: 3;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 10px;
+    font: 400 0.875rem/1.5 var(--yp-etiket);
+    color: var(--yp-gri);
+  }
+  .yp-meta strong {
+    font-weight: 600;
+    color: var(--yp-vurgu);
+  }
+  .yp-ozet {
+    font-size: clamp(1rem, 1.2vw, 1.0625rem);
+    line-height: 1.5;
+    color: var(--yp-murekkep-2);
+  }
+  .yp-liste > p {
+    padding: 20px 0;
+    font-size: 1.125rem;
+  }
+  .yp-daha {
+    min-height: 52px;
+    margin-top: 24px;
+    padding: 0 24px;
+    border: 2px solid var(--yp-murekkep);
+    background: none;
+    color: inherit;
+    font: 600 1rem/1 var(--yp-etiket);
+    cursor: pointer;
+  }
+  .yp-daha:hover {
+    background: var(--yp-murekkep);
+    color: var(--yp-zemin);
+  }
+
+  @media (min-width: 700px) {
+    .yp-yol {
+      --cap: 68px;
+    }
+    .yp-yol[data-cok] {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+    .yp-durak b {
+      font-size: 1.5rem;
+    }
+    .yp-durak-ad {
+      font-size: 1.0625rem;
+    }
+  }
+  @media (min-width: 900px) {
+    .yp-dizin {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);
+      gap: 40px;
+      padding-top: 24px;
+    }
+    .yp-durum {
+      display: block;
+    }
+    .yp-liste article {
+      grid-template-columns: minmax(0, 1fr) 170px;
+      gap: 8px 40px;
+      padding: 0 0 26px;
+      margin-bottom: 26px;
+    }
+    .yp-meta {
+      order: 0;
+      display: block;
+    }
+    .yp-meta strong {
+      display: block;
+    }
+    .yp-liste > p {
+      padding: 0;
+    }
+    .yp-daha {
+      margin-top: 0;
+    }
+  }
+  @media (min-width: 1200px) {
+    .yp-yol[data-cok] {
+      grid-template-columns: none;
+      grid-auto-flow: column;
+    }
+    .yp-yol[data-cok] .yp-durak-ad span {
+      display: block;
+      font-weight: 400;
+      color: var(--yp-gri);
+    }
+  }
+  @media (max-width: 760px) {
+    .yp-kahraman {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .yp-foto {
+      height: 330px;
+    }
+    .yp-kunye {
+      min-height: 0;
+      gap: 20px;
+      padding: 24px var(--yp-kenar) 36px;
+    }
+    .yp-dugmeler a {
+      flex: 1 1 260px;
+    }
+    .yp-akt {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .yp-imza {
+      margin-left: auto;
+    }
+    .yp-ara {
+      width: 100%;
+    }
+  }
+  /* Telefonda dört duraktan az varken ay adı yeter; yıl durum satırında yazıyor. */
+  @media (max-width: 699px) {
+    .yp-yol:not([data-cok]) .yp-durak-ad span {
+      display: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .yp * {
+      transition: none !important;
+    }
+  }
+</style>
