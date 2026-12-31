@@ -1,0 +1,47 @@
+{
+ "tittel": "Fra akademia og offentlig sektor gikk bare et mindretall til privat sektor",
+ "under": "Andel av startsektoren i 2015 som var i en annen sektor i 2024, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Andel",
+   "punkter": [
+    {
+     "x": "Akademia til offentlig",
+     "y": 15.6
+    },
+    {
+     "x": "Akademia til privat",
+     "y": 12.2
+    },
+    {
+     "x": "Offentlig til akademia",
+     "y": 5.4
+    },
+    {
+     "x": "Offentlig til privat",
+     "y": 11.6
+    },
+    {
+     "x": "Privat til akademia",
+     "y": 1.3
+    },
+    {
+     "x": "Privat til offentlig",
+     "y": 11
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Akademia til privat"
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "tittel": "Veksten var høyest for dem som gikk fra akademia til privat sektor",
+ "under": "Median reallønnsvekst fra 2015 til 2024 etter sektor ved start og slutt, master og doktorgrad, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Reallønnsvekst",
+   "punkter": [
+    {
+     "x": "Akademia til privat",
+     "y": 32.5
+    },
+    {
+     "x": "Offentlig til privat",
+     "y": 22.7
+    },
+    {
+     "x": "Privat til privat",
+     "y": 15
+    },
+    {
+     "x": "Akademia til offentlig",
+     "y": 12.1
+    },
+    {
+     "x": "Privat til offentlig",
+     "y": 11.5
+    },
+    {
+     "x": "Akademia til akademia",
+     "y": 8.5
+    },
+    {
+     "x": "Offentlig til offentlig",
+     "y": 7.8
+    },
+    {
+     "x": "Privat til akademia",
+     "y": 7.6
+    },
+    {
+     "x": "Offentlig til akademia",
+     "y": 6.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Akademia til privat"
+  ]
+ }
+}

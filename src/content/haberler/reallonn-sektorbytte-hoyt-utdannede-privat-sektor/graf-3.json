@@ -1,0 +1,63 @@
+{
+ "tittel": "Den største gruppen var i privat sektor både ved start og slutt",
+ "under": "Antall personer med master eller doktorgrad, lønnstakere begge år. Rader viser sektor i 2015, kolonner sektor i 2024",
+ "enhet": "Antall personer med master eller doktorgrad, lønnstakere begge år. Rader viser sektor i 2015, kolonner sektor i 2024",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Fra akademia",
+   "punkter": [
+    {
+     "x": "Akademia",
+     "y": 16383
+    },
+    {
+     "x": "Offentlig",
+     "y": 3555
+    },
+    {
+     "x": "Privat",
+     "y": 2780
+    }
+   ]
+  },
+  {
+   "navn": "Fra offentlig",
+   "punkter": [
+    {
+     "x": "Akademia",
+     "y": 4340
+    },
+    {
+     "x": "Offentlig",
+     "y": 66533
+    },
+    {
+     "x": "Privat",
+     "y": 9314
+    }
+   ]
+  },
+  {
+   "navn": "Fra privat",
+   "punkter": [
+    {
+     "x": "Akademia",
+     "y": 1585
+    },
+    {
+     "x": "Offentlig",
+     "y": 12973
+    },
+    {
+     "x": "Privat",
+     "y": 103793
+    }
+   ]
+  }
+ ]
+}

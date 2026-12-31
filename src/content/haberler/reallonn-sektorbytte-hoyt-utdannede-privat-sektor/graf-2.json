@@ -1,0 +1,38 @@
+{
+ "tittel": "Avstanden til dem som ble i akademia, var mindre for doktorgrad alene",
+ "under": "Median reallønnsvekst fra 2015 til 2024 for dem som startet i akademia, med master eller doktorgrad samlet og med bare doktorgrad, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "SSB"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Reallønnsvekst",
+   "punkter": [
+    {
+     "x": "Samlet, til privat",
+     "y": 32.5
+    },
+    {
+     "x": "Samlet, ble",
+     "y": 8.5
+    },
+    {
+     "x": "Doktorgrad, til privat",
+     "y": 25.1
+    },
+    {
+     "x": "Doktorgrad, ble",
+     "y": 7.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Doktorgrad, til privat"
+  ]
+ }
+}
