@@ -1,0 +1,49 @@
+{
+ "tittel": "Medianlønnen i privat sektor er høyere for doktorgrad enn for mastergrad",
+ "under": "Rå median reallønn i privat sektor der lønnen topper seg, faste kroner",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Privat sektor",
+   "punkter": [
+    {
+     "x": "Doktorgrad",
+     "y": 933000,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "kroner"
+    },
+    {
+     "x": "Mastergrad",
+     "y": 865000,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "kroner"
+    },
+    {
+     "x": "Forskjell i kroner",
+     "y": 68000,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "kroner"
+    },
+    {
+     "x": "Forskjell i prosent",
+     "y": 7.9,
+     "desimaler": 1,
+     "prosent": true
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Forskjell i prosent"
+  ]
+ }
+}

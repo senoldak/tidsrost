@@ -1,0 +1,34 @@
+{
+ "tittel": "Privatsektorpremien faller når avtalt lønn brukes i stedet for lønn i alt",
+ "under": "Lønnsforskjell mellom privat sektor og akademia under tre modellvalg, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Privatsektorpremie",
+   "punkter": [
+    {
+     "x": "Bare heltidsansatte",
+     "y": 21
+    },
+    {
+     "x": "Hovedmodell",
+     "y": 17.4
+    },
+    {
+     "x": "Avtalt lønn",
+     "y": 13
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Avtalt lønn"
+  ]
+ }
+}

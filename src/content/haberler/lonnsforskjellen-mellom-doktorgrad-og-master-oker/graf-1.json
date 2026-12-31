@@ -1,0 +1,38 @@
+{
+ "tittel": "Doktorgradspremien er høyest blant dem med lengst tid siden disputas",
+ "under": "Betinget lønnsforskjell mot mastergrad i hovedmodellen, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Hovedmodell",
+   "punkter": [
+    {
+     "x": "Inntil fem år",
+     "y": 3
+    },
+    {
+     "x": "Seks til ti år",
+     "y": 5.1
+    },
+    {
+     "x": "Over ti år",
+     "y": 10.2
+    },
+    {
+     "x": "Ukjent år",
+     "y": 1.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Over ti år"
+  ]
+ }
+}

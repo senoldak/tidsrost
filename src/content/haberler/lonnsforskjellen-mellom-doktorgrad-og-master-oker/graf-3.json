@@ -1,0 +1,49 @@
+{
+ "tittel": "Uten kontroll for sektor blir doktorgradspremien mindre i alle periodene",
+ "under": "Betinget lønnsforskjell mot mastergrad med og uten sektorkontroll, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "baand",
+ "serier": [
+  {
+   "navn": "Med sektorkontroll – Uten sektorkontroll",
+   "punkter": [
+    {
+     "x": "Inntil fem år",
+     "y": 3,
+     "y2": -2
+    },
+    {
+     "x": "Seks til ti år",
+     "y": 5.1,
+     "y2": 1.1
+    },
+    {
+     "x": "Over ti år",
+     "y": 10.2,
+     "y2": 6.6
+    }
+   ]
+  },
+  {
+   "navn": "Med sektorkontroll",
+   "punkter": [
+    {
+     "x": "Inntil fem år",
+     "y": 3
+    },
+    {
+     "x": "Seks til ti år",
+     "y": 5.1
+    },
+    {
+     "x": "Over ti år",
+     "y": 10.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "tittel": "Doktorgradspremien er størst i akademia i alle periodene etter disputas",
+ "under": "Betinget lønnsforskjell mot mastergrad i samspillsmodellen, prosent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Akademia",
+   "punkter": [
+    {
+     "x": "Inntil fem år",
+     "y": 6.4
+    },
+    {
+     "x": "Seks til ti år",
+     "y": 8.7
+    },
+    {
+     "x": "Over ti år",
+     "y": 14.2
+    }
+   ]
+  },
+  {
+   "navn": "Offentlig sektor",
+   "punkter": [
+    {
+     "x": "Inntil fem år",
+     "y": 2.3
+    },
+    {
+     "x": "Seks til ti år",
+     "y": 4.6
+    },
+    {
+     "x": "Over ti år",
+     "y": 9.8
+    }
+   ]
+  },
+  {
+   "navn": "Privat sektor",
+   "punkter": [
+    {
+     "x": "Inntil fem år",
+     "y": 0.3
+    },
+    {
+     "x": "Seks til ti år",
+     "y": 2.5
+    },
+    {
+     "x": "Over ti år",
+     "y": 7.6
+    }
+   ]
+  }
+ ]
+}
