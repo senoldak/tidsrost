@@ -1,0 +1,53 @@
+{
+ "tittel": "Nesten halvparten av nitrogenet går til følsomt område, om lag en femdel av fosforet",
+ "under": "Andel av landets utslipp fra avløp i 2025, beregnet ved utslippspunktet, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Fosfor",
+   "punkter": [
+    {
+     "x": "Følsomt område",
+     "y": 19
+    },
+    {
+     "x": "Ytre Oslofjord",
+     "y": 12
+    },
+    {
+     "x": "Indre Oslofjord",
+     "y": 5
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Nitrogen",
+   "punkter": [
+    {
+     "x": "Følsomt område",
+     "y": 49
+    },
+    {
+     "x": "Ytre Oslofjord",
+     "y": 36
+    },
+    {
+     "x": "Indre Oslofjord",
+     "y": 6
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Følsomt område"
+  ]
+ }
+}

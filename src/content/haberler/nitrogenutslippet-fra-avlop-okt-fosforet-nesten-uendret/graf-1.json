@@ -1,0 +1,73 @@
+{
+ "tittel": "Nitrogenutslippet fra avløp økte lenge og har siden flatet ut",
+ "under": "Samlet utslipp til vann, tonn. Hvert tredje år til 2017, deretter hvert år",
+ "enhet": "Samlet utslipp til vann, tonn. Hvert tredje år til 2017, deretter hvert år",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "flate",
+ "serier": [
+  {
+   "navn": "Nitrogen",
+   "punkter": [
+    {
+     "x": "2002",
+     "y": 15654.8
+    },
+    {
+     "x": "2005",
+     "y": 16056.4
+    },
+    {
+     "x": "2008",
+     "y": 16909.4
+    },
+    {
+     "x": "2011",
+     "y": 17717
+    },
+    {
+     "x": "2014",
+     "y": 18503.9
+    },
+    {
+     "x": "2017",
+     "y": 20149.6
+    },
+    {
+     "x": "2018",
+     "y": 19195
+    },
+    {
+     "x": "2019",
+     "y": 19527.9
+    },
+    {
+     "x": "2020",
+     "y": 20227.8
+    },
+    {
+     "x": "2021",
+     "y": 18951.4
+    },
+    {
+     "x": "2022",
+     "y": 19225
+    },
+    {
+     "x": "2023",
+     "y": 19480.3
+    },
+    {
+     "x": "2024",
+     "y": 20332.3
+    },
+    {
+     "x": "2025",
+     "y": 20157.9
+    }
+   ]
+  }
+ ]
+}

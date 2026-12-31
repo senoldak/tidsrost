@@ -1,0 +1,34 @@
+{
+ "tittel": "Små anlegg veier tyngre for fosfor enn for nitrogen",
+ "under": "Kildenes andel av utslippet fra avløp i 2025, prosent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Fosfor",
+   "punkter": [
+    {
+     "x": "Moderate og store",
+     "y": 70
+    },
+    {
+     "x": "Lekkasjer",
+     "y": 11
+    },
+    {
+     "x": "Små anlegg",
+     "y": 19
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Små anlegg"
+  ]
+ }
+}

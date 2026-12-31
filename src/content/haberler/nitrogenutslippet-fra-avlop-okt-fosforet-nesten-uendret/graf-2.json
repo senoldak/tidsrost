@@ -1,0 +1,36 @@
+{
+ "tittel": "De kommunale anleggene står bak veksten i nitrogenutslippet",
+ "under": "Nitrogen fra avløp til vann og endring etter kilde, tonn",
+ "enhet": "Nitrogen fra avløp til vann og endring etter kilde, tonn",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Statistisk sentralbyrå"
+ },
+ "form": "fossefall",
+ "serier": [
+  {
+   "navn": "Fra 2002 til 2025",
+   "punkter": [
+    {
+     "x": "2002",
+     "y": 15654.8
+    },
+    {
+     "x": "Kommunale anlegg",
+     "y": 4668.6
+    },
+    {
+     "x": "Lekkasjer",
+     "y": 358.1
+    },
+    {
+     "x": "Små anlegg",
+     "y": -523.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sum": true
+ }
+}
