@@ -1,5 +1,5 @@
 {
-  "hentet": "2026-12-31T23:03:44.317Z",
+  "hentet": "2027-01-01T01:02:50.362Z",
   "kilde": {
     "navn": "Norges Bank",
     "url": "https://www.norges-bank.no/tema/pengepolitikk/Styringsrenten/",
@@ -9,7 +9,7 @@
   "rente": 4.5,
   "sisteObservasjon": "2026-12-30",
   "gjeldendeFra": "2026-09-25",
-  "serieFra": "2016-01-04",
+  "serieFra": "2017-01-02",
   "endringer": [
     {
       "fra": "2026-09-25",
@@ -64,11 +64,7 @@
   ],
   "trinn": [
     {
-      "fra": "2016-01-04",
-      "rente": 0.75
-    },
-    {
-      "fra": "2016-03-18",
+      "fra": "2017-01-02",
       "rente": 0.5
     },
     {
@@ -172,5 +168,5 @@
       "rente": 4.5
     }
   ],
-  "endret": "2026-12-31T09:05:03.696Z"
+  "endret": "2027-01-01T01:02:50.362Z"
 }
