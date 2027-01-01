@@ -1,5 +1,5 @@
 {
-  "hentet": "2027-01-01T01:02:50.816Z",
+  "hentet": "2027-01-01T07:04:29.399Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,7 +7,7 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2027-01-01T01:02:44+00:00",
+  "sistEndretHosMet": "2027-01-01T07:03:57+00:00",
   "varsler": [
     {
       "id": "2.49.0.1.578.0.261231220000.4023_7_0",
@@ -73,19 +73,6 @@
       "konsekvenser": "Stor fare for at småbåter kan synke: Det ventes sterk isvekst på fronten/styrhuset til båten. Det er stor fare for at båten mister stabilitet, velter og synker. Sterk isvekst kan gjøre det vanskelig å få fjernet isen raskt nok før uhellet er ute. Kraftig isvekst på overflater: Det er stor risiko for en betydelig mengde is på overflater på båter som ferdes i området. Isen vil føre til glatte dekk, gelender og stiger, og operasjoner utendørs blir utfordrende. Redningsutstyr kan bli påvirket: Nedising av redningsteknisk utstyr kan forekomme, og isingen kan ødelegge samband- og kommunikasjonsutstyr.",
       "rad": "Kraftig isvekst på overflater: Fjern is raskt fra båten.",
       "web": null
-    },
-    {
-      "id": "2.49.0.1.578.0.20261231084204.067",
-      "niva": "gult",
-      "hendelse": "Snø",
-      "omrade": "deler av Akershus, Oslo, Buskerud, Vestfold, Telemark og Agder",
-      "domene": "land",
-      "start": "2026-12-31T09:00:00+00:00",
-      "slutt": "2027-01-01T08:00:00+00:00",
-      "beskrivelse": "Ila torsdag og første del av fredag ventes 10-20 cm snø, lokalt kan det komme mer. Nær kysten blir det mindre snø og perioder med sludd og kanskje regn. Snøværet vil komme i perioder og ventes å være mest intenst i løpet av ettermiddagen i Agder, og senere videre østover. Det er fortsatt usikkert hvor de største snømengdene kommer.",
-      "konsekvenser": "Lokalt vanskelige kjøreforhold: Noen reiser vil kunne få lengre reisetid. Forsinkelser ved reise: Forsinkelser i flytrafikken og offentlig transport kan forekomme.",
-      "rad": "Lokalt vanskelige kjøreforhold: Beregn ekstra tid til transport og kjøring. Bruk riktige dekk og kjør etter forholdene. Sjekk veimeldinger på vegvesen.no/trafikk. Forsinkelser ved reise: Følg råd og sjekk status fra transportaktører.",
-      "web": "https://www.met.no/vaer-og-klima/ekstremvaervarsler-og-andre-farevarsler/vaerfenomener-som-kan-gi-farevarsel-fra-met/sno"
     },
     {
       "id": "2.49.0.1.578.0.261231220000.0858_1_0",
@@ -231,5 +218,5 @@
       "web": null
     }
   ],
-  "endret": "2027-01-01T01:02:50.816Z"
+  "endret": "2027-01-01T07:04:29.399Z"
 }
