@@ -1,5 +1,5 @@
 {
-  "hentet": "2027-01-01T07:04:47.726Z",
+  "hentet": "2027-01-01T11:04:54.274Z",
   "kilde": {
     "navn": "Norges vassdrags- og energidirektorat (NVE), Varsom",
     "url": "https://www.varsom.no/",
@@ -169,7 +169,7 @@
         {
           "dato": "2027-01-01",
           "nivaa": 2,
-          "tekst": "Over 1000 moh. kan en skikjører lett løse ut middels store skred på et vedvarende svakt lag. Det er stor usikkerhet knyttet til lagets utbredelse."
+          "tekst": "Et vedvarende svakt lag av kantkorn kan være lett å påvirke. Utbredelsen er usikker. Vær også oppmerksom på fersk fokksnø i vestvendt terreng."
         },
         {
           "dato": "2027-01-02",
@@ -417,5 +417,5 @@
       ]
     }
   ],
-  "endret": "2026-12-31T23:03:49.542Z"
+  "endret": "2027-01-01T11:04:54.274Z"
 }

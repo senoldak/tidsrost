@@ -26611,7 +26611,27 @@
     "medier:1976dd907bb2da67": "2027-01-01T09:01:15.569Z",
     "medier:dc04bafe8e2d51cc": "2027-01-01T09:01:15.569Z",
     "medier:153ec8e637205982": "2027-01-01T09:01:15.569Z",
-    "regjeringen:3198662": "2027-01-01T09:01:15.569Z"
+    "regjeringen:3198662": "2027-01-01T09:01:15.569Z",
+    "medier:1fb36a465a1c2d00": "2027-01-01T11:01:08.204Z",
+    "medier:70b332c470a624c2": "2027-01-01T11:01:08.204Z",
+    "medier:89e8cf9e30780b22": "2027-01-01T11:01:08.204Z",
+    "medier:2995711338e205c6": "2027-01-01T11:01:08.204Z",
+    "medier:b51d64dfcfe8d620": "2027-01-01T11:01:08.204Z",
+    "handball:https://www.handball.no/nyheter/2026/12/handballgutta-forst-ut-i-adidas-drakter/": "2027-01-01T11:01:08.204Z",
+    "medier:289608feea9b8f64": "2027-01-01T11:01:08.204Z",
+    "medier:81ebbb7444c1216d": "2027-01-01T11:01:08.204Z",
+    "medier:b49e74ebfdd7e42c": "2027-01-01T11:01:08.204Z",
+    "medier:6bd9ee158db330bc": "2027-01-01T11:01:08.204Z",
+    "medier:74a6722adc322e7f": "2027-01-01T11:01:08.204Z",
+    "medier:49c36672388bebdf": "2027-01-01T11:01:08.204Z",
+    "medier:ace6427b1ff9cb75": "2027-01-01T11:01:08.204Z",
+    "met:icing:a5:2027-01-02": "2027-01-01T11:01:08.204Z",
+    "met:ice:deler-av-kysten-i-finnmark:2027-01-01": "2027-01-01T11:01:08.204Z",
+    "medier:640705079451bb7f": "2027-01-01T11:01:08.204Z",
+    "medier:9ac8f5c7c5fc8ab4": "2027-01-01T11:01:08.204Z",
+    "medier:bb7c27998966e3b6": "2027-01-01T11:01:08.204Z",
+    "medier:801a70200a8bbe1c": "2027-01-01T11:01:08.204Z",
+    "medier:fa9f17f377cef525": "2027-01-01T11:01:08.204Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -28291,9 +28311,43 @@
       "v": "ac46d0f9d66c",
       "t": "2027-01-01T09:03:30.908Z",
       "k": "karar"
+    },
+    "medier:1fb36a465a1c2d00": {
+      "p": 65,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T11:02:50.225Z",
+      "k": "karar"
+    },
+    "medier:289608feea9b8f64": {
+      "p": 56,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T11:02:50.225Z",
+      "k": "karar"
+    },
+    "medier:6bd9ee158db330bc": {
+      "p": 49,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T11:02:50.225Z",
+      "k": "karar"
+    },
+    "medier:640705079451bb7f": {
+      "p": 74,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T11:02:50.225Z",
+      "k": "karar"
+    },
+    "medier:49c36672388bebdf": {
+      "p": 67,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T11:02:50.225Z",
+      "k": "karar"
+    },
+    "handball:https://www.handball.no/nyheter/2026/12/handballgutta-forst-ut-i-adidas-drakter/": {
+      "p": 51,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T11:02:50.225Z",
+      "k": "karar"
     }
   },
-  "kildeFeil": {
-    "nve": 1
-  }
+  "kildeFeil": {}
 }
