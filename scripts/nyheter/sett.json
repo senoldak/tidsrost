@@ -26590,7 +26590,28 @@
     "medier:4357fd91f23ade8f": "2027-01-01T07:01:13.609Z",
     "medier:c641eba846591501": "2027-01-01T07:01:13.609Z",
     "medier:a6685c823663182b": "2027-01-01T07:01:13.609Z",
-    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/ulykkesstatistikk-2026/": "2027-01-01T07:01:13.609Z"
+    "vegvesen:https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/ulykkesstatistikk-2026/": "2027-01-01T07:01:13.609Z",
+    "medier:b1e0a5cb7e68ef19": "2027-01-01T09:01:15.569Z",
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912": "2027-01-01T09:01:15.569Z",
+    "medier:4dcbe58b67a57a45": "2027-01-01T09:01:15.569Z",
+    "medier:672c7db03b281b9d": "2027-01-01T09:01:15.569Z",
+    "medier:969d4f3013f2e99c": "2027-01-01T09:01:15.569Z",
+    "medier:02407823209b3915": "2027-01-01T09:01:15.569Z",
+    "medier:7900f7797ddd26da": "2027-01-01T09:01:15.569Z",
+    "medier:c722bed245c516f7": "2027-01-01T09:01:15.569Z",
+    "medier:e06718a9be50dbea": "2027-01-01T09:01:15.569Z",
+    "medier:16220e7d23612fb8": "2027-01-01T09:01:15.569Z",
+    "medier:f065a4a5ec27800f": "2027-01-01T09:01:15.569Z",
+    "medier:1cdd82495a6ed311": "2027-01-01T09:01:15.569Z",
+    "medier:5b41a60db7469936": "2027-01-01T09:01:15.569Z",
+    "medier:624f7cf0d8ab2568": "2027-01-01T09:01:15.569Z",
+    "medier:ed01afea32ae2252": "2027-01-01T09:01:15.569Z",
+    "medier:a9357ab295547c83": "2027-01-01T09:01:15.569Z",
+    "medier:ec2b6b2c3e6cdfc8": "2027-01-01T09:01:15.569Z",
+    "medier:1976dd907bb2da67": "2027-01-01T09:01:15.569Z",
+    "medier:dc04bafe8e2d51cc": "2027-01-01T09:01:15.569Z",
+    "medier:153ec8e637205982": "2027-01-01T09:01:15.569Z",
+    "regjeringen:3198662": "2027-01-01T09:01:15.569Z"
   },
   "feil": {
     "medier:7f58f04f07376003": {
@@ -26711,60 +26732,6 @@
     "eurlex": "2026-12-10T13:01:10.742Z"
   },
   "puan": {
-    "medier:7ff7ce3787ded462": {
-      "p": 75,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "medier:88a321a4dacb8de7": {
-      "p": 40,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "medier:784f260d72b9325c": {
-      "p": 51,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "medier:504072498a8538ca": {
-      "p": 82,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "medier:4062bd345260b9be": {
-      "p": 45,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "medier:c3cd8ee1f260b512": {
-      "p": 53,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "medier:f5dc1c6607a81ee3": {
-      "p": 44,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "medier:2837a792c9898fec": {
-      "p": 62,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
-    "regjeringen:3198591": {
-      "p": 38,
-      "v": "ac46d0f9d66c",
-      "t": "2026-12-29T09:02:48.417Z",
-      "k": "karar"
-    },
     "medier:fb3c002c0318e1c1": {
       "p": 61,
       "v": "ac46d0f9d66c",
@@ -28282,9 +28249,51 @@
       "v": "ac46d0f9d66c",
       "t": "2027-01-01T07:03:15.621Z",
       "k": "karar"
+    },
+    "medier:ec2b6b2c3e6cdfc8": {
+      "p": 75,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T09:03:30.908Z",
+      "k": "karar"
+    },
+    "medier:4dcbe58b67a57a45": {
+      "p": 44,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T09:03:30.908Z",
+      "k": "karar"
+    },
+    "medier:f065a4a5ec27800f": {
+      "p": 47,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T09:03:30.908Z",
+      "k": "karar"
+    },
+    "medier:5b41a60db7469936": {
+      "p": 39,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T09:03:30.908Z",
+      "k": "karar"
+    },
+    "medier:ed01afea32ae2252": {
+      "p": 64,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T09:03:30.908Z",
+      "k": "karar"
+    },
+    "regjeringen:3198662": {
+      "p": 70,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T09:03:30.908Z",
+      "k": "karar"
+    },
+    "eukommisjonen:https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912": {
+      "p": 57,
+      "v": "ac46d0f9d66c",
+      "t": "2027-01-01T09:03:30.908Z",
+      "k": "karar"
     }
   },
   "kildeFeil": {
-    "eurlex": 1
+    "nve": 1
   }
 }
