@@ -1,0 +1,23 @@
+{
+  "dato": "2027-01-01",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2027-01-01T09:51:04.262Z",
+  "saker": [
+    {
+      "slug": "de-fleste-nye-pa-sykehjem-kom-fra-korttidsplass",
+      "tittel": "De fleste hadde korttidsplass rett før de fikk sykehjemsplass",
+      "ingress": "Av dem som flyttet inn på sykehjem i 2025, kom 71 prosent fra korttidsplass, viser tall fra Helsedirektoratet. Nesten alle hadde kommunale tjenester fra før."
+    },
+    {
+      "slug": "hjemmeboende-med-kommunal-hjelp-har-fastlegekontakt",
+      "tittel": "Nær alle hjemmeboende med kommunal hjelp har fastlegekontakt",
+      "ingress": "Andelen som har kontakt med fastlegen, er langt høyere blant hjemmeboende med kommunale omsorgstjenester enn blant mottakere på sykehjem eller i kommunal bolig. På legevakten er forskjellen liten."
+    },
+    {
+      "slug": "kort-fortalt-1-januar-2027",
+      "tittel": "Kort fortalt 1. januar 2027",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 1. januar 2027, med lenke til hele saken hos avsenderen."
+    }
+  ]
+}
