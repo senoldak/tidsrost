@@ -1,5 +1,5 @@
 {
- "oppdatert": "2027-01-01T11:03:11.335Z",
+ "oppdatert": "2027-01-01T13:06:45.395Z",
  "dager": {
   "2026-11-02": {
    "turer": 9,
@@ -1206,23 +1206,23 @@
    "venter": 31
   },
   "2027-01-01": {
-   "turer": 5,
-   "funnet": 44,
-   "vurdert": 103,
+   "turer": 6,
+   "funnet": 50,
+   "vurdert": 122,
    "avvist": {
     "borte-fra-kilden": 1,
-    "lav-nyhetsverdi": 76,
+    "lav-nyhetsverdi": 87,
     "dekket-av-farevarsler": 4,
     "standard:kaynak-benzerligi": 7,
     "varsomhet": 9,
     "standard:cocuk": 1,
     "en-kilde": 4
    },
-   "skrevet": 2,
+   "skrevet": 3,
    "utkast": 0,
-   "publisert": 2,
+   "publisert": 3,
    "kortfortalt": 2,
-   "venter": 5
+   "venter": 7
   }
  }
 }
