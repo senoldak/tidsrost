@@ -1,0 +1,18 @@
+{
+  "dato": "2027-01-02",
+  "donem": "kveld",
+  "tittel": "Kveldsoversikt",
+  "opprettet": "2027-01-02T17:51:06.439Z",
+  "saker": [
+    {
+      "slug": "flyreisende-til-og-fra-midtosten-moter-usikkerhet-og-ma-kjenne-sine",
+      "tittel": "Flyreisende til og fra Midtøsten møter usikkerhet og må kjenne sine rettigheter",
+      "ingress": "Den uoversiktlige sikkerhetssituasjonen i Midtøsten skaper usikkerhet for mange. Forbrukerrådet gir nå råd om hvilke rettigheter passasjerer har når flyreiser blir påvirket."
+    },
+    {
+      "slug": "fn-advarer-om-nye-dodelige-angrep-og-krig-etter-at-kamphandlingene",
+      "tittel": "FN advarer om nye dødelige angrep og krig etter at kamphandlingene blusset opp",
+      "ingress": "Sivile rammes hardt av ny militær eskalering og luftangrep, advarer FNs høykommissær for menneskerettigheter."
+    }
+  ]
+}
