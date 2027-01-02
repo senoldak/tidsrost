@@ -1,0 +1,18 @@
+{
+  "dato": "2027-01-02",
+  "donem": "ettermiddag",
+  "tittel": "Ettermiddagsoversikt",
+  "opprettet": "2027-01-02T13:51:25.751Z",
+  "saker": [
+    {
+      "slug": "kort-fortalt-2-januar-2027",
+      "tittel": "Kort fortalt 2. januar 2027",
+      "ingress": "Korte meldinger fra departementer, etater og Stortinget 2. januar 2027, med lenke til hele saken hos avsenderen."
+    },
+    {
+      "slug": "europakommisjonen-advarer-mot-opptrapping",
+      "tittel": "Europakommisjonen advarer mot opptrapping",
+      "ingress": "Den dramatiske opptrappingen i regionen utgjør en trussel mot fred og stabilitet, ifølge en uttalelse fra Europakommisjonen."
+    }
+  ]
+}
