@@ -1,5 +1,5 @@
 {
-  "hentet": "2027-01-02T15:09:54.698Z",
+  "hentet": "2027-01-02T17:10:35.657Z",
   "kilde": {
     "navn": "Meteorologisk institutt (MET Norway)",
     "url": "https://www.met.no/",
@@ -7,21 +7,8 @@
     "lisens": "CC BY 4.0",
     "lisensUrl": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "sistEndretHosMet": "2027-01-02T15:08:41+00:00",
+  "sistEndretHosMet": "2027-01-02T17:08:02+00:00",
   "varsler": [
-    {
-      "id": "2.49.0.1.578.0.270102100000.0833_7_0",
-      "niva": "oransje",
-      "hendelse": "Sterk ising på skip",
-      "omrade": "A2",
-      "domene": "hav",
-      "start": "2027-01-02T10:00:00+00:00",
-      "slutt": "2027-01-02T17:00:00+00:00",
-      "beskrivelse": "Utrygt for sterk ising.",
-      "konsekvenser": "Stor fare for at småbåter kan synke: Det ventes sterk isvekst på fronten/styrhuset til båten. Det er stor fare for at båten mister stabilitet, velter og synker. Sterk isvekst kan gjøre det vanskelig å få fjernet isen raskt nok før uhellet er ute. Kraftig isvekst på overflater: Det er stor risiko for en betydelig mengde is på overflater på båter som ferdes i området. Isen vil føre til glatte dekk, gelender og stiger, og operasjoner utendørs blir utfordrende. Redningsutstyr kan bli påvirket: Nedising av redningsteknisk utstyr kan forekomme, og isingen kan ødelegge samband- og kommunikasjonsutstyr.",
-      "rad": "Kraftig isvekst på overflater: Fjern is raskt fra båten.",
-      "web": null
-    },
     {
       "id": "2.49.0.1.578.0.270102100000.0839_7_0",
       "niva": "oransje",
@@ -218,5 +205,5 @@
       "web": null
     }
   ],
-  "endret": "2027-01-02T15:09:54.698Z"
+  "endret": "2027-01-02T17:10:35.657Z"
 }
