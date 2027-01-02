@@ -1,21 +1,5 @@
 {
   "_sinir": {},
-  "kyiv-rammet-av-nye-angrep-etter-at-julevapenhvilen-tok-slutt": {
-    "tarih": "2026-12-26T06:21:14.269Z",
-    "ig_reels": "18098799989682239",
-    "fb_reels": "2139296639908736",
-    "reels": {
-      "gun": "2026-12-26",
-      "dilim": "morgen"
-    },
-    "ig_post": "17977479405192136",
-    "zaman": {
-      "ig_post": "2026-12-26T09:54:20.484Z"
-    },
-    "ig_story": "18136960285698836",
-    "fb_post": "1343803192154866_122127324027509504",
-    "fb_story": "30899588519631767"
-  },
   "russiske-luftfartoyer-har-krenket-polsk-og-finsk-luftrom": {
     "tarih": "2026-12-26T21:07:47.585Z",
     "ig_post": "18040234511884578",
@@ -405,5 +389,23 @@
       "dilim": "morgen"
     },
     "fb_reels": "1500256151510250"
+  },
+  "distriktskommuner-flest-arsverk-omsorgen-per-innbygger": {
+    "tarih": "2027-01-02T07:09:50.248Z",
+    "ig_story": "18127105462942542",
+    "fb_post": "1343803192154866_122128665855509504",
+    "fb_story": "1868911508576041"
+  },
+  "velferdsteknologi-har-nadd-de-fleste-kommuner": {
+    "tarih": "2027-01-02T07:10:25.418Z",
+    "ig_story": "18196025950410120",
+    "fb_post": "1343803192154866_122128666137509504",
+    "fb_story": "1647547148432987"
+  },
+  "usa-tok-i-bruk-kjempebombe-i-nye-angrep-mot-iran": {
+    "tarih": "2027-01-02T07:10:59.372Z",
+    "ig_story": "18294813748294392",
+    "fb_post": "1343803192154866_122128666407509504",
+    "fb_story": "1185505697675106"
   }
 }
