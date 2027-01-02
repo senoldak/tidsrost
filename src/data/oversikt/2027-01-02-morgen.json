@@ -1,0 +1,38 @@
+{
+  "dato": "2027-01-02",
+  "donem": "morgen",
+  "tittel": "Morgenoversikt",
+  "opprettet": "2027-01-02T09:51:06.270Z",
+  "saker": [
+    {
+      "slug": "ti-personer-fikk-oyeskader-etter-fyrverkeri-pa-nyttarsaften",
+      "tittel": "Ti personer fikk øyeskader etter fyrverkeri på nyttårsaften",
+      "ingress": "Ti personer ble skadet i øynene under årets nyttårsfeiring. Fire av dem har fått alvorlige skader, og blant de rammede er både barn og tilskuere."
+    },
+    {
+      "slug": "trafikkaret-2026-109-personer-mistet-livet-pa-norske-veier",
+      "tittel": "Trafikkåret 2026: 109 personer mistet livet på norske veier",
+      "ingress": "109 personer mistet livet på norske veier i 2026, viser nye tall. Det er tre flere enn året før, og særlig fotgjengere og personer i personbil er rammet."
+    },
+    {
+      "slug": "distriktskommuner-flest-arsverk-omsorgen-per-innbygger",
+      "tittel": "Distriktskommuner har flest årsverk i omsorgen per innbygger",
+      "ingress": "De minst sentrale kommunene har over dobbelt så mange omsorgsårsverk per innbygger som de mest sentrale. Regnet per bruker er forskjellen liten."
+    },
+    {
+      "slug": "velferdsteknologi-har-nadd-de-fleste-kommuner",
+      "tittel": "Velferdsteknologi har nådd de fleste kommuner, men ikke alle",
+      "ingress": "I 2025 hadde 296 kommuner mottakere av minst én av de nyere velferdsteknologiene. 61 kommuner hadde ingen, ifølge tall fra Helsedirektoratet."
+    },
+    {
+      "slug": "usa-tok-i-bruk-kjempebombe-i-nye-angrep-mot-iran",
+      "tittel": "USA tok i bruk kjempebombe i nye angrep mot Iran",
+      "ingress": "Det amerikanske militæret tok i bruk sin kraftigste ikke-kjernefysiske bombe under nattens angrep mot Iran."
+    },
+    {
+      "slug": "fire-land-i-midtosten-stenger-luftrommet-etter-militaere-angrep",
+      "tittel": "Fire land i Midtøsten stenger luftrommet etter militære angrep",
+      "ingress": "Israelske og amerikanske angrep mot Iran har ført til at Israel, Irak, Iran og Syria har stengt luftrommet og stanset flyvninger."
+    }
+  ]
+}
